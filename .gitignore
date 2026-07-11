@@ -9,3 +9,4 @@ scout/out/
 score-report.json
 cage-*.txt
 scout/cache/
+_scratch_*

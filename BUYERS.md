@@ -14,6 +14,43 @@ Below, every question maps to a specific variable the model is currently guessin
 
 ---
 
+## What the failed research run actually taught us (2026-07-11)
+
+Both payout-research agents died on a session limit. Before dying, one of them scraped
+**609 Reddit posts/comments** from practitioner subs mentioning pay-per-call terms. I mined
+it. The yield is worth recording, because it is the single best argument for why we do not
+guess:
+
+| stage | count |
+|---|---|
+| records scraped | 609 |
+| containing a dollar figure in payout-ish context | 88 |
+| actually **publisher-side** (speaker *receives* the money) | **4** |
+| relevant to home-services pay-per-call | **~1** |
+
+The naive read of that sample gives a **median of $50/call**. That number is **garbage.**
+It is contaminated with:
+
+- `"paying $50/call on Saturdays and $100/call on Sundays"` — an HVAC company's **on-call
+  pay for its own technicians.** Employee overtime.
+- `"$500 per year"` — a **Yext subscription.**
+- `"cost per lead from around $90 to about $18"` — **advertiser-side CPL.**
+- `"2,532 leads at $150 each"` — advertiser-side **Facebook ad spend.**
+
+Reporting *"median $50/call across 88 practitioner data points"* would have sounded rigorous
+and been built substantially on **technician overtime pay.** That is exactly how the eLocal
+error happened, and it is exactly how it would happen again.
+
+**The one signal that survived:** a 17-year CPA marketer stating *"the bulk of the PPL offers
+that I promote pay **$20–$40 per lead**"* ([source](https://www.reddit.com/r/Affiliatemarketing/comments/88xzne/17_years_affiliate_cpa_marketing/)).
+That is per-**lead** on generic CPA offers, not per-**call** in home services. It is *weakly*
+consistent with the $20–80 / ~$40 band — and that is the most that can honestly be said.
+
+**It does not enter the buyer book.** One anonymous comment cannot authorise a build. The
+book stays `assumed`, and the questions below stay the fastest route to a real number.
+
+---
+
 ## The one distinction that ruins everything if you get it wrong
 
 > **What the ADVERTISER pays ≠ what the PUBLISHER receives.**
