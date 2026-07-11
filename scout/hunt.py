@@ -27,7 +27,7 @@ import json, os, sys, io
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from serp import assess
+from serp import assess, authority_map
 from gates import gate_buyer, gate_truthful
 from rank import score
 
@@ -44,7 +44,7 @@ def ev_monthly(volume, payout, features):
     return volume * CTR * mult * CALL * BILL * payout
 
 
-def hunt(cands):
+def hunt(cands, with_authority=False):
     ranked, killed = [], []
     for c in cands:
         niche, city = c["niche"], c["city"]
@@ -57,25 +57,60 @@ def hunt(cands):
         if not g4["pass"]:
             killed.append((c, "TRUTHFUL", g4["why"])); continue
 
-        g2 = assess(c["serp"], niche)
+        # Authority lookups run ONLY after the free gates have killed what they can.
+        # A SERP costs money; a market with no buyer is worth $0 no matter who ranks
+        # in it. Never pay to measure something we have already refused.
+        auth = authority_map(c["serp"]) if with_authority else {}
+        g2 = assess(c["serp"], niche, auth)
         if not g2["pass"]:
             killed.append((c, "WALL", g2["why"])); continue
 
         feats = c["serp"].get("features", {})
         ev = ev_monthly(c["volume"], g1["payout"], feats)
         k = g2["counts"]
-        s = score(ev, k["beatable"], k["contested"], k["blocked"], g2["bestPosition"])
+        # rows = the POSITIONAL classification. Without it, score() falls back to the
+        # count-bucket model that cannot tell a brand at #1 from one at #9.
+        s = score(ev, k["beatable"], k["contested"], k["blocked"], g2["bestPosition"],
+                  rows=g2["rows"])
         ranked.append({**c, "grade": g2["grade"], "payout": g1["payout"],
-                       "truthScore": g4["truthScore"], **s})
+                       "truthScore": g4["truthScore"],
+                       "authorityCoverage": g2["authorityCoverage"], **s})
 
     ranked.sort(key=lambda x: -x["roi"])
     return ranked, killed
 
 
+def sensitivity(cands, with_authority=False):
+    """
+    Is the BEST BET a finding, or is it an artefact of one constant I made up?
+
+    UNSIZED_BEATABLE is the weight we give a slot we classified from URL SHAPE but
+    never actually measured. Nothing we own can pin that number. So instead of picking
+    a flattering value and quietly ranking on it, we sweep the whole plausible range
+    and check whether the winner survives.
+
+      SAME WINNER at every setting -> the data is choosing. Act on it.
+      WINNER FLIPS                 -> MY ASSUMPTION is choosing, not the SERP.
+                                      The only honest output is "I don't know yet",
+                                      and the fix is link data, not a better guess.
+    """
+    import rank as R
+    original, winners = R.UNSIZED_BEATABLE, {}
+    try:
+        for v in (0.5, 0.7, 1.0):
+            R.UNSIZED_BEATABLE = v
+            ranked, _ = hunt(cands, with_authority)
+            winners[v] = (f"{ranked[0]['niche']} / {ranked[0]['city'].split(',')[0]}",
+                          ranked[0]["roi"]) if ranked else ("(nothing viable)", 0)
+    finally:
+        R.UNSIZED_BEATABLE = original
+    return winners
+
+
 def main():
     cands = json.load(open(sys.argv[1], encoding="utf-8"))
     topn = int(sys.argv[2]) if len(sys.argv) > 2 else 999
-    ranked, killed = hunt(cands)
+    ranked, killed = hunt(cands, with_authority="--authority" in sys.argv)
 
     bar = "=" * 104
     print(bar)
@@ -97,10 +132,34 @@ def main():
             print(f"    X {gate:9s} {c['niche'] + ' / ' + c['city'].split(',')[0]:30s} {why[:52]}")
     print()
     print(f"  {len(ranked)} viable   {len(killed)} killed")
+
+    # --- HOW MUCH OF THIS BOARD IS MEASURED? ---------------------------------------
+    cov = sum(r.get("authorityCoverage", 0) for r in ranked) / len(ranked) if ranked else 0
+    if cov < 0.5:
+        print()
+        print(f"  !! AUTHORITY COVERAGE: {cov:.0%}. Page-1 slots are being classified from")
+        print(f"     URL SHAPE, not link data. Every P(rank) below is an INFORMED GUESS.")
+
     if ranked:
         b = ranked[0]
         print(f"  BEST BET: {b['niche']} / {b['city']} — {b['grade']}, "
               f"${b['payout']}/call, {b['roi']:.1f}x over 24 months")
+
+        # Is that pick real, or is it my own constant talking?
+        w = sensitivity(cands, "--authority" in sys.argv)
+        picks = {name for name, _ in w.values()}
+        print()
+        if len(picks) == 1:
+            print(f"  ROBUST: same winner across every setting of the one constant we")
+            print(f"  cannot measure (unsized-slot weight 0.5 -> 1.0). The SERP is choosing,")
+            print(f"  not the assumption. Safe to act on.")
+        else:
+            print(f"  ** NOT ROBUST — I CANNOT ACTUALLY CALL THIS. **")
+            print(f"  The winner FLIPS depending on how much credit I give a slot I never")
+            print(f"  measured. That means the pick is coming from MY ASSUMPTION, not the data:")
+            for v, (name, roi) in sorted(w.items()):
+                print(f"      unsized-slot weight {v:.1f}  ->  {name}  ({roi:.1f}x)")
+            print(f"  No better guess fixes this. It needs link data (DataForSEO).")
     print(bar)
     os.makedirs(os.path.join(HERE, "out"), exist_ok=True)
     json.dump({"ranked": ranked, "killed": [{"niche": c["niche"], "city": c["city"],
