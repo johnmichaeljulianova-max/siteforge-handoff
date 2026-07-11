@@ -35,7 +35,48 @@ Everything below is a credential or an account. **None of it is code.** Once the
 | 3 | **Ringba** | `ringba.com` | Call tracking (see above) |
 | 4 | **A pay-per-call network** | Service Direct / Marketcall / eLocal | Somebody to buy the calls |
 | 5 | **Domain registrar** | Namecheap / Cloudflare Registrar | ~$12/yr each. **Register early — domain age accrues whether the site is finished or not.** |
-| 6 | **DataForSEO** *(scout, not deploy)* | `dataforseo.com` | Real SERPs + **real domain authority**. A few dollars. Unblocks the hunt at scale. |
+| 6 | 🔴 **DataForSEO** *(scout, not deploy)* | `dataforseo.com` | Real SERPs + **real domain authority**. **This is now the scout's blocking dependency** — see below. |
+
+---
+
+## 🔴 3. DataForSEO — the scout can no longer honestly recommend a market without it
+
+The scout used to grade page-1 competitors by the **shape of their URL**. It called
+`infinityroofing.com/wi/service-areas/waukesha/windows` **BEATABLE** — because the URL
+*looks* like a templated city page. But **Infinity Exteriors is a real, established
+company.** A thin *page* on a *strong domain* is nothing like a thin page on
+`sturtevant-wi.peoplesplumbinghouston.com`. The model was guessing on exactly the slots
+that decide whether a market is winnable.
+
+That's fixed — the scout now takes real link data and **fails closed without it**. An
+unmeasured slot is no longer scored as a free win. The consequence is blunt:
+
+> **The board's "3.7x WALKOVER" was fiction.** With nothing measured, no market on our
+> current board clears a confident build. The scout is now telling us the truth: *it
+> does not know yet.*
+
+**What the key buys is the deletion of a guess**, not a nicer number.
+
+**Two env vars:**
+```bash
+SCOUT_PROVIDER=dataforseo
+DATAFORSEO_LOGIN=...
+DATAFORSEO_PASSWORD=...
+```
+Without them the scout falls back to fixtures and **says so, loudly, in its output**
+(`AUTHORITY COVERAGE: 0%`).
+
+**What it will actually cost** — I'm not going to quote you a price I haven't verified.
+Here is the **exact call count**, so you can multiply it by whatever their rate card says:
+
+| Call | When | Count for a 500-market hunt |
+|---|---|---|
+| SERP (live advanced) | once per keyword | **~500** |
+| Backlinks summary | once per **unique root domain**, then cached forever | **~1,500** (page-1 domains repeat heavily across a metro) |
+| Search volume | batched, many keywords per call | **~50** |
+
+Everything is cached to `scout/cache/` on first fetch, so **re-running a hunt is free** —
+we only ever pay for a question once. Start with a **small deposit** and run one metro.
 
 ---
 

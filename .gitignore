@@ -8,3 +8,4 @@ dist/
 scout/out/
 score-report.json
 cage-*.txt
+scout/cache/
