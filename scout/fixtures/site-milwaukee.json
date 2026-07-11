@@ -1,0 +1,82 @@
+{
+  "niche": "drain cleaning",
+  "metro": "Milwaukee, WI",
+  "buyers": [
+    {
+      "niche": "drain cleaning",
+      "geos": [
+        "Milwaukee, WI"
+      ],
+      "payoutPerCall": 40
+    }
+  ],
+  "targets": [
+    {
+      "city": "Milwaukee, WI",
+      "volume": 880,
+      "cpc": 22.0,
+      "serp": {
+        "keyword": "plumber milwaukee",
+        "niche": "plumbing",
+        "$comment": "A genuinely hard head term: national franchises + aggregators own the top. The gate MUST say no.",
+        "features": {
+          "mapPack": true,
+          "aiOverview": true,
+          "ads": 4
+        },
+        "results": [
+          {
+            "url": "https://www.rotorooter.com/milwaukee/",
+            "title": "Roto-Rooter Plumbing & Water Cleanup Milwaukee"
+          },
+          {
+            "url": "https://www.angi.com/companylist/us/wi/milwaukee/plumbing.htm",
+            "title": "10 Best Plumbers in Milwaukee, WI 2026"
+          },
+          {
+            "url": "https://www.yelp.com/search?find_desc=Plumbing&find_loc=Milwaukee%2C+WI",
+            "title": "TOP 10 BEST Plumbers in Milwaukee, WI"
+          },
+          {
+            "url": "https://www.mrrooter.com/milwaukee/",
+            "title": "Milwaukee Plumbers | Mr. Rooter Plumbing"
+          },
+          {
+            "url": "https://www.homeadvisor.com/c.Plumbing.Milwaukee.WI.-12047.html",
+            "title": "Best 15 Plumbers in Milwaukee, WI"
+          },
+          {
+            "url": "https://www.thumbtack.com/wi/milwaukee/plumbers/",
+            "title": "The 10 Best Plumbers in Milwaukee, WI"
+          },
+          {
+            "url": "https://www.benjaminfranklinplumbing.com/milwaukee/",
+            "title": "Milwaukee Plumbing Services"
+          },
+          {
+            "url": "https://roman-electric.com/plumbing/",
+            "title": "Milwaukee Plumbing Services | Roman Electric"
+          },
+          {
+            "url": "https://www.bbb.org/us/wi/milwaukee/category/plumber",
+            "title": "Plumbers near Milwaukee, WI | BBB"
+          },
+          {
+            "url": "https://www.homedepot.com/services/l/WI/milwaukee/plumbing/",
+            "title": "Plumbing Services in Milwaukee at The Home Depot"
+          }
+        ]
+      },
+      "keywords": [
+        "plumber milwaukee"
+      ],
+      "factProbe": {
+        "ownGovernment": true,
+        "ownPermitDept": true,
+        "ownUtility": true,
+        "censusPlace": true,
+        "distinctGeo": true
+      }
+    }
+  ]
+}

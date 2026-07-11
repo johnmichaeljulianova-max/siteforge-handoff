@@ -1,0 +1,158 @@
+{
+  "slug": "index",
+  "type": "home",
+  "focusKeyword": "plumber racine wi",
+  "badges": [],
+  "h1": "Drain Cleaning, Pipe Repair & Water Heaters in Racine, WI",
+  "heroSub": "Drain Pros Racine [F-BIZ-NAME] has worked in Racine, WI [F-BIZ-CITY] since 2011 [F-BIZ-FOUNDED]. Drain Cleaning [F-SVC-01], Pipe Repair [F-SVC-02] and Water Heater Service [F-SVC-03]. Call (262) 555-0142 [F-BIZ-PHONE].",
+  "title": "Plumber Racine WI | Drains, Pipes, Water Heaters",
+  "description": "Drain cleaning in Racine, WI, plus pipe repair and water heater service. Roots cause more than half of all sewer blockages. Call Drain Pros Racine, (262) 555-0142.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "What we do",
+      "items": [
+        {
+          "type": "p",
+          "text": "Drain Pros Racine [F-BIZ-NAME] is a drain cleaning company in Racine, WI [F-BIZ-CITY], working here since 2011 [F-BIZ-FOUNDED]. Call (262) 555-0142 [F-BIZ-PHONE]."
+        },
+        {
+          "type": "bullet",
+          "text": "Drain Cleaning [F-SVC-01]. Roots are removed from a sewer lateral with augers, root saws and high-pressure flushers (hydro jetting), and a video inspection of the pipe is how you tell whether the line is merely clogged or structurally damaged [F-PLUMB-019]."
+        },
+        {
+          "type": "bullet",
+          "text": "Pipe Repair [F-SVC-02]. Pipes burst in cold weather because ice expands as it freezes and puts extra pressure on the pipe walls, cracking them; the leak often only shows up when the ice blockage thaws and water escapes through the crack [F-PLUMB-011]."
+        },
+        {
+          "type": "bullet",
+          "text": "Water Heater Service [F-SVC-03]. Hard water leaves mineral deposits called scale, and scale buildup makes a water heater less efficient by creating a barrier between the heating element and the water, which can shorten the heater's lifespan and raise energy use [F-PLUMB-031]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why drains back up here: roots",
+      "items": [
+        {
+          "type": "p",
+          "text": "Tree roots are the single biggest cause of sewer blockages. USDA Forest Service research reports roots are responsible for more than 50% of all sewer blockages, and that older pipes with joints, shallow burial and small diameters are the most vulnerable [F-PLUMB-015]."
+        },
+        {
+          "type": "p",
+          "text": "Roots get into a sewer lateral because they are attracted to the water vapor leaving the pipe. They follow that vapor trail to a crack or loose joint, then grow inside the line where the water and nutrients are [F-PLUMB-016]. Clay tile sewer pipe, commonly installed until the late 1980s, is easily penetrated and damaged by tree roots, which is why older homes have far more root problems than newer ones with PVC laterals [F-PLUMB-017]."
+        },
+        {
+          "type": "p",
+          "text": "The first signs of a root-clogged or slow sewer line are gurgling noises from toilet bowls and wet areas around floor drains; left alone, the line eventually blocks completely [F-PLUMB-018]. Sewer blockages and overflows can back up into basements, requiring expensive cleanup and disinfection [F-PLUMB-021]."
+        },
+        {
+          "type": "p",
+          "text": "Roots are not the only cause. The EPA identifies fats, oils and grease and household products - including some marked flushable, such as baby wipes and sanitary products - as materials that block sewer lines and cause backups [F-PLUMB-020]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "When you do not need a licensed plumber",
+      "items": [
+        {
+          "type": "p",
+          "text": "Here is the honest version. Wisconsin's plumbing license law contains narrow exemptions, including minor repairs to faucets, valves and pipes, and the removing of stoppages in waste or drainage pipes - so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. If all you have is a stoppage, that is the exempt category."
+        },
+        {
+          "type": "p",
+          "text": "The rest of plumbing is not exempt. Wisconsin law requires a license to work at plumbing: state statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services (DSPS) [F-PLUMB-001]. That work is governed by Chapter SPS 382 of the Wisconsin Administrative Code, covering design, installation, maintenance and inspection of plumbing, sanitary and storm drainage, and building water supply [F-PLUMB-004], and under SPS 382.21 it may not be closed in, concealed or covered until it has been inspected and approved by the plumbing inspector [F-PLUMB-005]."
+        },
+        {
+          "type": "p",
+          "text": "A video inspection of the pipe is how you tell which side of that line your problem is on: merely clogged, or structurally damaged [F-PLUMB-019]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Hard water is hard on water heaters",
+      "items": [
+        {
+          "type": "p",
+          "text": "Racine Water Utility's water is drawn from Lake Michigan and treated at a surface-water membrane ultrafiltration plant [F-MTP-016]. It reports total hardness of 140 ppm - roughly 8 grains per gallon, in the hard water range - which scales water heaters and fixtures over time [F-MTP-017]. USGS classifies hardness as soft at 0-60 mg/L, moderately hard at 61-120 mg/L, hard at 121-180 mg/L, and very hard above 180 mg/L [F-PLUMB-029]."
+        },
+        {
+          "type": "p",
+          "text": "Scale sits between the heating element and the water, so the heater works harder, uses more energy, and can wear out sooner [F-PLUMB-031]. ENERGY STAR advises that if a water heater is more than 10 years old it is time to consider replacing it, and lists visible corrosion, leaking, rust in the hot water, lack of hot water and rumbling noises as signs the unit is failing [F-PLUMB-034]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Wisconsin winter bursts pipes",
+      "items": [
+        {
+          "type": "p",
+          "text": "The Racine area has a cold continental winter: the January normal high is about 29.6F and the normal low about 14.5F, with a record low of -31F [F-MTP-030]. Statewide, Wisconsin's January climate normals are a mean temperature of 15.3 degrees F and an average minimum of 6.7 degrees F - below freezing for the whole month, which is why frozen and burst pipes are a real winter risk [F-CAL-028]."
+        },
+        {
+          "type": "p",
+          "text": "ReadyWisconsin tells homeowners to wrap pipes in insulation, let a trickle of warm water run from a faucet during extreme cold, and learn where the home's water shutoff valves are in case a pipe bursts [F-PLUMB-012]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Where we work",
+      "items": [
+        {
+          "type": "p",
+          "text": "Drain Pros Racine [F-BIZ-NAME] is based in Racine, WI [F-BIZ-CITY] and also serves the nearby communities below."
+        },
+        {
+          "type": "bullet",
+          "text": "Mount Pleasant, WI [F-CITY-01]"
+        },
+        {
+          "type": "bullet",
+          "text": "Sturtevant, WI [F-CITY-02]"
+        },
+        {
+          "type": "bullet",
+          "text": "Caledonia, WI [F-CITY-03]"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Do I need a licensed plumber just to clear a clogged drain?",
+          "a": "Not for a simple stoppage. Wisconsin's plumbing license law contains narrow exemptions, including minor repairs to faucets, valves and pipes, and the removing of stoppages in waste or drainage pipes - so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. Other plumbing work does require a license: statute 145.06 says no person may engage in or work at plumbing in Wisconsin unless licensed by the Department of Safety and Professional Services (DSPS) [F-PLUMB-001]."
+        },
+        {
+          "q": "How do I know if tree roots are in my sewer line?",
+          "a": "The first signs of a root-clogged or slow sewer line are gurgling noises from toilet bowls and wet areas around floor drains; left alone, the line eventually blocks completely [F-PLUMB-018]. Roots cause more than 50% of all sewer blockages, and older pipes with joints, shallow burial and small diameters are the most vulnerable [F-PLUMB-015]."
+        },
+        {
+          "q": "Is my line just clogged, or is it broken?",
+          "a": "A video inspection of the pipe is how you tell whether the line is merely clogged or structurally damaged. Roots themselves are removed with augers, root saws and high-pressure flushers (hydro jetting) [F-PLUMB-019]."
+        },
+        {
+          "q": "Why is my water heater rumbling?",
+          "a": "ENERGY STAR lists rumbling noises - along with visible corrosion, leaking, rust in the hot water and lack of hot water - as signs a water heater is failing, and says to consider replacing a heater more than 10 years old [F-PLUMB-034]. Scale from hard water creates a barrier between the heating element and the water [F-PLUMB-031], and Racine Water Utility reports total hardness of 140 ppm, in the hard water range [F-MTP-017]."
+        },
+        {
+          "q": "Should I wait until the water heater fails to replace it?",
+          "a": "ENERGY STAR recommends replacing a water heater before it fails, because waiting for an emergency forces a rushed, more expensive decision with fewer efficient models to choose from [F-PLUMB-035]."
+        },
+        {
+          "q": "What do I do if a pipe freezes?",
+          "a": "ReadyWisconsin advises opening all faucets fully, removing insulation, and thawing the pipe with a hair dryer or hot-water-soaked towels - never with an open flame [F-PLUMB-013]."
+        },
+        {
+          "q": "How do I reach you?",
+          "a": "Call Drain Pros Racine [F-BIZ-NAME] at (262) 555-0142 [F-BIZ-PHONE]."
+        }
+      ]
+    }
+  ]
+}

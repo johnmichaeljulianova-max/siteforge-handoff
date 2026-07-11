@@ -1,0 +1,100 @@
+{
+  "slug": "contact",
+  "type": "contact",
+  "focusKeyword": "plumber racine wi",
+  "badges": [],
+  "h1": "Contact Drain Pros Racine — Plumber in Racine, WI",
+  "heroSub": "Call (262) 555-0142 [F-BIZ-PHONE].",
+  "title": "Contact Drain Pros Racine | Plumber in Racine, WI",
+  "description": "Need a plumber in Racine, WI? Call Drain Pros Racine at (262) 555-0142 for drain cleaning, pipe repair and water heater service in Mount Pleasant and Caledonia.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Call us",
+      "items": [
+        {
+          "type": "p",
+          "text": "Drain Pros Racine [F-BIZ-NAME] is a plumber in Racine, WI [F-BIZ-CITY]. The fastest way to reach us is the phone: (262) 555-0142 [F-BIZ-PHONE]."
+        },
+        {
+          "type": "bullet",
+          "text": "Phone: (262) 555-0142 [F-BIZ-PHONE]"
+        },
+        {
+          "type": "bullet",
+          "text": "Based in Racine, WI [F-BIZ-CITY]"
+        },
+        {
+          "type": "bullet",
+          "text": "Drain Cleaning [F-SVC-01], Pipe Repair [F-SVC-02] and Water Heater Service [F-SVC-03]"
+        },
+        {
+          "type": "bullet",
+          "text": "Also serving Mount Pleasant, WI [F-CITY-01], Sturtevant, WI [F-CITY-02] and Caledonia, WI [F-CITY-03]"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Before you call a plumber in Racine, WI",
+      "items": [
+        {
+          "type": "p",
+          "text": "Some jobs are not ours. We would rather say so up front."
+        },
+        {
+          "type": "bullet",
+          "text": "A clogged drain does not always need a licensed plumber. Wisconsin's plumbing license law exempts minor repairs to faucets, valves and pipes and the removing of stoppages in waste or drainage pipes, so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. If a plunger or a hand auger clears it, you are done."
+        },
+        {
+          "type": "bullet",
+          "text": "A basement backup is not always coming from your own line. A municipal sewer backup can flood a basement, and FEMA points to a backwater valve — a backflow prevention device installed in the main drain line — as an effective way to stop it, fitted by a qualified licensed plumber where it can be inspected and cleaned [F-PLUMB-028]. Worth knowing which side of the line the blockage is on before anyone digs."
+        },
+        {
+          "type": "bullet",
+          "text": "Learn where your water shutoff valves are before you need them. ReadyWisconsin tells homeowners to find the home's shutoffs in case a pipe bursts [F-PLUMB-012]. Shutting the water off is what stops the damage."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "If a pipe freezes tonight",
+      "items": [
+        {
+          "type": "p",
+          "text": "You can start on this yourself. If a pipe freezes, ReadyWisconsin advises opening all faucets fully, removing insulation, and thawing the pipe with a hair dryer or hot-water-soaked towels — never with an open flame [F-PLUMB-013]."
+        },
+        {
+          "type": "p",
+          "text": "Pipes burst in cold weather because ice expands as it freezes and puts extra pressure on the pipe walls, cracking them; the leak often only shows up when the ice blockage thaws and water escapes through the crack [F-PLUMB-011]. So watch the pipe as it thaws. If water comes out, shut the water off and call (262) 555-0142 [F-BIZ-PHONE]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What is the best way to reach Drain Pros Racine?",
+          "a": "Call (262) 555-0142 [F-BIZ-PHONE]."
+        },
+        {
+          "q": "What areas do you cover?",
+          "a": "Racine, WI [F-BIZ-CITY], plus Mount Pleasant, WI [F-CITY-01], Sturtevant, WI [F-CITY-02] and Caledonia, WI [F-CITY-03]."
+        },
+        {
+          "q": "What can you help with?",
+          "a": "Drain Cleaning [F-SVC-01], Pipe Repair [F-SVC-02] and Water Heater Service [F-SVC-03]."
+        },
+        {
+          "q": "Can I clear my own drain instead of calling?",
+          "a": "Yes. Wisconsin's plumbing license law exempts the removing of stoppages in waste or drainage pipes, so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. Call us when it keeps coming back: gurgling noises from toilet bowls and wet areas around floor drains are the first signs of a slow or root-clogged sewer line, and left alone the line eventually blocks completely [F-PLUMB-018]."
+        },
+        {
+          "q": "Do I need a licensed plumber for the bigger work?",
+          "a": "Yes. Wisconsin statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services (DSPS) [F-PLUMB-001]."
+        }
+      ]
+    }
+  ]
+}

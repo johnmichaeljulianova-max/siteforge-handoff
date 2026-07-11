@@ -1,0 +1,123 @@
+{
+  "$comment": "SiteForge site spec — single source of truth for build. Every fact here traces to client-provided content (drive-download 2026-07-11). No invented data.",
+  "business": {
+    "name": "Window Installation Waukesha",
+    "domain": "windowinstallationwaukesha.com",
+    "legalType": "HomeAndConstructionBusiness",
+    "phone": { "display": "(262) 333-5478", "tel": "+12623335478", "href": "tel:2623335478" },
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "Waukesha",
+      "state": "WI",
+      "zip": "53186",
+      "country": "US",
+      "note": "Service-area business — no public storefront address supplied. Confirm street address (or 'serves area' with no address) for LocalBusiness schema."
+    },
+    "geo": { "lat": null, "lng": null, "note": "Waukesha, WI approx 43.011, -88.231 — confirm before publishing schema" },
+    "founded": "2014",
+    "yearsExperience": "10+",
+    "priceRange": "$$",
+    "hours": [
+      { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "open": "08:00", "close": "18:00" },
+      { "days": ["Saturday"], "open": "09:00", "close": "16:00" },
+      { "days": ["Sunday"], "closed": true }
+    ],
+    "emergency": "24/7 emergency window repair available",
+    "sameAs": []
+  },
+  "niche": {
+    "$comment": "The trade vocabulary. Every niche-specific word the TEMPLATES render comes from here — the engine must never hardcode 'window'. Swap this block + services + cities and the same engine builds a plumbing site.",
+    "noun": "window installation",
+    "category": "Window",
+    "plural": "windows",
+    "tagline": "Professional window installation, replacement, and repair",
+    "trustLine": "Serving Waukesha County Since 2014",
+    "areaServed": "Waukesha County, Wisconsin",
+    "region": "Waukesha County",
+    "estimateLabel": "Free Window Estimate",
+    "icon": "🪟",
+    "urgencyProfile": { "now": 0.2, "soon": 0.5, "comparing": 0.3 }
+  },
+  "$comment_trustBadges": "These are CLAIMS, not decoration. They live in the spec (not the template) so the scorer's claims audit can see them and so they can be removed per-site if unverifiable. Each is subject to CLAIMS_AUDIT.md sign-off.",
+  "trustBadges": [
+    "Licensed & Insured",
+    "Free Estimates",
+    "Serving Waukesha County Since 2014",
+    "Same-Day Repairs Available"
+  ],
+  "ctaSubline": "Free estimates. Licensed & insured. No high-pressure sales.",
+  "brand": {
+    "tone": "trustworthy, local, no-pressure",
+    "colors": {
+      "primary": "#0f3d6b",
+      "primaryDark": "#0a2c4d",
+      "accent": "#e8792a",
+      "accentDark": "#c9631a",
+      "ink": "#16202b",
+      "muted": "#5b6a78",
+      "line": "#e2e8f0",
+      "bg": "#ffffff",
+      "bgSoft": "#f5f8fc"
+    },
+    "logo": "",
+    "logoNote": "No logo supplied — using wordmark. Drop /public/logo.svg to override."
+  },
+  "usps": [
+    "10+ years serving Waukesha County (since 2014)",
+    "Licensed & Insured",
+    "Free Estimates",
+    "Same-Day & 24/7 Emergency Repair",
+    "No High-Pressure Sales",
+    "Financing Available",
+    "Comprehensive Labor & Material Warranties"
+  ],
+  "services": [
+    { "key": "installation", "name": "Window Installation", "slug": "window-installation", "short": "Professional installation of new windows for new construction, additions, and renovations — including egress and bay windows.", "focusKeyword": "window installation waukesha" },
+    { "key": "replacement", "name": "Window Replacement", "slug": "window-replacement", "short": "Replace old, drafty, or damaged windows with energy-efficient models. Full-frame or insert replacement.", "focusKeyword": "window replacement waukesha" },
+    { "key": "repair", "name": "Window Repair", "slug": "window-repair", "short": "Fast repair of broken glass, failed seals, faulty hardware, and damaged frames. Same-day service available.", "focusKeyword": "window repair waukesha" }
+  ],
+  "cities": [
+    { "name": "Brookfield", "slug": "brookfield", "state": "WI" },
+    { "name": "Menomonee Falls", "slug": "menomonee-falls", "state": "WI" },
+    { "name": "Muskego", "slug": "muskego", "state": "WI" },
+    { "name": "New Berlin", "slug": "new-berlin", "state": "WI" },
+    { "name": "Oconomowoc", "slug": "oconomowoc", "state": "WI" },
+    { "name": "Pewaukee", "slug": "pewaukee", "state": "WI" }
+  ],
+  "serviceArea": [
+    "Waukesha", "Brookfield", "New Berlin", "Pewaukee", "Muskego", "Menomonee Falls",
+    "Delafield", "Hartland", "Sussex", "Oconomowoc", "Elm Grove", "Butler", "Wales", "Dousman"
+  ],
+  "serviceAreaLabel": "Waukesha County & southeastern Wisconsin",
+  "nav": {
+    "primary": [
+      { "label": "Home", "href": "/" },
+      { "label": "Window Installation", "href": "/window-installation" },
+      { "label": "Window Replacement", "href": "/window-replacement" },
+      { "label": "Window Repair", "href": "/window-repair" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  "cta": {
+    "primaryLabel": "Call (262) 333-5478",
+    "secondaryLabel": "Get a Free Estimate",
+    "secondaryHref": "/contact"
+  },
+  "integrations": {
+    "brevo": {
+      "enabled": false,
+      "listId": null,
+      "senderEmail": "",
+      "ownerEmail": "",
+      "note": "Fill listId + emails + BREVO_API_KEY env before wiring the form endpoint."
+    },
+    "turnstile": { "enabled": false, "siteKey": "" }
+  },
+  "meta": {
+    "titleTemplate": "%s",
+    "defaultOgImage": "/og-default.png",
+    "locale": "en_US"
+  }
+}

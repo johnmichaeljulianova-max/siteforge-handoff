@@ -1,0 +1,178 @@
+[
+  {
+    "id": "F-MTP-001",
+    "value": "Mount Pleasant is a village in Racine County, Wisconsin. It was organized as a town in 1842 and incorporated as a village on September 16, 2003.",
+    "type": "geo",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Mount_Pleasant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-002",
+    "value": "Mount Pleasant's population was 27,732 at the 2020 U.S. Census.",
+    "type": "geo",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Mount_Pleasant,_Wisconsin",
+    "sourceName": "Wikipedia (2020 U.S. Census)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-004",
+    "value": "Mount Pleasant sits roughly 30 miles south of Milwaukee and 60 miles north of Chicago.",
+    "type": "geo",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Mount_Pleasant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-005",
+    "value": "Mount Pleasant stretches across eastern Racine County from Lake Michigan west to Interstate 94.",
+    "type": "road",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/64/Visit",
+    "sourceName": "Village of Mount Pleasant",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-006",
+    "value": "Interstate 94 and Wisconsin Highway 11 both run through Mount Pleasant.",
+    "type": "road",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://wisconsindot.gov/Pages/travel/road/parknride/rac5130.aspx",
+    "sourceName": "Wisconsin Department of Transportation",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  },
+  {
+    "id": "F-MTP-007",
+    "value": "The Foxconn Wisconsin campus is located in Mount Pleasant, and in September 2025 Microsoft announced construction of a large AI datacenter in the village.",
+    "type": "landmark",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Mount_Pleasant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-008",
+    "value": "Mount Pleasant maintains more than 400 acres of parkland, including the Pike River Pathway.",
+    "type": "landmark",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/64/Visit",
+    "sourceName": "Village of Mount Pleasant",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  },
+  {
+    "id": "F-MTP-009",
+    "value": "Village offices, including Building Inspection and the Sewer Utility, are at the Mount Pleasant Village Hall, 8811 Campus Drive, Mount Pleasant, WI 53406.",
+    "type": "landmark",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/2165/Building-Inspection",
+    "sourceName": "Village of Mount Pleasant",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-010",
+    "value": "The median year of construction for housing in Mount Pleasant is 1983, meaning half the village's homes are more than 40 years old.",
+    "type": "housing",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25035",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-011",
+    "value": "Of Mount Pleasant's roughly 12,366 housing units, about 3,406 - more than one in four - were built in 1969 or earlier, and 626 were built in 1939 or earlier.",
+    "type": "housing",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25034",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-012",
+    "value": "About 77% of occupied homes in Mount Pleasant are owner-occupied.",
+    "type": "housing",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25003",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-013",
+    "value": "Mount Pleasant's housing stock is dominated by single-family homes: 7,700 of 12,366 units are single-family detached houses.",
+    "type": "housing",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25024",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-014",
+    "value": "The median value of an owner-occupied home in Mount Pleasant is about $292,400.",
+    "type": "housing",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-Year",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-024",
+    "value": "Mount Pleasant issues plumbing permits through its Building Inspection Department, and permits can be filed online through the village's BS&A Online portal.",
+    "type": "permit",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/2461/Applications-Permits",
+    "sourceName": "Village of Mount Pleasant Applications and Permits",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-026",
+    "value": "Mount Pleasant Building Inspection is at 8811 Campus Drive, main line (262) 664-7800; residential plumbing inspections are scheduled through the village Building Inspection office.",
+    "type": "permit",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/2165/Building-Inspection",
+    "sourceName": "Village of Mount Pleasant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-027",
+    "value": "The Mount Pleasant municipal code requires a plumbing permit application to list the Wisconsin license or registration number of the designer or installer.",
+    "type": "permit",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://ecode360.com/45668286",
+    "sourceName": "Village of Mount Pleasant Code, Article III: Plumbing",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  }
+]

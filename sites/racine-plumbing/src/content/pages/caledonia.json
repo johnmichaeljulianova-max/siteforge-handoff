@@ -1,0 +1,212 @@
+{
+  "slug": "caledonia",
+  "type": "city",
+  "focusKeyword": "plumber caledonia wi",
+  "badges": [],
+  "h1": "Plumber in Caledonia, WI: Drains, Pipes and Water Heaters",
+  "heroSub": "Drain cleaning [F-SVC-01], pipe repair [F-SVC-02] and water heater service [F-SVC-03] for Caledonia homes [F-CITY-03] — whether you are on village sewer [F-CAL-019] or a private septic system [F-CAL-021].",
+  "title": "Plumber Caledonia WI | Drain Cleaning & Pipe Repair",
+  "description": "Plumber in Caledonia, WI: drain cleaning, pipe repair and water heater service. Sewer or septic, we know which half of the village you are on. Call today.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Half of Caledonia is on sewer. Half is not.",
+      "items": [
+        {
+          "type": "p",
+          "text": "This is the first thing a plumber in Caledonia WI needs to know about your house. Sanitary sewer service covers only the eastern and southern halves of the village, and parts of Caledonia sit outside the municipal sewer service area entirely [F-CAL-019]. Homes outside that area run on private on-site septic systems [F-CAL-021]."
+        },
+        {
+          "type": "p",
+          "text": "It changes what a backup means. On sewer, waste leaves your house through a lateral that ties into the village system — about 9,900 customers, 157.8 miles of gravity sewer, 68.6 miles of sewer laterals and 13 lift stations [F-CAL-020]. On septic, everything stays on your lot. Same slow drain, two completely different problems."
+        },
+        {
+          "type": "p",
+          "text": "Your water is the same either way. The Caledonia Utility District buys its water wholesale — roughly 75% from the Racine Water Utility and 25% from the Oak Creek Water Utility [F-CAL-015] — and both suppliers draw from Lake Michigan [F-CAL-016]. The system runs about 7,650 customers through 128.1 miles of water main, 54 miles of water laterals, two booster stations and three elevated tanks [F-CAL-017]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "When you do NOT need to call us",
+      "items": [
+        {
+          "type": "p",
+          "text": "We would rather tell you the truth than sell you a truck roll. Some of this you can handle yourself, and some of it is not our job at all."
+        },
+        {
+          "type": "bullet",
+          "text": "Routine septic pumping. Racine County requires septic tanks to be inspected and pumped by a licensed individual within 3 years of installation and at least once every 3 years thereafter, with documentation filed with the County [F-CAL-023]. That is a septic contractor's work, not a drain call."
+        },
+        {
+          "type": "bullet",
+          "text": "A frozen pipe you can reach. Open all faucets fully, remove the insulation, and thaw the pipe with a hair dryer or towels soaked in hot water — never with an open flame [F-PLUMB-013]."
+        },
+        {
+          "type": "bullet",
+          "text": "A running toilet. The most common household leaks are worn toilet flappers, dripping faucets and leaking valves [F-PLUMB-023]. Wisconsin's licensing law specifically exempts minor repairs to faucets, valves and pipes, and the removing of stoppages in waste or drainage pipes [F-PLUMB-002] — so you are free to do that work yourself."
+        },
+        {
+          "type": "bullet",
+          "text": "A damp basement after a storm. Start with the cheap defenses: slope the ground away from the house, and use gutters and downspouts with extenders to carry roof water away from the foundation before you spend money on drainage systems [F-PLUMB-026]."
+        },
+        {
+          "type": "bullet",
+          "text": "A dripping faucet is still worth fixing. The average household's leaks waste more than 9,300 gallons of water a year, nine percent of homes have leaks wasting 50 gallons or more per day, and fixing the easy ones can save about 10 percent on the water bill [F-PLUMB-022]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Older Caledonia homes and tree roots",
+      "items": [
+        {
+          "type": "p",
+          "text": "Caledonia has about 10,499 housing units [F-CAL-010], and about 79% of them are single-family detached houses [F-CAL-013]. The median home here was built in 1978 — roughly half the village's housing stock is more than 45 years old [F-CAL-011]. That age is why we spend so much time in sewer laterals."
+        },
+        {
+          "type": "p",
+          "text": "Clay tile sewer pipe was commonly installed until the late 1980s, and it is easily penetrated and damaged by tree roots, which is why older homes have far more root problems than newer ones with PVC laterals [F-PLUMB-017]. Roots are the single biggest cause of sewer blockages: USDA Forest Service research reports they are responsible for more than 50% of all sewer blockages, and that older pipes with joints, shallow burial and small diameters are the most vulnerable [F-PLUMB-015]."
+        },
+        {
+          "type": "p",
+          "text": "Roots are not hunting for your pipe. They are attracted to the water vapor leaving it, follow that vapor trail to a crack or a loose joint, then grow inside the line where the water and nutrients are [F-PLUMB-016]."
+        },
+        {
+          "type": "bullet",
+          "text": "First signs: gurgling noises from toilet bowls and wet areas around floor drains. Left alone, the line eventually blocks completely [F-PLUMB-018]."
+        },
+        {
+          "type": "bullet",
+          "text": "How it gets cleared: augers, root saws and high-pressure flushers (hydro jetting) [F-PLUMB-019]."
+        },
+        {
+          "type": "bullet",
+          "text": "How we tell what we are dealing with: a video inspection of the pipe shows whether the line is merely clogged or structurally damaged [F-PLUMB-019]."
+        },
+        {
+          "type": "bullet",
+          "text": "What else blocks a line: fats, oils and grease, and household products — including some marked flushable, such as baby wipes and sanitary products [F-PLUMB-020]."
+        },
+        {
+          "type": "p",
+          "text": "It matters because sewer blockages and overflows can back up into basements, requiring expensive cleanup and disinfection [F-PLUMB-021]. If a municipal sewer backup is the worry, FEMA points to backwater valves — backflow prevention devices installed in the main drain line — as an effective way to keep one out of the basement, and says they should be installed by a qualified licensed plumber where they can be inspected and cleaned [F-PLUMB-028]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Winter is hard on Caledonia pipes",
+      "items": [
+        {
+          "type": "p",
+          "text": "Wisconsin's January climate normals are a mean temperature of 15.3 degrees F with an average minimum of 6.7 degrees F — below freezing for the whole month, which is why frozen and burst pipes are a real winter risk [F-CAL-028]. Pipes burst because ice expands as it freezes and puts extra pressure on the pipe walls, cracking them. The leak often only shows up when the ice blockage thaws and water escapes through the crack [F-PLUMB-011]."
+        },
+        {
+          "type": "p",
+          "text": "The code takes this seriously too. Wisconsin plumbing code SPS 382.30(11)(c) requires building sewers and water service connections to be protected from frost, with frost sleeves extending at least 6 inches below the predicted frost depth [F-CAL-027], and private water services must be installed below the predicted depth of frost unless other protection from freezing is provided [F-PLUMB-009]."
+        },
+        {
+          "type": "bullet",
+          "text": "Before the cold: wrap pipes in insulation, let a trickle of warm water run from a faucet during extreme cold, and learn where your home's water shutoff valves are in case a pipe bursts [F-PLUMB-012]."
+        },
+        {
+          "type": "bullet",
+          "text": "If you are repiping anyway: PEX resists corrosion and mineral buildup and is freeze-break resistant — it expands if the water in it freezes and returns to its original size when the ice thaws, where a rigid pipe would split [F-PLUMB-040]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Water heater service",
+      "items": [
+        {
+          "type": "p",
+          "text": "ENERGY STAR advises that if a water heater is more than 10 years old it is time to consider replacing it, and lists visible corrosion, leaking, rust in the hot water, lack of hot water and rumbling noises as signs the unit is failing [F-PLUMB-034]. A conventional tank heater lasts roughly 6 to 12 years and a tankless unit around 10 [F-PLUMB-042]."
+        },
+        {
+          "type": "p",
+          "text": "Replace it before it fails. Waiting for an emergency forces a rushed, more expensive decision with fewer efficient models to choose from [F-PLUMB-035]."
+        },
+        {
+          "type": "bullet",
+          "text": "Rumbling can be scale. Mineral deposits create a barrier between the heating element and the water, which makes the heater less efficient, raises energy use and can shorten its lifespan [F-PLUMB-031]."
+        },
+        {
+          "type": "bullet",
+          "text": "Set the tank to 120 degrees F. The Consumer Product Safety Commission urges it: at 150 degrees most adults suffer third-degree burns in about two seconds, at 140 degrees in about six seconds, and at 130 degrees in about thirty seconds [F-PLUMB-037]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Permits, inspections and licensing",
+      "items": [
+        {
+          "type": "p",
+          "text": "Plumbing work in Caledonia requires a permit from the Village Building Department, which staffs a Residential Plumbing Inspector. The department is at 5043 Chester Lane, Caledonia, WI 53402 [F-CAL-024]. Inspections must be scheduled a minimum of two business days in advance [F-CAL-025], and under Wisconsin code SPS 382.21 plumbing work may not be closed in, concealed or covered until the plumbing inspector has inspected and approved it [F-PLUMB-005]."
+        },
+        {
+          "type": "p",
+          "text": "If your parcel is unsewered, the order matters. Racine County Development Services issues Private Onsite Wastewater Treatment System sanitary permits countywide, and a sanitary permit must be obtained before a building permit can be issued for an unsewered parcel [F-CAL-022]. If a mound system is needed, a sanitary permit from Racine County Planning and Development is required [F-CAL-021]."
+        },
+        {
+          "type": "p",
+          "text": "On licensing: Wisconsin statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services [F-PLUMB-001], which administers inspection, plan review and licensing for the state plumbing program [F-PLUMB-006]. The work itself is governed by Chapter SPS 382 of the Wisconsin Administrative Code [F-PLUMB-004]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Where we work in Caledonia",
+      "items": [
+        {
+          "type": "p",
+          "text": "Caledonia is a village in Racine County that incorporated in 2006 after previously being the state's largest town [F-CAL-001]. It covers roughly 45 square miles along Lake Michigan in the northeast corner of the county [F-CAL-003], and its population was 25,361 at the 2020 census [F-CAL-002]. We cover all of it, including the unincorporated communities of Franksville, Husher and Tabor [F-CAL-005]."
+        },
+        {
+          "type": "p",
+          "text": "Call Drain Pros Racine [F-BIZ-NAME] at (262) 555-0142 [F-BIZ-PHONE]. We also serve Mount Pleasant [F-CITY-01] and Sturtevant [F-CITY-02]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Am I on village sewer or a septic system in Caledonia?",
+          "a": "It depends where in the village you are. Sanitary sewer service covers only the eastern and southern halves of Caledonia, and parts of the village are outside the municipal sewer service area entirely [F-CAL-019]. Homes outside that area use private on-site septic systems [F-CAL-021]."
+        },
+        {
+          "q": "How often does a septic tank have to be pumped here?",
+          "a": "Racine County requires septic tanks to be inspected and pumped by a licensed individual within 3 years of installation and at least once every 3 years thereafter, with documentation filed with the County [F-CAL-023]."
+        },
+        {
+          "q": "Why does my sewer line keep clogging with roots?",
+          "a": "Likely the pipe itself. Clay tile sewer pipe was commonly installed until the late 1980s and is easily penetrated and damaged by tree roots [F-PLUMB-017], and the median Caledonia home was built in 1978 [F-CAL-011]. Roots follow the water vapor leaving the pipe to a crack or loose joint, then grow inside the line [F-PLUMB-016]. They cause more than 50% of all sewer blockages [F-PLUMB-015]."
+        },
+        {
+          "q": "Is my line just clogged, or is it broken?",
+          "a": "A video inspection of the pipe is how you tell whether the line is merely clogged or structurally damaged. Clearing itself is done with augers, root saws and high-pressure flushers [F-PLUMB-019]."
+        },
+        {
+          "q": "Do I need a permit for plumbing work in Caledonia?",
+          "a": "Yes. Plumbing work in Caledonia requires a permit from the Village Building Department, which staffs a Residential Plumbing Inspector [F-CAL-024]. Inspections must be scheduled at least two business days in advance [F-CAL-025], and work may not be closed in, concealed or covered until the plumbing inspector has inspected and approved it [F-PLUMB-005]."
+        },
+        {
+          "q": "Can I clear a drain myself without a licensed plumber?",
+          "a": "Wisconsin's plumbing license law contains narrow exemptions, including minor repairs to faucets, valves and pipes and the removing of stoppages in waste or drainage pipes — so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. Work beyond those exemptions requires a license from the Department of Safety and Professional Services [F-PLUMB-001]."
+        },
+        {
+          "q": "Can my sump pump discharge into the floor drain?",
+          "a": "No. A sump pump may not discharge into the sanitary sewer system, including basement floor drains — groundwater has to be routed to the yard, a storm sewer or another approved discharge point away from the foundation [F-PLUMB-025]. Most homes with basements have perimeter drain tile under the basement floor directed to a sump crock, where the pump lifts the groundwater back out [F-PLUMB-024]."
+        },
+        {
+          "q": "How big is a house's main sewer line supposed to be?",
+          "a": "Wisconsin plumbing code sets the minimum size of a gravity-flow sanitary building sewer at 4 inches in diameter — the line that carries all of a house's waste out to the main [F-PLUMB-008]."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+.wrangler/
+*.log
+.env
+.env.*
+scout/out/
+score-report.json
+cage-*.txt

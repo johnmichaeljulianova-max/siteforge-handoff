@@ -1,0 +1,167 @@
+[
+  {
+    "id": "F-CAL-001",
+    "value": "Caledonia is a village in Racine County, Wisconsin, incorporated as a village in 2006 after previously being the state's largest town.",
+    "type": "geo",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Caledonia,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-002",
+    "value": "Caledonia's population was 25,361 at the 2020 census.",
+    "type": "geo",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Caledonia,_Wisconsin",
+    "sourceName": "Wikipedia (2020 U.S. Census)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-003",
+    "value": "Caledonia sits along Lake Michigan in the northeast corner of Racine County, covering roughly 45 square miles of land.",
+    "type": "geo",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://caledonia-wi.gov/about",
+    "sourceName": "Village of Caledonia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-005",
+    "value": "Caledonia contains the unincorporated communities of Franksville, Husher, and Tabor.",
+    "type": "geo",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Caledonia,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-006",
+    "value": "Caledonia borders the city of Oak Creek in Milwaukee County on its north side.",
+    "type": "geo",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Caledonia,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  },
+  {
+    "id": "F-CAL-007",
+    "value": "Wisconsin Highway 32 runs through Caledonia.",
+    "type": "road",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Caledonia,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-008",
+    "value": "The Douglas Avenue corridor is Caledonia's main commercial district, and Interstate 94 runs through the village's western side.",
+    "type": "road",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://caledonia-wi.gov/about",
+    "sourceName": "Village of Caledonia",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  },
+  {
+    "id": "F-CAL-009",
+    "value": "The Root River runs through Caledonia, and the Caledonia Conservancy protects over 250 acres of open land in the village.",
+    "type": "landmark",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://caledonia-wi.gov/about",
+    "sourceName": "Village of Caledonia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-010",
+    "value": "Caledonia has about 10,499 housing units.",
+    "type": "housing",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25001",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-011",
+    "value": "The median year a Caledonia home was built is 1978 - roughly half of the village's housing stock is more than 45 years old.",
+    "type": "housing",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25035",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-012",
+    "value": "About 81% of occupied homes in Caledonia are owner-occupied.",
+    "type": "housing",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25003",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-013",
+    "value": "About 79% of Caledonia's housing units are single-family detached houses.",
+    "type": "housing",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25024",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-014",
+    "value": "The median value of an owner-occupied home in Caledonia is about $303,400.",
+    "type": "housing",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25077",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-024",
+    "value": "Plumbing work in Caledonia requires a permit from the Village Building Department, which staffs a Residential Plumbing Inspector; the department is at 5043 Chester Lane, Caledonia, WI 53402.",
+    "type": "permit",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://caledonia-wi.gov/building",
+    "sourceName": "Village of Caledonia Building Department",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-025",
+    "value": "Caledonia requires inspections to be scheduled a minimum of two business days in advance.",
+    "type": "permit",
+    "subject": "caledonia",
+    "provenance": "researched-cited",
+    "source": "https://caledonia-wi.gov/building",
+    "sourceName": "Village of Caledonia Building Department",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  }
+]

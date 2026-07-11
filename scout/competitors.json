@@ -1,0 +1,59 @@
+{
+  "$comment": "The cheap tier. A curated list would have caught the Home Depot bug on day one, for free. Extend it as we meet new markets; only pay for a domain-authority API on results this list cannot classify.",
+
+  "aggregators": [
+    "yelp.com", "angi.com", "angieslist.com", "homeadvisor.com", "thumbtack.com",
+    "houzz.com", "porch.com", "networx.com", "bark.com", "buildzoom.com",
+    "ecowatch.com", "thisoldhouse.com", "bobvila.com", "forbes.com", "cnet.com",
+    "architecturaldigest.com", "consumeraffairs.com", "usnews.com", "todayshomeowner.com",
+    "homeguide.com", "fixr.com", "modernize.com", "networx.com"
+  ],
+
+  "directories": [
+    "bbb.org", "mapquest.com", "manta.com", "yellowpages.com", "superpages.com",
+    "chamberofcommerce.com", "nextdoor.com", "facebook.com", "indeed.com",
+    "expertise.com", "birdeye.com", "trustpilot.com"
+  ],
+
+  "bigbox": [
+    "homedepot.com", "lowes.com", "menards.com", "acehardware.com", "costco.com",
+    "sears.com", "sherwin-williams.com"
+  ],
+
+  "nationalBrands": {
+    "$comment": "Per niche. These are the ones Colin's model classified as 'a local business' — the WEAKEST competitor class. They are the strongest.",
+    "windows": [
+      "andersenwindows.com", "renewalbyandersen.com", "rbamilwaukee.com", "pella.com",
+      "marvin.com", "milgard.com", "championwindow.com", "windowworld.com",
+      "thompsoncreek.com", "universalwindowsdirect.com", "pgtinnovations.com",
+      "simonton.com", "harveywindows.com", "provia.com"
+    ],
+    "plumbing": [
+      "rotorooter.com", "mrrooter.com", "benjaminfranklinplumbing.com",
+      "rescuerooter.com", "arsrescuerooter.com", "zoomdrain.com", "rooterman.com",
+      "plumbingtoday.biz", "mrhandyman.com"
+    ],
+    "hvac": [
+      "carrier.com", "trane.com", "lennox.com", "aireserv.com", "onehourheatandair.com",
+      "arsrescuerooter.com", "servicechampions.com"
+    ],
+    "roofing": [
+      "gaf.com", "owenscorning.com", "certainteed.com", "erieconstruction.com",
+      "westshorehome.com", "longroofing.com"
+    ]
+  },
+
+  "informational": {
+    "$comment": "Not competing for the lead — a .gov or Wikipedia result is not a rival, it just occupies a slot.",
+    "suffixes": [".gov", ".edu", ".org.uk"],
+    "domains": ["wikipedia.org", "reddit.com", "quora.com", "youtube.com", "energystar.gov"]
+  },
+
+  "leadGenPatterns": {
+    "$comment": "URL shapes that scream 'templated city page' — i.e. someone doing exactly what we do. These are BEATABLE: we can out-execute them with grounded local facts.",
+    "pathPatterns": [
+      "/service-areas?/", "/locations?/", "/areas-we-serve/", "/cities/", "/city/",
+      "/wi/", "/service-area/"
+    ]
+  }
+}

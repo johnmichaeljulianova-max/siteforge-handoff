@@ -1,0 +1,57 @@
+[
+  {
+    "id": "F-STV-016",
+    "value": "Drinking water in Sturtevant is supplied by the City of Racine water utility, which also serves Mount Pleasant, Elmwood Park, North Bay, Wind Point and Caledonia.",
+    "type": "water",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://dnr.wisconsin.gov/topic/WaterUse/Racine",
+    "sourceName": "Wisconsin DNR",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-020",
+    "value": "Sanitary sewer service in Sturtevant is municipal, provided by the Sturtevant Sewer and Storm Water Utility.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-021",
+    "value": "Sturtevant maintains about 30 miles of sanitary sewer main and two sanitary lift stations, and cleans 20% of its mains each year.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-022",
+    "value": "Sturtevant's wastewater is treated by the City of Racine.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-023",
+    "value": "Sewer backups in Sturtevant are reported to Village Public Works at (262) 886-7201 during business hours; after hours, Racine County Dispatch at (262) 886-2300 contacts on-call village staff.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "slug": "water-heater",
+  "type": "service",
+  "focusKeyword": "water heater repair racine",
+  "badges": [],
+  "h1": "Water Heater Repair in Racine, WI",
+  "heroSub": "No hot water? Rust in the tap? Rumbling in the tank? Call Drain Pros Racine at (262) 555-0142.",
+  "title": "Water Heater Repair Racine, WI | Drain Pros Racine",
+  "description": "Water heater repair in Racine, WI from Drain Pros Racine. Know the signs a heater is failing, how long tanks last, and why 120 degrees is the safe setting.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Water heater repair in Racine",
+      "items": [
+        {
+          "type": "p",
+          "text": "Drain Pros Racine [F-BIZ-NAME] does Water Heater Service [F-SVC-03] in Racine, WI [F-BIZ-CITY]. If your hot water is failing, call (262) 555-0142 [F-BIZ-PHONE]."
+        },
+        {
+          "type": "p",
+          "text": "We also serve Mount Pleasant, WI [F-CITY-01], Sturtevant, WI [F-CITY-02] and Caledonia, WI [F-CITY-03]."
+        },
+        {
+          "type": "p",
+          "text": "Wisconsin law requires a license to work at plumbing. State statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services [F-PLUMB-001]. That department runs the state plumbing program: inspection, plan review, and licensing [F-PLUMB-006]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Signs your water heater is failing",
+      "items": [
+        {
+          "type": "p",
+          "text": "ENERGY STAR lists these as signs a water heater is failing [F-PLUMB-034]:"
+        },
+        {
+          "type": "bullet",
+          "text": "Visible corrosion [F-PLUMB-034]"
+        },
+        {
+          "type": "bullet",
+          "text": "Leaking [F-PLUMB-034]"
+        },
+        {
+          "type": "bullet",
+          "text": "Rust in the hot water [F-PLUMB-034]"
+        },
+        {
+          "type": "bullet",
+          "text": "Lack of hot water [F-PLUMB-034]"
+        },
+        {
+          "type": "bullet",
+          "text": "Rumbling noises [F-PLUMB-034]"
+        },
+        {
+          "type": "p",
+          "text": "ENERGY STAR also says that if a water heater is more than 10 years old, it is time to consider replacing it [F-PLUMB-034]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How long a water heater lasts",
+      "items": [
+        {
+          "type": "p",
+          "text": "InterNACHI's life-expectancy chart puts a conventional tank water heater at roughly 6 to 12 years and a tankless unit at around 10 years. Those are useful benchmarks for a repair-versus-replace decision [F-PLUMB-042]."
+        },
+        {
+          "type": "p",
+          "text": "Know the age of your tank before you call. It changes the answer."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Replace it before it fails, not after",
+      "items": [
+        {
+          "type": "p",
+          "text": "ENERGY STAR recommends replacing a water heater before it fails, because waiting for an emergency forces a rushed, more expensive decision with fewer efficient models to choose from [F-PLUMB-035]."
+        },
+        {
+          "type": "p",
+          "text": "That is the honest reason to call while you still have hot water. You get to choose. An emergency chooses for you [F-PLUMB-035]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Hard water, scale, and that rumbling sound",
+      "items": [
+        {
+          "type": "p",
+          "text": "Hard water leaves mineral deposits called scale. Scale buildup makes a water heater less efficient by creating a barrier between the heating element and the water, which can shorten the heater's lifespan and raise energy use [F-PLUMB-031]."
+        },
+        {
+          "type": "p",
+          "text": "The USGS classifies water hardness as soft (0-60 mg/L as calcium carbonate), moderately hard (61-120 mg/L), hard (121-180 mg/L), and very hard (more than 180 mg/L) [F-PLUMB-029]."
+        },
+        {
+          "type": "p",
+          "text": "Rumbling is one of the failure signs ENERGY STAR lists [F-PLUMB-034], and scale is worth checking when you hear it [F-PLUMB-031]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Set your heater to 120 degrees. No call needed.",
+      "items": [
+        {
+          "type": "p",
+          "text": "The U.S. Consumer Product Safety Commission urges households to set water heaters to 120 degrees F [F-PLUMB-037]. Here is why that number matters [F-PLUMB-037]:"
+        },
+        {
+          "type": "bullet",
+          "text": "At 150 degrees, most adults suffer third-degree burns in about two seconds [F-PLUMB-037]"
+        },
+        {
+          "type": "bullet",
+          "text": "At 140 degrees, in about six seconds [F-PLUMB-037]"
+        },
+        {
+          "type": "bullet",
+          "text": "At 130 degrees, in about thirty seconds [F-PLUMB-037]"
+        },
+        {
+          "type": "p",
+          "text": "Go look at your thermostat setting. If it is above 120, turn it down [F-PLUMB-037]. It costs you nothing and it costs us nothing. We would rather you knew."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How do I know my water heater is going bad?",
+          "a": "ENERGY STAR lists visible corrosion, leaking, rust in the hot water, lack of hot water and rumbling noises as signs a unit is failing, and advises that a heater more than 10 years old is worth considering for replacement [F-PLUMB-034]."
+        },
+        {
+          "q": "How long should a water heater last?",
+          "a": "InterNACHI's life-expectancy chart puts a conventional tank water heater at roughly 6 to 12 years and a tankless unit at around 10 years [F-PLUMB-042]."
+        },
+        {
+          "q": "Why is my water heater rumbling?",
+          "a": "Rumbling noises are one of the failure signs ENERGY STAR lists [F-PLUMB-034]. Hard water leaves mineral deposits called scale, and scale creates a barrier between the heating element and the water, which makes the heater less efficient, raises energy use and can shorten its lifespan [F-PLUMB-031]."
+        },
+        {
+          "q": "What temperature should my water heater be set to?",
+          "a": "The U.S. Consumer Product Safety Commission urges households to set water heaters to 120 degrees F. At 150 degrees most adults suffer third-degree burns in about two seconds, at 140 degrees in about six seconds, and at 130 degrees in about thirty seconds [F-PLUMB-037]."
+        },
+        {
+          "q": "Should I wait until my water heater dies to replace it?",
+          "a": "ENERGY STAR recommends replacing a water heater before it fails, because waiting for an emergency forces a rushed, more expensive decision with fewer efficient models to choose from [F-PLUMB-035]."
+        },
+        {
+          "q": "Does a plumber have to be licensed in Wisconsin?",
+          "a": "Yes. Wisconsin statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services [F-PLUMB-001]."
+        },
+        {
+          "q": "What areas do you serve?",
+          "a": "Drain Pros Racine [F-BIZ-NAME] serves Racine, WI [F-BIZ-CITY], Mount Pleasant, WI [F-CITY-01], Sturtevant, WI [F-CITY-02] and Caledonia, WI [F-CITY-03]. Call (262) 555-0142 [F-BIZ-PHONE]."
+        }
+      ]
+    }
+  ]
+}

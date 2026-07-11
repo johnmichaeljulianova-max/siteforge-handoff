@@ -1,0 +1,34 @@
+---
+import { business, site, niche } from '../lib/site';
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brandmark" href="/">
+      <span>
+        {business.name}
+        <small>Licensed &amp; Insured · Since {business.founded}</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      {site.nav.primary.map((item) => (
+        <a href={item.href} aria-current={path === item.href.replace(/\/$/, '') || (item.href === '/' && path === '/') ? 'page' : undefined}>
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="header-cta">
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+      <a class="btn btn--call" href={business.phone.href}>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z"/></svg>
+        {business.phone.display}
+      </a>
+    </div>
+  </div>
+</header>

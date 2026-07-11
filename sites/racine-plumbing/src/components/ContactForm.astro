@@ -1,0 +1,62 @@
+---
+import { business, services } from '../lib/site';
+// Lead form: <=4 real fields (short forms convert), honeypot spam guard,
+// and a TCPA consent line (required — see COMPLIANCE.md §5).
+// Posts to a serverless function that forwards to Brevo. Stubbed until wired.
+---
+<form class="quote-form" method="POST" action="/api/lead" data-static-form-name="lead">
+  <div class="field">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text" required autocomplete="name" />
+  </div>
+  <div class="field">
+    <label for="phone">Phone</label>
+    <input id="phone" name="phone" type="tel" required autocomplete="tel" />
+  </div>
+  <div class="field">
+    <label for="service">What do you need?</label>
+    <select id="service" name="service">
+      {services.map((s: any) => (<option>{s.name}</option>))}
+      <option>Not sure — need advice</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="message">Tell us about the job (optional)</label>
+    <textarea id="message" name="message" rows="3"></textarea>
+  </div>
+
+  <!-- honeypot: bots fill it, humans never see it -->
+  <div class="hp" aria-hidden="true">
+    <label for="company">Company</label>
+    <input id="company" name="company" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <label class="consent">
+    <input type="checkbox" name="consent" required />
+    <span>
+      By submitting, I agree to be contacted at the number provided about my request,
+      including by autodialed or prerecorded calls and texts. Consent is not a condition
+      of purchase. Message and data rates may apply.
+    </span>
+  </label>
+
+  <button class="btn btn--call" type="submit">Get My Free Estimate</button>
+  <p class="form-alt">Prefer to talk now? <a href={business.phone.href}><strong>Call {business.phone.display}</strong></a></p>
+</form>
+
+<style>
+  .quote-form { background:#fff; border:1px solid var(--line); border-radius:14px; padding:1.5rem; }
+  .field { margin-bottom:1rem; }
+  .field label { display:block; font-weight:600; margin-bottom:.35rem; font-size:.95rem; }
+  .field input, .field select, .field textarea {
+    width:100%; padding:.7rem .8rem; border:1px solid var(--line); border-radius:8px;
+    font:inherit; color:var(--ink); background:#fff;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    outline:2px solid var(--primary); outline-offset:1px; border-color:var(--primary);
+  }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  .consent { display:flex; gap:.6rem; align-items:flex-start; margin:1rem 0; font-size:.82rem; color:var(--muted); line-height:1.5; }
+  .consent input { margin-top:.25rem; flex:0 0 auto; }
+  .form-alt { margin:.9rem 0 0; font-size:.95rem; color:var(--muted); }
+</style>

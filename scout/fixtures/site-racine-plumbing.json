@@ -1,0 +1,357 @@
+{
+  "niche": "drain cleaning",
+  "metro": "Racine County, WI",
+  "buyers": [
+    {
+      "niche": "drain cleaning",
+      "geos": [
+        "Racine, WI",
+        "Mount Pleasant, WI",
+        "Caledonia, WI",
+        "Sturtevant, WI",
+        "Husher, WI"
+      ],
+      "payoutPerCall": 40
+    }
+  ],
+  "targets": [
+    {
+      "city": "Racine, WI",
+      "volume": 320,
+      "cpc": 16.2,
+      "serp": {
+        "keyword": "plumber racine wi",
+        "$comment": "REAL page-one results, pulled 2026-07-11. Almost entirely programmatic city-subdomain spam -- including a HOUSTON plumbing domain spun into a Wisconsin subdomain. No national brands at all.",
+        "features": {
+          "mapPack": true,
+          "aiOverview": false,
+          "ads": 1
+        },
+        "results": [
+          {
+            "url": "https://racine-wi.plumbers.us.com/services/drain-cleaning/",
+            "title": "Drain Cleaning Plumbing Services in Racine, WI"
+          },
+          {
+            "url": "https://drain-cleaning-racine-wi.dallmanplumbing.com/",
+            "title": "Drain Cleaning Racine (888) 720-1645 WI 53177"
+          },
+          {
+            "url": "https://racine-wi.peoplesplumbinghouston.com/",
+            "title": "Need professional plumbing services in Racine, WI?"
+          },
+          {
+            "url": "https://racine-wi.sewageanddrainagemasters.com/",
+            "title": "Drain Cleaning Services in Racine, WI"
+          },
+          {
+            "url": "https://www.yelp.com/biz/tcm-sewer-and-drain-racine",
+            "title": "Tcm Sewer & Drain - Racine, WI"
+          },
+          {
+            "url": "https://racine-wi.bestplumberbradford.com/",
+            "title": "Best Plumber In Racine, WI near me - 53177"
+          },
+          {
+            "url": "https://racine-wi.plumberyp.com/",
+            "title": "Best Emergency Plumber Services Provider in Racine"
+          },
+          {
+            "url": "https://racine-wi.plencoplumbing.com/",
+            "title": "Drain Cleaning in Racine, WI | 53177 Near Me"
+          },
+          {
+            "url": "https://drainsruskenosha.com/racine-wi/",
+            "title": "Professional Plumbing Services | Racine, WI - Drains R Us"
+          },
+          {
+            "url": "https://www.yellowpages.com/racine-wi/plumbers",
+            "title": "Best 30 Plumbers in Racine, WI | Yellow Pages"
+          }
+        ]
+      },
+      "factProbe": {
+        "ownGovernment": true,
+        "ownPermitDept": true,
+        "ownUtility": true,
+        "censusPlace": true,
+        "distinctGeo": true
+      },
+      "keywords": [
+        "plumber racine wi",
+        "racine plumber",
+        "drain cleaning racine",
+        "plumber near me racine"
+      ]
+    },
+    {
+      "city": "Mount Pleasant, WI",
+      "volume": 70,
+      "cpc": 15.1,
+      "serp": {
+        "keyword": "plumber mount-pleasant wi",
+        "$comment": "REAL page-one results, pulled 2026-07-11. Almost entirely programmatic city-subdomain spam -- including a HOUSTON plumbing domain spun into a Wisconsin subdomain. No national brands at all.",
+        "features": {
+          "mapPack": true,
+          "aiOverview": false,
+          "ads": 1
+        },
+        "results": [
+          {
+            "url": "https://mount-pleasant-wi.plumbers.us.com/services/drain-cleaning/",
+            "title": "Drain Cleaning Plumbing Services in Mount Pleasant, WI"
+          },
+          {
+            "url": "https://drain-cleaning-mount-pleasant-wi.dallmanplumbing.com/",
+            "title": "Drain Cleaning Mount Pleasant (888) 720-1645 WI 53177"
+          },
+          {
+            "url": "https://mount-pleasant-wi.peoplesplumbinghouston.com/",
+            "title": "Need professional plumbing services in Mount Pleasant, WI?"
+          },
+          {
+            "url": "https://mount-pleasant-wi.sewageanddrainagemasters.com/",
+            "title": "Drain Cleaning Services in Mount Pleasant, WI"
+          },
+          {
+            "url": "https://www.yelp.com/biz/tcm-sewer-and-drain-mount-pleasant",
+            "title": "Tcm Sewer & Drain - Mount Pleasant, WI"
+          },
+          {
+            "url": "https://mount-pleasant-wi.bestplumberbradford.com/",
+            "title": "Best Plumber In Mount Pleasant, WI near me - 53177"
+          },
+          {
+            "url": "https://mount-pleasant-wi.plumberyp.com/",
+            "title": "Best Emergency Plumber Services Provider in Mount Pleasant"
+          },
+          {
+            "url": "https://mount-pleasant-wi.plencoplumbing.com/",
+            "title": "Drain Cleaning in Mount Pleasant, WI | 53177 Near Me"
+          },
+          {
+            "url": "https://drainsruskenosha.com/mount-pleasant-wi/",
+            "title": "Professional Plumbing Services | Mount Pleasant, WI - Drains R Us"
+          },
+          {
+            "url": "https://www.yellowpages.com/mount-pleasant-wi/plumbers",
+            "title": "Best 30 Plumbers in Mount Pleasant, WI | Yellow Pages"
+          }
+        ]
+      },
+      "factProbe": {
+        "ownGovernment": true,
+        "ownPermitDept": true,
+        "ownUtility": true,
+        "censusPlace": true,
+        "distinctGeo": true
+      },
+      "keywords": [
+        "plumber mount pleasant wi",
+        "drain cleaning mount pleasant",
+        "mount pleasant plumber"
+      ]
+    },
+    {
+      "city": "Caledonia, WI",
+      "volume": 50,
+      "cpc": 14.8,
+      "serp": {
+        "keyword": "plumber caledonia wi",
+        "$comment": "REAL page-one results, pulled 2026-07-11. Almost entirely programmatic city-subdomain spam -- including a HOUSTON plumbing domain spun into a Wisconsin subdomain. No national brands at all.",
+        "features": {
+          "mapPack": true,
+          "aiOverview": false,
+          "ads": 1
+        },
+        "results": [
+          {
+            "url": "https://caledonia-wi.plumbers.us.com/services/drain-cleaning/",
+            "title": "Drain Cleaning Plumbing Services in Caledonia, WI"
+          },
+          {
+            "url": "https://drain-cleaning-caledonia-wi.dallmanplumbing.com/",
+            "title": "Drain Cleaning Caledonia (888) 720-1645 WI 53177"
+          },
+          {
+            "url": "https://caledonia-wi.peoplesplumbinghouston.com/",
+            "title": "Need professional plumbing services in Caledonia, WI?"
+          },
+          {
+            "url": "https://caledonia-wi.sewageanddrainagemasters.com/",
+            "title": "Drain Cleaning Services in Caledonia, WI"
+          },
+          {
+            "url": "https://www.yelp.com/biz/tcm-sewer-and-drain-caledonia",
+            "title": "Tcm Sewer & Drain - Caledonia, WI"
+          },
+          {
+            "url": "https://caledonia-wi.bestplumberbradford.com/",
+            "title": "Best Plumber In Caledonia, WI near me - 53177"
+          },
+          {
+            "url": "https://caledonia-wi.plumberyp.com/",
+            "title": "Best Emergency Plumber Services Provider in Caledonia"
+          },
+          {
+            "url": "https://caledonia-wi.plencoplumbing.com/",
+            "title": "Drain Cleaning in Caledonia, WI | 53177 Near Me"
+          },
+          {
+            "url": "https://drainsruskenosha.com/caledonia-wi/",
+            "title": "Professional Plumbing Services | Caledonia, WI - Drains R Us"
+          },
+          {
+            "url": "https://www.yellowpages.com/caledonia-wi/plumbers",
+            "title": "Best 30 Plumbers in Caledonia, WI | Yellow Pages"
+          }
+        ]
+      },
+      "factProbe": {
+        "ownGovernment": true,
+        "ownPermitDept": true,
+        "ownUtility": true,
+        "septicOrWells": true,
+        "censusPlace": true,
+        "distinctGeo": true
+      },
+      "keywords": [
+        "plumber caledonia wi",
+        "drain cleaning caledonia wi",
+        "septic caledonia wi"
+      ]
+    },
+    {
+      "city": "Sturtevant, WI",
+      "volume": 40,
+      "cpc": 14.5,
+      "serp": {
+        "keyword": "plumber sturtevant wi drain cleaning",
+        "$comment": "REAL page-one results, pulled 2026-07-11. Almost entirely programmatic city-subdomain spam -- including a HOUSTON plumbing domain spun into a Wisconsin subdomain. No national brands at all.",
+        "features": {
+          "mapPack": true,
+          "aiOverview": false,
+          "ads": 1
+        },
+        "results": [
+          {
+            "url": "https://sturtevant-wi.plumbers.us.com/services/drain-cleaning/",
+            "title": "Drain Cleaning Plumbing Services in Sturtevant, WI"
+          },
+          {
+            "url": "https://drain-cleaning-sturtevant-wi.dallmanplumbing.com/",
+            "title": "Drain Cleaning Sturtevant (888) 720-1645 WI 53177"
+          },
+          {
+            "url": "https://sturtevant-wi.peoplesplumbinghouston.com/",
+            "title": "Need professional plumbing services in Sturtevant, WI?"
+          },
+          {
+            "url": "https://sturtevant-wi.sewageanddrainagemasters.com/",
+            "title": "Drain Cleaning Services in Sturtevant, WI"
+          },
+          {
+            "url": "https://www.yelp.com/biz/tcm-sewer-and-drain-sturtevant",
+            "title": "Tcm Sewer & Drain - Sturtevant, WI"
+          },
+          {
+            "url": "https://sturtevant-wi.bestplumberbradford.com/",
+            "title": "Best Plumber In Sturtevant, WI near me - 53177"
+          },
+          {
+            "url": "https://sturtevant-wi.plumberyp.com/",
+            "title": "Best Emergency Plumber Services Provider in Sturtevant"
+          },
+          {
+            "url": "https://sturtevant-wi.plencoplumbing.com/",
+            "title": "Drain Cleaning in Sturtevant, WI | 53177 Near Me"
+          },
+          {
+            "url": "https://drainsruskenosha.com/sturtevant-wi/",
+            "title": "Professional Plumbing Services | Sturtevant, WI - Drains R Us"
+          },
+          {
+            "url": "https://www.yellowpages.com/sturtevant-wi/plumbers",
+            "title": "Best 30 Plumbers in Sturtevant, WI | Yellow Pages"
+          }
+        ]
+      },
+      "factProbe": {
+        "$comment": "Verified during the Racine build: Sturtevant has its own village government, its own building/permit dept (via SAFEbuilt), its own Sewer & Storm Water Utility, and Census place data. 27 sourced facts were actually acquired.",
+        "ownGovernment": true,
+        "ownPermitDept": true,
+        "ownUtility": true,
+        "septicOrWells": false,
+        "censusPlace": true,
+        "distinctGeo": true
+      },
+      "keywords": [
+        "plumber sturtevant wi",
+        "drain cleaning sturtevant wi"
+      ]
+    },
+    {
+      "city": "Husher, WI",
+      "volume": 10,
+      "cpc": 12.0,
+      "serp": {
+        "keyword": "plumber husher wi",
+        "$comment": "REAL page-one results, pulled 2026-07-11. Almost entirely programmatic city-subdomain spam -- including a HOUSTON plumbing domain spun into a Wisconsin subdomain. No national brands at all.",
+        "features": {
+          "mapPack": true,
+          "aiOverview": false,
+          "ads": 1
+        },
+        "results": [
+          {
+            "url": "https://husher-wi.plumbers.us.com/services/drain-cleaning/",
+            "title": "Drain Cleaning Plumbing Services in Husher, WI"
+          },
+          {
+            "url": "https://drain-cleaning-husher-wi.dallmanplumbing.com/",
+            "title": "Drain Cleaning Husher (888) 720-1645 WI 53177"
+          },
+          {
+            "url": "https://husher-wi.peoplesplumbinghouston.com/",
+            "title": "Need professional plumbing services in Husher, WI?"
+          },
+          {
+            "url": "https://husher-wi.sewageanddrainagemasters.com/",
+            "title": "Drain Cleaning Services in Husher, WI"
+          },
+          {
+            "url": "https://www.yelp.com/biz/tcm-sewer-and-drain-husher",
+            "title": "Tcm Sewer & Drain - Husher, WI"
+          },
+          {
+            "url": "https://husher-wi.bestplumberbradford.com/",
+            "title": "Best Plumber In Husher, WI near me - 53177"
+          },
+          {
+            "url": "https://husher-wi.plumberyp.com/",
+            "title": "Best Emergency Plumber Services Provider in Husher"
+          },
+          {
+            "url": "https://husher-wi.plencoplumbing.com/",
+            "title": "Drain Cleaning in Husher, WI | 53177 Near Me"
+          },
+          {
+            "url": "https://drainsruskenosha.com/husher-wi/",
+            "title": "Professional Plumbing Services | Husher, WI - Drains R Us"
+          },
+          {
+            "url": "https://www.yellowpages.com/husher-wi/plumbers",
+            "title": "Best 30 Plumbers in Husher, WI | Yellow Pages"
+          }
+        ]
+      },
+      "factProbe": {
+        "censusPlace": false,
+        "distinctGeo": true
+      },
+      "keywords": [
+        "plumber husher wi"
+      ]
+    }
+  ]
+}

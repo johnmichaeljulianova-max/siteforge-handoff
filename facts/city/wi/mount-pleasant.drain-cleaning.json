@@ -1,0 +1,57 @@
+[
+  {
+    "id": "F-MTP-015",
+    "value": "Municipal drinking water in Mount Pleasant is supplied and billed by the City of Racine Water Utility.",
+    "type": "water",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/FAQ.aspx?TID=49",
+    "sourceName": "Village of Mount Pleasant Sewer Utility FAQ",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-019",
+    "value": "Sanitary sewers in Mount Pleasant are installed and maintained by the Village of Mount Pleasant Sewer Utility, 8811 Campus Drive, phone (262) 664-7820.",
+    "type": "sewer",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/2171/Sewer-Utility",
+    "sourceName": "Village of Mount Pleasant Sewer Utility",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-020",
+    "value": "In Mount Pleasant the property owner is responsible for the sanitary sewer lateral from the house to the public main, including cleaning and replacement.",
+    "type": "sewer",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/FAQ.aspx?TID=49",
+    "sourceName": "Village of Mount Pleasant Sewer Utility FAQ",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-022",
+    "value": "For a sewer backup, Mount Pleasant residents call Village Hall at (262) 664-7800 during business hours, or (262) 636-9550 after hours, weekends and holidays.",
+    "type": "sewer",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/FAQ.aspx?TID=49",
+    "sourceName": "Village of Mount Pleasant Sewer Utility FAQ",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-023",
+    "value": "Mount Pleasant's wastewater is handled through the City of Racine wastewater system.",
+    "type": "sewer",
+    "subject": "mount-pleasant",
+    "provenance": "researched-cited",
+    "source": "https://www.mtpleasantwi.gov/2221/Regional-Waste-Water-Commission",
+    "sourceName": "Village of Mount Pleasant",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  }
+]

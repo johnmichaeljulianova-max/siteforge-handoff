@@ -1,0 +1,101 @@
+{
+  "primaryCity": "Racine, WI",
+  "headKeyword": "plumber racine wi",
+  "brandKeyword": "drain pros racine",
+  "niche": {
+    "noun": "drain cleaning",
+    "category": "Plumbing",
+    "plural": "plumbing",
+    "tagline": "Fast drain cleaning, pipe repair, and water heater service",
+    "trustLine": "",
+    "areaServed": "Racine County, Wisconsin",
+    "region": "Racine County",
+    "estimateLabel": "Free Plumbing Quote",
+    "icon": "🚿",
+    "urgencyProfile": {
+      "now": 0.7,
+      "soon": 0.2,
+      "comparing": 0.1
+    }
+  },
+  "services": [
+    {
+      "key": "drain",
+      "name": "Drain Cleaning",
+      "slug": "drain-cleaning",
+      "short": "Clogged sinks, tubs, and main sewer lines cleared fast.",
+      "focusKeyword": "drain cleaning racine"
+    },
+    {
+      "key": "pipe",
+      "name": "Pipe Repair",
+      "slug": "pipe-repair",
+      "short": "Leaks, burst pipes, and full repiping.",
+      "focusKeyword": "pipe repair racine"
+    },
+    {
+      "key": "heater",
+      "name": "Water Heater Service",
+      "slug": "water-heater",
+      "short": "Repair and replacement, gas or electric.",
+      "focusKeyword": "water heater repair racine"
+    }
+  ],
+  "spec": {
+    "business": {
+      "name": "Drain Pros Racine",
+      "domain": "drainprosracine.com",
+      "legalType": "HomeAndConstructionBusiness",
+      "phone": {
+        "display": "(262) 555-0142",
+        "tel": "+12625550142",
+        "href": "tel:2625550142",
+        "trackingNumber": null
+      },
+      "address": {
+        "street": "",
+        "city": "Racine",
+        "state": "WI",
+        "zip": "53403",
+        "country": "US"
+      },
+      "founded": "2011",
+      "priceRange": "$$",
+      "hours": [],
+      "emergency": "",
+      "sameAs": []
+    },
+    "trustBadges": [],
+    "ctaSubline": "",
+    "strapline": "",
+    "serviceArea": [
+      "Racine",
+      "Mount Pleasant",
+      "Sturtevant",
+      "Caledonia"
+    ],
+    "serviceAreaLabel": "Racine County & southeastern Wisconsin",
+    "brand": {
+      "colors": {
+        "primary": "#0f3d6b",
+        "primaryDark": "#0a2c4d",
+        "accent": "#e8792a",
+        "accentDark": "#c9631a",
+        "ink": "#16202b",
+        "muted": "#5b6a78",
+        "line": "#e2e8f0",
+        "bg": "#ffffff",
+        "bgSoft": "#f5f8fc"
+      }
+    },
+    "integrations": {
+      "brevo": {
+        "enabled": false
+      }
+    },
+    "meta": {
+      "defaultOgImage": "/og-default.png",
+      "locale": "en_US"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+---
+import { absUrl, business, site } from '../lib/site';
+
+export interface Props {
+  title: string;
+  description: string;
+  path: string;              // page path, e.g. "/window-repair"
+  noindex?: boolean;
+  ogImage?: string;
+  jsonLd?: Record<string, any>[];  // page-specific structured data (Service, FAQPage, BreadcrumbList)
+}
+
+const strip = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '');
+let { title, description, path, noindex = false, ogImage, jsonLd = [] } = Astro.props;
+title = strip(title); description = strip(description);
+const canonical = absUrl(path);
+const image = absUrl(ogImage || site.meta.defaultOgImage);
+---
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{noindex && <meta name="robots" content="noindex, nofollow" />}
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={business.name} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={image} />
+<meta property="og:locale" content={site.meta.locale} />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+
+<!-- Page-specific structured data -->
+{jsonLd.map((obj) => (
+  <script type="application/ld+json" set:html={JSON.stringify(obj)} />
+))}

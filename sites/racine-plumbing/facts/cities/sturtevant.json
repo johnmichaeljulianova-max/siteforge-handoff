@@ -1,0 +1,233 @@
+[
+  {
+    "id": "F-STV-001",
+    "value": "Sturtevant is a village in Racine County, Wisconsin.",
+    "type": "geo",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Sturtevant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-002",
+    "value": "Sturtevant's population was 6,919 at the 2020 census.",
+    "type": "geo",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Sturtevant,_Wisconsin",
+    "sourceName": "Wikipedia (2020 U.S. Census)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-004",
+    "value": "Wisconsin Highway 20 runs through Sturtevant and is the village's main east-west route.",
+    "type": "road",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Sturtevant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-005",
+    "value": "Sturtevant borders the Village of Mount Pleasant and the City of Racine.",
+    "type": "geo",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Sturtevant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  },
+  {
+    "id": "F-STV-006",
+    "value": "Sturtevant has an Amtrak station served by the Hiawatha (Chicago-Milwaukee) and Borealis trains.",
+    "type": "landmark",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Sturtevant_station",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-008",
+    "value": "Sturtevant grew up as a railroad junction between two main lines and is home to the Western Union Junction Railroad Museum.",
+    "type": "landmark",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Sturtevant,_Wisconsin",
+    "sourceName": "Wikipedia",
+    "retrieved": "2026-07-11",
+    "confidence": "medium"
+  },
+  {
+    "id": "F-STV-010",
+    "value": "The median year a Sturtevant housing unit was built is 1979, meaning roughly half the village's homes are more than 45 years old.",
+    "type": "housing",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
+    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25035",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-011",
+    "value": "Sturtevant has 1,914 occupied housing units: 1,568 owner-occupied and 346 renter-occupied, an owner-occupancy rate of about 82%.",
+    "type": "housing",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
+    "sourceName": "U.S. Census ACS, table B25003",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-012",
+    "value": "About 71% of Sturtevant's housing units are single-family detached homes.",
+    "type": "housing",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
+    "sourceName": "U.S. Census ACS, table B25024",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-013",
+    "value": "The median value of an owner-occupied home in Sturtevant is about $253,800.",
+    "type": "housing",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
+    "sourceName": "U.S. Census ACS 5-year",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-016",
+    "value": "Drinking water in Sturtevant is supplied by the City of Racine water utility, which also serves Mount Pleasant, Elmwood Park, North Bay, Wind Point and Caledonia.",
+    "type": "water",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://dnr.wisconsin.gov/topic/WaterUse/Racine",
+    "sourceName": "Wisconsin DNR",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-020",
+    "value": "Sanitary sewer service in Sturtevant is municipal, provided by the Sturtevant Sewer and Storm Water Utility.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-021",
+    "value": "Sturtevant maintains about 30 miles of sanitary sewer main and two sanitary lift stations, and cleans 20% of its mains each year.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-022",
+    "value": "Sturtevant's wastewater is treated by the City of Racine.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-023",
+    "value": "Sewer backups in Sturtevant are reported to Village Public Works at (262) 886-7201 during business hours; after hours, Racine County Dispatch at (262) 886-2300 contacts on-call village staff.",
+    "type": "sewer",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/publicworks/page/sewer-and-storm-water-utility",
+    "sourceName": "Village of Sturtevant Public Works",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-024",
+    "value": "Sturtevant requires a plumbing permit for new plumbing and for plumbing repairs.",
+    "type": "permit",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/building/page/examples-when-permits-are-needed",
+    "sourceName": "Village of Sturtevant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-025",
+    "value": "In Sturtevant a plumbing permit is required for a water heater - new OR replacement.",
+    "type": "permit",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/building/page/examples-when-permits-are-needed",
+    "sourceName": "Village of Sturtevant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-026",
+    "value": "Sturtevant requires a plumbing permit for toilets and sinks (new or replacement); garbage disposals and new dishwashers require both plumbing and electrical permits.",
+    "type": "permit",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/building/page/examples-when-permits-are-needed",
+    "sourceName": "Village of Sturtevant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-027",
+    "value": "Sanitary or storm sewer work in Sturtevant requires a permit, coordinated through the village Public Works Manager.",
+    "type": "permit",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/building/page/examples-when-permits-are-needed",
+    "sourceName": "Village of Sturtevant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-028",
+    "value": "A sump pump permit is required in Sturtevant when the pump is connected to the municipal stormwater system.",
+    "type": "permit",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/building/page/examples-when-permits-are-needed",
+    "sourceName": "Village of Sturtevant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-029",
+    "value": "Since January 2021 the Village of Sturtevant's building inspection services are provided by SAFEbuilt; inspections require 24-hour notice.",
+    "type": "permit",
+    "subject": "sturtevant",
+    "provenance": "researched-cited",
+    "source": "https://www.sturtevant-wi.gov/building",
+    "sourceName": "Village of Sturtevant Building Inspection",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  }
+]

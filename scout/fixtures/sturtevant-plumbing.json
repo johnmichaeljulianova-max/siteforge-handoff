@@ -1,0 +1,36 @@
+{
+  "niche": "drain cleaning",
+  "city": "Sturtevant, WI",
+  "volume": 40,
+  "cpc": 14.5,
+  "keywords": ["drain cleaning sturtevant wi", "plumber sturtevant wi"],
+  "buyers": [
+    { "niche": "drain cleaning", "geos": ["Sturtevant, WI", "Racine, WI", "Mount Pleasant, WI", "Caledonia, WI"], "payoutPerCall": 40 }
+  ],
+  "factProbe": {
+    "$comment": "Verified during the Racine build: Sturtevant has its own village government, its own building/permit dept (via SAFEbuilt), its own Sewer & Storm Water Utility, and Census place data. 27 sourced facts were actually acquired.",
+    "ownGovernment": true,
+    "ownPermitDept": true,
+    "ownUtility": true,
+    "septicOrWells": false,
+    "censusPlace": true,
+    "distinctGeo": true
+  },
+  "serp": {
+    "keyword": "plumber sturtevant wi drain cleaning",
+    "$comment": "REAL page-one results, pulled 2026-07-11. Almost entirely programmatic city-subdomain spam -- including a HOUSTON plumbing domain spun into a Wisconsin subdomain. No national brands at all.",
+    "features": { "mapPack": true, "aiOverview": false, "ads": 1 },
+    "results": [
+      { "url": "https://sturtevant-wi.plumbers.us.com/services/drain-cleaning/", "title": "Drain Cleaning Plumbing Services in Sturtevant, WI" },
+      { "url": "https://drain-cleaning-sturtevant-wi.dallmanplumbing.com/", "title": "Drain Cleaning Sturtevant (888) 720-1645 WI 53177" },
+      { "url": "https://sturtevant-wi.peoplesplumbinghouston.com/", "title": "Need professional plumbing services in Sturtevant, WI?" },
+      { "url": "https://sturtevant-wi.sewageanddrainagemasters.com/", "title": "Drain Cleaning Services in Sturtevant, WI" },
+      { "url": "https://www.yelp.com/biz/tcm-sewer-and-drain-sturtevant", "title": "Tcm Sewer & Drain - Sturtevant, WI" },
+      { "url": "https://sturtevant-wi.bestplumberbradford.com/", "title": "Best Plumber In Sturtevant, WI near me - 53177" },
+      { "url": "https://sturtevant-wi.plumberyp.com/", "title": "Best Emergency Plumber Services Provider in Sturtevant" },
+      { "url": "https://sturtevant-wi.plencoplumbing.com/", "title": "Drain Cleaning in Sturtevant, WI | 53177 Near Me" },
+      { "url": "https://drainsruskenosha.com/sturtevant-wi/", "title": "Professional Plumbing Services | Sturtevant, WI - Drains R Us" },
+      { "url": "https://www.yellowpages.com/sturtevant-wi/plumbers", "title": "Best 30 Plumbers in Sturtevant, WI | Yellow Pages" }
+    ]
+  }
+}

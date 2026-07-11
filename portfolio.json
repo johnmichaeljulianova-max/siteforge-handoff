@@ -1,0 +1,127 @@
+{
+  "sites": [
+    {
+      "name": "drain cleaning / Racine County, WI",
+      "niche": "drain cleaning",
+      "metro": "Racine County, WI",
+      "serpFile": "scout/fixtures/site-racine-plumbing.json",
+      "status": "KILLED",
+      "scout": {
+        "verdict": "NO-GO",
+        "ev": [
+          95,
+          286
+        ],
+        "pages": 4,
+        "dropped": 1
+      },
+      "cities": [
+        {
+          "name": "Racine",
+          "state": "WI"
+        },
+        {
+          "name": "Mount Pleasant",
+          "state": "WI"
+        },
+        {
+          "name": "Caledonia",
+          "state": "WI"
+        },
+        {
+          "name": "Sturtevant",
+          "state": "WI"
+        }
+      ],
+      "reason": "scout NO-GO: 4 viable pages earn only $95-$286/mo against a $60/mo cost. Needs 2x to be worth the risk."
+    },
+    {
+      "name": "roofing / Racine County, WI",
+      "niche": "roofing",
+      "metro": "Racine County, WI",
+      "serpFile": "scout/fixtures/site-racine-plumbing.json",
+      "status": "KILLED",
+      "scout": {
+        "verdict": "NO-GO",
+        "ev": [
+          95,
+          286
+        ],
+        "pages": 4,
+        "dropped": 1
+      },
+      "cities": [
+        {
+          "name": "Racine",
+          "state": "WI"
+        },
+        {
+          "name": "Mount Pleasant",
+          "state": "WI"
+        },
+        {
+          "name": "Caledonia",
+          "state": "WI"
+        },
+        {
+          "name": "Sturtevant",
+          "state": "WI"
+        }
+      ],
+      "reason": "scout NO-GO: 4 viable pages earn only $95-$286/mo against a $60/mo cost. Needs 2x to be worth the risk."
+    },
+    {
+      "name": "hvac / Racine County, WI",
+      "niche": "hvac",
+      "metro": "Racine County, WI",
+      "serpFile": "scout/fixtures/site-racine-plumbing.json",
+      "status": "KILLED",
+      "scout": {
+        "verdict": "NO-GO",
+        "ev": [
+          95,
+          286
+        ],
+        "pages": 4,
+        "dropped": 1
+      },
+      "cities": [
+        {
+          "name": "Racine",
+          "state": "WI"
+        },
+        {
+          "name": "Mount Pleasant",
+          "state": "WI"
+        },
+        {
+          "name": "Caledonia",
+          "state": "WI"
+        },
+        {
+          "name": "Sturtevant",
+          "state": "WI"
+        }
+      ],
+      "reason": "scout NO-GO: 4 viable pages earn only $95-$286/mo against a $60/mo cost. Needs 2x to be worth the risk."
+    },
+    {
+      "name": "plumbing / Milwaukee, WI",
+      "niche": "drain cleaning",
+      "metro": "Milwaukee, WI",
+      "serpFile": "scout/fixtures/site-milwaukee.json",
+      "status": "KILLED",
+      "scout": {
+        "verdict": "NO-GO",
+        "ev": [
+          0,
+          0
+        ],
+        "pages": 0,
+        "dropped": 1
+      },
+      "cities": [],
+      "reason": "scout NO-GO: 0 viable pages earn only $0-$0/mo against a $60/mo cost. Needs 2x to be worth the risk. Ad"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "about",
+  "type": "about",
+  "focusKeyword": "plumber racine wi",
+  "badges": [],
+  "h1": "About Drain Pros Racine",
+  "heroSub": "A drain cleaning, pipe repair and water heater company in Racine, WI. Call (262) 555-0142.",
+  "title": "About Drain Pros Racine | Plumber Racine WI",
+  "description": "About Drain Pros Racine: drain cleaning, pipe repair and water heater service. What a plumber Racine WI has to be licensed for - and when you don't need one.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Who we are",
+      "items": [
+        {
+          "type": "p",
+          "text": "Drain Pros Racine [F-BIZ-NAME] was founded in 2011 [F-BIZ-FOUNDED] and works out of Racine, WI [F-BIZ-CITY]. We do three things: drain cleaning [F-SVC-01], pipe repair [F-SVC-02] and water heater service [F-SVC-03]. If you want a plumber Racine WI homeowners can reach directly, the number is (262) 555-0142 [F-BIZ-PHONE]."
+        },
+        {
+          "type": "p",
+          "text": "This page is not going to tell you we are the best. It will tell you what we know about the plumbing under a Racine house, and when you do and do not need to call anyone."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Where we work",
+      "items": [
+        {"type": "bullet", "text": "Racine, WI [F-BIZ-CITY]"},
+        {"type": "bullet", "text": "Mount Pleasant, WI [F-CITY-01]"},
+        {"type": "bullet", "text": "Sturtevant, WI [F-CITY-02]"},
+        {"type": "bullet", "text": "Caledonia, WI [F-CITY-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "When you do not need to call a plumber in Racine WI",
+      "items": [
+        {
+          "type": "p",
+          "text": "Wisconsin law is strict about plumbing: state statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services (DSPS) [F-PLUMB-001]. DSPS administers the state plumbing program - inspection, plan review, and the licensing of people who work at plumbing [F-PLUMB-006]."
+        },
+        {
+          "type": "p",
+          "text": "But that same law carries narrow exemptions, including minor repairs to faucets, valves and pipes, and the removing of stoppages in waste or drainage pipes - so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. A simple stoppage is something you are allowed to clear yourself. It is worth knowing where that line falls before you pay anybody, including us."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we are actually working against here",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Roots. USDA Forest Service research reports roots are responsible for more than 50% of all sewer blockages, and that older pipes with joints, shallow burial and small diameters are the most vulnerable [F-PLUMB-015]. Roots follow the water vapor leaving a pipe to a crack or loose joint, then grow inside the line where the water and nutrients are [F-PLUMB-016]."
+        },
+        {
+          "type": "bullet",
+          "text": "Old pipe. Clay tile sewer pipe, commonly installed until the late 1980s, is easily penetrated and damaged by tree roots, which is why older homes have far more root problems than newer ones with PVC laterals [F-PLUMB-017]."
+        },
+        {
+          "type": "bullet",
+          "text": "Grease and wipes. The EPA identifies fats, oils and grease and household products - including some marked flushable, such as baby wipes and sanitary products - as materials that block sewer lines and cause backups [F-PLUMB-020], and notes those backups can flood basements, requiring expensive cleanup and disinfection [F-PLUMB-021]."
+        },
+        {
+          "type": "bullet",
+          "text": "Hard water. Racine Water Utility reports total hardness of 140 ppm, roughly 8 grains per gallon, in the hard water range [F-MTP-017]. Scale creates a barrier between the heating element and the water, which makes a water heater less efficient, raises energy use and can shorten the unit's life [F-PLUMB-031]."
+        },
+        {
+          "type": "bullet",
+          "text": "Cold. Racine-area January normals run about a 29.6F high and a 14.5F low, with a record low of -31F [F-STV-031]. Ice expands as it freezes and puts extra pressure on pipe walls, cracking them - and the leak often only shows up when the ice thaws and water escapes through the crack [F-PLUMB-011]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The code we work to",
+      "items": [
+        {
+          "type": "p",
+          "text": "Wisconsin plumbing work is governed by Chapter SPS 382 of the Wisconsin Administrative Code, covering design, installation, maintenance and inspection of plumbing, sanitary and storm drainage, and building water supply [F-PLUMB-004]. Under SPS 382.21, plumbing work may not be closed in, concealed or covered until it has been inspected and approved by the plumbing inspector [F-PLUMB-005]."
+        },
+        {
+          "type": "p",
+          "text": "The specifics follow from that. A gravity-flow sanitary building sewer has a code minimum size of 4 inches in diameter - the line that carries all of a house's waste out to the main [F-PLUMB-008]. It must be buried not less than 42 inches below finished grade [F-STV-032], and frost-protected wherever its top is less than 60 inches below a surface that gets cleared of snow, such as a driveway, because cleared ground freezes deeper [F-STV-033]. Water services have to go below the predicted frost depth unless other freeze protection is provided [F-PLUMB-009]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Do I need a licensed plumber to clear a clogged drain in Wisconsin?",
+          "a": "Not necessarily. Wisconsin's plumbing license law exempts minor repairs to faucets, valves and pipes, and the removing of stoppages in waste or drainage pipes, so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]. Past that point, statute 145.06 says no person may work at plumbing in the state unless licensed by DSPS [F-PLUMB-001]."
+        },
+        {
+          "q": "How do I tell whether my sewer line is just clogged or actually damaged?",
+          "a": "A video inspection of the pipe is how you tell whether the line is merely clogged or structurally damaged; roots themselves are removed with augers, root saws and high-pressure flushers, also called hydro jetting [F-PLUMB-019]. The first signs of trouble are gurgling noises from toilet bowls and wet areas around floor drains - left alone, the line eventually blocks completely [F-PLUMB-018]."
+        },
+        {
+          "q": "How long should a water heater last?",
+          "a": "InterNACHI's life-expectancy chart puts a conventional tank water heater at roughly 6-12 years and a tankless unit around 10 years [F-PLUMB-042]. ENERGY STAR advises that past 10 years it is time to consider replacing it, and lists visible corrosion, leaking, rust in the hot water, lack of hot water and rumbling noises as signs the unit is failing [F-PLUMB-034]."
+        },
+        {
+          "q": "What areas do you cover?",
+          "a": "Racine, WI [F-BIZ-CITY], Mount Pleasant, WI [F-CITY-01], Sturtevant, WI [F-CITY-02] and Caledonia, WI [F-CITY-03]. The number is (262) 555-0142 [F-BIZ-PHONE]."
+        }
+      ]
+    }
+  ]
+}

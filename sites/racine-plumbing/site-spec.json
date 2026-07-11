@@ -1,0 +1,180 @@
+{
+  "$comment": "SiteForge site spec — single source of truth for build. Every fact here traces to client-provided content (drive-download 2026-07-11). No invented data.",
+  "business": {
+    "name": "Drain Pros Racine",
+    "domain": "drainprosracine.com",
+    "legalType": "HomeAndConstructionBusiness",
+    "phone": {
+      "display": "(262) 555-0142",
+      "tel": "+12625550142",
+      "href": "tel:2625550142",
+      "trackingNumber": null,
+      "$comment": "trackingNumber MUST equal display. It IS the tracked line: caller dials it -> network records it -> forwards to the buyer. A different number = an invisible, unpaid call."
+    },
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "Racine",
+      "state": "WI",
+      "zip": "53403",
+      "country": "US",
+      "note": "Service-area business — no public storefront address supplied. Confirm street address (or 'serves area' with no address) for LocalBusiness schema."
+    },
+    "geo": {
+      "lat": null,
+      "lng": null,
+      "note": "Waukesha, WI approx 43.011, -88.231 — confirm before publishing schema"
+    },
+    "founded": "2011",
+    "yearsExperience": "10+",
+    "priceRange": "$$",
+    "hours": [],
+    "emergency": "",
+    "sameAs": [],
+    "_unverified": {
+      "$comment": "AWAITING SIGN-OFF. These are CLAIMS, not facts. They render NOWHERE until someone confirms them and they enter the ledger as client-provided. Empty is safe; plausible is a liability.",
+      "emergency": "24/7 emergency service?",
+      "hours": "business hours?",
+      "licensed": "licence number?",
+      "insured": "insurance certificate?",
+      "founded": "2011 -- confirm?"
+    }
+  },
+  "niche": {
+    "noun": "drain cleaning",
+    "category": "Plumbing",
+    "plural": "plumbing",
+    "tagline": "Fast drain cleaning, pipe repair, and water heater service",
+    "trustLine": "Serving Racine County Since 2011",
+    "areaServed": "Racine County, Wisconsin",
+    "region": "Racine County",
+    "estimateLabel": "Free Plumbing Quote",
+    "icon": "🚿",
+    "urgencyProfile": {
+      "now": 0.7,
+      "soon": 0.2,
+      "comparing": 0.1
+    }
+  },
+  "$comment_trustBadges": "These are CLAIMS, not decoration. They live in the spec (not the template) so the scorer's claims audit can see them and so they can be removed per-site if unverifiable. Each is subject to CLAIMS_AUDIT.md sign-off.",
+  "trustBadges": [],
+  "ctaSubline": "",
+  "brand": {
+    "tone": "trustworthy, local, no-pressure",
+    "colors": {
+      "primary": "#0f3d6b",
+      "primaryDark": "#0a2c4d",
+      "accent": "#e8792a",
+      "accentDark": "#c9631a",
+      "ink": "#16202b",
+      "muted": "#5b6a78",
+      "line": "#e2e8f0",
+      "bg": "#ffffff",
+      "bgSoft": "#f5f8fc"
+    },
+    "logo": "",
+    "logoNote": "No logo supplied — using wordmark. Drop /public/logo.svg to override."
+  },
+  "usps": [],
+  "services": [
+    {
+      "key": "drain",
+      "name": "Drain Cleaning",
+      "slug": "drain-cleaning",
+      "short": "Clogged sinks, tubs, and main sewer lines cleared fast.",
+      "focusKeyword": "drain cleaning racine"
+    },
+    {
+      "key": "pipe",
+      "name": "Pipe Repair",
+      "slug": "pipe-repair",
+      "short": "Leaks, burst pipes, and full repiping.",
+      "focusKeyword": "pipe repair racine"
+    },
+    {
+      "key": "heater",
+      "name": "Water Heater Service",
+      "slug": "water-heater",
+      "short": "Repair and replacement, gas or electric.",
+      "focusKeyword": "water heater repair racine"
+    }
+  ],
+  "cities": [
+    {
+      "name": "Mount Pleasant",
+      "slug": "mount-pleasant",
+      "state": "WI"
+    },
+    {
+      "name": "Sturtevant",
+      "slug": "sturtevant",
+      "state": "WI"
+    },
+    {
+      "name": "Caledonia",
+      "slug": "caledonia",
+      "state": "WI"
+    }
+  ],
+  "serviceArea": [
+    "Racine",
+    "Mount Pleasant",
+    "Sturtevant",
+    "Caledonia",
+    "Union Grove"
+  ],
+  "serviceAreaLabel": "Racine County & southeastern Wisconsin",
+  "nav": {
+    "primary": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Drain Cleaning",
+        "href": "/drain-cleaning"
+      },
+      {
+        "label": "Pipe Repair",
+        "href": "/pipe-repair"
+      },
+      {
+        "label": "Water Heater Service",
+        "href": "/water-heater"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ]
+  },
+  "cta": {
+    "primaryLabel": "Call (262) 555-0142",
+    "secondaryLabel": "Get a Free Quote",
+    "secondaryHref": "/contact"
+  },
+  "integrations": {
+    "brevo": {
+      "enabled": false,
+      "listId": null,
+      "senderEmail": "",
+      "ownerEmail": "",
+      "note": "Fill listId + emails + BREVO_API_KEY env before wiring the form endpoint."
+    },
+    "turnstile": {
+      "enabled": false,
+      "siteKey": ""
+    }
+  },
+  "meta": {
+    "titleTemplate": "%s",
+    "defaultOgImage": "/og-default.png",
+    "locale": "en_US"
+  },
+  "strapline": "",
+  "$comment_strapline": "Header sub-line. Empty until a claim is SIGNED OFF and enters the ledger as client-provided. Was hardcoded \"Licensed & Insured\" — an unverified legal claim on every page."
+}

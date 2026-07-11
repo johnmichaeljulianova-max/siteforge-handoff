@@ -1,0 +1,230 @@
+{
+  "slug": "sturtevant",
+  "type": "city",
+  "focusKeyword": "plumber sturtevant wi",
+  "badges": [],
+  "h1": "Plumber in Sturtevant, WI: Drain Cleaning, Pipe Repair and Water Heater Service",
+  "heroSub": "In Sturtevant, swapping a water heater needs a permit - new OR replacement [F-STV-025]. Know the village's rules before you buy the unit. Drain Pros Racine [F-BIZ-NAME] serves Sturtevant, WI [F-CITY-02]. Call (262) 555-0142 [F-BIZ-PHONE].",
+  "title": "Plumber Sturtevant WI | Drains, Pipes, Water Heaters",
+  "description": "Plumber Sturtevant WI: drain cleaning, pipe repair, water heater service. Sturtevant requires a plumbing permit for a water heater, new or replacement.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Start here: Sturtevant's permit rules are stricter than people expect",
+      "items": [
+        {
+          "type": "p",
+          "text": "Most homeowners looking for a plumber in Sturtevant, WI find out about the permit after they have already bought the part. In Sturtevant a plumbing permit is required for a water heater - new OR replacement [F-STV-025]. It is not just new construction, either: Sturtevant requires a plumbing permit for new plumbing and for plumbing repairs [F-STV-024]."
+        },
+        {
+          "type": "p",
+          "text": "Since January 2021 the Village of Sturtevant's building inspection services are provided by SAFEbuilt, and inspections require 24-hour notice [F-STV-029]. That notice window is why a Saturday-morning water heater swap does not always finish on Saturday. Wisconsin code also says plumbing work may not be closed in, concealed or covered until it has been inspected and approved by the plumbing inspector [F-PLUMB-005] - so covering the work up early can mean opening it back up."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What needs a plumbing permit in Sturtevant",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "A water heater - new OR replacement [F-STV-025]."
+        },
+        {
+          "type": "bullet",
+          "text": "Toilets and sinks, new or replacement; garbage disposals and new dishwashers require both plumbing and electrical permits [F-STV-026]."
+        },
+        {
+          "type": "bullet",
+          "text": "New plumbing and plumbing repairs [F-STV-024]."
+        },
+        {
+          "type": "bullet",
+          "text": "A sump pump, when the pump is connected to the municipal stormwater system [F-STV-028]."
+        },
+        {
+          "type": "bullet",
+          "text": "Sanitary or storm sewer work, coordinated through the village Public Works Manager [F-STV-027]."
+        },
+        {
+          "type": "bullet",
+          "text": "Inspections go through SAFEbuilt and need 24-hour notice [F-STV-029]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Sewer backups: who to call first in Sturtevant",
+      "items": [
+        {
+          "type": "p",
+          "text": "Sanitary sewer service in Sturtevant is municipal, provided by the Sturtevant Sewer and Storm Water Utility [F-STV-020], and the village's wastewater is treated by the City of Racine [F-STV-022]. Sturtevant maintains about 30 miles of sanitary sewer main and two sanitary lift stations, and cleans 20% of its mains each year [F-STV-021]."
+        },
+        {
+          "type": "p",
+          "text": "That matters when your basement backs up, because the blockage may not be on your property at all. Sewer backups in Sturtevant are reported to Village Public Works at (262) 886-7201 during business hours; after hours, Racine County Dispatch at (262) 886-2300 contacts on-call village staff [F-STV-023]. Call them first. If the village main is clear, the problem is in your line - that is our work."
+        },
+        {
+          "type": "p",
+          "text": "Sewer blockages and overflows can back up into basements, requiring expensive cleanup and disinfection [F-PLUMB-021]. FEMA points to backwater valves - backflow prevention devices installed in the main drain line - as an effective way to keep a municipal sewer backup from flooding a basement, and says they should be installed by a qualified licensed plumber where they can be inspected and cleaned [F-PLUMB-028]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Drain cleaning in Sturtevant: older homes, older sewer laterals",
+      "items": [
+        {
+          "type": "p",
+          "text": "The median year a Sturtevant housing unit was built is 1979, meaning roughly half the village's homes are more than 45 years old [F-STV-010]. About 71% of housing units are single-family detached homes [F-STV-012] - houses with their own sewer lateral, and often their own trees over it."
+        },
+        {
+          "type": "p",
+          "text": "Tree roots are the single biggest cause of sewer blockages: USDA Forest Service research reports roots are responsible for more than 50% of all sewer blockages, and that older pipes with joints, shallow burial and small diameters are the most vulnerable [F-PLUMB-015]. Clay tile sewer pipe, commonly installed until the late 1980s, is easily penetrated and damaged by tree roots, which is why older homes have far more root problems than newer ones with PVC laterals [F-PLUMB-017]."
+        },
+        {
+          "type": "p",
+          "text": "Roots find the pipe because they are attracted to the water vapor leaving it, follow that vapor trail to a crack or loose joint, then grow inside the line where the water and nutrients are [F-PLUMB-016]. The first signs of a root-clogged or slow sewer line are gurgling noises from toilet bowls and wet areas around floor drains; left alone, the line eventually blocks completely [F-PLUMB-018]."
+        },
+        {
+          "type": "p",
+          "text": "Roots are removed with augers, root saws and high-pressure flushers (hydro jetting), and a video inspection of the pipe is how you tell whether the line is merely clogged or structurally damaged [F-PLUMB-019]. That is the difference between drain cleaning [F-SVC-01] and pipe repair [F-SVC-02]."
+        },
+        {
+          "type": "p",
+          "text": "Not everything that blocks a line is a root. The EPA identifies fats, oils and grease and household products - including some marked flushable, such as baby wipes and sanitary products - as materials that block sewer lines and cause backups [F-PLUMB-020]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Water heaters: hard water, and a permit either way",
+      "items": [
+        {
+          "type": "p",
+          "text": "Drinking water in Sturtevant is supplied by the City of Racine water utility [F-STV-016], drawn from Lake Michigan and treated through sand filtration followed by membrane filtration [F-STV-017]. That water is reported at 140 ppm hardness, about 8 grains per gallon - moderately hard to hard, enough to scale water heaters and fixtures over time [F-STV-018]."
+        },
+        {
+          "type": "p",
+          "text": "Hard water leaves mineral deposits called scale, and scale buildup makes a water heater less efficient by creating a barrier between the heating element and the water, which can shorten the heater's lifespan and raise energy use [F-PLUMB-031]."
+        },
+        {
+          "type": "p",
+          "text": "ENERGY STAR advises that if a water heater is more than 10 years old it is time to consider replacing it, and lists visible corrosion, leaking, rust in the hot water, lack of hot water and rumbling noises as signs the unit is failing [F-PLUMB-034]. It recommends replacing a water heater before it fails, because waiting for an emergency forces a rushed, more expensive decision with fewer efficient models to choose from [F-PLUMB-035]. In Sturtevant there is a second reason not to wait: the permit is required for a replacement, not only a new install [F-STV-025], and the inspection needs 24-hour notice [F-STV-029]."
+        },
+        {
+          "type": "p",
+          "text": "For planning, InterNACHI's life-expectancy chart lists a conventional tank water heater at roughly 6-12 years, a tankless unit around 10 years, and a sump pump around 7 years [F-PLUMB-042]."
+        },
+        {
+          "type": "p",
+          "text": "One free thing you can check today: the U.S. Consumer Product Safety Commission urges households to set water heaters to 120 degrees F - at 150 degrees most adults suffer third-degree burns in about two seconds, at 140 degrees in about six seconds, and at 130 degrees in about thirty seconds [F-PLUMB-037]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Winter: frozen and burst pipes",
+      "items": [
+        {
+          "type": "p",
+          "text": "Racine-area winters are cold: the January average low is about 14.5F and the average high about 29.6F, with a record low of -31F [F-STV-031]."
+        },
+        {
+          "type": "p",
+          "text": "Pipes burst in cold weather because ice expands as it freezes and puts extra pressure on the pipe walls, cracking them; the leak often only shows up when the ice blockage thaws and water escapes through the crack [F-PLUMB-011]."
+        },
+        {
+          "type": "p",
+          "text": "ReadyWisconsin tells homeowners to wrap pipes in insulation, let a trickle of warm water run from a faucet during extreme cold, and learn where the home's water shutoff valves are in case a pipe bursts [F-PLUMB-012]."
+        },
+        {
+          "type": "p",
+          "text": "Underground, Wisconsin plumbing code SPS 382.30(11)(c) requires a building sewer to be buried not less than 42 inches below finished grade [F-STV-032], and requires frost protection wherever the top of the sewer is less than 60 inches below a surface that gets cleared of snow, such as a driveway, because cleared ground freezes deeper [F-STV-033]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "When you do NOT need to call a plumber",
+      "items": [
+        {
+          "type": "p",
+          "text": "Being straight with you is worth more to us than one job. Here is when to keep your money."
+        },
+        {
+          "type": "bullet",
+          "text": "Your basement is backing up and you have not called the village yet. Report it to Village Public Works at (262) 886-7201 during business hours, or after hours to Racine County Dispatch at (262) 886-2300, which contacts on-call village staff [F-STV-023]. Sturtevant's sanitary sewer is municipal [F-STV-020] and the village cleans 20% of its mains each year [F-STV-021] - the blockage may be theirs, not yours."
+        },
+        {
+          "type": "bullet",
+          "text": "A simple stoppage you can clear yourself. Wisconsin's plumbing license law contains narrow exemptions, including minor repairs to faucets, valves and pipes, and the removing of stoppages in waste or drainage pipes - so basic drain clearing is not itself licensed plumbing work [F-PLUMB-002]."
+        },
+        {
+          "type": "bullet",
+          "text": "A running toilet or a dripping faucet. The most common household leaks the EPA finds are worn toilet flappers, dripping faucets and leaking valves [F-PLUMB-023]. They are worth fixing - the average household's leaks waste more than 9,300 gallons of water a year, and fixing easily corrected leaks can save about 10 percent on the water bill [F-PLUMB-022] - but many are a homeowner job. Replacing the whole toilet is different: in Sturtevant that needs a plumbing permit [F-STV-026]."
+        },
+        {
+          "type": "bullet",
+          "text": "A wet basement, before you have done the cheap things. The cheapest defenses come first: slope the ground away from the house and use gutters and downspouts with extenders to carry roof water away from the foundation before spending money on drainage systems [F-PLUMB-026]."
+        },
+        {
+          "type": "bullet",
+          "text": "A frozen pipe that has not burst. ReadyWisconsin advises opening all faucets fully, removing insulation, and thawing the pipe with a hair dryer or hot-water-soaked towels - never with an open flame [F-PLUMB-013]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "About Sturtevant",
+      "items": [
+        {
+          "type": "p",
+          "text": "Sturtevant is a village in Racine County, Wisconsin [F-STV-001], with a population of 6,919 at the 2020 census [F-STV-002]. It borders the Village of Mount Pleasant and the City of Racine [F-STV-005], and Wisconsin Highway 20 runs through it as the village's main east-west route [F-STV-004]. Sturtevant has 1,914 occupied housing units - 1,568 owner-occupied and 346 renter-occupied, an owner-occupancy rate of about 82% [F-STV-011]."
+        },
+        {
+          "type": "p",
+          "text": "Drain Pros Racine [F-BIZ-NAME] is based in Racine, WI [F-BIZ-CITY] and serves Sturtevant, WI [F-CITY-02], Mount Pleasant, WI [F-CITY-01] and Caledonia, WI [F-CITY-03]. Drain cleaning [F-SVC-01], pipe repair [F-SVC-02] and water heater service [F-SVC-03]. Call (262) 555-0142 [F-BIZ-PHONE]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Do I really need a permit to replace a water heater in Sturtevant?",
+          "a": "Yes. In Sturtevant a plumbing permit is required for a water heater - new OR replacement [F-STV-025]. Since January 2021 the village's building inspection services are provided by SAFEbuilt, and inspections require 24-hour notice [F-STV-029]."
+        },
+        {
+          "q": "What else needs a plumbing permit in Sturtevant?",
+          "a": "New plumbing and plumbing repairs [F-STV-024]. Toilets and sinks, new or replacement - and garbage disposals and new dishwashers need both plumbing and electrical permits [F-STV-026]. Sanitary or storm sewer work, coordinated through the village Public Works Manager [F-STV-027]. And a sump pump, when it is connected to the municipal stormwater system [F-STV-028]."
+        },
+        {
+          "q": "My basement is backing up. Who do I call first?",
+          "a": "The village. Sewer backups in Sturtevant are reported to Village Public Works at (262) 886-7201 during business hours; after hours, Racine County Dispatch at (262) 886-2300 contacts on-call village staff [F-STV-023]. Sturtevant's sanitary sewer is municipal [F-STV-020], and the village cleans 20% of its roughly 30 miles of sanitary main each year [F-STV-021]."
+        },
+        {
+          "q": "Why does my Sturtevant sewer line keep clogging with roots?",
+          "a": "Roots are attracted to the water vapor leaving the pipe, follow it to a crack or loose joint, then grow inside the line [F-PLUMB-016]. They cause more than 50% of all sewer blockages, and older pipes with joints, shallow burial and small diameters are the most vulnerable [F-PLUMB-015]. Clay tile pipe, commonly installed until the late 1980s, is easily penetrated by roots [F-PLUMB-017] - and the median Sturtevant home dates to 1979 [F-STV-010]."
+        },
+        {
+          "q": "Is Sturtevant's water hard enough to hurt my water heater?",
+          "a": "Racine Water Utility, which supplies Sturtevant [F-STV-016], reports water hardness of 140 ppm - about 8 grains per gallon, moderately hard to hard, enough to scale water heaters and fixtures over time [F-STV-018]. Scale creates a barrier between the heating element and the water, cutting efficiency and shortening the heater's life [F-PLUMB-031]."
+        },
+        {
+          "q": "Can my sump pump drain into the basement floor drain?",
+          "a": "No. A sump pump may not discharge into the sanitary sewer system, including basement floor drains - groundwater must be routed to the yard, a storm sewer, or another approved discharge point away from the foundation [F-PLUMB-025]. And if the pump is connected to the municipal stormwater system, Sturtevant requires a sump pump permit [F-STV-028]."
+        },
+        {
+          "q": "Does the person doing the work have to be licensed?",
+          "a": "Wisconsin statute 145.06 says no person may engage in or work at plumbing in the state unless licensed by the Department of Safety and Professional Services [F-PLUMB-001]. The law has narrow exemptions, including minor repairs to faucets, valves and pipes and the removing of stoppages in waste or drainage pipes [F-PLUMB-002]. Plumbing work in Wisconsin is governed by Chapter SPS 382 of the Administrative Code [F-PLUMB-004], and the state program is administered by DSPS [F-PLUMB-006]."
+        },
+        {
+          "q": "How long should my pipes and water heater last?",
+          "a": "InterNACHI's life-expectancy chart puts copper water lines around 70 years, PEX around 40 years, ABS and PVC waste pipe at 50-80 years, and below-ground cast-iron waste pipe at 50-60 years [F-PLUMB-041]. It lists a conventional tank water heater at roughly 6-12 years, a tankless unit around 10 years, and a sump pump around 7 years [F-PLUMB-042]."
+        }
+      ]
+    }
+  ]
+}

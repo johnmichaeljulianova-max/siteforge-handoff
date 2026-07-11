@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Blocks from '../components/Blocks.astro';
+import ContactForm from '../components/ContactForm.astro';
+import { business, services, cities, niche, site } from '../lib/site';
+import { faqSchema, serviceSchema, breadcrumbSchema } from '../lib/schema';
+
+export async function getStaticPaths() {
+  const mods = import.meta.glob('../content/pages/*.json', { eager: true });
+  return Object.values(mods)
+    .map((m: any) => (m.default ?? m))
+    .filter((p: any) => p.slug !== 'index')
+    .map((p: any) => ({ params: { slug: p.slug }, props: { page: p } }));
+}
+
+const { page } = Astro.props;
+const path = `/${page.slug}`;
+
+const faqBlock = page.blocks.find((b: any) => b.type === 'faq' && b.items?.length);
+const jsonLd: any[] = [
+  breadcrumbSchema([{ name: 'Home', path: '/' }, { name: page.h1 }]),
+];
+if (page.type === 'service' || page.type === 'city') {
+  jsonLd.push(serviceSchema(page.h1, page.description, path));
+}
+if (faqBlock) jsonLd.push(faqSchema(faqBlock.items));
+
+// Related internal links (auto-derived — the internal-link graph)
+const otherServices = services.filter((s: any) => s.slug !== page.slug);
+const otherCities = cities.filter((c: any) => c.slug !== page.slug);
+const isCity = page.type === 'city';
+const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?? page.slug) : '';
+---
+<BaseLayout title={page.title} description={page.description} path={path} jsonLd={jsonLd}>
+  <Hero h1={page.h1} sub={page.heroSub} badges={page.badges} />
+
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> › <span aria-current="page">{page.h1}</span>
+    </nav>
+  </div>
+
+  <Blocks blocks={page.blocks} />
+
+  {page.type === 'contact' && (
+    <section class="section section--soft">
+      <div class="container narrow">
+        <h2>Request Your Free Estimate</h2>
+        <ContactForm />
+      </div>
+    </section>
+  )}
+
+  <!-- Auto-derived internal linking (services ↔ cities), varied anchors -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="grid grid-2">
+        <div>
+          <h2>Our {niche.category} Services</h2>
+          <ul style="list-style:none;padding:0">
+            {otherServices.map((s: any) => (
+              <li style="margin-bottom:.5rem">
+                <a href={`/${s.slug}`}>{isCity ? `${s.name} in ${cityName}` : s.name}</a> — {s.short}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2>{isCity ? 'Nearby Communities We Serve' : 'Areas We Serve'}</h2>
+          <div class="chips">
+            {otherCities.map((c: any) => (
+              <a class="chip" href={`/${c.slug}`}>{c.name}, {c.state}</a>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="container narrow" style="text-align:center">
+      <h2>Get Your {niche.estimateLabel}</h2>
+      <p class="lead">{site.ctaSubline}</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn--call" href={business.phone.href}>📞 Call {business.phone.display}</a>
+        <a class="btn btn--ghost" href="/contact">Request an Estimate</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "F-CAL-027",
+    "value": "Wisconsin plumbing code SPS 382.30(11)(c) requires building sewers and water service connections to be protected from frost, with frost sleeves extending at least 6 inches below the predicted frost depth.",
+    "type": "code",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://docs.legis.wisconsin.gov/document/administrativecode/SPS%20382.30(11)(c)3.",
+    "sourceName": "Wisconsin Administrative Code SPS 382.30",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-CAL-028",
+    "value": "Wisconsin's January climate normals are a mean temperature of 15.3 degrees F and an average minimum of 6.7 degrees F - below freezing for the whole month, which is why frozen and burst pipes are a real winter risk.",
+    "type": "climate",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://climatology.nelson.wisc.edu/wisconsin-historic-climate-data/statewide-climate-normals/",
+    "sourceName": "Wisconsin State Climatology Office",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-016",
+    "value": "Racine Water Utility's water is drawn from Lake Michigan and treated at a surface-water membrane ultrafiltration plant.",
+    "type": "water",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+    "sourceName": "Racine Water Utility 2025 Water Quality Report",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-017",
+    "value": "Racine Water Utility reports total hardness of 140 ppm - roughly 8 grains per gallon, in the hard water range - which scales water heaters and fixtures over time.",
+    "type": "water",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+    "sourceName": "Racine Water Utility 2025 Water Quality Report",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-018",
+    "value": "Racine Water Utility runs a lead service line replacement program begun in 2016, with a goal of replacing every lead water service by 2031 - older homes on the Racine system can still have lead service lines.",
+    "type": "water",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+    "sourceName": "Racine Water Utility 2025 Water Quality Report",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-028",
+    "value": "Wisconsin's Uniform Dwelling Code SPS 321.16 requires footings and foundations to be placed below the frost penetration level or at least 48 inches below adjacent grade, whichever is deeper.",
+    "type": "code",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://docs.legis.wisconsin.gov/code/admin_code/sps/safety_and_buildings_and_environment/320_325/321/iv/16",
+    "sourceName": "Wisconsin Administrative Code SPS 321.16",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-029",
+    "value": "Wisconsin plumbing code SPS 382.40 requires water supply systems to be protected from freezing, with water services installed below the predicted frost depth unless other freeze protection is provided.",
+    "type": "code",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://docs.legis.wisconsin.gov/document/administrativecode/SPS%20382.40",
+    "sourceName": "Wisconsin Administrative Code SPS 382.40",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-MTP-030",
+    "value": "The Racine area has a cold continental winter: the January normal high is about 29.6F and the normal low about 14.5F, with a record low of -31F.",
+    "type": "climate",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Racine,_Wisconsin",
+    "sourceName": "NOAA 1991-2020 climate normals (Racine WWTP)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-017",
+    "value": "Racine Water Utility draws its water from Lake Michigan and treats it through sand filtration followed by membrane filtration.",
+    "type": "water",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+    "sourceName": "Racine Water Utility 2025 Water Quality Report",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-018",
+    "value": "Racine Water Utility reports water hardness of 140 ppm (about 8 grains per gallon), which is moderately hard to hard - enough to scale water heaters and fixtures over time.",
+    "type": "water",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+    "sourceName": "Racine Water Utility 2025 Water Quality Report",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-019",
+    "value": "Racine Water Utility has run a lead service line replacement program since 2016 and plans to replace every lead service line by 2031.",
+    "type": "water",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+    "sourceName": "Racine Water Utility 2025 Water Quality Report",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-031",
+    "value": "Racine-area winters are cold: the January average low is about 14.5F and the average high about 29.6F, with a record low of -31F.",
+    "type": "climate",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://en.wikipedia.org/wiki/Racine,_Wisconsin",
+    "sourceName": "NOAA 1991-2020 normals (Racine WWTP)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-032",
+    "value": "Wisconsin plumbing code SPS 382.30(11)(c) requires a building sewer to be buried not less than 42 inches below finished grade.",
+    "type": "code",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://docs.legis.wisconsin.gov/code/admin_code/sps/safety_and_buildings_and_environment/380_387/382/iii/30/11",
+    "sourceName": "Wisconsin Administrative Code SPS 382.30(11)(c)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  },
+  {
+    "id": "F-STV-033",
+    "value": "Under Wisconsin code SPS 382.30(11)(c), a building sewer must be frost-protected wherever its top is less than 60 inches below a surface that gets cleared of snow, such as a driveway - cleared ground freezes deeper.",
+    "type": "code",
+    "subject": "region",
+    "provenance": "researched-cited",
+    "source": "https://docs.legis.wisconsin.gov/code/admin_code/sps/safety_and_buildings_and_environment/380_387/382/iii/30/11",
+    "sourceName": "Wisconsin Administrative Code SPS 382.30(11)(c)",
+    "retrieved": "2026-07-11",
+    "confidence": "high"
+  }
+]
