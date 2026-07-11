@@ -15,16 +15,54 @@ import json, os, sys, io
 # ===========================================================================
 # GATE 1 — BUYER
 # ===========================================================================
-def gate_buyer(niche, city, buyers):
-    """Service Direct must have a buyer for this service in this geo.
-    Run this FIRST: it is the cheapest gate, and without it nothing else matters."""
-    for b in buyers:
-        if b["niche"].lower() == niche.lower() and city.lower() in [c.lower() for c in b["geos"]]:
-            return {"pass": True, "payout": b["payoutPerCall"],
-                    "why": f"SD buyer active for {b['niche']} in {city} (${b['payoutPerCall']}/call)"}
-    return {"pass": False, "payout": 0,
-            "why": f"NO Service Direct buyer for {niche} in {city}. "
-                   f"Every call we generate earns $0. Nothing else matters."}
+def gate_buyer(niche, city, buyers=None, book=None):
+    """
+    TWO QUESTIONS, AND THEY ARE NOT THE SAME QUESTION.
+
+      (a) IS THERE A DUMP?     Will anyone take this call in this geo?   -> BINARY.
+                               No buyer = the call earns $0 = nothing else matters.
+      (b) WHAT DO THEY PAY?    -> A PRICE, and a price has PROVENANCE.
+
+    We used to answer both with one invented number, which let a figure I made up walk
+    straight into an ROI and out the other side as a build decision. Now (a) gates, and
+    (b) is reported with its provenance attached so the ranker can refuse to rank on a
+    guess. A market can absolutely pass this gate and still be UNPRICEABLE -- that is a
+    real and useful state, and it means "go ask a rep", not "assume $40".
+    """
+    from payouts import load_book, covers, best_buyer, CAN_GATE
+
+    book = book if book is not None else load_book()
+    entries = [e for e in book if covers(e, niche, city)]
+
+    # Fixture fallback: candidate files still carry an inline `buyers` list.
+    if not entries and buyers:
+        entries = [{**b, "buyer": "Service Direct", "payoutPerCall": b["payoutPerCall"],
+                    "provenance": "assumed", "source": ""} for b in buyers
+                   if covers({"niche": b["niche"], "geos": b["geos"]}, niche, city)]
+
+    # (a) THE GATE — is there anyone to sell to at all?
+    if not entries:
+        return {"pass": False, "payout": 0, "priced": False, "provenance": None,
+                "why": f"NO BUYER for {niche} in {city}. "
+                       f"Every call we generate earns $0. Nothing else matters."}
+
+    # (b) THE PRICE — and how much do we actually believe it?
+    bid = best_buyer(niche, city, entries, require_gateable=False)
+    priced = bid and bid["usable"] and bid["provenance"] in CAN_GATE
+
+    if not priced:
+        # A buyer exists. We just have no idea what they pay. Say exactly that, and do
+        # NOT hand back a dollar figure that will get multiplied into an ROI.
+        return {"pass": True, "payout": 0, "priced": False,
+                "provenance": bid["provenance"] if bid else "assumed",
+                "unpricedPayout": bid["payout"] if bid else 0,
+                "why": f"Buyer exists for {niche} in {city}, but its payout is "
+                       f"UNSOURCED. We do not know what this call is worth."}
+
+    return {"pass": True, "payout": bid["payout"], "priced": True,
+            "effectivePayout": bid["effectivePayout"], "buyer": bid["buyer"],
+            "provenance": bid["provenance"], "source": bid.get("source", ""),
+            "alternates": bid.get("alternates", []), "why": bid["why"]}
 
 
 # ===========================================================================

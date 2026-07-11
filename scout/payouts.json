@@ -1,0 +1,86 @@
+[
+  {
+    "buyer": "Service Direct",
+    "niche": "drain cleaning",
+    "geos": [
+      "Sturtevant, WI"
+    ],
+    "payoutPerCall": 40,
+    "billableRate": 0.6,
+    "provenance": "assumed",
+    "source": "",
+    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "retrieved": "2026-07-11",
+    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+  },
+  {
+    "buyer": "Service Direct",
+    "niche": "water damage",
+    "geos": [
+      "Racine, WI"
+    ],
+    "payoutPerCall": 90,
+    "billableRate": 0.6,
+    "provenance": "assumed",
+    "source": "",
+    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "retrieved": "2026-07-11",
+    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+  },
+  {
+    "buyer": "Service Direct",
+    "niche": "mold remediation",
+    "geos": [
+      "Racine, WI"
+    ],
+    "payoutPerCall": 80,
+    "billableRate": 0.6,
+    "provenance": "assumed",
+    "source": "",
+    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "retrieved": "2026-07-11",
+    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+  },
+  {
+    "buyer": "Service Direct",
+    "niche": "garage door repair",
+    "geos": [
+      "Racine, WI"
+    ],
+    "payoutPerCall": 25,
+    "billableRate": 0.6,
+    "provenance": "assumed",
+    "source": "",
+    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "retrieved": "2026-07-11",
+    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+  },
+  {
+    "buyer": "Service Direct",
+    "niche": "window replacement",
+    "geos": [
+      "Waukesha, WI"
+    ],
+    "payoutPerCall": 70,
+    "billableRate": 0.6,
+    "provenance": "assumed",
+    "source": "",
+    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "retrieved": "2026-07-11",
+    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+  },
+  {
+    "buyer": "Service Direct",
+    "niche": "roofing",
+    "geos": [
+      "Waukesha, WI"
+    ],
+    "payoutPerCall": 85,
+    "billableRate": 0.6,
+    "provenance": "assumed",
+    "source": "",
+    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "retrieved": "2026-07-11",
+    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+  }
+]

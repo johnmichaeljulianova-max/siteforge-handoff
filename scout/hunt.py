@@ -45,7 +45,7 @@ def ev_monthly(volume, payout, features):
 
 
 def hunt(cands, with_authority=False):
-    ranked, killed = [], []
+    ranked, killed, unpriced = [], [], []
     for c in cands:
         niche, city = c["niche"], c["city"]
 
@@ -65,6 +65,15 @@ def hunt(cands, with_authority=False):
         if not g2["pass"]:
             killed.append((c, "WALL", g2["why"])); continue
 
+        # PRICE LAST. The HARD GATES run first and they are all free: a market with no
+        # buyer, nothing true to say, or Home Depot on page 1 is dead at ANY payout, so
+        # we do not need its price to reject it -- and we must not let a missing price
+        # disguise a market that was dead on its own terms.
+        # What survives to here is genuinely winnable and genuinely sellable. If we still
+        # cannot price it, that is not a rejection. It is a QUESTION, and it has an owner.
+        if not g1["priced"]:
+            unpriced.append((c, g1, g2)); continue
+
         feats = c["serp"].get("features", {})
         ev = ev_monthly(c["volume"], g1["payout"], feats)
         k = g2["counts"]
@@ -77,7 +86,7 @@ def hunt(cands, with_authority=False):
                        "authorityCoverage": g2["authorityCoverage"], **s})
 
     ranked.sort(key=lambda x: -x["roi"])
-    return ranked, killed
+    return ranked, killed, unpriced
 
 
 def sensitivity(cands, with_authority=False):
@@ -99,7 +108,7 @@ def sensitivity(cands, with_authority=False):
     try:
         for v in (0.5, 0.7, 1.0):
             R.UNSIZED_BEATABLE = v
-            ranked, _ = hunt(cands, with_authority)
+            ranked, _, _ = hunt(cands, with_authority)
             winners[v] = (f"{ranked[0]['niche']} / {ranked[0]['city'].split(',')[0]}",
                           ranked[0]["roi"]) if ranked else ("(nothing viable)", 0)
     finally:
@@ -110,7 +119,7 @@ def sensitivity(cands, with_authority=False):
 def main():
     cands = json.load(open(sys.argv[1], encoding="utf-8"))
     topn = int(sys.argv[2]) if len(sys.argv) > 2 else 999
-    ranked, killed = hunt(cands, with_authority="--authority" in sys.argv)
+    ranked, killed, unpriced = hunt(cands, with_authority="--authority" in sys.argv)
 
     bar = "=" * 104
     print(bar)
@@ -130,16 +139,38 @@ def main():
         print("  KILLED BY A HARD GATE (no payout fixes these):")
         for c, gate, why in killed:
             print(f"    X {gate:9s} {c['niche'] + ' / ' + c['city'].split(',')[0]:30s} {why[:52]}")
+    if unpriced:
+        print()
+        print("  CANNOT BE PRICED — a buyer exists, but nobody has told us what they pay:")
+        print("  (these already PASSED buyer, truthful and winnable — they are live prospects)")
+        for c, g, g2 in sorted(unpriced, key=lambda x: -x[0]["volume"]):
+            print(f"    ? {c['niche'] + ' / ' + c['city'].split(',')[0]:30s} "
+                  f"vol {c['volume']:>4d}/mo  {g2['grade']:11s} P(rank) {g2['pRank']:.0%}"
+                  f"   payout: {g['provenance'].upper()}")
+        print()
+        print("  These are NOT rejected — they are UNKNOWN, and they are the shortlist.")
+        print("  Payout multiplies EV linearly, so pricing them from a guess would not")
+        print("  nudge this board, it would SET it. The fix is a rep quote or one settled")
+        print("  call. Not a better estimate.")
+
     print()
-    print(f"  {len(ranked)} viable   {len(killed)} killed")
+    print(f"  {len(ranked)} viable   {len(unpriced)} unpriced   {len(killed)} killed")
 
     # --- HOW MUCH OF THIS BOARD IS MEASURED? ---------------------------------------
     cov = sum(r.get("authorityCoverage", 0) for r in ranked) / len(ranked) if ranked else 0
-    if cov < 0.5:
+    if ranked and cov < 0.5:
         print()
         print(f"  !! AUTHORITY COVERAGE: {cov:.0%}. Page-1 slots are being classified from")
         print(f"     URL SHAPE, not link data. Every P(rank) below is an INFORMED GUESS.")
 
+    if not ranked:
+        print()
+        print("  NOTHING IS RANKABLE. Not because these markets are bad — several look")
+        print("  strong — but because we do not know what a single call is worth. The two")
+        print("  halves of this tool are:")
+        print("     CAN WE RANK?      needs link data      -> DataForSEO key")
+        print("     WHAT DOES IT PAY? needs a real buyer   -> a network rep, or one settled call")
+        print("  We are currently guessing at both. Guesses do not get to rank a board.")
     if ranked:
         b = ranked[0]
         print(f"  BEST BET: {b['niche']} / {b['city']} — {b['grade']}, "
