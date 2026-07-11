@@ -1,0 +1,57 @@
+{
+  "_README": [
+    "ADVERTISER-SIDE demand data. THIS IS NOT OUR PAYOUT.",
+    "",
+    "Every figure here is what a CONTRACTOR PAYS Service Direct for a billable lead.",
+    "Service Direct's own words: 'our platform gives clients the ability to SET THEIR OWN",
+    "cost per lead (CPL) to a price they think is fair and competitive.' It is a BID.",
+    "",
+    "What a PUBLISHER (us) receives is some fraction of this. That fraction -- the SPREAD --",
+    "is disclosed NOWHERE on their site. We checked. It is the single missing number, and",
+    "one rep question closes it: 'what percentage of the lead price does a publisher receive?'",
+    "",
+    "Until then this table may be used ONLY as a RELATIVE value signal (water damage is worth",
+    "~9x tree service), never as an absolute payout. payouts.py enforces that in code."
+  ],
+  "side": "advertiser",
+  "source": "https://servicedirect.com/pay-per-lead-costs/",
+  "retrieved": "2026-07-11",
+  "note": "CPL = what the contractor pays SD per BILLABLE lead. SD does not publish a billable definition on this page.",
+
+  "verticals": {
+    "water damage":     {"cplLow": 500, "cplHigh": 2250},
+    "mold remediation": {"cplLow": 75,  "cplHigh": 650},
+    "roofing":          {"cplLow": 85,  "cplHigh": 550},
+    "hvac":             {"cplLow": 65,  "cplHigh": 325},
+    "air conditioning": {"cplLow": 65,  "cplHigh": 325},
+    "heating":          {"cplLow": 65,  "cplHigh": 325},
+    "plumbing":         {"cplLow": 60,  "cplHigh": 255},
+    "drain cleaning":   {"cplLow": 60,  "cplHigh": 255, "note": "SD lists 'Plumbing'; drain cleaning is a sub-service. INFERRED, not separately published."},
+    "pest control":     {"cplLow": 40,  "cplHigh": 195},
+    "electrician":      {"cplLow": 55,  "cplHigh": 175},
+    "appliance repair": {"cplLow": 22,  "cplHigh": 85},
+    "locksmith":        {"cplLow": 15,  "cplHigh": 75}
+  },
+
+  "_geoEvidence": [
+    "PAYOUT IS A PROPERTY OF (niche x geo), NOT NICHE ALONE -- and this is SD's own data,",
+    "not our theory. The same vertical swings hard by market:",
+    "   plumbing:     Austin $118  vs  Chicago $54       (2.2x)",
+    "   water damage: US $542, TX $680, Dallas $775, Houston $553",
+    "   remodeling:   US $120, Florida $90, Miami $78",
+    "   tree service: US $58, California $68, LA $71",
+    "This is exactly why the buyer book is keyed on (buyer x niche x geo)."
+  ],
+  "geoSamples": [
+    {"niche": "plumbing",     "geo": "Austin, TX",  "cpl": 118, "source": "https://blog.servicedirect.com/how-much-do-service-direct-plumbing-leads-cost"},
+    {"niche": "plumbing",     "geo": "Chicago, IL", "cpl": 54,  "source": "https://blog.servicedirect.com/how-much-do-service-direct-plumbing-leads-cost"},
+    {"niche": "water damage", "geo": "United States", "cpl": 542, "period": "Q1 2023", "source": "https://blog.servicedirect.com/how-much-do-service-direct-water-damage-leads-cost"},
+    {"niche": "water damage", "geo": "Texas",       "cpl": 680, "period": "Q1 2023", "source": "https://blog.servicedirect.com/how-much-do-service-direct-water-damage-leads-cost"},
+    {"niche": "water damage", "geo": "Dallas, TX",  "cpl": 775, "period": "Q1 2023", "source": "https://blog.servicedirect.com/how-much-do-service-direct-water-damage-leads-cost"},
+    {"niche": "water damage", "geo": "Houston, TX", "cpl": 553, "period": "Q1 2023", "source": "https://blog.servicedirect.com/how-much-do-service-direct-water-damage-leads-cost"},
+    {"niche": "tree service", "geo": "United States", "cpl": 58, "source": "https://blog.servicedirect.com/how-much-do-service-direct-tree-service-leads-cost"},
+    {"niche": "tree service", "geo": "Los Angeles, CA", "cpl": 71, "source": "https://blog.servicedirect.com/how-much-do-service-direct-tree-service-leads-cost"},
+    {"niche": "remodeling",   "geo": "United States", "cpl": 120, "period": "H1 2023", "source": "https://blog.servicedirect.com/how-much-do-service-direct-remodeling-leads-cost"},
+    {"niche": "remodeling",   "geo": "Miami, FL",   "cpl": 78,  "period": "H1 2023", "source": "https://blog.servicedirect.com/how-much-do-service-direct-remodeling-leads-cost"}
+  ]
+}

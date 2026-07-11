@@ -91,6 +91,80 @@ def estimate_from_cpc(cpc):
     return round(cpc * CPC_TO_PAYOUT_RATIO), f"{cpc} CPC x {CPC_TO_PAYOUT_RATIO} ({CPC_RATIO_SOURCE})"
 
 
+# =====================================================================================
+# THE DEMAND CURVE  --  scraped, cited, and NOT our payout
+# =====================================================================================
+# Service Direct publishes cost-per-lead by vertical. It is real data with a source URL:
+#
+#     water damage $500-2250 | mold $75-650 | roofing $85-550 | plumbing $60-255
+#     pest $40-195 | electrician $55-175 | appliance $22-85 | locksmith $15-75
+#
+# AND IT IS THE ADVERTISER SIDE. Their own copy: clients "set their own cost per lead...
+# to a price they think is fair". It is what a CONTRACTOR BIDS. We are not the contractor.
+# Reading $2,250 as "our payout" is the eLocal error again, one decimal place louder.
+#
+# THE SPREAD -- what fraction of that bid reaches a publisher -- is published NOWHERE.
+# We looked. That single missing number is the ONLY thing standing between this scraped
+# table and an absolutely-priced board. One rep question closes it:
+#
+#     "What percentage of the lead price does a publisher receive?"
+#
+# So: SPREAD stays None and publisher_payout() REFUSES. But relative_value() works TODAY,
+# because ranking only needs RATIOS -- and if SD's margin % is roughly constant across
+# verticals, the ratios survive the spread entirely. Water damage really is ~9x locksmith
+# whatever the cut is.
+DEMAND = os.path.join(HERE, "demand.json")
+
+# What fraction of the advertiser's CPL reaches us. UNKNOWN. Do not guess it.
+SPREAD = None
+SPREAD_SOURCE = ""
+
+
+def load_demand():
+    return json.load(open(DEMAND, encoding="utf-8")) if os.path.exists(DEMAND) else {}
+
+
+def advertiser_cpl(niche, demand=None):
+    """What a CONTRACTOR pays for this lead. Cited. NOT our money."""
+    d = demand if demand is not None else load_demand()
+    v = (d.get("verticals") or {}).get(niche.lower())
+    if not v:
+        return None
+    return {"low": v["cplLow"], "high": v["cplHigh"],
+            "mid": round((v["cplLow"] + v["cplHigh"]) / 2),
+            "side": "advertiser", "source": d.get("source"), "note": v.get("note")}
+
+
+def publisher_payout(niche, demand=None):
+    """What WE would receive. Refuses until the spread is sourced."""
+    cpl = advertiser_cpl(niche, demand)
+    if not cpl:
+        return None, f"no published CPL for '{niche}'"
+    if SPREAD is None:
+        return None, (f"Advertiser pays ${cpl['low']}-${cpl['high']} for a {niche} lead "
+                      f"[cited]. What WE get is that x the SPREAD, and the spread is not "
+                      f"published anywhere. Refusing to invent it -- it would set the price "
+                      f"of the entire board. ASK A REP: 'what % of the lead price does a "
+                      f"publisher receive?'")
+    return round(cpl["mid"] * SPREAD), f"${cpl['mid']} CPL x {SPREAD:.0%} spread ({SPREAD_SOURCE})"
+
+
+def relative_value(niche, demand=None, base="locksmith"):
+    """
+    RANKING ONLY NEEDS RATIOS, AND RATIOS SURVIVE THE UNKNOWN SPREAD.
+    If SD's margin is roughly a constant percentage across verticals -- and that IS an
+    assumption, stated openly -- then publisher payouts are proportional to advertiser
+    CPLs, so this orders the board correctly TODAY without knowing a single real payout.
+    Returns a multiple of the cheapest vertical.
+    """
+    d = demand if demand is not None else load_demand()
+    me = advertiser_cpl(niche, d)
+    ref = advertiser_cpl(base, d)
+    if not me or not ref:
+        return None
+    return round(me["mid"] / ref["mid"], 1)
+
+
 # --- the book -----------------------------------------------------------------------
 def load_book(path=BOOK):
     if not os.path.exists(path):
