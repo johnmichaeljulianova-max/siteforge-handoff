@@ -1,0 +1,62 @@
+{
+  "slug": "spring-valley",
+  "focusKeyword": "plumber spring valley",
+  "h1": "Plumber in Spring Valley, NV",
+  "heroSub": "Vegas Plumbing Quotes is a free referral service that connects Spring Valley homeowners to a licensed plumbing contractor. We don't do the work ourselves — the contractor who takes your call does.",
+  "title": "Plumber in Spring Valley, NV | Vegas Plumbing Quotes",
+  "description": "Need a plumber in Spring Valley, NV? Vegas Plumbing Quotes connects you to a licensed C-1 contractor for drain cleaning, water heater repair and emergency help.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Finding a plumber in Spring Valley",
+      "items": [
+        {"type": "p", "text": "Spring Valley is one of the largest communities in the Las Vegas valley, home to about 219,913 people [F-SPRING-VALLE-01] across roughly 94,377 housing units [F-SPRING-VALLE-06]. When a pipe backs up or a water heater quits, you want a plumber in Spring Valley who is actually licensed for the job — not just the first number in a search result."},
+        {"type": "p", "text": "Vegas Plumbing Quotes is not a plumbing company. We hold no licence and own no trucks. We are a referral service: you call, and the call routes to a licensed contractor who covers Spring Valley, NV [F-CITY-04] and the surrounding valley."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why Spring Valley homes need plumbers",
+      "items": [
+        {"type": "p", "text": "The median Spring Valley home was built in 1998 [F-SPRING-VALLE-02], which makes the typical house about 28 years old [F-SPRING-VALLE-03]. That is the age when original water heaters, angle stops, hose bibs and drain lines start reaching the end of their service life."},
+        {"type": "p", "text": "On top of age, Las Vegas water is hard — about 16 grains per gallon. Heated hard water leaves solid calcium deposits (scale) inside pipes, fixtures and water heaters, restricting flow and shortening equipment life, so heaters and fixtures here tend to fail sooner than in most of the country [F-PLUMB-06]. In a valley of homes from the late 1990s, that combination is why a plumbing call is rarely a surprise."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Own or rent? It changes who you call",
+      "items": [
+        {"type": "p", "text": "Only about half of occupied Spring Valley homes are owner-occupied [F-SPRING-VALLE-05], which means a large share of residents rent. If you rent, a burst pipe or a dead water heater is usually the landlord's responsibility to fix — call them first before you pay anyone. Reaching out to a contractor on your own can leave you holding a bill that was never yours."},
+        {"type": "p", "text": "If you own — and the median owner-occupied Spring Valley home is worth around $407,900 [F-SPRING-VALLE-04] — the repair is yours to arrange, and it is worth protecting that investment with a properly licensed contractor."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What the contractor can handle",
+      "items": [
+        {"type": "bullet", "text": "Drain Cleaning [F-SVC-01]"},
+        {"type": "bullet", "text": "Water Heater Repair [F-SVC-02]"},
+        {"type": "bullet", "text": "Emergency Plumber [F-SVC-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Demand the licence — here's how",
+      "items": [
+        {"type": "p", "text": "We can't stamp \"licensed and insured\" on this page, because we aren't the ones doing the work. Instead, here is how to check the contractor yourself. In Nevada, any contracting job over $1,000 in combined labor and materials requires an active Nevada State Contractors Board licence [F-PLUMB-01]."},
+        {"type": "p", "text": "The classification for plumbing and heating work is C-1 (plumbing itself is subclass C-1d). Ask any contractor for their licence number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02]."},
+        {"type": "p", "text": "This matters because civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]. A real licence number you can verify is worth more than any badge on a website."}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Are you the plumber?", "a": "No. Vegas Plumbing Quotes is a referral service. Your call routes to a licensed contractor who does the actual work — we connect people, we don't repair plumbing [F-BIZ-NAME]."},
+        {"q": "When should I not call?", "a": "If you rent, call your landlord first. About half of occupied Spring Valley homes are owner-occupied, so many residents rent [F-SPRING-VALLE-05], and a plumbing failure in a rental is usually the landlord's responsibility to fix."},
+        {"q": "How do I know the plumber is licensed?", "a": "Ask for their licence number. Nevada requires a Contractors Board licence for any job over $1,000 [F-PLUMB-01], and plumbing falls under classification C-1, which you can verify on the Board's public register [F-PLUMB-02]."},
+        {"q": "Why do water heaters fail so often here?", "a": "Las Vegas water is hard — around 16 grains per gallon — and heated hard water forms calcium scale that restricts flow and shortens equipment life, so heaters and fixtures fail sooner here than in most of the country [F-PLUMB-06]."}
+      ]
+    }
+  ]
+}

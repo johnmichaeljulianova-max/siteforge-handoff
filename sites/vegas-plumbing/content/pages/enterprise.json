@@ -1,0 +1,88 @@
+{
+  "slug": "enterprise",
+  "focusKeyword": "plumber enterprise",
+  "h1": "Plumber in Enterprise, NV",
+  "heroSub": "Find a licensed plumber in Enterprise for drain cleaning, water heater repair, and emergencies. We are a referral service that connects you to a licensed contractor.",
+  "title": "Plumber Enterprise NV | Drains & Water Heaters",
+  "description": "Looking for a plumber in Enterprise, NV? We connect you to a licensed contractor for drain cleaning, water heater repair, and emergency plumbing. Not the contractor.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "How this works",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service, not a plumbing company. We hold no licence and own no trucks. When you call, the call routes to a licensed contractor who does the work, and they answer to you [F-PLUMB-02]."
+        },
+        {
+          "type": "p",
+          "text": "So we cannot stamp a badge on this page. Instead, here is what actually protects you in Enterprise: in Nevada, any contracting job over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license [F-PLUMB-01]. Ask the plumber for their licence number and check it against the board's public register before work starts."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why Enterprise homes still need a plumber",
+      "items": [
+        {
+          "type": "p",
+          "text": "Enterprise has some of the newest housing in the valley. The median home here was built in 2006, making the typical house about 20 years old [F-ENTERPRISE-02][F-ENTERPRISE-03]. Younger pipes are good news, but they do not make a home immune."
+        },
+        {
+          "type": "p",
+          "text": "Las Vegas water is hard, and hard water builds scale, calcium and magnesium deposits, inside pipes, fixtures, and water heaters regardless of how new the house is. When that water is heated, the deposits form fastest, which is why water heaters and fixtures here tend to fail sooner than the equipment's age would suggest [F-PLUMB-06]."
+        },
+        {
+          "type": "p",
+          "text": "With about 88,750 housing units in Enterprise and 63 percent of occupied homes owner-occupied, most people here are the ones who pay to service their own plumbing rather than call a landlord [F-ENTERPRISE-06][F-ENTERPRISE-05]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What a contractor can help with",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Drain cleaning for slow or clogged lines [F-SVC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Water heater repair, common in Enterprise because heated hard water lays down scale that shortens tank life [F-SVC-02][F-PLUMB-06]."
+        },
+        {
+          "type": "bullet",
+          "text": "Emergency plumbing when a line or heater fails and cannot wait [F-SVC-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "When you don't need to call",
+      "items": [
+        {
+          "type": "p",
+          "text": "A small job under $1,000 in combined labor and materials is below the line where Nevada requires a licensed contractor, so a minor fix may be something you handle yourself [F-PLUMB-01]. If you do hire out any real work, insist on the licence: unlicensed contracting in Nevada carries civil penalties up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Are you the plumber?",
+          "a": "No. We are a referral service that connects Enterprise homeowners to a licensed contractor. We hold no licence and do no plumbing work ourselves; the contractor who takes the call does the work [F-PLUMB-02]."
+        },
+        {
+          "q": "My house is fairly new, do I still get plumbing problems?",
+          "a": "Yes. The median Enterprise home was built in 2006, about 20 years old, but Las Vegas hard water still builds scale inside pipes and water heaters no matter the home's age, which wears fixtures and heaters out over time [F-ENTERPRISE-02][F-ENTERPRISE-03][F-PLUMB-06]."
+        },
+        {
+          "q": "How do I know a plumber is licensed?",
+          "a": "The Nevada licence class for plumbing work is C-1. Ask the contractor for their licence number and check it against the Nevada State Contractors Board's public register before they start [F-PLUMB-02]."
+        }
+      ]
+    }
+  ]
+}

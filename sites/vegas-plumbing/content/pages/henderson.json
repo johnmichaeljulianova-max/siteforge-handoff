@@ -1,0 +1,110 @@
+{
+  "slug": "henderson",
+  "focusKeyword": "plumber henderson",
+  "h1": "Find a Licensed Plumber in Henderson, NV",
+  "heroSub": "A fast, free way to reach a licensed Henderson plumber for drain cleaning, water heater repair, and emergencies. We connect you to the contractor -- they do the work.",
+  "title": "Plumber Henderson NV | Drain, Water Heater, Emergency",
+  "description": "Need a plumber in Henderson? Get connected to a licensed Nevada contractor for drain cleaning, water heater repair, and 24/7 emergency plumbing. Free to call.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "A plumber for Henderson homes",
+      "items": [
+        {
+          "type": "p",
+          "text": "This page helps Henderson homeowners reach a plumber fast. Henderson is home to about 324,523 people [F-HENDERSON-01], spread across roughly 136,901 housing units [F-HENDERSON-06] -- a lot of pipes, water heaters, and drains that eventually need a hand."
+        },
+        {
+          "type": "p",
+          "text": "First, the honest part: we are not the plumber. This is a referral service. We hold no licence, own no trucks, and employ no plumbers. When you call, the call routes to a licensed Nevada contractor who handles the job. Our only value to you is being useful and pointing you to the right person."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why Henderson homes need plumbing work",
+      "items": [
+        {
+          "type": "p",
+          "text": "The median Henderson home was built around the year 2000 [F-HENDERSON-02], which makes the typical house about 26 years old [F-HENDERSON-03]. That is the age where original water heaters, angle stops, and supply lines start reaching the end of their service life."
+        },
+        {
+          "type": "p",
+          "text": "The bigger local driver is the water itself. Las Vegas valley water runs about 16 grains per gallon, and when hard water is heated -- such as in a home water heater -- solid deposits of calcium carbonate can form [F-PLUMB-06]. That scale builds up inside pipes, fixtures, and tanks, restricts flow, and shortens equipment life, so heaters and fixtures here tend to fail sooner than in most of the country [F-PLUMB-06]."
+        },
+        {
+          "type": "p",
+          "text": "With a median owner-occupied home value around $465,000 [F-HENDERSON-04], a failing water heater or a slab leak is worth catching early -- and about 66% of occupied Henderson homes are owner-occupied [F-HENDERSON-05], meaning most residents pay for their own repairs rather than calling a landlord."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What the contractor can help with",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Drain Cleaning [F-SVC-01]"
+        },
+        {
+          "type": "bullet",
+          "text": "Water Heater Repair [F-SVC-02] -- the service hard water hits hardest, because heating hard water forms calcium carbonate scale inside the tank [F-PLUMB-06]"
+        },
+        {
+          "type": "bullet",
+          "text": "Emergency Plumber [F-SVC-03]"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How to check the plumber before you hire",
+      "items": [
+        {
+          "type": "p",
+          "text": "Every competitor stamps \"Licensed & Insured\" on their header. Anyone can type that. Here is how to actually verify it in Nevada."
+        },
+        {
+          "type": "p",
+          "text": "In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license -- that is the law, not a guideline [F-PLUMB-01]. The classification for plumbing work is C-1 (plumbing itself is subclass C-1d) [F-PLUMB-02]."
+        },
+        {
+          "type": "bullet",
+          "text": "Ask the contractor for their C-1 licence number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02]."
+        },
+        {
+          "type": "bullet",
+          "text": "Know the stakes: unlicensed contracting in Nevada carries civil penalties up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "When you probably don't need to call",
+      "items": [
+        {
+          "type": "p",
+          "text": "Not every job needs a licensed contractor. In Nevada the licence requirement kicks in on work over $1,000 in combined labor and materials [F-PLUMB-01]. A single slow drain you can clear yourself, or a minor fix under that threshold, may not require a licensed plumber at all -- calling is worth it when the repair is larger, involves the water heater or gas, or when you simply want it done right the first time."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Are you the plumber who comes to my Henderson house?",
+          "a": "No. This is a referral service that connects you to a licensed Nevada contractor -- they do the work, not us. We hold no licence and own no trucks."
+        },
+        {
+          "q": "How do I confirm a Henderson plumber is licensed?",
+          "a": "Ask for their C-1 licence number and check it on the Nevada State Contractors Board's public register [F-PLUMB-02]. In Nevada, contracting work over $1,000 requires an active licence [F-PLUMB-01]."
+        },
+        {
+          "q": "Why do water heaters seem to fail fast in Henderson?",
+          "a": "Local water is hard, and when hard water is heated, calcium carbonate scale forms inside the tank, restricting flow and shortening equipment life [F-PLUMB-06]. With the median Henderson home about 26 years old, many are on borrowed time [F-HENDERSON-03]."
+        }
+      ]
+    }
+  ]
+}

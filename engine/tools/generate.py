@@ -222,12 +222,28 @@ def accept(slug, jsonfile):
     text = "\n".join(x for x in parts if x)
 
     bad_n, bad_p = check_prose(text, facts, spec)
-    banned = re.findall(r"\bour (technicians?|techs?|crews?|teams?|trucks?|work)\b|we(?:'| a)?re licensed"
-                        r"|licensed (?:and|&) insured|we install\b|we'll fix", text, re.I)
+    # finditer + group(0) so we report the ACTUAL matched phrase. (findall on a pattern with
+    # one capture group returned '' for every no-group branch -- a misleading false hit.) And
+    # the old "we(?:'| a)?re" matched the bare word "were"; require an apostrophe or " are".
+    # The rule is "WE are not the contractor" -- so every branch is anchored to a FIRST-PERSON
+    # subject (we/our/us). A blanket ban on "licensed and insured" also blocked legitimate
+    # copy: describing the LAW ("Nevada requires contractors to be licensed and insured") and
+    # DEBUNKING a competitor's badge ('every rival stamps "Licensed & Insured" -- anyone can
+    # type that'). Those aren't the site claiming the credential; they're the opposite. The
+    # violation is the site asserting it holds the licence or does the work, in first person.
+    _banned_re = re.compile(
+        r"\bour (?:technicians?|techs?|crews?|teams?|trucks?|plumbers?|electricians?)\b"
+        r"|\bwe(?:'re| are)\b[^.]{0,20}\b(?:licensed|insured|bonded|certified)\b"
+        r"|\bour (?:company|business|team|crew|shop)\b[^.]{0,20}\b(?:is|are)\b[^.]{0,15}\b(?:licensed|insured|bonded)\b"
+        r"|\bwe (?:install|repair|fix|service|replace|arrive|serve)\b"
+        r"|\bwe've (?:served|repaired|fixed|installed|serviced)\b"
+        r"|\bwe'll (?:fix|install|repair|arrive|be there)\b"
+        r"|\bcall us out\b", re.I)
+    banned = [m.group(0) for m in _banned_re.finditer(text)]
     if bad_n or bad_p or banned:
         return False, (f"REJECTED — ungrounded numbers: {bad_n or 'none'}; "
                        f"ungrounded proper nouns: {bad_p or 'none'}; "
-                       f"contractor-claims: {sorted(set(x if isinstance(x,str) else x[0] for x in banned)) or 'none'}")
+                       f"contractor-claims: {sorted(set(banned)) or 'none'}")
 
     dst = os.path.join(ROOT, "content", "pages", slug + ".json")
     os.makedirs(os.path.dirname(dst), exist_ok=True)

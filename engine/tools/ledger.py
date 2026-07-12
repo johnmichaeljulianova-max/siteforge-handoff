@@ -221,12 +221,15 @@ def check_prose(text, facts, spec):
             if not re.match(r"^[A-Z][a-zA-Z'&.-]+$", w):
                 continue
             # hyphenated compounds ("Saturday-morning"): judge the leading component
+            # possessive of an allowed name is the same name: "Nevada's" -> "Nevada".
+            wposs = re.sub(r"'s$", "", w)
             head = w.split("-")[0]
             if w.lower() in CAPS_STOP or head.lower() in CAPS_STOP:
                 continue
             if w.lower() in lower_words or head.lower() in lower_words:
                 continue                      # used lowercase elsewhere -> common noun
-            if _norm(w) not in nouns_ok and _norm(head) not in nouns_ok:
+            if (_norm(w) not in nouns_ok and _norm(head) not in nouns_ok
+                    and _norm(wposs) not in nouns_ok):
                 bad_nouns.append(w)
     return sorted(set(bad_nums)), sorted(set(bad_nouns))
 

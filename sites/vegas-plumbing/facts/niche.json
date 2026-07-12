@@ -1,0 +1,75 @@
+[
+  {
+    "id": "F-PLUMB-01",
+    "value": "1000",
+    "type": "law",
+    "subject": "plumbing",
+    "provenance": "researched-cited",
+    "source": "https://www.leg.state.nv.us/nrs/nrs-624.html",
+    "sourceName": "Nevada Revised Statutes Chapter 624 (Contractors), NRS 624.020",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Nevada: any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. A statutory floor, not a guideline. THIS IS THE LAW ABOUT CONTRACTORS -- it is NOT a statement that this website holds a licence."
+  },
+  {
+    "id": "F-PLUMB-02",
+    "value": "C-1",
+    "type": "law",
+    "subject": "plumbing",
+    "provenance": "researched-cited",
+    "source": "https://www.leg.state.nv.us/nac/nac-624.html",
+    "sourceName": "Nevada Administrative Code, NAC 624.190 (Classification C-1)",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "The Nevada licence classification for plumbing and heating work is C-1 (plumbing itself is subclass C-1d). A homeowner can ask a contractor for their licence number and check it against the Nevada State Contractors Board's public register."
+  },
+  {
+    "id": "F-PLUMB-03",
+    "value": "10000",
+    "type": "law",
+    "subject": "plumbing",
+    "provenance": "researched-cited",
+    "source": "https://www.leg.state.nv.us/nrs/nrs-624.html",
+    "sourceName": "Nevada Revised Statutes, NRS 624.300",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation. A first offence is a misdemeanour."
+  },
+  {
+    "id": "F-PLUMB-04",
+    "value": "16",
+    "type": "water",
+    "subject": "las vegas",
+    "provenance": "researched-cited",
+    "source": "https://www.lvvwd.com/water-quality/facts/index.html",
+    "sourceName": "Las Vegas Valley Water District — Water Quality Facts",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Las Vegas tap water is about 16 grains per gallon (roughly 278 ppm) -- the hardest major municipal water supply in the United States, more than twice the national average. This is the single biggest driver of plumbing wear in the valley."
+  },
+  {
+    "id": "F-PLUMB-05",
+    "value": "Lake Mead",
+    "type": "water",
+    "subject": "las vegas",
+    "provenance": "researched-cited",
+    "source": "https://www.lvvwd.com/water-quality/facts/index.html",
+    "sourceName": "Las Vegas Valley Water District — Water Quality Facts",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Most Las Vegas tap water comes from Lake Mead, fed by the Colorado River, which picks up calcium and magnesium from limestone and gypsum upstream. That mineral load is why the water is so hard -- it is a feature of the source, not a treatment failure, so a softener or descaling is the fix, not a complaint to the utility."
+  },
+  {
+    "id": "F-PLUMB-06",
+    "value": "scale",
+    "type": "equipment",
+    "subject": "plumbing",
+    "provenance": "researched-cited",
+    "source": "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+    "sourceName": "U.S. Geological Survey — Hardness of Water",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Hard water deposits scale (calcium/magnesium mineral buildup) inside pipes, fixtures and water heaters, which restricts flow and shortens equipment life. In a 16-grain-per-gallon supply like Las Vegas, scale accumulates far faster than in most of the country -- which is why water heaters and fixtures here tend to fail sooner.",
+    "quote": "When hard water is heated, such as in a home water heater, solid deposits of calcium carbonate can form."
+  }
+]

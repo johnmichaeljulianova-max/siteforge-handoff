@@ -1,0 +1,60 @@
+{
+  "slug": "index",
+  "focusKeyword": "plumber las vegas",
+  "h1": "Find a Licensed Plumber in Las Vegas",
+  "heroSub": "Vegas Plumbing Quotes is not a plumbing company [F-BIZ-NAME] — we connect you with a licensed Nevada contractor who does the work. Las Vegas tap water is about 16 grains per gallon, the hardest major municipal supply in the country [F-PLUMB-04], so pipes and water heaters here fail sooner. Call (000) 000-0000 [F-BIZ-PHONE].",
+  "title": "Plumber in Las Vegas | Get Quotes from a Licensed Pro",
+  "description": "Looking for a plumber Las Vegas homeowners trust? We connect you to a licensed contractor for drain cleaning, water heater repair and emergency plumbing.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "How this works",
+      "items": [
+        {"type": "p", "text": "Vegas Plumbing Quotes is a referral service, not a plumber. [F-BIZ-NAME] We hold no licence and own no trucks. You call, the call routes to a licensed contractor, and they do the work — in Las Vegas, NV [F-BIZ-CITY] and the surrounding valley."},
+        {"type": "p", "text": "The contractors on the other end of the line handle the everyday plumbing emergencies homeowners run into."},
+        {"type": "bullet", "text": "Drain cleaning [F-SVC-01]"},
+        {"type": "bullet", "text": "Water heater repair [F-SVC-02]"},
+        {"type": "bullet", "text": "Emergency plumber [F-SVC-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why Las Vegas is so hard on plumbing",
+      "items": [
+        {"type": "p", "text": "Las Vegas tap water is about 16 grains per gallon, roughly 278 ppm — the hardest major municipal water supply in the United States, more than twice the national average. [F-PLUMB-04]"},
+        {"type": "p", "text": "Most of that water comes from Lake Mead, fed by the Colorado River, which picks up calcium and magnesium from limestone and gypsum upstream. The hardness is a feature of the source, not a treatment failure, so a softener or descaling is the fix — not a complaint to the utility. [F-PLUMB-05]"},
+        {"type": "p", "text": "As the U.S. Geological Survey puts it, “When hard water is heated, such as in a home water heater, solid deposits of calcium carbonate can form.” [F-PLUMB-06]"},
+        {"type": "bullet", "text": "That buildup, called scale, restricts flow inside pipes, fixtures and water heaters and shortens equipment life — and at 16 grains per gallon it accumulates far faster here than in most of the country, which is why water heaters and fixtures in Las Vegas tend to fail sooner. [F-PLUMB-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Ask for the licence number, then check it",
+      "items": [
+        {"type": "p", "text": "Anyone can print “Licensed & Insured” on a truck. The real protection is to ask the contractor for their licence number and verify it yourself."},
+        {"type": "p", "text": "In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board licence — it is a statutory floor, not a guideline. [F-PLUMB-01]"},
+        {"type": "p", "text": "The Nevada licence classification for plumbing and heating work is C-1, and plumbing itself is subclass C-1d. Ask a contractor for their licence number and check it against the Nevada State Contractors Board's public register. [F-PLUMB-02]"},
+        {"type": "p", "text": "It matters: civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation, and a first offence is a misdemeanour. [F-PLUMB-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Older homes, the hardest water in the country",
+      "items": [
+        {"type": "p", "text": "Las Vegas has about 263,958 housing units [F-LAS-VEGAS-06], and the median home was built in 1994 [F-LAS-VEGAS-02] — roughly 32 years old today. [F-LAS-VEGAS-03] Aging supply lines and water heaters, combined with 16-grain water [F-PLUMB-04], are a common reason homeowners here need a plumber."},
+        {"type": "p", "text": "Beyond Las Vegas [F-BIZ-CITY], the contractors also cover Henderson, NV [F-CITY-01], North Las Vegas, NV [F-CITY-02], Paradise, NV [F-CITY-03], Spring Valley, NV [F-CITY-04], Enterprise, NV [F-CITY-05] and Sunrise Manor, NV [F-CITY-06]."}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Are you the plumber?", "a": "No. Vegas Plumbing Quotes is a referral service, not a plumbing company. [F-BIZ-NAME] When you call (000) 000-0000 [F-BIZ-PHONE], the call routes to a licensed contractor who does the work."},
+        {"q": "Why does Las Vegas water wear out water heaters faster?", "a": "The tap water is about 16 grains per gallon, the hardest major municipal supply in the United States. [F-PLUMB-04] When hard water is heated, solid deposits of calcium carbonate form [F-PLUMB-06], and that scale builds up faster here than almost anywhere else."},
+        {"q": "How do I check a plumber's licence in Nevada?", "a": "Ask for their licence number and check it against the Nevada State Contractors Board's public register; plumbing falls under classification C-1. [F-PLUMB-02] Any job over $1,000 in labor and materials requires an active licence. [F-PLUMB-01]"},
+        {"q": "Do I always need to call a plumber for hard water?", "a": "Not always. If the issue is scale from the mineral load in the water, a softener or descaling addresses the source rather than an emergency repair. [F-PLUMB-05]"},
+        {"q": "Which areas do the contractors serve?", "a": "Las Vegas [F-BIZ-CITY] plus Henderson [F-CITY-01], North Las Vegas [F-CITY-02], Paradise [F-CITY-03], Spring Valley [F-CITY-04], Enterprise [F-CITY-05] and Sunrise Manor [F-CITY-06]."}
+      ]
+    }
+  ]
+}

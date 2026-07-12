@@ -1,0 +1,25 @@
+{
+  "slug": "about",
+  "focusKeyword": "vegas plumbing quotes",
+  "h1": "About Vegas Plumbing Quotes",
+  "heroSub": "We are a referral service, not a plumber. We connect you to a licensed Nevada contractor and show you how to check their credentials.",
+  "title": "About Vegas Plumbing Quotes | Las Vegas Referrals",
+  "description": "Vegas Plumbing Quotes is not a plumbing company. It is a Las Vegas referral site that connects homeowners to a licensed Nevada C-1 contractor who does the work.",
+  "blocks": [
+    {"type": "p", "text": "Let's be plain about what this is. Vegas Plumbing Quotes is a referral website based in Las Vegas, NV [F-BIZ-CITY]. It is not a plumbing company. It holds no licence, owns no trucks, and employs no plumbers."},
+    {"type": "p", "text": "When you call the number on this site, the call routes to a licensed Nevada contractor who paid for the lead. They show up, they do the work, and they get paid. We connect people to a plumber; we are not the plumber."},
+    {"type": "p", "text": "The contractor you reach can help with Drain Cleaning [F-SVC-01], Water Heater Repair [F-SVC-02], and Emergency Plumber [F-SVC-03] calls across the Las Vegas area, including Henderson, NV [F-CITY-01], North Las Vegas, NV [F-CITY-02], Paradise, NV [F-CITY-03], Spring Valley, NV [F-CITY-04], Enterprise, NV [F-CITY-05], and Sunrise Manor, NV [F-CITY-06]."},
+    {"type": "p", "text": "Most sites in this business stamp \"Licensed & Insured\" on the header. We cannot say that, because we are the website, not the contractor. So instead of asking you to trust a badge, we would rather teach you to demand a real one."},
+    {"type": "p", "text": "Here is Nevada law. Any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license [F-PLUMB-01]. The licence class for plumbing and heating work is C-1, and plumbing itself is subclass C-1d [F-PLUMB-02]. Working unlicensed carries civil penalties of up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]."},
+    {"type": "bullet", "text": "Ask the contractor for their licence number before any work begins [F-PLUMB-02]."},
+    {"type": "bullet", "text": "Check that number against the Nevada State Contractors Board's public register [F-PLUMB-02]."},
+    {"type": "bullet", "text": "Confirm the licence is a C-1 classification for plumbing and heating work [F-PLUMB-02]."},
+    {"type": "bullet", "text": "Remember the job likely needs a licensed contractor at all once it passes $1,000 in labor and materials [F-PLUMB-01]."},
+    {"type": "p", "text": "We also try to tell you when you don't need to call anyone. If your problem is small and you can handle it yourself, that is the honest answer, and saying so is the only way we know to earn your trust. The goal is to be useful enough that when you do have a real job, you already know who to call and how to check them out."},
+    {"type": "faq", "heading": "Frequently Asked Questions", "items": [
+      {"q": "Are you a plumbing company?", "a": "No. Vegas Plumbing Quotes is a referral website in Las Vegas, NV [F-BIZ-CITY]. It holds no licence and employs no plumbers. Your call routes to a licensed Nevada contractor who does the work."},
+      {"q": "How do I know the plumber is licensed?", "a": "Ask for their licence number and check it against the Nevada State Contractors Board's public register; the plumbing classification is C-1 [F-PLUMB-02]."},
+      {"q": "When does a plumber legally need to be licensed in Nevada?", "a": "Any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license [F-PLUMB-01]."}
+    ]}
+  ]
+}
