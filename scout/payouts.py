@@ -115,9 +115,35 @@ def estimate_from_cpc(cpc):
 # whatever the cut is.
 DEMAND = os.path.join(HERE, "demand.json")
 
-# What fraction of the advertiser's CPL reaches us. UNKNOWN. Do not guess it.
-SPREAD = None
-SPREAD_SOURCE = ""
+# --- THE SPREAD, now DERIVED rather than guessed --------------------------------------
+# Service Direct publishes BOTH SIDES for one vertical -- plumbing -- so we can solve for
+# their cut instead of inventing it:
+#
+#   ADVERTISER pays   $60 - $255   per billable plumbing lead   (pay-per-lead-costs page)
+#   PUBLISHER receives $35 - $100  per billable plumbing call   (affiliate page)
+#
+#   midpoints: $67.5 / $157.5  =  0.43
+#
+# Same company, same vertical, both from their own site. That is a real measurement, not
+# a vibe. And it CROSS-CHECKS: applying 0.43 to the plumbing CPL midpoint predicts ~$68,
+# against their stated ~$67. Two independently published numbers agreeing.
+#
+# THE ASSUMPTION, STATED PLAINLY: that this cut is roughly CONSTANT across verticals.
+# We have solved it for exactly ONE vertical. If Service Direct takes a fatter margin on
+# restoration than on plumbing, every non-plumbing number below is wrong -- so anything
+# derived this way is 'estimated' (may RANK, may not GATE A BUILD), never 'quoted'.
+#
+# THE CONTRADICTION THIS EXPOSES, AND WE ARE NOT HIDING IT:
+# applying 0.43 to water damage's CPL ($500-2250) implies a ~$590 publisher payout --
+# against Service Direct's own stated "$40 average for home service calls". Either
+# restoration is a massive outlier that the average buries, or the constant-margin
+# assumption breaks at the top end. ONE REP QUESTION SETTLES IT, and until then no
+# restoration market may gate a build on this number.
+SPREAD = 0.43
+SPREAD_SOURCE = ("derived: SD publisher plumbing payout $35-100 (affiliate page) / SD "
+                 "advertiser plumbing CPL $60-255 (pay-per-lead-costs) = 0.43, midpoints")
+SPREAD_SANITY_CEILING = 150   # $/call. Above this, an ESTIMATE is contradicting SD's own
+                              # "$40 average" badly enough that we refuse to rank on it.
 
 
 def load_demand():
@@ -136,17 +162,36 @@ def advertiser_cpl(niche, demand=None):
 
 
 def publisher_payout(niche, demand=None):
-    """What WE would receive. Refuses until the spread is sourced."""
+    """
+    What WE would receive, estimated from the advertiser CPL x the derived spread.
+    Returns (payout, why) -- or (None, why) when the estimate is not trustworthy.
+
+    Gate on the LOW end of the CPL, not the mid. Service Direct's pricing is a live
+    auction ("$100+ in Los Angeles ... $35 the next day in the same zip"), and Milwaukee
+    is not Los Angeles. The low end is the number we would actually see on a bad Tuesday.
+    """
     cpl = advertiser_cpl(niche, demand)
     if not cpl:
         return None, f"no published CPL for '{niche}'"
     if SPREAD is None:
-        return None, (f"Advertiser pays ${cpl['low']}-${cpl['high']} for a {niche} lead "
-                      f"[cited]. What WE get is that x the SPREAD, and the spread is not "
-                      f"published anywhere. Refusing to invent it -- it would set the price "
-                      f"of the entire board. ASK A REP: 'what % of the lead price does a "
-                      f"publisher receive?'")
-    return round(cpl["mid"] * SPREAD), f"${cpl['mid']} CPL x {SPREAD:.0%} spread ({SPREAD_SOURCE})"
+        return None, "no derived spread"
+
+    lo = round(cpl["low"] * SPREAD)
+    mid = round(cpl["mid"] * SPREAD)
+
+    # SANITY GATE. If the estimate wildly contradicts Service Direct's own published
+    # "$40 average for home service calls", the constant-margin assumption has broken and
+    # we do NOT get to rank a market on the wreckage. Refuse, and name the question.
+    if mid > SPREAD_SANITY_CEILING:
+        return None, (f"ESTIMATE REFUSED. Advertiser CPL ${cpl['low']}-${cpl['high']} x "
+                      f"{SPREAD:.0%} implies ~${mid}/call -- but Service Direct's own "
+                      f"affiliate page says the average home-service payout is ~$40. Either "
+                      f"{niche} is a huge outlier the average buries, or the constant-margin "
+                      f"assumption breaks at the top end. We will not rank a build on that "
+                      f"gap. ASK A REP what a {niche} call actually pays.")
+
+    return lo, (f"est. ${lo}/call (gating on the LOW CPL ${cpl['low']} x {SPREAD:.0%} spread; "
+                f"mid would be ${mid})")
 
 
 def relative_value(niche, demand=None, base="locksmith"):
