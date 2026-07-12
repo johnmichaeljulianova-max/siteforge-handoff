@@ -86,7 +86,39 @@ MANIFESTS = {
             "outdoor AC unit, showing the fine vertical metal fins in sharp detail, "
             "sunlight raking across them. A realistic, slightly weathered unit."),
     },
+    "plumbing": {
+        "water-heater-hero": ("16:9", "homepage / service hero",
+            "A modern residential tank water heater installed in a clean home garage utility "
+            "corner, with neatly run copper and PEX water lines, a temperature-and-pressure "
+            "relief valve and a shutoff valve, in a hot Southwest desert home (Las Vegas). "
+            "Tidy, correctly installed, an ordinary residential setting."),
+        "pipe-scale": ("4:3", "the 'why plumbing wears out here' / water-heater section",
+            "Macro close-up of a cutaway section of copper water pipe, revealing thick chalky "
+            "white calcium-scale mineral buildup coating the inside wall from very hard water. "
+            "Clean neutral background, sharp product-style detail."),
+        "sink-drain": ("4:3", "the drain-cleaning section",
+            "Close-up of a stainless-steel kitchen sink drain basket and, in the cabinet below "
+            "the sink, the white PVC P-trap and angle shutoff valves. A clean ordinary home, "
+            "soft even indoor light."),
+        "shutoff-valve": ("4:3", "the emergency / 'shut off the water first' section",
+            "Close-up of a residential main water shutoff ball valve on a copper pipe mounted "
+            "on an interior wall beside the water meter. Warm indoor light, shallow depth of "
+            "field, sharp detail."),
+    },
 }
+
+# Honesty lint: the whole risk is a person / branded vehicle / job slipping into a prompt and
+# the model rendering it despite GUARD. Refuse to generate if a manifest prompt names one, so
+# a careless edit can't produce a fabricated credential. GUARD's own negations are exempt.
+_PERSON_BRAND = re.compile(
+    r"\b(technician|technicians|worker|workers|contractor|contractors|person|people|man|men|"
+    r"woman|women|homeowner|customer|crew|team|staff|employee|uniform|"
+    r"truck|trucks|van|vans|logo|logos|branded|signage|before and after)\b", re.I)
+
+
+def lint_prompt(name, prompt):
+    hits = sorted(set(x.lower() for x in _PERSON_BRAND.findall(prompt)))
+    return f"{name}: prompt names a person/branding term (banned): {hits}" if hits else None
 
 
 def codex(prompt, out_png, guard=None):
@@ -166,6 +198,17 @@ def main():
 
     work = ([(n, ("illo", "brand illustration", p)) for n, p in ILLUSTRATIONS.items()]
             if illos else list(manifest.items()))
+
+    # HONESTY GATE — lint every PHOTO prompt before spending a generation. (Illustrations use
+    # ILLO_GUARD, where a cartoon person is allowed, so they are exempt.)
+    if not illos:
+        problems = [p for name, (_, _, pr) in work for p in [lint_prompt(name, pr)] if p]
+        if problems:
+            print("  PHOTO MANIFEST REJECTED — equipment/scenes only, no people/jobs/branding:")
+            for p in problems:
+                print(f"    X {p}")
+            sys.exit(1)
+
     for name, tup in work:
         if one and name != one:
             continue
