@@ -47,6 +47,24 @@ GUARD = ("No people, no human figures, no hands. No company logos, no brand name
          "readable text, no license plates. Photorealistic, natural daylight, shot on a "
          "DSLR, shallow depth of field. Just the equipment in a real, ordinary setting.")
 
+# ILLUSTRATIONS are a separate track with a SEPARATE rule. A person IS allowed here,
+# because a flat cartoon reads as decoration, not as a photo of a real employee — which
+# is the whole distinction. The forbidden things are what would turn decoration into a
+# CREDENTIAL: a company uniform/patch, a logo, a fake "licensed" badge, any text.
+ILLO_GUARD = ("Clean modern FLAT VECTOR illustration, NOT photorealistic, no 3D, no "
+              "photograph. Simple friendly corporate-mascot style. Navy blue #0b4f6c and "
+              "warm orange #e07a3f palette on a plain light or transparent background. "
+              "No company logo, no uniform patch or badge, no text, no readable labels, "
+              "no certificate or license props. Just a friendly generic character.")
+
+ILLUSTRATIONS = {
+    "mascot-wrench": ("a friendly cartoon repair person, standing, holding a large wrench "
+                      "and giving a welcoming thumbs-up. Cheerful, approachable, simple."),
+    "mascot-phone":  ("a friendly cartoon person wearing a headset, gesturing toward a "
+                      "large phone or speech bubble — the idea of CONNECTING a caller to "
+                      "help, not doing repair work themselves."),
+}
+
 # Per-trade manifest. filename -> (aspect, intent, prompt).
 MANIFESTS = {
     "hvac": {
@@ -71,11 +89,12 @@ MANIFESTS = {
 }
 
 
-def codex(prompt, out_png):
+def codex(prompt, out_png, guard=None):
     """One generation via Codex. Returns True if a PNG landed."""
     import time
     t0 = time.time()
-    full = (f"Generate exactly one photorealistic image. {prompt} {GUARD} "
+    lead = "Generate exactly one image." if guard and guard is not GUARD else "Generate exactly one photorealistic image."
+    full = (f"{lead} {prompt} {guard or GUARD} "
             f"Save the generated image to this exact path: {out_png}")
     # Resolve the real codex.cmd. On Windows, shell=True + a list arg mangles the long
     # prompt (cmd.exe re-parses it); calling the .cmd directly with a list gives clean
@@ -87,7 +106,7 @@ def codex(prompt, out_png):
     r = subprocess.run(
         [exe, "exec", "--skip-git-repo-check", "-"],
         input=full, cwd=os.path.dirname(out_png),
-        capture_output=True, text=True, timeout=600)
+        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
     out = (r.stdout or "") + (r.stderr or "")
     if os.path.exists(out_png):
         return True, out[-400:]
@@ -128,6 +147,7 @@ def main():
         print(__doc__); sys.exit(1)
     site = sys.argv[1]
     one = sys.argv[sys.argv.index("--one") + 1] if "--one" in sys.argv else None
+    illos = "--illos" in sys.argv
 
     spec = json.load(open(os.path.join(ROOT, "sites", site, "site-spec.json"), encoding="utf-8"))
     trade = spec["niche"]["plural"].split()[0].lower()
@@ -144,12 +164,15 @@ def main():
     print("  Generic equipment only. No people, no logos. Enforced in every prompt.")
     print("  Everything lands in _review/ — NOTHING is wired in until it is looked at.\n")
 
-    for name, (aspect, intent, prompt) in manifest.items():
+    work = ([(n, ("illo", "brand illustration", p)) for n, p in ILLUSTRATIONS.items()]
+            if illos else list(manifest.items()))
+    for name, tup in work:
         if one and name != one:
             continue
+        aspect, intent, prompt = tup
         png = os.path.join(review, name + ".png")
         print(f"  generating {name}  ({intent}) ...")
-        ok, tail = codex(prompt, png)
+        ok, tail = codex(prompt, png, guard=(ILLO_GUARD if illos else GUARD))
         if not ok:
             print(f"    X no image produced. codex tail: {tail}")
             continue

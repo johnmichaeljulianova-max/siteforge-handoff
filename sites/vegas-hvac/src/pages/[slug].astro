@@ -46,9 +46,15 @@ const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?
 
   {page.type === 'contact' && (
     <section class="section section--soft">
-      <div class="container narrow">
-        <h2>Request Your Free Estimate</h2>
-        <ContactForm />
+      <div class="container form-band">
+        <div class="form-band__intro">
+          <img src="/img/mascot-phone.webp" width="1417" height="1101"
+               alt="Friendly illustrated person with a headset, ready to connect your call."
+               loading="lazy" decoding="async" />
+          <h2>Request your free quote</h2>
+          <p>Tell us what's going on. We'll connect you with a licensed Las Vegas contractor — they quote it, free, no obligation.</p>
+        </div>
+        <div class="form-band__form"><ContactForm /></div>
       </div>
     </section>
   )}

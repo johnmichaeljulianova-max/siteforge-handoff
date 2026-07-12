@@ -164,3 +164,21 @@ p { margin: 0 0 1rem; }
 /* Hero chart. Honest imagery: NOAA data, not a stock photo of a technician we don't employ. */
 .hero__chart { width: 100%; height: auto; display: block; border-radius: 12px;
   background: #fff; border: 1px solid rgba(255,255,255,.18); }
+
+/* CTA band with brand mascot (illustration — decoration, not a claim of staff). */
+.cta-band { display: flex; align-items: center; gap: 2rem; flex-wrap: wrap; justify-content: center; }
+.cta-band__mascot { width: 160px; height: auto; flex: 0 0 auto; }
+.cta-band__body { flex: 1 1 320px; min-width: 280px; }
+.cta-band__body .btn-row { margin-top: 1rem; }
+@media (max-width: 640px){ .cta-band { text-align: center; } .cta-band__mascot { width: 120px; } }
+
+/* Contact form paired with the "we connect you" mascot. */
+.form-band { display: grid; grid-template-columns: .9fr 1.1fr; gap: 2.5rem; align-items: start; }
+.form-band__intro img { width: 200px; height: auto; }
+@media (max-width: 720px){ .form-band { grid-template-columns: 1fr; } .form-band__intro img { width: 140px; } }
+
+/* Outline button for light backgrounds (the hero's btn--ghost is white-on-dark and
+   disappears on a light section). Dark ink border + text, fills on hover. */
+.btn--outline-ink { background: transparent; color: var(--primary-dark);
+  border: 2px solid var(--primary-dark); }
+.btn--outline-ink:hover { background: var(--primary-dark); color: #fff; }
