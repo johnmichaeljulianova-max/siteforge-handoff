@@ -1,0 +1,12 @@
+{
+  "key": "opr:uei.edu",
+  "at": 1783824308,
+  "data": {
+    "domain": "uei.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.24,
+    "referringDomains": 188,
+    "asOf": "2026-06-01"
+  }
+}

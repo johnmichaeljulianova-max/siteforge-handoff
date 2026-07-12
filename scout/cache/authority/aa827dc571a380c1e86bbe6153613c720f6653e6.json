@@ -1,0 +1,12 @@
+{
+  "key": "opr:sf.gov",
+  "at": 1783829133,
+  "data": {
+    "domain": "sf.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.11,
+    "referringDomains": 2445,
+    "asOf": "2026-06-01"
+  }
+}

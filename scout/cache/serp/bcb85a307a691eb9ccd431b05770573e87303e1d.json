@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber glendale:Glendale,California,United States",
+  "at": 1783827976,
+  "data": {
+    "keyword": "plumber glendale",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Glendale%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN GLENDALE, CA"
+      },
+      {
+        "url": "https://www.driptoohardplumbing.com/glendale-plumber",
+        "title": "Plumber Glendale, CA | Full-Service Plumbing & 24/7 ..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=IMfRRrCysIs",
+        "title": "Water Heater Swap | Glendale CA Plumber | Pershing ..."
+      },
+      {
+        "url": "https://rightpricerooter.com/",
+        "title": "Right Price Rooter: Top Plumbing Contractor in Glendale, CA"
+      },
+      {
+        "url": "https://www.moeplumbing.com/glendale-ca/",
+        "title": "Glendale Plumbing Service"
+      },
+      {
+        "url": "https://www.rotorooter.com/glendaleca/",
+        "title": "Plumber Glendale CA | Emergency Plumbing"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/glendale/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Glendale, CA"
+      },
+      {
+        "url": "https://www.mauerhanplumbing.com/",
+        "title": "Expert Plumber In Glendale CA | Hydrojet Plumbing"
+      },
+      {
+        "url": "https://www.allcityplumbing4u.com/glendale/glendale-plumber/",
+        "title": "Plumbers in Glendale | Plumbing Repair & Installation ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Glendale.CA.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Glendale, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

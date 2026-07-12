@@ -1,0 +1,54 @@
+{
+  "key": "serp:roofers near me:Milwaukee,Wisconsin,United States",
+  "at": 1783821011,
+  "data": {
+    "keyword": "roofers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Milwaukee%2C+WI",
+        "title": "THE BEST 10 Roofing in MILWAUKEE, WI - Updated 2026"
+      },
+      {
+        "url": "https://web.milwaukeenari.org/Roofing",
+        "title": "NARI Milwaukee Roofing"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wi/milwaukee/roofing.htm",
+        "title": "Top 10 Best Roofers in Milwaukee, WI"
+      },
+      {
+        "url": "https://www.gaf.com/en-us/roofing-contractors/residential/usa/wi/milwaukee",
+        "title": "Best Roofers in Milwaukee, WI | GAF Roofing Contractors"
+      },
+      {
+        "url": "https://local.yahoo.com/roofing/article/best-roofing-companies-milwaukee-wisconsin-130100498.html",
+        "title": "Best roofers in Milwaukee, Wis."
+      },
+      {
+        "url": "https://www.communityroofingandrestoration.com/",
+        "title": "Community Roofing & Restoration: Milwaukee-based Roofing ..."
+      },
+      {
+        "url": "https://www.ridgetopexteriors.com/locations/milwaukee-wi",
+        "title": "Milwaukee's Roofing, Siding & Window Pros"
+      },
+      {
+        "url": "https://www.bbb.org/us/wi/milwaukee/category/roofing-contractors",
+        "title": "Roofing Contractors near Milwaukee, WI"
+      },
+      {
+        "url": "https://robsroofingllc.com/",
+        "title": "Rob's Roofing, Milwaukee Roofing Company"
+      },
+      {
+        "url": "http://firstchoiceroofingmke.com/roof-repair",
+        "title": "Roof Repair Greater Milwaukee | First Choice Roofing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

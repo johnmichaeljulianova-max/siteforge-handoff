@@ -1,0 +1,54 @@
+{
+  "key": "serp:refrigerator repair:Los Angeles,California,United States",
+  "at": 1783823107,
+  "data": {
+    "keyword": "refrigerator repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Refrigerator+Repair&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Refrigerator Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://appliance-repair.la/",
+        "title": "Appliance repair | Home | CRappliancerepair +1 (888) 418 8575"
+      },
+      {
+        "url": "https://www.hellosuper.com/local/ca/los-angeles/appliances/refrigerator",
+        "title": "Refrigerator Repair Los Angeles, CA"
+      },
+      {
+        "url": "https://laprofixrepair.com/los-angeles-county-ca/north-hollywood-studio-city/appliance-repair/refrigerator-repair",
+        "title": "Refrigerator Repair North Hollywood & Studio City, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/LosAngeles/comments/1cxd7l1/refrigerator_repair_recommendations/",
+        "title": "Refrigerator repair recommendations : r/LosAngeles"
+      },
+      {
+        "url": "https://www.searshomeservices.com/locations/ca/los-angeles/sears-appliance-repair/3755-santa-rosalia-dr",
+        "title": "Appliance Repair Near You in South Los Angeles, ..."
+      },
+      {
+        "url": "https://appliancerepairs-losangeles.com/",
+        "title": "Next Door Appliance Repair Los Angeles - Get Free Quote ..."
+      },
+      {
+        "url": "https://www.ifixit.com/Device/Refrigerator",
+        "title": "Refrigerator Repair Help: Learn How to Fix It Yourself."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/los-angeles/appliance-repair.htm",
+        "title": "Top 10 Best Appliance repair pros in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/los-angeles/appliance-repair.htm",
+        "title": "Top 10 Best Appliance repair pros in Los Angeles, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

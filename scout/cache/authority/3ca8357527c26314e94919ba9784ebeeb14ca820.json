@@ -1,0 +1,12 @@
+{
+  "key": "opr:calludk.com",
+  "at": 1783823383,
+  "data": {
+    "domain": "calludk.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.87,
+    "referringDomains": 20,
+    "asOf": "2026-06-01"
+  }
+}

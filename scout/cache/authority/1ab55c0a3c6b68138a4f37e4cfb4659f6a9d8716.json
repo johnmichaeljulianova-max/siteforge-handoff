@@ -1,0 +1,12 @@
+{
+  "key": "opr:aloa.org",
+  "at": 1783824044,
+  "data": {
+    "domain": "aloa.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.68,
+    "referringDomains": 213,
+    "asOf": "2026-06-01"
+  }
+}

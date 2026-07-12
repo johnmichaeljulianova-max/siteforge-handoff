@@ -1,0 +1,54 @@
+{
+  "key": "serp:emergency plumber near me:San Diego,California,United States",
+  "at": 1783823164,
+  "data": {
+    "keyword": "emergency plumber near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=24+Hour+Plumber&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST 24 Hour Plumber in San Diego, CA"
+      },
+      {
+        "url": "https://www.rotorooter.com/sandiego/",
+        "title": "Plumber San Diego | Plumbing Services"
+      },
+      {
+        "url": "https://www.billhowe.com/services/plumbing/emergency-plumber/",
+        "title": "Emergency Plumber in San Diego | 24/7 Service!"
+      },
+      {
+        "url": "https://www.sandiegoemergencyplumbing.com/",
+        "title": "24 Hour Emergency Plumbers in San Diego | Same Day ..."
+      },
+      {
+        "url": "https://repairplumbingnow.com/",
+        "title": "Repair Plumbing Now: Emergency Plumber San Diego"
+      },
+      {
+        "url": "https://www.mrrooter.com/san-diego-county/emergency-plumbing/",
+        "title": "Emergency 24 Hour Plumbing Service in San Diego"
+      },
+      {
+        "url": "https://homeproplumbingsd.com/",
+        "title": "HomePro Plumbing & Drains: San Diego Plumber"
+      },
+      {
+        "url": "https://www.diegoplumbers.com/",
+        "title": "San Diego Plumbers – Plumbing Services For All Of San ..."
+      },
+      {
+        "url": "https://arrowplumbingservice.com/emergency-plumbing-in-san-diego-ca/",
+        "title": "24/7 Emergency Plumbing Services in San Diego, CA and ..."
+      },
+      {
+        "url": "https://teamemergencyplumber.com/san-diego-ca/",
+        "title": "Emergency Plumber San Diego, CA - 24 Hour Plumbing ..."
+      }
+    ],
+    "features": {
+      "mapPack": false,
+      "aiOverview": true,
+      "ads": 0
+    }
+  }
+}

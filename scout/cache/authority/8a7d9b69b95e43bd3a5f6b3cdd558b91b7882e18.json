@@ -1,0 +1,12 @@
+{
+  "key": "opr:a1garage.com",
+  "at": 1783823081,
+  "data": {
+    "domain": "a1garage.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.6,
+    "referringDomains": 403,
+    "asOf": "2026-06-01"
+  }
+}

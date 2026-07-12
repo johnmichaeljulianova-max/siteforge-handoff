@@ -1,0 +1,12 @@
+{
+  "key": "opr:homestargroup.net",
+  "at": 1783822410,
+  "data": {
+    "domain": "homestargroup.net",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.83,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

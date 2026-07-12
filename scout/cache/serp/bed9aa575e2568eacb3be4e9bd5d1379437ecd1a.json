@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair san jose:San Jose,California,United States",
+  "at": 1783828242,
+  "data": {
+    "keyword": "ac repair san jose",
+    "results": [
+      {
+        "url": "http://hvacrepairsanjose.com/",
+        "title": "San Jose HVAC Repair Open 24 Hours"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=San+Jose%2C+CA",
+        "title": "TOP 10 BEST Air Conditioning Repair in San Jose, CA"
+      },
+      {
+        "url": "https://akinsautorepair.com/air-conditioning/",
+        "title": "Air conditioning service & AC recharge - San Jose"
+      },
+      {
+        "url": "https://www.a1hc.com/",
+        "title": "A-1 Heating & Cooling: Expert HVAC Services in San Jose, CA"
+      },
+      {
+        "url": "https://www.midas.com/store/ca/san-jose/4224-monterey-highway-95111/car-ac-heating?shopnum=1267",
+        "title": "Car A/C & Heating Repair | 4224 Monterey Highway, San ..."
+      },
+      {
+        "url": "https://aircareheatandcool.com/",
+        "title": "HVAC Repair & Installation Services | Santa Clara, CA"
+      },
+      {
+        "url": "https://www.houzz.com/professionals/hvac-contractors/san-jose-ca-us-probr0-bo~t_11814~r_5392171",
+        "title": "A/C Repair & HVAC Contractors Near San Jose"
+      },
+      {
+        "url": "https://www.freonhvac.com/",
+        "title": "Freon Service: HVAC Company | San Jose HVAC Сontractors"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/san-jose/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in San Jose ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/SanJose/comments/1duucnh/mechanic_in_san_jose_for_ac_repair/",
+        "title": "Mechanic in San Jose for AC repair? : r/SanJose"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:kcs23.com",
+  "at": 1783828496,
+  "data": {
+    "domain": "kcs23.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.39,
+    "referringDomains": 111,
+    "asOf": "2026-06-01"
+  }
+}

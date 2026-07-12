@@ -1,0 +1,12 @@
+{
+  "key": "opr:homeadvisor.com",
+  "at": 1783817341,
+  "data": {
+    "domain": "homeadvisor.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.38,
+    "referringDomains": 6097,
+    "asOf": "2026-06-01"
+  }
+}

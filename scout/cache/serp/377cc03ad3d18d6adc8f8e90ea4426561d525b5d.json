@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber nampa:Nampa,Idaho,United States",
+  "at": 1783828082,
+  "data": {
+    "keyword": "plumber nampa",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Nampa%2C+ID",
+        "title": "Top 10 Best Plumbing Near Nampa, Idaho"
+      },
+      {
+        "url": "https://www.rotorooter.com/nampaid/",
+        "title": "Emergency Plumbing in Nampa, ID | 24/7 Service"
+      },
+      {
+        "url": "https://www.reddit.com/r/Boise/comments/zp6294/need_a_plumber_in_nampacaldwell_area_just_want_a/",
+        "title": "Need a plumber in nampa/caldwell area! Just want a solid ..."
+      },
+      {
+        "url": "https://www.cleanlineplumbing.com/",
+        "title": "Plumber in Nampa, ID | 24/7, No Extra Fees | Cleanline"
+      },
+      {
+        "url": "https://www.wickstromphc.com/nampa-id/",
+        "title": "Nampa Plumbers"
+      },
+      {
+        "url": "https://www.zplumberz.com/treasure-valley/service-areas-nampa/",
+        "title": "Nampa ID Plumbers | 24/7 Plumbing"
+      },
+      {
+        "url": "https://www.blessingplumbing.com/",
+        "title": "Blessing Plumbing Service: Plumbing Solutions"
+      },
+      {
+        "url": "https://www.bbb.org/us/id/nampa/category/plumber",
+        "title": "Plumber near Nampa, ID"
+      },
+      {
+        "url": "https://idealplumbingidaho.com/",
+        "title": "Plumbers, Water Heaters, Plumbing Companies Boise ..."
+      },
+      {
+        "url": "https://www.standardplumbing.com/locations/NA?srsltid=AfmBOopdL7Ef79Q6AYPRFgn43CGYv_gcWm1mArFl_TW5Z9Ty-9vFabC5",
+        "title": "Locations: Standard Plumbing Supply — Nampa, Idaho"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

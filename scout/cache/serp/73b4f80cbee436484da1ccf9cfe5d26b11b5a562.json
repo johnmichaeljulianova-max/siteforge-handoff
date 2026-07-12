@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control los angeles:Los Angeles,California,United States",
+  "at": 1783828160,
+  "data": {
+    "keyword": "pest control los angeles",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Los+Angeles%2C+CA",
+        "title": "THE BEST 10 PEST CONTROL IN LOS ANGELES, CA"
+      },
+      {
+        "url": "https://www.orkin.com/locations/california-ca/los-angeles-pest-control",
+        "title": "Los Angeles, CA Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "http://publichealth.lacounty.gov/eh/safety/pests.htm",
+        "title": "Pests in Los Angeles County"
+      },
+      {
+        "url": "https://www.corkyspest.com/pest-control-los-angeles/",
+        "title": "Pest Control Services in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/AskLosAngeles/comments/1dta0u8/any_recommendations_for_good_pest_control_service/",
+        "title": "Any recommendations for GOOD pest control service?"
+      },
+      {
+        "url": "https://www.spraguepest.com/location/los-angeles/",
+        "title": "Effective Commercial Pest Control Los Angeles, CA"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-los-angeles-ca/",
+        "title": "Best Pest Control Companies In Los Angeles, CA"
+      },
+      {
+        "url": "https://www.westernexterminator.com/local-branches/california/los-angeles",
+        "title": "Pest control and exterminators in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.excellencepestcontrol.com/",
+        "title": "Excellence Pest Control: Pest control company - Los Angeles ..."
+      },
+      {
+        "url": "https://ecolatermite.com/service-areas/termite-and-pest-los-angeles/",
+        "title": "Pest Control Los Angeles | Termite & Exterminator Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

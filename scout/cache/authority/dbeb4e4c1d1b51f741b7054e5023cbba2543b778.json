@@ -1,0 +1,12 @@
+{
+  "key": "opr:thumbtack.com",
+  "at": 1783816594,
+  "data": {
+    "domain": "thumbtack.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.1,
+    "referringDomains": 3460,
+    "asOf": "2026-06-01"
+  }
+}

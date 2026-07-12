@@ -1,0 +1,12 @@
+{
+  "key": "opr:fixatx.com",
+  "at": 1783822500,
+  "data": {
+    "domain": "fixatx.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.9,
+    "referringDomains": 6,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:azpest.com",
+  "at": 1783828000,
+  "data": {
+    "domain": "azpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.41,
+    "referringDomains": 103,
+    "asOf": "2026-06-01"
+  }
+}

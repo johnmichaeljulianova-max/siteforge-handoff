@@ -1,0 +1,54 @@
+{
+  "key": "serp:bed bug treatment:Las Vegas,Nevada,United States",
+  "at": 1783824739,
+  "data": {
+    "keyword": "bed bug treatment",
+    "results": [
+      {
+        "url": "https://www.epa.gov/bedbugs/do-it-yourself-bed-bug-control",
+        "title": "Do-it-yourself Bed Bug Control"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Bed+Bug+Exterminator&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Bed Bug Exterminator in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.orkin.com/pest-control/bed-bugs",
+        "title": "Bed Bug Treatment Services - Pest Control"
+      },
+      {
+        "url": "https://progressivepestcontrollasvegas.com/services/bed-bug-treatments/",
+        "title": "Bed Bug Exterminator in Las Vegas - Progressive Pest Control"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bed_bug_control_techniques",
+        "title": "Bed bug control techniques"
+      },
+      {
+        "url": "https://extension.entm.purdue.edu/bedbugs/treatment.php",
+        "title": "Preparing for Conventional Bed Bug Treatment"
+      },
+      {
+        "url": "https://www.terminix.com/bed-bug-control/cost/",
+        "title": "Bed bug exterminator cost and treatment pricing guide"
+      },
+      {
+        "url": "https://www.aad.org/public/diseases/a-z/bed-bugs-treatment",
+        "title": "Bedbugs: Diagnosis and treatment"
+      },
+      {
+        "url": "https://www.scph.org/sites/default/files/editor/HH/BBrelief.pdf",
+        "title": "Bed Bug Relief Guide"
+      },
+      {
+        "url": "https://www.lowes.com/n/how-to/get-rid-of-bedbugs",
+        "title": "Learn How to Get Rid of Bedbugs With These Tips"
+      }
+    ],
+    "features": {
+      "mapPack": false,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

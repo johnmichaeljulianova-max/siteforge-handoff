@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control mesa:Mesa,Arizona,United States",
+  "at": 1783828601,
+  "data": {
+    "keyword": "pest control mesa",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control+Companies&find_loc=Mesa%2C+AZ",
+        "title": "TOP 10 BEST Pest Control Companies in Mesa, AZ"
+      },
+      {
+        "url": "https://www.reddit.com/r/mesaaz/comments/1q6hnxg/best_pest_control_services_in_the_area/",
+        "title": "Best pest control services in the area? : r/mesaaz"
+      },
+      {
+        "url": "https://www.defensepestcontrol.com/",
+        "title": "Defense Pest Control: Pest Control in Mesa"
+      },
+      {
+        "url": "https://locations.trulynolen.com/az/mesa/mesa-049.html",
+        "title": "Pest, Termite & Rodent Control in Mesa, AZ"
+      },
+      {
+        "url": "https://moxieservices.com/locations/mesa/",
+        "title": "Keeping Mesa homes pest free"
+      },
+      {
+        "url": "https://crandellpest.com/",
+        "title": "Crandell Pest Control: BEST Pest Control Mesa AZ"
+      },
+      {
+        "url": "http://www.ladybugpestcontrol.com/",
+        "title": "Lady Bug Eco-Friendly Pest Control | Organic Exterminator ..."
+      },
+      {
+        "url": "https://homeguide.com/az/mesa/pest-control/",
+        "title": "The 10 Best Pest Control Services in Mesa, AZ ..."
+      },
+      {
+        "url": "https://orangepestaz.com/",
+        "title": "Orange Pest Control: Arizona Pest Control"
+      },
+      {
+        "url": "https://affordablepestservice.com/",
+        "title": "Affordable Pest Control: Affordable Pest & Termite Control ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

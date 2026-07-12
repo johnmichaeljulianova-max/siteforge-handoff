@@ -1,0 +1,12 @@
+{
+  "key": "opr:pccil.com",
+  "at": 1783828862,
+  "data": {
+    "domain": "pccil.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.2,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

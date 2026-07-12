@@ -1,0 +1,12 @@
+{
+  "key": "opr:rheem.com",
+  "at": 1783822946,
+  "data": {
+    "domain": "rheem.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7,
+    "referringDomains": 700,
+    "asOf": "2026-06-01"
+  }
+}

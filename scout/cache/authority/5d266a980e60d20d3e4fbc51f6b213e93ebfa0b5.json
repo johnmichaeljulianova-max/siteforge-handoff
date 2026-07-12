@@ -1,0 +1,12 @@
+{
+  "key": "opr:aelott.com",
+  "at": 1783828358,
+  "data": {
+    "domain": "aelott.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.31,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

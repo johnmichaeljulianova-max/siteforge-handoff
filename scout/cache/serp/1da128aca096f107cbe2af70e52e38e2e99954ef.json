@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control services:Milwaukee,Wisconsin,United States",
+  "at": 1783821023,
+  "data": {
+    "keyword": "pest control services",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Milwaukee%2C+WI",
+        "title": "THE BEST 10 PEST CONTROL IN MILWAUKEE, WI"
+      },
+      {
+        "url": "https://www.greenixpc.com/service-areas/wisconsin/milwaukee",
+        "title": "Pest Control Milwaukee"
+      },
+      {
+        "url": "https://www.batzner.com/milwaukee-county/milwaukee/",
+        "title": "Pest Control and Extermination in Milwaukee WI"
+      },
+      {
+        "url": "https://hawxpestcontrol.com/locations/wisconsin/milwaukee-pest-control/",
+        "title": "Hawx Milwaukee, WI"
+      },
+      {
+        "url": "https://city.milwaukee.gov/Env/Pest-Control.htm",
+        "title": "Pest Control"
+      },
+      {
+        "url": "https://www.jerrysnobugz.com/",
+        "title": "Pest Control Milwaukee, Wi - Jerry's Pest Control - Est 1985"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wi/milwaukee/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Milwaukee, WI"
+      },
+      {
+        "url": "https://moxieservices.com/locations/milwaukee/",
+        "title": "Milwaukee Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.consumeraffairs.com/homeowners/pest-control-milwaukee.html",
+        "title": "The 10 Best Pest Control in Milwaukee, WI of 2026"
+      },
+      {
+        "url": "https://www.orkin.com/locations/wisconsin-wi/milwaukee-pest-control/branch-690",
+        "title": "Pest Control In Milwaukee, WI - Branch 690"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

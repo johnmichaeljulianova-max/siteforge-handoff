@@ -1,0 +1,12 @@
+{
+  "key": "opr:flapest.com",
+  "at": 1783821221,
+  "data": {
+    "domain": "flapest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.56,
+    "referringDomains": 37,
+    "asOf": "2026-06-01"
+  }
+}

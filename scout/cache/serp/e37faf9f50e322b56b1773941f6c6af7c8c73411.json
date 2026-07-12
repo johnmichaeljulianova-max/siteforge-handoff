@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber jacksonville:Jacksonville,Florida,United States",
+  "at": 1783827721,
+  "data": {
+    "keyword": "plumber jacksonville",
+    "results": [
+      {
+        "url": "https://www.justintheplumber.com/",
+        "title": "Plumbing-Justin the Plumber-Jacksonville"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Jacksonville%2C+FL",
+        "title": "THE BEST 10 Plumbing in JACKSONVILLE, FL"
+      },
+      {
+        "url": "https://www.rotorooter.com/jacksonville/",
+        "title": "Plumbing & Drain Services in Jacksonville, FL"
+      },
+      {
+        "url": "https://darleysplumbing.com/",
+        "title": "Darley's Plumbing is your Jacksonville Plumber | We want to ..."
+      },
+      {
+        "url": "https://rivercityplumbingjax.com/",
+        "title": "RiverCity Plumbing: Jacksonville's Trusted Plumber ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/jacksonville/comments/1idv1q6/looking_for_a_good_plumber/",
+        "title": "Looking for a good plumber : r/jacksonville"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/fl/jacksonville/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Jacksonville, FL"
+      },
+      {
+        "url": "https://www.turnerplumbingco.com/",
+        "title": "Jacksonville Plumbers | 24/7 Emergency Plumbing | Turner ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/fl/jacksonville/category/plumber",
+        "title": "Plumber near Jacksonville, FL"
+      },
+      {
+        "url": "https://aldridgesonsplumbing.com/",
+        "title": "Jacksonville Plumber | Aldridge & Sons Plumbing - Aldridge ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

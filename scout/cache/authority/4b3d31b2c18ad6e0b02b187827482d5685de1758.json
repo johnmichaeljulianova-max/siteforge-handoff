@@ -1,0 +1,12 @@
+{
+  "key": "opr:pestnow.com",
+  "at": 1783828610,
+  "data": {
+    "domain": "pestnow.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.77,
+    "referringDomains": 15,
+    "asOf": "2026-06-01"
+  }
+}

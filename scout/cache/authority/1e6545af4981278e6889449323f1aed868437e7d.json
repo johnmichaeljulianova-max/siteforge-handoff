@@ -1,0 +1,12 @@
+{
+  "key": "opr:tidy.com",
+  "at": 1783829188,
+  "data": {
+    "domain": "tidy.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.69,
+    "referringDomains": 130,
+    "asOf": "2026-06-01"
+  }
+}

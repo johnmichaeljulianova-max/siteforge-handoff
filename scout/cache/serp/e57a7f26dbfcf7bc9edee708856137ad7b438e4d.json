@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac close to me:Milwaukee,Wisconsin,United States",
+  "at": 1783821005,
+  "data": {
+    "keyword": "hvac close to me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Hvac&find_loc=Milwaukee%2C+WI",
+        "title": "TOP 10 BEST Hvac in Milwaukee, WI - Updated 2026"
+      },
+      {
+        "url": "https://www.burkhardtheating.com/service-areas/milwaukee",
+        "title": "HVAC, Plumbing & Electrical Services in Milwaukee, WI"
+      },
+      {
+        "url": "https://nimmerheating.com/",
+        "title": "Milwaukee Air Conditioning Repair | Furnace Repair Milwaukee"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wi/milwaukee/hvac.htm",
+        "title": "Top-rated heating and air conditioning pros. - HVAC"
+      },
+      {
+        "url": "https://rjheatingair.com/",
+        "title": "Heating and Cooling Service | RJ Heating | Milwaukee, WI"
+      },
+      {
+        "url": "https://www.dmheating.com/",
+        "title": "D&M Heating & Air Conditioning | HVAC Services in Milwaukee"
+      },
+      {
+        "url": "https://thielmannheating.com/service-area/milwaukee-wi",
+        "title": "Furnace, AC, & Plumbing Services In Milwaukee, WI"
+      },
+      {
+        "url": "https://qualityheating.com/",
+        "title": "#1 HVAC, Plumbing & Electric Services in Milwaukee, WI with ..."
+      },
+      {
+        "url": "https://westallisheating.com/",
+        "title": "West Allis Heating, Cooling, Plumbing, & Electrical: HVAC ..."
+      },
+      {
+        "url": "https://todayshomeowner.com/near-me/wisconsin/milwaukee/hvac/",
+        "title": "10 Best HVAC Companies in Milwaukee, WI"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

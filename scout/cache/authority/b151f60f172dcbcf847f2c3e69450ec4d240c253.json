@@ -1,0 +1,12 @@
+{
+  "key": "opr:samedayappliance.repair",
+  "at": 1783823102,
+  "data": {
+    "domain": "samedayappliance.repair",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.99,
+    "referringDomains": 4,
+    "asOf": "2026-06-01"
+  }
+}

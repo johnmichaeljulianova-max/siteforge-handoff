@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair:Los Angeles,California,United States",
+  "at": 1783822957,
+  "data": {
+    "keyword": "ac repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Air Conditioning Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://brodypennell.com/services/air-conditioning/ac-repair/",
+        "title": "Reliable AC Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://servicegenius.com/air-conditioner/ac-repair/",
+        "title": "AC Repair in Los Angeles | Same-day Service Available"
+      },
+      {
+        "url": "https://www.nexgenairandplumbing.com/locations/los-angeles/",
+        "title": "Air Conditioning & Heating Services in Los Angeles - NEXGEN"
+      },
+      {
+        "url": "https://lac-air.com/air-conditioning-repair-whittier-ca/",
+        "title": "AC Repair Service Near Whittier, CA - LAC Heating and Air"
+      },
+      {
+        "url": "https://www.totalhomeenvironmental.com/los-angeles-hvac-company",
+        "title": "HVAC Services Los Angeles | Licensed Air Conditioner ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/los-angeles-ca?hub=heat-ac",
+        "title": "heating, ventilation, AC near Los Angeles, CA"
+      },
+      {
+        "url": "https://www.moeplumbing.com/hvac-services/air-conditioning-repair/",
+        "title": "Air Conditioning Repair in Los Angeles"
+      },
+      {
+        "url": "https://www.recorderonline.com/online_features/press_releases/temp-air-heating-cooling-highlights-common-air-conditioning-problems-that-can-be-prevented-with-routine/article_350883ec-3865-5ad4-aeab-297e3fd12700.html",
+        "title": "Temp Air Heating & Cooling Highlights Common ..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wThzFULXxN8",
+        "title": "How do YOU Repair an Air Conditioner?"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

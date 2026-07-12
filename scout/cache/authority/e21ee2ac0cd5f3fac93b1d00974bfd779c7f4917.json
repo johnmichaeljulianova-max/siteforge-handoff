@@ -1,0 +1,12 @@
+{
+  "key": "opr:abmay.com",
+  "at": 1783825350,
+  "data": {
+    "domain": "abmay.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.34,
+    "referringDomains": 36,
+    "asOf": "2026-06-01"
+  }
+}

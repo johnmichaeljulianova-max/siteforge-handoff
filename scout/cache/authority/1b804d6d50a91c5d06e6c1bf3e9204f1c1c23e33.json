@@ -1,0 +1,12 @@
+{
+  "key": "opr:servicegenius.com",
+  "at": 1783822954,
+  "data": {
+    "domain": "servicegenius.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.6,
+    "referringDomains": 16,
+    "asOf": "2026-06-01"
+  }
+}

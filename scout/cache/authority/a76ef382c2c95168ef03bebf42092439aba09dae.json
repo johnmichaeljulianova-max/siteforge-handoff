@@ -1,0 +1,12 @@
+{
+  "key": "opr:passpest.com",
+  "at": 1783829397,
+  "data": {
+    "domain": "passpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.76,
+    "referringDomains": 16,
+    "asOf": "2026-06-01"
+  }
+}

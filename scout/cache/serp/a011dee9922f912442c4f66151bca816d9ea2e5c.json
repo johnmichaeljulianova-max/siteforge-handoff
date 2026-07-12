@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrical companies:Boston,Massachusetts,United States",
+  "at": 1783823922,
+  "data": {
+    "keyword": "electrical companies",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Electrical+Contractors&find_loc=Boston%2C+MA",
+        "title": "TOP 10 BEST Electrical Contractors in Boston, MA"
+      },
+      {
+        "url": "https://www.bbb.org/us/ma/boston/category/electrical-contractors",
+        "title": "Electrical Contractors near Boston, MA"
+      },
+      {
+        "url": "https://www.bostonneca.org/find-a-contractor/",
+        "title": "Find a Contractor – The Boston Chapter of the National ..."
+      },
+      {
+        "url": "https://www.homelightboston.com/",
+        "title": "Homelight Boston: Electrical Service and Maintenance in Boston"
+      },
+      {
+        "url": "https://systemselectricalservices.com/",
+        "title": "Systems Electrical Services - Chelsea"
+      },
+      {
+        "url": "https://theelectrichero.com/",
+        "title": "Electricians in Boston | Electric Hero – Fast & Reliable"
+      },
+      {
+        "url": "https://www.kuhlmanelectricalservices.com/service-areas/boston-ma",
+        "title": "Electrician in Boston, MA | 1700+ 5-Star Google Reviews"
+      },
+      {
+        "url": "https://bostonelectrician.org/",
+        "title": "MJ Electrical Services: Boston, Massachusetts Electrician ..."
+      },
+      {
+        "url": "https://www.procore.com/network/us/ma/electrical",
+        "title": "Electrical Contractors in Massachusetts"
+      },
+      {
+        "url": "https://taylorelectrical.co/",
+        "title": "Taylor Electrical LLC | Licensed Electrician Boston, MA ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

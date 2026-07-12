@@ -1,0 +1,54 @@
+{
+  "key": "serp:bed bugs:Salt Lake City,Utah,United States",
+  "at": 1783823402,
+  "data": {
+    "keyword": "bed bugs",
+    "results": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bed_bug",
+        "title": "Bed bug"
+      },
+      {
+        "url": "https://www.epa.gov/bedbugs",
+        "title": "Bed Bugs: Get Them Out and Keep Them Out"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/bed-bugs/",
+        "title": "Bed Bugs / Home and Landscape ..."
+      },
+      {
+        "url": "https://www.webmd.com/skin-problems-and-treatments/bedbugs-infestation",
+        "title": "Bedbugs: How to Identify and Prevent an Infestation"
+      },
+      {
+        "url": "https://www.cdc.gov/bed-bugs/about/index.html",
+        "title": "About Bed Bugs"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=xAHLXERC6ZA",
+        "title": "How to treat Bed Bugs | Doctor's step-by-step guide"
+      },
+      {
+        "url": "https://www.pestworld.org/pest-guide/bed-bugs/bed-bugs/",
+        "title": "Where Do Bed Bugs Come From?"
+      },
+      {
+        "url": "https://entomology.mgcafe.uky.edu/ef636",
+        "title": "Bed Bugs - Entomology - University of Kentucky"
+      },
+      {
+        "url": "https://www.nhs.uk/conditions/bedbugs/",
+        "title": "Bedbugs"
+      },
+      {
+        "url": "https://www.vdacs.virginia.gov/pdf/bb-biology1.pdf",
+        "title": "Bed Bug Biology and Behavior"
+      }
+    ],
+    "features": {
+      "mapPack": false,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

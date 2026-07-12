@@ -1,0 +1,12 @@
+{
+  "key": "opr:cityofmadison.com",
+  "at": 1783818483,
+  "data": {
+    "domain": "cityofmadison.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.25,
+    "referringDomains": 1232,
+    "asOf": "2026-06-01"
+  }
+}

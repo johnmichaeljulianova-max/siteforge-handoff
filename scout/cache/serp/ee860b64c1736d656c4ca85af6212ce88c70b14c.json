@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber vista:Vista,California,United States",
+  "at": 1783829058,
+  "data": {
+    "keyword": "plumber vista",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Vista%2C+CA",
+        "title": "THE BEST 10 Plumbing in VISTA, CA - Updated 2026"
+      },
+      {
+        "url": "https://www.rotorooter.com/vista/",
+        "title": "Vista Plumbing, Drain & Water Cleanup Services"
+      },
+      {
+        "url": "https://www.vistaplumbing.com/",
+        "title": "Vista Plumbing"
+      },
+      {
+        "url": "https://randymanplumbing.com/",
+        "title": "Randyman Plumbing: Plumber in Vista, CA | Licensed & Local ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/vista/category/plumber",
+        "title": "Plumber near Vista, CA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/vista/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Vista, CA"
+      },
+      {
+        "url": "https://www.hannaplumbing.com/",
+        "title": "Plumber Escondido CA | Water Heater Installation, Repair ..."
+      },
+      {
+        "url": "https://www.willisbrosplumbing.com/",
+        "title": "Vista Plumber: Leak & Water Heater Repair | Willis Bros ..."
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/vista/ca",
+        "title": "Best Plumber in Vista, CA with verified reviewers on ..."
+      },
+      {
+        "url": "https://www.coastalplumbinginc.com/",
+        "title": "Plumber | Vista, CA | Coastal Plumbing Inc."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

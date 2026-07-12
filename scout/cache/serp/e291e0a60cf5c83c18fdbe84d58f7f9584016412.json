@@ -1,0 +1,54 @@
+{
+  "key": "serp:heater repair near me:San Diego,California,United States",
+  "at": 1783823197,
+  "data": {
+    "keyword": "heater repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Heating+Repair&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Heating Repair in San Diego, CA"
+      },
+      {
+        "url": "https://samedaysd.com/",
+        "title": "Expert AC Repair, Heating Repair, and Plumbing in San Diego"
+      },
+      {
+        "url": "https://www.premoelectric.com/wall-heater-installation-and-repair/",
+        "title": "Wall Heater Installation and Repair - San Diego"
+      },
+      {
+        "url": "https://www.airightservices.com/heating/heater-repair-san-diego-ca",
+        "title": "Heater Repair San Diego | Affordable & Fast Furnace Repair"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/ca/san-diego/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in San Diego, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/sandiego/comments/1j795kr/any_san_diego_heater_repair_companies/",
+        "title": "Any San Diego heater repair companies recommendations?"
+      },
+      {
+        "url": "https://www.jacksonfoster.com/service-areas/san-diego-ca/",
+        "title": "San Diego, CA"
+      },
+      {
+        "url": "https://www.friarsair.com/",
+        "title": "HVAC San Diego | Friar's Plumbing Heating & AC Repair"
+      },
+      {
+        "url": "https://www.localprobook.com/nearme/heating-cooling/san-diego.ca.html",
+        "title": "HVAC companies near me - San Diego, CA"
+      },
+      {
+        "url": "https://www.westcoastheatingairsolar.com/heating/heating-repair-san-diego-ca",
+        "title": "Heating Repair Services San Diego - Fast & Reliable Fixes"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

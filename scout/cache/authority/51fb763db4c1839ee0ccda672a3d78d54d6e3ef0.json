@@ -1,0 +1,12 @@
+{
+  "key": "opr:sfenvironment.org",
+  "at": 1783829132,
+  "data": {
+    "domain": "sfenvironment.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.02,
+    "referringDomains": 745,
+    "asOf": "2026-06-01"
+  }
+}

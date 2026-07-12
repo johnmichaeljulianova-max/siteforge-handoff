@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Boston,Massachusetts,United States",
+  "at": 1783823799,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Boston%2C+MA",
+        "title": "THE BEST 10 PLUMBING IN BOSTON, MA"
+      },
+      {
+        "url": "https://www.thebostonplumber.com/",
+        "title": "The Boston Plumber"
+      },
+      {
+        "url": "https://www.thumbtack.com/ma/boston/plumbers",
+        "title": "The Best Plumbers in Boston, MA"
+      },
+      {
+        "url": "https://www.south-end-plumbing.com/",
+        "title": "Boston Plumber | South End Plumbing | Call 617-669-8964"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/boston?hub=plumber",
+        "title": "boston plumbers"
+      },
+      {
+        "url": "https://bostonsplumber.com/",
+        "title": "T-Flow Plumbing"
+      },
+      {
+        "url": "https://plumbers.promatcher.com/d/plumbers-boston-ma.aspx",
+        "title": "Find 10 Plumbers - Boston MA - 2026 Directory - Plumbing"
+      },
+      {
+        "url": "https://abostonplumber.com/",
+        "title": "Vaughan Plumbing & Heating: Home - Dedham"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ma/boston/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Boston, MA"
+      },
+      {
+        "url": "https://bostonbudgetplumbing.com/",
+        "title": "Plumbing, Heating and Cooling in Boston, MA | Boston Budget"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

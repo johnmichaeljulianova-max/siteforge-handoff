@@ -1,0 +1,12 @@
+{
+  "key": "opr:uhire.com",
+  "at": 1783828625,
+  "data": {
+    "domain": "uhire.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.3,
+    "referringDomains": 94,
+    "asOf": "2026-06-01"
+  }
+}

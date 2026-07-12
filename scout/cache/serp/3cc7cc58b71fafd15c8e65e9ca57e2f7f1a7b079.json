@@ -1,0 +1,54 @@
+{
+  "key": "serp:roof repair denver:Denver,Colorado,United States",
+  "at": 1783828055,
+  "data": {
+    "keyword": "roof repair denver",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Roofing+Companies&find_loc=Denver%2C+CO",
+        "title": "TOP 10 BEST Roofing Companies in Denver, CO"
+      },
+      {
+        "url": "https://premier-roofing.com/locations/denver-roofing/",
+        "title": "Denver Roofing Services"
+      },
+      {
+        "url": "https://elite-roofs.com/denver-roofers/",
+        "title": "Elite Roofing & Solar Denver's Best Roofers"
+      },
+      {
+        "url": "https://www.excelroofing.com/denver-roofers",
+        "title": "Denver Roofing Services"
+      },
+      {
+        "url": "https://teamdavelogan.com/company-categories/roofing-contractor-denver-co-colorado-springs-co/",
+        "title": "Best Roofing Companies in Denver, CO & Colorado ..."
+      },
+      {
+        "url": "https://www.cencoroofing.com/",
+        "title": "Cenco Roofing: Local Denver Roofing Company"
+      },
+      {
+        "url": "https://interstateroof.com/",
+        "title": "Denver Roofing Contractors | Nationwide Residential ..."
+      },
+      {
+        "url": "https://coreroofing.com/",
+        "title": "Core Roofing Systems: Roofing Services in Denver, CO"
+      },
+      {
+        "url": "https://www.bbb.org/us/co/denver/category/roofing-contractors",
+        "title": "Roofing Contractors near Denver, CO"
+      },
+      {
+        "url": "https://bearbrothersroofing.com/",
+        "title": "Roofing Company Denver CO | Commercial & residential Roof ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

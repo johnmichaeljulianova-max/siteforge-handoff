@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith:San Diego,California,United States",
+  "at": 1783823258,
+  "data": {
+    "keyword": "locksmith",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=San+Diego%2C+CA",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN SAN DIEGO, CA"
+      },
+      {
+        "url": "https://hitechlockandkey.com/",
+        "title": "San Diego Locksmith — 24/7 Mobile & Shop | Hi-Tech L&K"
+      },
+      {
+        "url": "https://sandiegocheaplocksmith.com/",
+        "title": "24 hour Mobile Locksmith | Cheap Lockout Service San Diego"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-diego/locksmiths",
+        "title": "Locksmiths near San Diego, CA"
+      },
+      {
+        "url": "https://www.maxprolocksmith.com/",
+        "title": "Max Pro Locksmith: San Diego's Trusted 24/7 Mobile Locksmith"
+      },
+      {
+        "url": "https://key.me/kiosks/california/san-diego/tierrasanta/copy-keys-tierrasanta-ca",
+        "title": "Locksmith and Key Copy Services in San Diego, California"
+      },
+      {
+        "url": "https://www.mapquest.com/us/california/lock-tech-san-diego-350468049",
+        "title": "Lock Tech San Diego, 6580 El Cajon Blvd ..."
+      },
+      {
+        "url": "https://7daylocksmith.com/",
+        "title": "Locksmith San Diego | 24 Hour Locksmith Services"
+      },
+      {
+        "url": "https://www.yelp.com/biz/locksmith-magic-san-diego-2",
+        "title": "LOCKSMITH MAGIC - Updated July 2026 - 24 Photos"
+      },
+      {
+        "url": "https://locksmithsandiegocounty.com/our-prices.html",
+        "title": "Our Prices - Locksmith San Diego CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

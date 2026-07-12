@@ -1,0 +1,54 @@
+{
+  "key": "serp:car locksmith near me:Atlanta,Georgia,United States",
+  "at": 1783824157,
+  "data": {
+    "keyword": "car locksmith near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Automotive+Locksmith&find_loc=Atlanta%2C+GA",
+        "title": "TOP 10 BEST Automotive Locksmith in Atlanta, GA"
+      },
+      {
+        "url": "https://www.atlantafastlocksmith.co/",
+        "title": "Atlanta Fast Locksmith - Atlanta, GA"
+      },
+      {
+        "url": "https://urgentlocks.com/",
+        "title": "Urgent Locks: 24 Hour Auto Car Locksmith Atlanta"
+      },
+      {
+        "url": "https://www.atlantamobilelocksmith.net/",
+        "title": "Atlanta Locksmith - Atlanta, GA Atlanta, GA"
+      },
+      {
+        "url": "https://www.eastpointlocksmithga.com/",
+        "title": "Urban Automotive Locksmith | Emergency ... - East Point"
+      },
+      {
+        "url": "https://www.nonstoplocallocksmith.com/",
+        "title": "Locksmith Atlanta - Nonstop Local Locksmith - Call 678-801 ..."
+      },
+      {
+        "url": "https://atlantalocksmith911.com/",
+        "title": "Atlanta Locksmith | Locksmith Atlanta Services in Atlanta, GA"
+      },
+      {
+        "url": "https://carkeyreplacementga.com/",
+        "title": "Car Key Replacement Atlanta GA | FAST Car Key Services ..."
+      },
+      {
+        "url": "https://www.lockoutatl.com/",
+        "title": "Lockout Automotive Locksmith | Car Lockout & Key Service in ..."
+      },
+      {
+        "url": "https://atllocallocksmith.com/",
+        "title": "ATL Local Locksmith Atlanta | #1 Locksmith in Atlanta, GA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

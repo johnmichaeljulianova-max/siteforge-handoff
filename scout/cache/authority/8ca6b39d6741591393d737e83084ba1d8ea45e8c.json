@@ -1,0 +1,12 @@
+{
+  "key": "opr:fortis.edu",
+  "at": 1783825117,
+  "data": {
+    "domain": "fortis.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.46,
+    "referringDomains": 239,
+    "asOf": "2026-06-01"
+  }
+}

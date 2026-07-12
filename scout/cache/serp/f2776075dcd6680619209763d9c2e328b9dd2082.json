@@ -1,0 +1,54 @@
+{
+  "key": "serp:furnace repair:Portland,Oregon,United States",
+  "at": 1783824554,
+  "data": {
+    "keyword": "furnace repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Furnace+Repair&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Furnace Repair in Portland, OR"
+      },
+      {
+        "url": "https://www.portlandheatandac.com/",
+        "title": "Portland Heating & Air Conditioning | Portland, OR"
+      },
+      {
+        "url": "https://www.aireserv.com/locations/oregon/portland/furnace-repair/",
+        "title": "Local Furnace Repair in Portland, Oregon"
+      },
+      {
+        "url": "https://www.atempheating.com/heating/furnace-repair",
+        "title": "Furnace Repair Portland, OR | 24/7 Emergency"
+      },
+      {
+        "url": "https://fourseasonsheatair.com/heating/furnace-repair",
+        "title": "Furnace Repair Services in Portland, OR | Four Seasons"
+      },
+      {
+        "url": "https://dandfplumbing.com/furnace-repair-portland-or/",
+        "title": "Furnace Repair in Portland, OR – Trusted Heating ..."
+      },
+      {
+        "url": "https://www.centralairpdx.com/emergency-hvac-repair-portland/",
+        "title": "Emergency HVAC Repair in Portland, Oregon"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/or/portland/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Portland ..."
+      },
+      {
+        "url": "https://www.alltimehtg.com/furnace-repair-portland/",
+        "title": "Furnace Repair Portland - All Time Heating LLC"
+      },
+      {
+        "url": "https://www.nwheatingandcooling.com/",
+        "title": "HVAC Installation & Repair | Northwest Heating ... - Portland"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:dryer repair service:Atlanta,Georgia,United States",
+  "at": 1783824186,
+  "data": {
+    "keyword": "dryer repair service",
+    "results": [
+      {
+        "url": "https://atlantaappliance.com/",
+        "title": "Atlanta Appliance"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Dryer+Repair&find_loc=Atlanta%2C+GA",
+        "title": "TOP 10 BEST Dryer Repair in Atlanta, GA - Updated 2026"
+      },
+      {
+        "url": "https://www.mrappliance.com/greater-atlanta/",
+        "title": "Appliance Repair in Atlanta, GA"
+      },
+      {
+        "url": "https://www.thumbtack.com/ga/atlanta/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Atlanta, GA ..."
+      },
+      {
+        "url": "https://aplusappliancerepairsolutions.com/",
+        "title": "Appliance Repair Services in Atlanta, GA - Call A Plus Appliance"
+      },
+      {
+        "url": "https://theappliancegals.com/",
+        "title": "The Appliance Gals: Home Appliance Repair and Service"
+      },
+      {
+        "url": "https://www.appliancerepairatlantaga.org/contact-us/",
+        "title": "Contact Us - Appliance Repair"
+      },
+      {
+        "url": "https://www.wardappliance.com/appliance-repair-atlanta-ga/",
+        "title": "Appliance Repair Atlanta, GA | 404-777-0138"
+      },
+      {
+        "url": "https://www.hellosuper.com/local/ga/atlanta/appliances/dryer",
+        "title": "Dryer Repair Atlanta, GA – Expert Solutions, Book Today!"
+      },
+      {
+        "url": "https://www.searshomeservices.com/locations/ga/atlanta/sears-appliance-repair",
+        "title": "Expert Appliance Repair & HVAC Services in Atlanta"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

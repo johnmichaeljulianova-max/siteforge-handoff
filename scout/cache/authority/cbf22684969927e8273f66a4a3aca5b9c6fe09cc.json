@@ -1,0 +1,12 @@
+{
+  "key": "opr:mauzy.com",
+  "at": 1783823221,
+  "data": {
+    "domain": "mauzy.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.7,
+    "referringDomains": 36,
+    "asOf": "2026-06-01"
+  }
+}

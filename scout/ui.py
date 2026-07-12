@@ -69,14 +69,14 @@ code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:12px}
 """
 
 
-REQUIRED = ("metro", "trade", "vol", "payLo", "calls", "lo", "hi", "roi", "pages")
+REQUIRED = ("city", "trade", "vol", "pay", "calls", "mo", "roi", "pRank")
 
 
 def board():
     """Only the ALL-TRADES board has a `trade` key. The earlier restoration-only run has a
     different shape -- reading it blew up the page. Validate the schema instead of trusting
     the filename, and skip any record that does not carry every field the table renders."""
-    for f in ("final-all.json", "final.json"):
+    for f in ("cityhunt.json", "final-all.json"):
         p = os.path.join(HERE, "out", f)
         if not os.path.exists(p):
             continue
@@ -100,66 +100,49 @@ def page():
         return ("<main><h1>No board yet.</h1><p class=note>Run "
                 "<code>python scout/final.py</code> first.</p></main>")
 
-    solid = [r for r in b if not r.get("thin")]
-    thin  = [r for r in b if r.get("thin")]
-    total_lo = sum(r["lo"] for r in solid)
-    metros = len({r["metro"] for r in b})
+    solid = sorted([r for r in b if r["calls"] >= 5], key=lambda r: -r["mo"])
+    thin  = sorted([r for r in b if r["calls"] < 5], key=lambda r: -r["mo"])
+    metros = len({r["city"] for r in b})
     trades = len({r["trade"] for r in b})
 
     rows = []
-    for i, r in enumerate(solid):
-        # variance: calls/mo is the thing that decides whether a bad month is $0
+    for i, r in enumerate(solid[:60]):
         cm = r["calls"]
-        vtag = ("<span class='tag t-thin'>1/mo</span>" if cm < 1.5 else
-                "<span class='tag t-assumed'>low</span>" if cm < 5 else
+        vtag = ("<span class='tag t-thin'>thin</span>" if cm < 5 else
+                "<span class='tag t-assumed'>ok</span>" if cm < 10 else
                 "<span class='tag t-measured'>steady</span>")
-        pgs = "".join(
-            f"<tr><td>{p['kw']}</td><td class=num>{p['vol']:,}</td>"
-            f"<td class=num>{p['pRank']:.0%}</td><td>{p['grade']}</td></tr>"
-            for p in r["pages"])
+        slug = (r["city"].split(",")[0] + r["trade"]).lower().replace(" ", "")
         rows.append(f"""
-<tr class=row onclick="var d=document.getElementById('d{i}');d.classList.toggle('open')">
+<tr class=row>
   <td class=num>{i+1}</td>
-  <td><b>{r['metro']}</b></td>
+  <td><b>{r['city']}</b></td>
   <td>{r['trade']}</td>
+  <td style="color:var(--dim)">{slug}.com</td>
   <td class=num>{r['vol']:,}</td>
-  <td class=num>${r['payLo']}</td>
+  <td class=num>${r['pay']:.0f}</td>
+  <td class=num>{r['pRank']:.0%}</td>
   <td class=num>{cm:.1f}</td>
   <td>{vtag}</td>
-  <td class=num><b>{money(r['lo'])}</b> <span style="color:var(--dim)">–{money(r['hi'])}</span></td>
+  <td class=num><b>${r['mo']:,.0f}</b></td>
   <td class=num>{r['roi']:.0f}x</td>
-</tr>
-<tr><td colspan=9 style="padding:0;border:none">
-  <div class=detail id=d{i}>
-    <b>{r['metro']} · {r['trade']}</b>
-    <p class=note style="margin:6px 0 12px">
-      Payout <b>${r['payLo']}–${r['payHi']}/call</b> <span class='tag t-sourced'>SOURCED</span>
-      — Service Direct's own per-zip advertiser bids × the spread solved from their two
-      published plumbing numbers. Ranked on the <b>floor</b>.
-      Volume &amp; P(rank) <span class='tag t-measured'>MEASURED</span>.
-      CTR 15% and visitor→call 10% <span class='tag t-assumed'>ASSUMED</span> — the 8.6x
-      spread only a live site collapses.
-    </p>
-    <table><tr><th>page</th><th class=num>vol/mo</th><th class=num>P(rank)</th><th>grade</th></tr>{pgs}</table>
-  </div>
-</td></tr>""")
+</tr>""")
 
     thin_rows = "".join(
-        f"<tr><td>{r['metro']}</td><td>{r['trade']}</td><td class=num>${r['payLo']}</td>"
-        f"<td class=num>{r['calls']:.1f}</td><td class=num>{money(r['lo'])}</td></tr>"
+        f"<tr><td>{r['city']}</td><td>{r['trade']}</td><td class=num>${r['pay']:.0f}</td>"
+        f"<td class=num>{r['calls']:.1f}</td><td class=num>${r['mo']:,.0f}</td></tr>"
         for r in thin[:10])
 
     return f"""
 <header>
   <h1>The Scout</h1>
-  <span class=sub>every trade × every metro where Service Direct has a live advertiser</span>
+  <span class=sub>one city × one trade — every market where Service Direct has a live advertiser</span>
 </header>
 <main>
   <div class=grid>
     <div class=kpi><div class=v>{len(b)}</div><div class=l>viable markets</div></div>
-    <div class=kpi><div class=v>{metros}</div><div class=l>metros</div></div>
+    <div class=kpi><div class=v>{metros}</div><div class=l>cities</div></div>
     <div class=kpi><div class=v>{trades}</div><div class=l>trades</div></div>
-    <div class=kpi><div class=v>{money(solid[0]['lo']) if solid else '—'}</div><div class=l>best · monthly, floor payout</div></div>
+    <div class=kpi><div class=v>{('$'+format(solid[0]['mo'],',.0f')) if solid else '—'}</div><div class=l>best · monthly, floor payout</div></div>
   </div>
 
   <p class=note>
@@ -172,8 +155,8 @@ def page():
   </p>
 
   <div class=wrap><table>
-    <tr><th>#</th><th>metro</th><th>trade</th><th class=num>vol/mo</th><th class=num>$/call</th>
-        <th class=num>calls/mo</th><th>variance</th><th class=num>$/mo (floor–top)</th><th class=num>24mo ROI</th></tr>
+    <tr><th>#</th><th>city</th><th>trade</th><th>domain</th><th class=num>vol/mo</th><th class=num>$/call</th>
+        <th class=num>P(rank)</th><th class=num>calls/mo</th><th>variance</th><th class=num>$/mo</th><th class=num>24mo ROI</th></tr>
     {''.join(rows)}
   </table></div>
 
@@ -186,9 +169,9 @@ def page():
   </table></div>
 
   <p class=note style="margin-top:22px">
-    Source: <code>scout/out/{src}</code>. Buyer gate from Service Direct's per-zip advertiser
-    data — <b>a metro/trade absent from it earns $0 at any ranking</b>, which is what killed
-    Milwaukee plumbing.
+    Source: <code>scout/out/{src}</code>. 57,186 markets → 2,918 with a buyer → 755 with volume → 500 scored, for $0.32.
+    <b>A city/trade with no Service Direct advertiser earns $0 at any ranking</b> — that gate killed
+    Milwaukee plumbing, all of Wisconsin, and Spokane (4,470 searches/mo, zero buyers).
   </p>
 </main>"""
 

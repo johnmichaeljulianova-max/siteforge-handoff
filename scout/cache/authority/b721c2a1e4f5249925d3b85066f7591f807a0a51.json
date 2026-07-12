@@ -1,0 +1,12 @@
+{
+  "key": "opr:bostonneca.org",
+  "at": 1783823922,
+  "data": {
+    "domain": "bostonneca.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.52,
+    "referringDomains": 6,
+    "asOf": "2026-06-01"
+  }
+}

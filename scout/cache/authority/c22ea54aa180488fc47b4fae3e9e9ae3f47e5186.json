@@ -1,0 +1,12 @@
+{
+  "key": "opr:mccallservice.com",
+  "at": 1783829207,
+  "data": {
+    "domain": "mccallservice.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.31,
+    "referringDomains": 27,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control syracuse:Syracuse,New York,United States",
+  "at": 1783828885,
+  "data": {
+    "keyword": "pest control syracuse",
+    "results": [
+      {
+        "url": "https://www.allpestofsyracuse.com/",
+        "title": "All Pest of Syracuse: Pest Control in Syracuse, NY"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Syracuse%2C+NY",
+        "title": "THE BEST 10 PEST CONTROL IN SYRACUSE, NY"
+      },
+      {
+        "url": "https://www.gannonpestcontrol.com/",
+        "title": "Gannon Pest Control: Pest Control In Central New York"
+      },
+      {
+        "url": "https://www.jcehrlich.com/local-branches/syracuse-ny",
+        "title": "Pest control and exterminators in Syracuse, NY"
+      },
+      {
+        "url": "https://fox-pest.com/locations/new-york/syracuse/",
+        "title": "BEST Syracuse Pest Control & Exterminators Near You"
+      },
+      {
+        "url": "https://www.bugsbeegone.biz/",
+        "title": "Pest Control | Bugs Bee Gone | Syracuse"
+      },
+      {
+        "url": "https://www.cnybugs.com/",
+        "title": "Critter Ridders | Syracuse, NY's Most Trusted Pest Control ..."
+      },
+      {
+        "url": "https://www.orkin.com/locations/new-york-ny/syracuse-pest-control/branch-997",
+        "title": "Pest Control Near Me: Syracuse, NY Exterminator - Branch ..."
+      },
+      {
+        "url": "https://www.pestmaster.com/syracuse/",
+        "title": "Syracuse Pest Control Services & Exterminators"
+      },
+      {
+        "url": "https://www.reddit.com/r/Syracuse/comments/1sixjvn/local_exterminator_options/",
+        "title": "Local exterminator options : r/Syracuse"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

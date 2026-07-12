@@ -1,0 +1,12 @@
+{
+  "key": "opr:angi.com",
+  "at": 1783816565,
+  "data": {
+    "domain": "angi.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.37,
+    "referringDomains": 5809,
+    "asOf": "2026-06-01"
+  }
+}

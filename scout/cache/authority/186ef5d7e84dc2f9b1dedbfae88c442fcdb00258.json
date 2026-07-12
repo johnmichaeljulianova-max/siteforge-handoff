@@ -1,0 +1,12 @@
+{
+  "key": "opr:jvs-boston.org",
+  "at": 1783823830,
+  "data": {
+    "domain": "jvs-boston.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.03,
+    "referringDomains": 101,
+    "asOf": "2026-06-01"
+  }
+}

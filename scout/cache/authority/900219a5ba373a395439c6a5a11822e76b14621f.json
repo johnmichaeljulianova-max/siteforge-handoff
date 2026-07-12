@@ -1,0 +1,12 @@
+{
+  "key": "opr:accessalock.com",
+  "at": 1783824145,
+  "data": {
+    "domain": "accessalock.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.99,
+    "referringDomains": 1,
+    "asOf": "2026-06-01"
+  }
+}

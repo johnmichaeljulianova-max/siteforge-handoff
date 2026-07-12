@@ -1,0 +1,54 @@
+{
+  "key": "serp:maytag washer repair:Los Angeles,California,United States",
+  "at": 1783823102,
+  "data": {
+    "keyword": "maytag washer repair",
+    "results": [
+      {
+        "url": "https://service.maytag.com/",
+        "title": "Maytag Appliance Repair & Warranty Service Near Me"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Maytag+Repair&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Maytag Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.maytag.com/repair-or-replace/service.html",
+        "title": "Service"
+      },
+      {
+        "url": "https://lermanappliances.com/maytag-appliance-repair-los-angeles/",
+        "title": "Los Angeles Maytag Appliance Repair | Local Service Center"
+      },
+      {
+        "url": "https://www.maytagrepaircenter.org/",
+        "title": "Maytag Appliance Repair Service in Los Angeles (818)459 ..."
+      },
+      {
+        "url": "https://www.maytag.com/owners.html",
+        "title": "Service & Support Owners Center"
+      },
+      {
+        "url": "https://www.appliance-repairwestlosangeles-pro.com/maytag-appliance-repair/",
+        "title": "Maytag Appliance Repair LA | 310-294-3791"
+      },
+      {
+        "url": "https://samedayappliance.repair/brands/maytag/",
+        "title": "Maytag Appliance Repair Los Angeles — Same Day"
+      },
+      {
+        "url": "https://www.maytagrepaircenter.org/maytag-washer-repair-la-canada.html",
+        "title": "Maytag Washer Repair La Canada"
+      },
+      {
+        "url": "https://www.maytag.com/repair-or-replace.html",
+        "title": "Repair or Replace"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

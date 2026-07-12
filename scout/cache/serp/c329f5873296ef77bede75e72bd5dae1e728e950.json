@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber santa clarita:Santa Clarita,California,United States",
+  "at": 1783829080,
+  "data": {
+    "keyword": "plumber santa clarita",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/SantaClarita/comments/1cnlwy0/plumber_recommendation/",
+        "title": "Plumber recommendation? : r/SantaClarita"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Santa+Clarita%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN SANTA CLARITA, CA"
+      },
+      {
+        "url": "https://www.shellbackplumbing.com/",
+        "title": "Shellback Plumbing & Drain: Santa Clarita Plumber"
+      },
+      {
+        "url": "https://fixmydrip.com/",
+        "title": "Bob's Rooter & Plumbing: Plumber Santa Clarita"
+      },
+      {
+        "url": "https://johnmurrayplumbing.com/",
+        "title": "John Murray Plumbing"
+      },
+      {
+        "url": "https://www.benjaminfranklinplumbing.com/areas-we-service/santa-clarita-ca/",
+        "title": "Plumber in Santa Clarita, CA"
+      },
+      {
+        "url": "https://www.kurtbohmerplumbing.com/",
+        "title": "Santa Clarita Valley Plumbing & Drain Service | Kurt Bohmber ..."
+      },
+      {
+        "url": "https://bluepointplumbers.com/",
+        "title": "BluePoint Plumbing | Trusted Plumber in Santa Clarita, CA"
+      },
+      {
+        "url": "https://homeguide.com/ca/santa-clarita/plumbers/",
+        "title": "The 10 Best Plumbers in Santa Clarita, CA (with Free Quotes)"
+      },
+      {
+        "url": "https://www.rotorooter.com/santaclaritaca/",
+        "title": "24-Hour Emergency Plumber in Santa Clarita, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

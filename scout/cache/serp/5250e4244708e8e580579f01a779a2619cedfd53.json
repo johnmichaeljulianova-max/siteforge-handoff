@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber prescott:Prescott,Arizona,United States",
+  "at": 1783828066,
+  "data": {
+    "keyword": "plumber prescott",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Prescott%2C+AZ",
+        "title": "THE BEST 10 PLUMBING IN PRESCOTT, AZ"
+      },
+      {
+        "url": "https://www.redplumbinginc.com/",
+        "title": "R.E.D. Plumbing: Plumbing Services in Prescott & Prescott ..."
+      },
+      {
+        "url": "https://franklinplumbingaz.com/",
+        "title": "Franklin Plumbing Services: Best Prescott Plumber"
+      },
+      {
+        "url": "https://www.facebook.com/groups/Prescott928/posts/23921144814205287/",
+        "title": "Who are some recommended plumbers in Prescott ..."
+      },
+      {
+        "url": "https://www.benjaminfranklinplumbing.com/prescott/",
+        "title": "Prescott Plumbing Company"
+      },
+      {
+        "url": "https://www.plumberprescottaz.com/",
+        "title": "Plumber in Prescott, AZ | Victory Plumbing Solutions LLC"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/prescott?hub=plumber",
+        "title": "prescott plumbers"
+      },
+      {
+        "url": "https://www.bbb.org/us/az/prescott/category/plumber",
+        "title": "Plumber near Prescott, AZ"
+      },
+      {
+        "url": "https://pinecountryplumbing.com/",
+        "title": "Pine Country Plumbing: Home"
+      },
+      {
+        "url": "https://nicholsaz.com/plumber-prescott",
+        "title": "Plumber Prescott - Nichols Plumbing, Electrical, & HVAC"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

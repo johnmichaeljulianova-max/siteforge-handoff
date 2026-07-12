@@ -1,0 +1,12 @@
+{
+  "key": "opr:facebook.com",
+  "at": 1783816594,
+  "data": {
+    "domain": "facebook.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.96,
+    "referringDomains": 2313597,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:britannica.com",
+  "at": 1783820930,
+  "data": {
+    "domain": "britannica.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.97,
+    "referringDomains": 55557,
+    "asOf": "2026-06-01"
+  }
+}

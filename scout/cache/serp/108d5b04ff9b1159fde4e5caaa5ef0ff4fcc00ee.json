@@ -1,0 +1,54 @@
+{
+  "key": "serp:car locksmith near me:Austin,Texas,United States",
+  "at": 1783823705,
+  "data": {
+    "keyword": "car locksmith near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Car+Locksmith&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Car Locksmith in Austin, TX - Yelp"
+      },
+      {
+        "url": "https://www.popalock.com/franchise/austin-tx/",
+        "title": "Pop-A-Lock of Austin - 24 Hour Locksmith"
+      },
+      {
+        "url": "https://austinexpresskeys.com/",
+        "title": "Locksmith in Austin TX | 24/7 Mobile Locksmith Service"
+      },
+      {
+        "url": "https://www.automotivelocksmithaustin.com/automotive-locksmith/",
+        "title": "Automotive Locksmith | Any Time Anywhere in Austin, TX"
+      },
+      {
+        "url": "https://zachsmobilelocksmith.com/",
+        "title": "Zach's Mobile Locksmith: Locksmith in Austin TX | Mobile ..."
+      },
+      {
+        "url": "https://austinsnapkeys.com/",
+        "title": "Austin Locksmith Services | 24/7 Mobile, Auto & Emergency ..."
+      },
+      {
+        "url": "https://noblelocksmithaustin.com/",
+        "title": "Noble Locksmith Austin: Locksmith Austin, Texas"
+      },
+      {
+        "url": "https://prestigemobilelocksmith.com/",
+        "title": "Professional Locksmith Services Austin TX | 24/7 Emergency ..."
+      },
+      {
+        "url": "https://cobralocksmith.com/",
+        "title": "Locksmith Austin | Emergency Locksmith Services"
+      },
+      {
+        "url": "https://key.me/kiosks/texas/austin/quinlan-crossing/make-keys-quinlan-crossing-tx",
+        "title": "Locksmith and Key Copy Services in Austin, Texas"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

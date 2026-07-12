@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Houston,Texas,United States",
+  "at": 1783821069,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumbers&find_loc=Houston%2C+TX",
+        "title": "TOP 10 BEST Plumbers in Houston, TX - Updated 2026"
+      },
+      {
+        "url": "https://www.nicksplumbing.com/",
+        "title": "Nick's Plumbing Services Houston | Find a Plumber in Houston"
+      },
+      {
+        "url": "https://www.geiplumbingservices.com/",
+        "title": "Plumber Houston, TX | GEI Plumbing Services | Same Day ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/houston/plumbers",
+        "title": "The Best Plumbers in Houston, TX"
+      },
+      {
+        "url": "https://homeguide.com/tx/houston/plumbers/",
+        "title": "The 10 Best Plumbers in Houston, TX (with Free Quotes)"
+      },
+      {
+        "url": "https://www.rotorooter.com/pearlandtx/",
+        "title": "24/7 Emergency Plumbers Near Me in Pearland, TX"
+      },
+      {
+        "url": "https://villageplumbing.com/",
+        "title": "HVAC, Plumbing & Electrical Services in Houston, TX | Village ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/houston?hub=plumber",
+        "title": "houston plumbers"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/tx/houston/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Houston, TX"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Houston.TX.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Houston, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

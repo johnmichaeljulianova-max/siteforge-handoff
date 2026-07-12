@@ -1,0 +1,12 @@
+{
+  "key": "opr:medicalnewstoday.com",
+  "at": 1783823403,
+  "data": {
+    "domain": "medicalnewstoday.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.83,
+    "referringDomains": 30800,
+    "asOf": "2026-06-01"
+  }
+}

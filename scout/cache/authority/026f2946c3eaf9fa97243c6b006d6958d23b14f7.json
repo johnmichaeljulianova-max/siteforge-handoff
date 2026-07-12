@@ -1,0 +1,12 @@
+{
+  "key": "opr:goblusky.com",
+  "at": 1783821940,
+  "data": {
+    "domain": "goblusky.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.69,
+    "referringDomains": 165,
+    "asOf": "2026-06-01"
+  }
+}

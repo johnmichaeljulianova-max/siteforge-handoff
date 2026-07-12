@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair san jose:San Jose,California,United States",
+  "at": 1783829128,
+  "data": {
+    "keyword": "appliance repair san jose",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=homeappliancerepair&find_loc=San+Jose%2C+CA",
+        "title": "THE BEST 10 APPLIANCES & REPAIR IN SAN JOSE, CA"
+      },
+      {
+        "url": "https://ezfixappliancerepairsanjose.com/",
+        "title": "EZ Fix Appliance Repair San Jose | Veteran-Owned | 24 Hours"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-jose/appliance-repair",
+        "title": "Local Appliance Repair in San Jose, CA"
+      },
+      {
+        "url": "https://www.searshomeservices.com/locations/ca/san-jose/sears-appliance-repair/2180-tully-rd",
+        "title": "Appliance Repair Near Me in San Jose, CA"
+      },
+      {
+        "url": "https://appliance-repair-san-jose.cali-biz.com/",
+        "title": "Appliance Repair, Refrigerator Repair, Washing Machine ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/san-jose/category/appliance-repair",
+        "title": "Appliance Repair near San Jose, CA"
+      },
+      {
+        "url": "https://joyappliancerepair.com/",
+        "title": "Appliance Repair San Jose | Best Refrigerator Repair San Jose"
+      },
+      {
+        "url": "https://www.yelp.com/biz/appliance-repairman-bay-area-san-jose",
+        "title": "APPLIANCE REPAIRMAN BAY AREA - Updated July 2026"
+      },
+      {
+        "url": "https://www.artappliances.com/",
+        "title": "Art Appliance Repair: Refrigerator Repair San Jose"
+      },
+      {
+        "url": "https://www.reddit.com/r/SanJose/comments/qd4ihq/appliance_repair_in_downtown_san_jose/",
+        "title": "appliance repair in downtown san jose : r/SanJose"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

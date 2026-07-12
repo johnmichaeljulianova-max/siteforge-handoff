@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control san jose:San Jose,California,United States",
+  "at": 1783829579,
+  "data": {
+    "keyword": "pest control san jose",
+    "results": [
+      {
+        "url": "https://www.clarkpest.com/locations/milpitas-san-jose-ca",
+        "title": "Exterminator & Pest Control San Jose CA"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=San+Jose%2C+CA",
+        "title": "THE BEST 10 PEST CONTROL IN SAN JOSE, CA"
+      },
+      {
+        "url": "https://aptivepestcontrol.com/locations/california-ca/san-jose-pest-control/",
+        "title": "San Jose, CA Pest Control Services & Prevention"
+      },
+      {
+        "url": "https://www.reddit.com/r/SanJose/comments/1fhnvtu/recommendations_for_pest_control/",
+        "title": "Recommendations for Pest Control : r/SanJose"
+      },
+      {
+        "url": "https://www.orkin.com/locations/california-ca/san-jose-pest-control",
+        "title": "San Jose, CA Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://www.earlspestcontrol.com/",
+        "title": "Earl's Pest Control: Pest Control, San Jose, CA | Home"
+      },
+      {
+        "url": "https://www.diamondcertified.org/category/pest-control/ca/san-jose/",
+        "title": "Top Rated Pest Control Contractors for San Jose, CA"
+      },
+      {
+        "url": "https://www.yelp.com/biz/banner-pest-services-san-jose",
+        "title": "BANNER PEST SERVICES - Updated July 2026"
+      },
+      {
+        "url": "https://www.westernexterminator.com/local-branches/california/san-jose",
+        "title": "Pest Control & Exterminators in San Jose, CA"
+      },
+      {
+        "url": "https://deweypest.com/location/san-jose/",
+        "title": "Pest Control in San Jose, CA - services for Termites, Bed Bugs ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

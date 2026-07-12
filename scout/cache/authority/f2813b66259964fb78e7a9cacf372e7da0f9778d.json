@@ -1,0 +1,12 @@
+{
+  "key": "opr:ferguson.com",
+  "at": 1783829770,
+  "data": {
+    "domain": "ferguson.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.02,
+    "referringDomains": 920,
+    "asOf": "2026-06-01"
+  }
+}

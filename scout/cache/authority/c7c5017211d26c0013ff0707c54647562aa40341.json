@@ -1,0 +1,12 @@
+{
+  "key": "opr:indeed.com",
+  "at": 1783818483,
+  "data": {
+    "domain": "indeed.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.01,
+    "referringDomains": 47467,
+    "asOf": "2026-06-01"
+  }
+}

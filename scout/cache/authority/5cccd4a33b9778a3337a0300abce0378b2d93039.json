@@ -1,0 +1,12 @@
+{
+  "key": "opr:ncsu.edu",
+  "at": 1783820930,
+  "data": {
+    "domain": "ncsu.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.72,
+    "referringDomains": 16959,
+    "asOf": "2026-06-01"
+  }
+}

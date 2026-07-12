@@ -1,0 +1,12 @@
+{
+  "key": "opr:sjvc.edu",
+  "at": 1783823055,
+  "data": {
+    "domain": "sjvc.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.25,
+    "referringDomains": 205,
+    "asOf": "2026-06-01"
+  }
+}

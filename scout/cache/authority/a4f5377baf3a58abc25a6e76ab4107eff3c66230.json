@@ -1,0 +1,12 @@
+{
+  "key": "opr:sila.com",
+  "at": 1783823852,
+  "data": {
+    "domain": "sila.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.39,
+    "referringDomains": 58,
+    "asOf": "2026-06-01"
+  }
+}

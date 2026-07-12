@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair:Seattle,Washington,United States",
+  "at": 1783823615,
+  "data": {
+    "keyword": "appliance repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Appliance+Repair+Service&find_loc=Seattle%2C+WA",
+        "title": "TOP 10 BEST Appliance Repair Service in Seattle, WA"
+      },
+      {
+        "url": "https://www.fixmeseattle.com/",
+        "title": "Fixme Appliance Repair | Appliance Repair, Seattle, WA, USA"
+      },
+      {
+        "url": "https://seattleappliancesrepair.com/",
+        "title": "Appliance Repair Seattle, WA | Same-Day Service | Seattle ..."
+      },
+      {
+        "url": "https://www.yelp.com/biz/seattle-appliance-service-and-repair-seattle-2",
+        "title": "Seattle Appliance Service & Repair"
+      },
+      {
+        "url": "https://98repair.com/",
+        "title": "98 Refrigeration Appliance Repair In Seattle Greater Area"
+      },
+      {
+        "url": "https://puls.com/local/wa/seattle/appliances",
+        "title": "Appliance Repair Services in Seattle, WA"
+      },
+      {
+        "url": "https://www.reddit.com/r/Seattle/comments/123w1n1/appliance_repair_recommendations/",
+        "title": "Appliance repair recommendations? : r/Seattle"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/seattle/appliance-repair.htm",
+        "title": "Top 10 Best Appliance repair pros in Seattle, WA"
+      },
+      {
+        "url": "https://www.seaappliance.com/",
+        "title": "Seattle Appliance Service & Repair (800) 213-3106"
+      },
+      {
+        "url": "https://www.seaappliance.com/",
+        "title": "Seattle Appliance Service & Repair (800) 213-3106"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Seattle,Washington,United States",
+  "at": 1783823575,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://axiompest.com/locations/washington/seattle/",
+        "title": "Pest Control in Seattle, WA"
+      },
+      {
+        "url": "https://greencitypestcontrol.com/pest-control-services-seattle-washington-98134/",
+        "title": "Pest Control Services Seattle Washington 98134"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Seattle%2C+WA",
+        "title": "TOP 10 BEST Pest Control in Seattle, WA - Updated 2026"
+      },
+      {
+        "url": "https://www.orkin.com/locations/washington-wa/seattle-pest-control",
+        "title": "Seattle, WA Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://aptivepestcontrol.com/locations/washington-wa/seattle-pest-control/",
+        "title": "Seattle, WA Pest Control Services & Prevention"
+      },
+      {
+        "url": "https://www.cascadepest.com/",
+        "title": "Expert Pest Control in Seattle, WA & Boise, ID Areas"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/seattle/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Seattle, WA"
+      },
+      {
+        "url": "https://www.westernexterminator.com/local-branches/washington/seattle",
+        "title": "Pest control and exterminators in Seattle, WA"
+      },
+      {
+        "url": "https://paratex.com/",
+        "title": "Paratex Pest Prevention: Home"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pest_control",
+        "title": "Pest control"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 1
+    }
+  }
+}

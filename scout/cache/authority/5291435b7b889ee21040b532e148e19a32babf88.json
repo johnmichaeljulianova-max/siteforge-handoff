@@ -1,0 +1,12 @@
+{
+  "key": "opr:bls.gov",
+  "at": 1783822961,
+  "data": {
+    "domain": "bls.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.08,
+    "referringDomains": 44865,
+    "asOf": "2026-06-01"
+  }
+}

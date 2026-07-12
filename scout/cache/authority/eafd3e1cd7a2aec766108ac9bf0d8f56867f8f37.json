@@ -1,0 +1,12 @@
+{
+  "key": "opr:mintpest.com",
+  "at": 1783828640,
+  "data": {
+    "domain": "mintpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.34,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

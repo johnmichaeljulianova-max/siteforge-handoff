@@ -1,0 +1,12 @@
+{
+  "key": "opr:promatcher.com",
+  "at": 1783823377,
+  "data": {
+    "domain": "promatcher.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.12,
+    "referringDomains": 100,
+    "asOf": "2026-06-01"
+  }
+}

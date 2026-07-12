@@ -1,0 +1,12 @@
+{
+  "key": "opr:itap.edu",
+  "at": 1783824321,
+  "data": {
+    "domain": "itap.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.91,
+    "referringDomains": 14,
+    "asOf": "2026-06-01"
+  }
+}

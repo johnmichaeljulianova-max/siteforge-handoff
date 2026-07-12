@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Tampa,Florida,United States",
+  "at": 1783821187,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Tampa%2C+FL",
+        "title": "TOP 10 BEST Air Conditioning Repair in Tampa, FL"
+      },
+      {
+        "url": "https://www.cooltoday.com/tampa",
+        "title": "AC Repair, Service & Installation in Tampa | 24/7 HVAC Help"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/tampa/",
+        "title": "HVAC Repair Near Me | AC Repair in Tampa, FL"
+      },
+      {
+        "url": "https://tampa-acservices.com/",
+        "title": "AC Repair Tampa, FL | Tampa AC Repair | Central AC"
+      },
+      {
+        "url": "https://www.bbb.org/us/fl/tampa/category/air-conditioning-contractor",
+        "title": "Air Conditioning Contractors near Tampa, FL"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/FL/tampa/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Tampa, FL"
+      },
+      {
+        "url": "https://www.remairconditioning.com/",
+        "title": "REM Air Conditioning of Tampa: Tampa AC Repair & Air ..."
+      },
+      {
+        "url": "https://www.hawkinsserviceco.com/air-conditioning/repair/",
+        "title": "24/7 Air Conditioning Repairs in Tampa and Fort Myers, FL"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/hvac/local-hvac/hvac-tampa-fl/",
+        "title": "Best HVAC Contractors In Tampa Bay, Florida"
+      },
+      {
+        "url": "https://www.acshomeservices.com/tampa-air-conditioning-plumbing-electrical/",
+        "title": "Tampa Air Conditioning, Plumbing & Electrical | ACS"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

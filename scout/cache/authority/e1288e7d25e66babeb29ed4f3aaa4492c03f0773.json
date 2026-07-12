@@ -1,0 +1,12 @@
+{
+  "key": "opr:billhowe.com",
+  "at": 1783822459,
+  "data": {
+    "domain": "billhowe.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.36,
+    "referringDomains": 79,
+    "asOf": "2026-06-01"
+  }
+}

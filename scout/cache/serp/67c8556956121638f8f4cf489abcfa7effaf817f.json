@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician charleston:Charleston,South Carolina,United States",
+  "at": 1783828787,
+  "data": {
+    "keyword": "electrician charleston",
+    "results": [
+      {
+        "url": "https://www.charleston-electric.com/",
+        "title": "Summerville Electrical & HVAC Services | Charleston Electric ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Charleston%2C+SC",
+        "title": "THE BEST 10 Electricians in CHARLESTON, SC"
+      },
+      {
+        "url": "https://www.reddit.com/r/Charleston/comments/1i0n840/electrician_recommendation/",
+        "title": "Electrician recommendation? : r/Charleston"
+      },
+      {
+        "url": "https://www.mistersparky.com/charleston/?srsltid=AfmBOoqIU21kUAK0zed0Es7skZ1HzF0_fj2V4TO7Dz4OSsVug2zVqU9s",
+        "title": "Electricians in Charleston, SC"
+      },
+      {
+        "url": "https://www.emergenserve.com/",
+        "title": "Charleston Electrical Contractor | 24/7 EmergenServe ..."
+      },
+      {
+        "url": "https://elekprotek.com/charleston-sc/",
+        "title": "Electricians Near Me in Charleston SC & Electrical Supplies"
+      },
+      {
+        "url": "https://www.bbb.org/us/sc/charleston/category/electrician",
+        "title": "Electrician near Charleston, SC"
+      },
+      {
+        "url": "https://limric.com/electrical/",
+        "title": "Residential Electrical Services in Charleston, SC"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/sc/charleston/electrical.htm",
+        "title": "Top 10 Best Electricians in Charleston, SC"
+      },
+      {
+        "url": "https://bates-electric.com/locations/charleston-sc/",
+        "title": "Residential & Commercial Electrician Charleston, SC"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

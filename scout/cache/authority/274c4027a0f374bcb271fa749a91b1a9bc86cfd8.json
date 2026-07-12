@@ -1,0 +1,12 @@
+{
+  "key": "opr:westpoint.edu",
+  "at": 1783824453,
+  "data": {
+    "domain": "westpoint.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8,
+    "referringDomains": 2803,
+    "asOf": "2026-06-01"
+  }
+}

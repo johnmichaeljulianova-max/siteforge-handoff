@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber rancho cucamonga:Rancho Cucamonga,California,United States",
+  "at": 1783828214,
+  "data": {
+    "keyword": "plumber rancho cucamonga",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Rancho+Cucamonga%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN RANCHO CUCAMONGA, CA"
+      },
+      {
+        "url": "https://www.scottmcleodplumbing.com/",
+        "title": "Scott McLeod Plumbing: Rancho Cucamonga Plumbing ..."
+      },
+      {
+        "url": "https://ramcohomeservices.com/",
+        "title": "Ramco Plumbing, Heating & Air: Plumber in Rancho ..."
+      },
+      {
+        "url": "https://www.allcityplumbing4u.com/",
+        "title": "All City Plumbing, Air & Electrical: Rancho Cucamonga Home ..."
+      },
+      {
+        "url": "https://www.luckyduckplumbing.com/plumber-rancho-cucamonga",
+        "title": "Plumber in Rancho Cucamonga, CA - Lucky Duck Plumbing"
+      },
+      {
+        "url": "https://www.anthonyplumber.com/rancho_cucamonga_plumber/index.php",
+        "title": "Best 2026 Local Rancho Cucamonga Plumber [24/7 Response]"
+      },
+      {
+        "url": "https://proplumberranchocucamonga.com/",
+        "title": "PRO Plumbers of Rancho Cucamonga | Local Plumber in ..."
+      },
+      {
+        "url": "https://solaceplumbingandair.com/",
+        "title": "Solace Plumbing Heating & Air: 24/7 Rancho Cucamonga ..."
+      },
+      {
+        "url": "https://www.melodyplumbing.com/",
+        "title": "Melody Plumbing: Plumbing Company in Rancho Cucamonga ..."
+      },
+      {
+        "url": "https://www.thompsonfamilyplumbing.com/service-area/rancho-cucamonga/",
+        "title": "Find A Local Plumber | Rancho Cucamonga"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber san mateo:San Mateo,California,United States",
+  "at": 1783828505,
+  "data": {
+    "keyword": "plumber san mateo",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=San+Mateo%2C+CA",
+        "title": "THE BEST 10 Plumbing in SAN MATEO, CA"
+      },
+      {
+        "url": "https://expressplumbing.com/",
+        "title": "24/7 San Mateo Plumber - Express Plumbing San Mateo CA ..."
+      },
+      {
+        "url": "https://www.rotorooter.com/sanmateoca/",
+        "title": "Emergency Plumbing Services in San Mateo, CA"
+      },
+      {
+        "url": "https://handyplumbingman.com/areas-we-serve/san-mateo/",
+        "title": "Professional Plumbing Services in San Mateo"
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/san-mateo/ca",
+        "title": "Plumber in San Mateo, CA"
+      },
+      {
+        "url": "https://discountplumbingrooterinc.com/san-mateo-ca/",
+        "title": "Your Trusted Emergency Plumbers in San Mateo, CA"
+      },
+      {
+        "url": "https://www.sfgate.com/best/map/best-plumbers-san-mateo/",
+        "title": "The best plumbers near San Mateo | South Bay Plumbing ..."
+      },
+      {
+        "url": "https://bestofsanmateo.org/place/category/best-plumbers/",
+        "title": "Best Plumbers in San Mateo Area 2026 Winners"
+      },
+      {
+        "url": "https://www.reddit.com/r/SanMateo/comments/18fzx8i/licensed_plumber_recommendations/",
+        "title": "Licensed plumber recommendations? : r/SanMateo"
+      },
+      {
+        "url": "https://www.rotorooter.com/sanmateoca/resources/how-to-find-a-good-plumber-in-sanmateoca/",
+        "title": "How To Find A Good Plumber In San Mateo, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

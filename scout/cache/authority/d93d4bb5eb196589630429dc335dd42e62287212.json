@@ -1,0 +1,12 @@
+{
+  "key": "opr:uky.edu",
+  "at": 1783820930,
+  "data": {
+    "domain": "uky.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.55,
+    "referringDomains": 10020,
+    "asOf": "2026-06-01"
+  }
+}

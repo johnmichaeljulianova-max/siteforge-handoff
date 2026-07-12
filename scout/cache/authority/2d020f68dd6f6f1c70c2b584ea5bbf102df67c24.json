@@ -1,0 +1,12 @@
+{
+  "key": "opr:homedepot.com",
+  "at": 1783816565,
+  "data": {
+    "domain": "homedepot.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.55,
+    "referringDomains": 13482,
+    "asOf": "2026-06-01"
+  }
+}

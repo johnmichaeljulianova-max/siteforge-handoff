@@ -1,0 +1,12 @@
+{
+  "key": "opr:sfgate.com",
+  "at": 1783828503,
+  "data": {
+    "domain": "sfgate.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.7,
+    "referringDomains": 23839,
+    "asOf": "2026-06-01"
+  }
+}

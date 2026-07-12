@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber winston-salem:Winston-Salem,North Carolina,United States",
+  "at": 1783827771,
+  "data": {
+    "keyword": "plumber winston-salem",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Winston-Salem%2C+NC",
+        "title": "THE BEST 10 PLUMBING IN WINSTON-SALEM, NC"
+      },
+      {
+        "url": "https://www.deaseplumbing.com/",
+        "title": "Dease Plumbing, LLC - Winston-Salem, NC - Home"
+      },
+      {
+        "url": "https://www.reddit.com/r/winstonsalem/comments/nn12fq/any_recommendations_on_a_good_local_plumber/",
+        "title": "Any recommendations on a good local plumber?"
+      },
+      {
+        "url": "https://www.mrrooter.com/winston-salem/",
+        "title": "Plumbing Services in Winston Salem, NC"
+      },
+      {
+        "url": "https://blazeair.com/triad/plumbing-services/",
+        "title": "Plumber in Winston-Salem, NC"
+      },
+      {
+        "url": "https://www.waterlinerepairinwinstonsalemnc.com/",
+        "title": "JJ's Plumbing Y2K - Winston-Salem, NC | 3369951888"
+      },
+      {
+        "url": "https://www.facebook.com/groups/129209811730/posts/10161991350741731/",
+        "title": "Who are some recommended plumbers in Winston-Salem, ..."
+      },
+      {
+        "url": "https://www.pfplumbing.com/",
+        "title": "PF Plumbing | The Home Of Legendary Service | Winston ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/nc/winston-salem/category/plumber",
+        "title": "Plumber near Winston Salem, NC"
+      },
+      {
+        "url": "https://pendergrassplumbing.com/",
+        "title": "Pendergrass & Holder Plumbing | Winston-Salem NC Plumbing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

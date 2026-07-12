@@ -1,0 +1,12 @@
+{
+  "key": "opr:rentokil.com",
+  "at": 1783821312,
+  "data": {
+    "domain": "rentokil.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.25,
+    "referringDomains": 489,
+    "asOf": "2026-06-01"
+  }
+}

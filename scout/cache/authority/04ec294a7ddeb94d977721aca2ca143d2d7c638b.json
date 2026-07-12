@@ -1,0 +1,12 @@
+{
+  "key": "opr:ifixit.com",
+  "at": 1783823107,
+  "data": {
+    "domain": "ifixit.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.08,
+    "referringDomains": 5473,
+    "asOf": "2026-06-01"
+  }
+}

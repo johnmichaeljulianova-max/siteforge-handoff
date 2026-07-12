@@ -1,0 +1,12 @@
+{
+  "key": "opr:google.com",
+  "at": 1783820976,
+  "data": {
+    "domain": "google.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 10,
+    "referringDomains": 2308810,
+    "asOf": "2026-06-01"
+  }
+}

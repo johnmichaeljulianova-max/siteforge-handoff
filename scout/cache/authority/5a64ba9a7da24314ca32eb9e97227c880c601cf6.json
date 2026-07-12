@@ -1,0 +1,12 @@
+{
+  "key": "opr:bbph.com",
+  "at": 1783827726,
+  "data": {
+    "domain": "bbph.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.15,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

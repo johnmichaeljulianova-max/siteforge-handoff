@@ -1,0 +1,12 @@
+{
+  "key": "opr:bryant.com",
+  "at": 1783829711,
+  "data": {
+    "domain": "bryant.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.92,
+    "referringDomains": 233,
+    "asOf": "2026-06-01"
+  }
+}

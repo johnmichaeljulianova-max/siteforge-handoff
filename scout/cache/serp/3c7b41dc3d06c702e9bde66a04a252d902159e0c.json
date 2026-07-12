@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:San Diego,California,United States",
+  "at": 1783823156,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumbers&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Plumbers in San Diego, CA - Updated 2026"
+      },
+      {
+        "url": "https://www.discountplumbingsandiego.com/",
+        "title": "San Diego Plumbing & Drain Services | 24/7 Plumber ..."
+      },
+      {
+        "url": "https://www.mrrooter.com/san-diego-county/",
+        "title": "San Diego Plumbing & Drain Repair Services"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/san-diego/plumbing.htm",
+        "title": "Top 10 Best Plumbers in San Diego, CA"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-diego/plumbers",
+        "title": "The Best Plumbers in San Diego, CA"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/sandiego?hub=plumber",
+        "title": "san diego plumbers"
+      },
+      {
+        "url": "https://homeguide.com/ca/san-diego/plumbers/",
+        "title": "The 10 Best Plumbers in San Diego, CA (with Free Quotes)"
+      },
+      {
+        "url": "https://www.abilityplumbingsd.com/",
+        "title": "Ability Plumbing Service and Repair: San Diego Plumbers"
+      },
+      {
+        "url": "https://powersplumbingsd.com/",
+        "title": "San Diego Plumbers | Powers Plumbing - 24/7 Service Since ..."
+      },
+      {
+        "url": "https://frankiesplumbing.us/",
+        "title": "Frankie's Plumbing: trusted local plumber in San Diego"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

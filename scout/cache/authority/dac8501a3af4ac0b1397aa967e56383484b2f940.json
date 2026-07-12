@@ -1,0 +1,12 @@
+{
+  "key": "opr:nwf.org",
+  "at": 1783820930,
+  "data": {
+    "domain": "nwf.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.25,
+    "referringDomains": 6068,
+    "asOf": "2026-06-01"
+  }
+}

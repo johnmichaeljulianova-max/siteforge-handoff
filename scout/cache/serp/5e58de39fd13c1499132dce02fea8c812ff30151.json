@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber san francisco:San Francisco,California,United States",
+  "at": 1783827696,
+  "data": {
+    "keyword": "plumber san francisco",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=San+Francisco%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN SAN FRANCISCO, CA"
+      },
+      {
+        "url": "https://www.aceplumbingandrooter.com/",
+        "title": "Ace Plumbing & Rooter: San Francisco Plumber, Emergency ..."
+      },
+      {
+        "url": "https://www.magicplumbing.com/",
+        "title": "San Francisco's #1 Plumbing & HVAC Company"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-francisco/plumbers",
+        "title": "The Best Plumbers in San Francisco, CA"
+      },
+      {
+        "url": "https://sfist.com/plumbers-in-sf/",
+        "title": "21+ Best SF Plumbers for Repairs, Maintenance, and Installs"
+      },
+      {
+        "url": "https://www.rotorooter.com/sanfrancisco/",
+        "title": "San Francisco Plumbing & Drain Cleaning Services"
+      },
+      {
+        "url": "https://www.heisesplumbing.com/",
+        "title": "Heise's Plumbing: Plumber in San Francisco, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/PlumberSanFrancisco/comments/1ostnel/top_10_best_plumbers_in_san_francisco_fight_me_in/",
+        "title": "Top 10 Best Plumbers in San Francisco - Fight me in the ..."
+      },
+      {
+        "url": "https://www.diamondcertified.org/san-francisco-plumbing/",
+        "title": "Top Rated Plumbers Serving San Francisco County, CA"
+      },
+      {
+        "url": "https://renstromplumbing.com/",
+        "title": "Renstrom Plumbing: San Francisco Plumbers and Plumbing ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

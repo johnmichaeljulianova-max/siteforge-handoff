@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac companies near me:Boston,Massachusetts,United States",
+  "at": 1783823836,
+  "data": {
+    "keyword": "hvac companies near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Boston%2C+MA",
+        "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN ..."
+      },
+      {
+        "url": "https://www.bostonstandardplumbing.com/",
+        "title": "Boston Standard Plumbing: Boston HVAC, Plumbing, Drain ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/ma/boston/hvac-contractors",
+        "title": "HVAC contractors near Boston, MA"
+      },
+      {
+        "url": "https://www.atlantic-heat.com/",
+        "title": "Atlantic Heating & Air Conditioning: Emergency HVAC ..."
+      },
+      {
+        "url": "https://www.backbaymechanical.com/",
+        "title": "24/7 Heating & Air Conditioning Services in Boston, MA"
+      },
+      {
+        "url": "https://www.arnesthvac.com/",
+        "title": "HVAC Contractor Boston, MA | Heating And Air Conditioning"
+      },
+      {
+        "url": "https://servicerightllc.com/",
+        "title": "Service Right, LLC: Home HVAC Contractor in Boston, MA"
+      },
+      {
+        "url": "https://www.consumeraffairs.com/homeowners/hvac-companies-boston.html",
+        "title": "10 Best HVAC Companies in Boston, MA of 2026"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ma/boston/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Boston, MA"
+      },
+      {
+        "url": "https://greaterbostonhvac.com/",
+        "title": "Greater Boston Heating & Air: #1 HVAC Experts in Boston"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

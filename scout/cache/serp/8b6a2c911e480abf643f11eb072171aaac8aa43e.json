@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair near me:Houston,Texas,United States",
+  "at": 1783825160,
+  "data": {
+    "keyword": "appliance repair near me",
+    "results": [
+      {
+        "url": "https://homeappliancerepairhouston.com/",
+        "title": "Appliance Repair Houston | Top Rated Refrigerator Repair"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Appliances+%26+Repair&find_loc=Houston%2C+TX",
+        "title": "Top 10 Best Appliances & Repair Near Houston, Texas"
+      },
+      {
+        "url": "https://www.facebook.com/SDARH/",
+        "title": "Same Day Appliance Repair Houston"
+      },
+      {
+        "url": "https://samedayappliancerepairhouston.com/",
+        "title": "Same Day Appliance Repair Houston"
+      },
+      {
+        "url": "https://www.alansappliancerepair.com/",
+        "title": "Alan's Appliance Repair | Appliance Repair | Houston TX"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/houston/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Houston, TX ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/houston/comments/1m586ws/appliance_repair_recommendations/",
+        "title": "Appliance repair recommendations : r/houston"
+      },
+      {
+        "url": "https://www.appliancegenius.com/appliance-repair-in-houston-tx",
+        "title": "Appliance Repair Houston, TX"
+      },
+      {
+        "url": "https://nextdoor.com/topics/appliance-repair-service/houston/tx",
+        "title": "Appliance Repair Service in Houston, TX"
+      },
+      {
+        "url": "https://www.searshomeservices.com/locations/tx/houston/sears-appliance-repair",
+        "title": "Reliable Appliance Repair and HVAC Service in Houston"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

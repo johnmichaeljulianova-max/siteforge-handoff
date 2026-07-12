@@ -1,0 +1,54 @@
+{
+  "key": "serp:key me locksmith:Los Angeles,California,United States",
+  "at": 1783823011,
+  "data": {
+    "keyword": "key me locksmith",
+    "results": [
+      {
+        "url": "https://key.me/",
+        "title": "Key Me: Locksmith & Key Copy Services"
+      },
+      {
+        "url": "https://www.yelp.com/biz/keyme-locksmiths-los-angeles-13",
+        "title": "KEYME LOCKSMITHS - Updated July 2026"
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/",
+        "title": "KeyMe Locksmiths (@KeyMeInc)"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vMzx3RT7hQo",
+        "title": "KeyMe Locksmiths - Copy keys for home, office, vehicle, RFID ..."
+      },
+      {
+        "url": "https://copykeys.com/",
+        "title": "Key Copy Online | KeyMe Locksmiths"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DOeVAStktid/?hl=en",
+        "title": "KeyMe Locksmiths on Instagram: \"KeyMe is your one stop ..."
+      },
+      {
+        "url": "https://www.instagram.com/p/DNjCM2OBcHz/?hl=en",
+        "title": "Need a replacement key? KeyMe kiosks have your back. ..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=JZjn6YDpFPQ",
+        "title": "KeyMe Review: 6 DIY Steps to Copy Your Key Fast"
+      },
+      {
+        "url": "https://www.mapquest.com/us/oregon/keyme-locksmiths-521525783",
+        "title": "KeyMe Locksmiths, Portland, OR 97218, US"
+      },
+      {
+        "url": "https://keyme.com/",
+        "title": "KEYME.COM"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

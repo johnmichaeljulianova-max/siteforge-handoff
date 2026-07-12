@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Las Vegas,Nevada,United States",
+  "at": 1783821269,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Las+Vegas%2C+NV",
+        "title": "THE BEST 10 Plumbing in LAS VEGAS, NV"
+      },
+      {
+        "url": "https://www.goettl.com/location/las-vegas-nevada/plumbing-repair/",
+        "title": "Plumbing Repair Las Vegas NV | Fast, Reliable Fixes 24/7"
+      },
+      {
+        "url": "https://www.larkinplumbingservice.com/",
+        "title": "Larkin Plumbing - 24 Hour Plumbers in Las Vegas & Henderson"
+      },
+      {
+        "url": "https://homeguide.com/nv/north-las-vegas/plumbers/",
+        "title": "Find plumbers in North Las Vegas, NV"
+      },
+      {
+        "url": "https://anytimeplumbingvegas.com/",
+        "title": "anytime plumbing Las Vegas"
+      },
+      {
+        "url": "https://www.thumbtack.com/nv/las-vegas/plumbers",
+        "title": "The Best Plumbers in Las Vegas, NV"
+      },
+      {
+        "url": "https://365plumbingnv.com/",
+        "title": "365 Plumbing: #1 Las Vegas Plumber - 24/7 Plumbing Repair ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/lasvegas?hub=plumber",
+        "title": "las vegas plumbers"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Las_Vegas.NV.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/plumbing/las-vegas-nv/",
+        "title": "Find 14 Trusted plumbers in Las Vegas"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:roofing:Portland,Oregon,United States",
+  "at": 1783824587,
+  "data": {
+    "keyword": "roofing",
+    "results": [
+      {
+        "url": "https://www.flowroofing.us/",
+        "title": "Flow Roofing | Portland Oregon's Trusted Roofing Contractor"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Roofing+Companies&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Roofing Companies in Portland, OR"
+      },
+      {
+        "url": "https://www.homedepot.com/b/Building-Materials-Roofing/N-5yc1vZaq7m",
+        "title": "Roofing - The Home Depot"
+      },
+      {
+        "url": "https://www.thesuperiorroofers.com/",
+        "title": "Superior Roofing: Roofing Company | Portland, OR"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Roofing.Portland.OR.-12061.html",
+        "title": "Top-Rated Roofing Services Experts in Portland, OR"
+      },
+      {
+        "url": "https://allroofingeagle.com/",
+        "title": "All Roofing Eagle: Portland Roofing Services | 20+ Years of ..."
+      },
+      {
+        "url": "https://www.nrca.net/",
+        "title": "National Roofing Contractors Association Home - NRCA"
+      },
+      {
+        "url": "https://www.bbb.org/us/or/portland/category/roofing-contractors",
+        "title": "Roofing Contractors near Portland, OR"
+      },
+      {
+        "url": "https://www.allsurfacepdx.com/",
+        "title": "Beaverton Roofing Company | Roof Replacement & Repair in ..."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Roofing",
+        "title": "Roofing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

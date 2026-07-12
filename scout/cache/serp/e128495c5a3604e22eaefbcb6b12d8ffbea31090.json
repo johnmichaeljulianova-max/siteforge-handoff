@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair tucson:Tucson,Arizona,United States",
+  "at": 1783827783,
+  "data": {
+    "keyword": "ac repair tucson",
+    "results": [
+      {
+        "url": "https://www.goettl.com/location/tucson-arizona/",
+        "title": "Tucson's Trusted AC, Heating & Plumbing Team."
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Tucson%2C+AZ",
+        "title": "TOP 10 BEST Air Conditioning Repair in Tucson, AZ"
+      },
+      {
+        "url": "https://dandhac.com/",
+        "title": "D&H Air Conditioning & Heating & Plumbing | AC Repair ..."
+      },
+      {
+        "url": "https://azautoac.com/",
+        "title": "Arizona Auto Refrigeration | Tucson A/C & Heating Since 1954"
+      },
+      {
+        "url": "https://www.alaskanac.com/tucson-az/",
+        "title": "Cooling & Heating Services in Tucson, AZ"
+      },
+      {
+        "url": "https://www.firestonecompleteautocare.com/arizona/tucson/air-conditioning/",
+        "title": "Car A/C Repair in Tucson, AZ"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/tucson/",
+        "title": "AC Repair & HVAC Services in Tucson, AZ"
+      },
+      {
+        "url": "https://www.parkerandsons.com/tucson",
+        "title": "We're Not Your Average Joe!"
+      },
+      {
+        "url": "https://www.reddit.com/r/Tucson/comments/13f2vzm/what_are_some_good_hvac_companies_in_tucson/",
+        "title": "What are some good HVAC companies in tucson?"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/tucson/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Tucson, AZ"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

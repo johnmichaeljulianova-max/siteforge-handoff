@@ -1,0 +1,12 @@
+{
+  "key": "opr:aireserv.com",
+  "at": 1783821085,
+  "data": {
+    "domain": "aireserv.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.62,
+    "referringDomains": 425,
+    "asOf": "2026-06-01"
+  }
+}

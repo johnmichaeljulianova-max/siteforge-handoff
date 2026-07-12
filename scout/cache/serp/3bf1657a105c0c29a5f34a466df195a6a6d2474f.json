@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber redmond:Redmond,Washington,United States",
+  "at": 1783829039,
+  "data": {
+    "keyword": "plumber redmond",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Redmond%2C+WA+98052",
+        "title": "THE BEST 10 PLUMBING NEAR REDMOND, WA 98052"
+      },
+      {
+        "url": "https://www.reddit.com/r/redmond/comments/1r940x5/plumber_recommendation/",
+        "title": "Plumber recommendation : r/redmond"
+      },
+      {
+        "url": "https://www.benjaminfranklinplumbing.com/redmond/",
+        "title": "Redmond Plumbers"
+      },
+      {
+        "url": "https://www.beesplumbingandheating.com/service-area/redmond-wa-plumber/",
+        "title": "Redmond Plumber | Plumbing Services"
+      },
+      {
+        "url": "https://www.rotorooter.com/redmondwa/",
+        "title": "Redmond Plumbers: Emergency Plumbing Services"
+      },
+      {
+        "url": "https://bens.plumbing/areas/redmond/",
+        "title": "Redmond Plumbers - Plumbing Services by Ben's"
+      },
+      {
+        "url": "https://www.apolloplumbing.net/service-areas/redmond-wa-plumber/",
+        "title": "1 Redmond Plumbing Company & Contractors"
+      },
+      {
+        "url": "https://www.bbb.org/us/wa/redmond/category/plumber",
+        "title": "Plumber near Redmond, WA"
+      },
+      {
+        "url": "https://abvplumbing.com/plumber-in-redmond-wa/",
+        "title": "Plumber in Redmond, WA"
+      },
+      {
+        "url": "https://millcreekplumbing.com/locations/plumber-redmond/",
+        "title": "Plumber Redmond | Mill Creek Plumbing - Fast & Reliable ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

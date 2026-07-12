@@ -1,0 +1,12 @@
+{
+  "key": "opr:cityof.com",
+  "at": 1783828858,
+  "data": {
+    "domain": "cityof.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.31,
+    "referringDomains": 122,
+    "asOf": "2026-06-01"
+  }
+}

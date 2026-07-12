@@ -1,0 +1,12 @@
+{
+  "key": "opr:leecompany.com",
+  "at": 1783825252,
+  "data": {
+    "domain": "leecompany.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.49,
+    "referringDomains": 153,
+    "asOf": "2026-06-01"
+  }
+}

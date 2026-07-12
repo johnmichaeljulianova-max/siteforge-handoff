@@ -1,0 +1,4548 @@
+[
+ {
+  "metro": "Los Angeles",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 1300,
+    "pRank": 0.086,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 1000,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage repair",
+    "vol": 260,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 390,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 817,
+  "payHi": 1273,
+  "vol": 2950,
+  "calls": 2.6632485,
+  "lo": 2175.8740245000004,
+  "hi": 3390.3153405000003,
+  "roi": 100.99409489843751,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration companies",
+    "vol": 260,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 480,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage near me",
+    "vol": 140,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 590,
+    "pRank": 0.383,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 430,
+  "payHi": 670,
+  "vol": 1470,
+  "calls": 2.7578925000000005,
+  "lo": 1185.893775,
+  "hi": 1847.7879750000002,
+  "roi": 54.588770703125,
+  "thin": false
+ },
+ {
+  "metro": "Denver",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 590,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 210,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 110,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 624,
+  "payHi": 972,
+  "vol": 910,
+  "calls": 1.7335890000000003,
+  "lo": 1080.8927415,
+  "hi": 1684.1817135000001,
+  "roi": 49.666847257812506,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 4400,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 3600,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 1900,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "liftmaster garage door repair",
+    "vol": 480,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 43,
+  "payHi": 68,
+  "vol": 10380,
+  "calls": 23.563485000000004,
+  "lo": 1023.3621535500001,
+  "hi": 1594.5410299500002,
+  "roi": 46.970100947656256,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water damage restoration",
+    "vol": 260,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 720,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 796,
+  "payHi": 1240,
+  "vol": 980,
+  "calls": 1.1916630000000001,
+  "lo": 947.9679165000001,
+  "hi": 1477.0662885000002,
+  "roi": 43.435996085937504,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumber",
+    "vol": 3600,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "plumbers near me",
+    "vol": 3600,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "phoenix plumbing",
+    "vol": 2400,
+    "pRank": 0.543,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "emergency plumber",
+    "vol": 320,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 43,
+  "payHi": 67,
+  "vol": 9920,
+  "calls": 19.569132000000003,
+  "lo": 841.4726760000001,
+  "hi": 1311.1318440000002,
+  "roi": 38.44403168750001,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair near me",
+    "vol": 2900,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door companies near me",
+    "vol": 2400,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 880,
+    "pRank": 0.477,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair",
+    "vol": 1000,
+    "pRank": 0.553,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 43,
+  "payHi": 68,
+  "vol": 7180,
+  "calls": 17.839107000000002,
+  "lo": 774.7524170100002,
+  "hi": 1207.1723706900002,
+  "roi": 35.31651954734376,
+  "thin": false
+ },
+ {
+  "metro": "Dallas",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 2900,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 1600,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "air conditioning installation",
+    "vol": 480,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac servicing",
+    "vol": 390,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 58,
+  "payHi": 90,
+  "vol": 5370,
+  "calls": 12.1714065,
+  "lo": 706.5501473250001,
+  "hi": 1100.9037179250001,
+  "roi": 32.11953815585938,
+  "thin": false
+ },
+ {
+  "metro": "Minneapolis",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 1000,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 170,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 110,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 301,
+  "payHi": 469,
+  "vol": 1280,
+  "calls": 2.0642490000000002,
+  "lo": 621.3389490000001,
+  "hi": 968.1327810000001,
+  "roi": 28.125263234375,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 590,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 366,
+  "payHi": 570,
+  "vol": 590,
+  "calls": 1.5929999999999997,
+  "lo": 582.2414999999999,
+  "hi": 907.2134999999998,
+  "roi": 26.292570312499993,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "electrician",
+  "pages": [
+   {
+    "kw": "electrician near me",
+    "vol": 4400,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "electrician",
+    "vol": 5400,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "electrical contractor",
+    "vol": 880,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "electrical technician",
+    "vol": 170,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 34,
+  "payHi": 54,
+  "vol": 10850,
+  "calls": 16.754436000000005,
+  "lo": 576.3525984000001,
+  "hi": 898.0377696000003,
+  "roi": 26.016528050000005,
+  "thin": false
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 1600,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 1300,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "air conditioner installation near me",
+    "vol": 720,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac close to me",
+    "vol": 880,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 69,
+  "payHi": 107,
+  "vol": 4500,
+  "calls": 8.369361,
+  "lo": 575.8120368,
+  "hi": 897.1954992000002,
+  "roi": 25.991189225,
+  "thin": false
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair near me",
+    "vol": 1000,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair",
+    "vol": 1300,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 1000,
+    "pRank": 0.591,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door installation near me",
+    "vol": 320,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 52,
+  "payHi": 80,
+  "vol": 3620,
+  "calls": 9.696456,
+  "lo": 500.3371296,
+  "hi": 779.5950624000001,
+  "roi": 22.45330295,
+  "thin": false
+ },
+ {
+  "metro": "Austin",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 390,
+    "pRank": 0.103,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 110,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 170,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage near me",
+    "vol": 170,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 518,
+  "payHi": 807,
+  "vol": 840,
+  "calls": 0.9432225000000001,
+  "lo": 488.730738375,
+  "hi": 761.5106853750001,
+  "roi": 21.909253361328123,
+  "thin": false
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 2400,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "plumber",
+    "vol": 2400,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "24 hour plumber near me",
+    "vol": 140,
+    "pRank": 0.477,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "plumbing services",
+    "vol": 210,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 47,
+  "payHi": 74,
+  "vol": 5150,
+  "calls": 8.930493,
+  "lo": 422.41231890000006,
+  "hi": 658.1773341000002,
+  "roi": 18.8005774484375,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 14800,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 8100,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 12100,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 1300,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 9,
+  "payHi": 13,
+  "vol": 36300,
+  "calls": 48.813435,
+  "lo": 419.795541,
+  "hi": 654.1000290000002,
+  "roi": 18.677915984374998,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 320,
+    "pRank": 0.211,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 140,
+    "pRank": 0.097,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration service",
+    "vol": 170,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage near me",
+    "vol": 320,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 430,
+  "payHi": 670,
+  "vol": 950,
+  "calls": 0.9675765000000002,
+  "lo": 416.0578950000001,
+  "hi": 648.2762550000002,
+  "roi": 18.502713828125003,
+  "thin": false
+ },
+ {
+  "metro": "Dallas",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water damage restoration",
+    "vol": 320,
+    "pRank": 0.124,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 480,
+    "pRank": 0.118,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration dfw",
+    "vol": 210,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 110,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 387,
+  "payHi": 603,
+  "vol": 1120,
+  "calls": 1.0715265000000003,
+  "lo": 414.68075550000003,
+  "hi": 646.1304795000001,
+  "roi": 18.4381604140625,
+  "thin": false
+ },
+ {
+  "metro": "Seattle",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 260,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 260,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 110,
+    "pRank": 0.201,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration service",
+    "vol": 210,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 559,
+  "payHi": 871,
+  "vol": 840,
+  "calls": 0.6387480000000001,
+  "lo": 357.06013200000007,
+  "hi": 556.349508,
+  "roi": 15.737193687500001,
+  "thin": true
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair near me",
+    "vol": 2400,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair",
+    "vol": 4400,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "heating ventilation and air conditioning technician",
+    "vol": 1300,
+    "pRank": 0.144,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "ac repair company near me",
+    "vol": 170,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 22,
+  "payHi": 34,
+  "vol": 8270,
+  "calls": 16.106013000000004,
+  "lo": 346.27927950000003,
+  "hi": 539.5514355,
+  "roi": 15.2318412265625,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 9900,
+    "pRank": 0.487,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 5400,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 880,
+    "pRank": 0.508,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 4400,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 8,
+  "payHi": 12,
+  "vol": 20580,
+  "calls": 41.91036300000001,
+  "lo": 324.38620962,
+  "hi": 505.43897778,
+  "roi": 14.205603575937499,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold removal service",
+    "vol": 720,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 590,
+    "pRank": 0.269,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation service",
+    "vol": 480,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "professional mold removal",
+    "vol": 260,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 86,
+  "payHi": 134,
+  "vol": 2050,
+  "calls": 3.5668215000000005,
+  "lo": 306.746649,
+  "hi": 477.9540810000001,
+  "roi": 13.378749171875,
+  "thin": false
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 480,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 170,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 301,
+  "payHi": 469,
+  "vol": 650,
+  "calls": 1.000593,
+  "lo": 301.178493,
+  "hi": 469.27811700000007,
+  "roi": 13.117741859374998,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 8100,
+    "pRank": 0.279,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumber",
+    "vol": 8100,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "drain cleaning near me",
+    "vol": 880,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "emergency plumber",
+    "vol": 880,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 17960,
+  "calls": 16.678431000000003,
+  "lo": 286.86901320000004,
+  "hi": 446.98195080000005,
+  "roi": 12.446984993750002,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 2900,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "plumber",
+    "vol": 2400,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "emergency plumber near me",
+    "vol": 260,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "drain cleaning",
+    "vol": 590,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 41,
+  "payHi": 64,
+  "vol": 6150,
+  "calls": 6.8832675000000005,
+  "lo": 281.18147737500004,
+  "hi": 438.11997637500014,
+  "roi": 12.180381751953126,
+  "thin": false
+ },
+ {
+  "metro": "Dallas",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 4400,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 2900,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 480,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith",
+    "vol": 320,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 15,
+  "payHi": 24,
+  "vol": 8100,
+  "calls": 17.503101,
+  "lo": 270.87274014570005,
+  "hi": 422.05752534330014,
+  "roi": 11.69715969432969,
+  "thin": false
+ },
+ {
+  "metro": "Nashville",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 260,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 110,
+    "pRank": 0.211,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration service",
+    "vol": 320,
+    "pRank": 0.093,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 377,
+  "payHi": 588,
+  "vol": 690,
+  "calls": 0.7023555000000001,
+  "lo": 264.86528260500006,
+  "hi": 412.6970682450001,
+  "roi": 11.415560122109378,
+  "thin": true
+ },
+ {
+  "metro": "Minneapolis",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roofing companies near me",
+    "vol": 720,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roofing",
+    "vol": 720,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofer contractors",
+    "vol": 320,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roof repair near me",
+    "vol": 210,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 86,
+  "payHi": 134,
+  "vol": 1970,
+  "calls": 3.0771675000000003,
+  "lo": 264.6364050000001,
+  "hi": 412.3404450000001,
+  "roi": 11.404831484375004,
+  "thin": false
+ },
+ {
+  "metro": "Austin",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 1600,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 880,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 880,
+    "pRank": 0.522,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door technician",
+    "vol": 110,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 3470,
+  "calls": 9.434502,
+  "lo": 263.69433089999995,
+  "hi": 410.8725621000001,
+  "roi": 11.360671760937498,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 2900,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 2400,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 1300,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door co",
+    "vol": 320,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 6920,
+  "calls": 15.252480000000002,
+  "lo": 262.34265600000003,
+  "hi": 408.7664640000001,
+  "roi": 11.297312000000002,
+  "thin": false
+ },
+ {
+  "metro": "Nashville",
+  "trade": "electrician",
+  "pages": [
+   {
+    "kw": "electrician near me",
+    "vol": 880,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "electrician",
+    "vol": 1300,
+    "pRank": 0.518,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "emergency electrician near me",
+    "vol": 110,
+    "pRank": 0.232,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "electrical companies",
+    "vol": 210,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 45,
+  "payHi": 70,
+  "vol": 2500,
+  "calls": 5.520091500000001,
+  "lo": 249.23213122500002,
+  "hi": 388.3384370250002,
+  "roi": 10.682756151171876,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control",
+    "vol": 2400,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "cockroach exterminator",
+    "vol": 3600,
+    "pRank": 0.528,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 1300,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 7300,
+  "calls": 14.11542,
+  "lo": 242.785224,
+  "hi": 378.293256,
+  "roi": 10.380557374999999,
+  "thin": false
+ },
+ {
+  "metro": "Seattle",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roofer contractors",
+    "vol": 480,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roofing companies near me",
+    "vol": 390,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roofing",
+    "vol": 720,
+    "pRank": 0.279,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "slate roof",
+    "vol": 140,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 120,
+  "payHi": 188,
+  "vol": 1730,
+  "calls": 1.9813095000000005,
+  "lo": 238.54966380000002,
+  "hi": 371.6936622000001,
+  "roi": 10.182015490625002,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumber",
+    "vol": 2400,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumbers near me",
+    "vol": 1600,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "drain cleaning near me",
+    "vol": 140,
+    "pRank": 0.103,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "emergency plumber near me",
+    "vol": 210,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 43,
+  "payHi": 67,
+  "vol": 4350,
+  "calls": 5.525338500000001,
+  "lo": 237.58955550000005,
+  "hi": 370.19767950000005,
+  "roi": 10.137010414062502,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 590,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "heating ventilation and air conditioning technician",
+    "vol": 210,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "hvac companies near me",
+    "vol": 320,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 170,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 125,
+  "payHi": 194,
+  "vol": 1290,
+  "calls": 1.854171,
+  "lo": 231.21512370000002,
+  "hi": 360.2654253,
+  "roi": 9.838208923437502,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 3600,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 1900,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 2900,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 320,
+    "pRank": 0.601,
+    "grade": "WINNABLE"
+   }
+  ],
+  "payLo": 13,
+  "payHi": 20,
+  "vol": 8720,
+  "calls": 17.145414,
+  "lo": 221.17584060000002,
+  "hi": 344.6228214,
+  "roi": 9.367617528125,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 6600,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "plumber",
+    "vol": 5400,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "emergency plumber near me",
+    "vol": 390,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "emergency plumber",
+    "vol": 320,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 9,
+  "payHi": 13,
+  "vol": 12710,
+  "calls": 24.422706,
+  "lo": 210.03527160000002,
+  "hi": 327.2642604,
+  "roi": 8.84540335625,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation companies",
+    "vol": 480,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "professional mold removal",
+    "vol": 720,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 1300,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 110,
+  "payHi": 171,
+  "vol": 2500,
+  "calls": 1.9036710000000003,
+  "lo": 208.73752515,
+  "hi": 325.24219035000004,
+  "roi": 8.78457149140625,
+  "thin": false
+ },
+ {
+  "metro": "Minneapolis",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 4400,
+    "pRank": 0.533,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 1900,
+    "pRank": 0.553,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 880,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 260,
+    "pRank": 0.584,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 11,
+  "payHi": 17,
+  "vol": 7440,
+  "calls": 18.236493000000003,
+  "lo": 203.88399174,
+  "hi": 317.67970806000005,
+  "roi": 8.557062112812499,
+  "thin": false
+ },
+ {
+  "metro": "Seattle",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 720,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 880,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "garage door installation",
+    "vol": 170,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 720,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 52,
+  "payHi": 80,
+  "vol": 2490,
+  "calls": 3.9348045000000003,
+  "lo": 203.03591220000004,
+  "hi": 316.35828180000004,
+  "roi": 8.517308384375003,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control near me",
+    "vol": 1900,
+    "pRank": 0.383,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control",
+    "vol": 2400,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control services",
+    "vol": 1600,
+    "pRank": 0.383,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 5900,
+  "calls": 11.684475,
+  "lo": 200.97297,
+  "hi": 313.14393000000007,
+  "roi": 8.420607968750002,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair near me",
+    "vol": 1300,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "ac repair",
+    "vol": 1300,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac companies near me",
+    "vol": 390,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair service",
+    "vol": 140,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 43,
+  "payHi": 67,
+  "vol": 3130,
+  "calls": 4.662850500000001,
+  "lo": 200.50257150000004,
+  "hi": 312.4109835,
+  "roi": 8.398558039062502,
+  "thin": false
+ },
+ {
+  "metro": "Seattle",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 1900,
+    "pRank": 0.103,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumber",
+    "vol": 2400,
+    "pRank": 0.279,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "bee's plumbing",
+    "vol": 480,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "drain cleaning near me",
+    "vol": 110,
+    "pRank": 0.124,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 34,
+  "payHi": 54,
+  "vol": 4890,
+  "calls": 5.780673,
+  "lo": 198.8551512,
+  "hi": 309.84407280000005,
+  "roi": 8.3213352125,
+  "thin": false
+ },
+ {
+  "metro": "Austin",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 2900,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumber",
+    "vol": 2900,
+    "pRank": 0.072,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "emergency plumber",
+    "vol": 260,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 54,
+  "payHi": 84,
+  "vol": 6060,
+  "calls": 3.6942840000000006,
+  "lo": 198.56776500000004,
+  "hi": 309.39628500000003,
+  "roi": 8.307863984375,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roofer contractors",
+    "vol": 2400,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roofing companies near me",
+    "vol": 1300,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roofing companies",
+    "vol": 1300,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofing",
+    "vol": 2900,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 7900,
+  "calls": 11.400345000000002,
+  "lo": 196.08593400000004,
+  "hi": 305.52924600000006,
+  "roi": 8.191528156250001,
+  "thin": false
+ },
+ {
+  "metro": "Seattle",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 4400,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 2400,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 2900,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 320,
+    "pRank": 0.591,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 9,
+  "payHi": 15,
+  "vol": 10020,
+  "calls": 20.007009000000004,
+  "lo": 189.26630514000001,
+  "hi": 294.90331266000004,
+  "roi": 7.871858053437501,
+  "thin": false
+ },
+ {
+  "metro": "Denver",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 1300,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 1000,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 590,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door technician",
+    "vol": 140,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 3030,
+  "calls": 6.7661055,
+  "lo": 189.11264872499999,
+  "hi": 294.66389452500005,
+  "roi": 7.864655408984374,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 110,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 140,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 516,
+  "payHi": 804,
+  "vol": 250,
+  "calls": 0.35298450000000003,
+  "lo": 182.140002,
+  "hi": 283.79953800000004,
+  "roi": 7.53781259375,
+  "thin": true
+ },
+ {
+  "metro": "Seattle",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation companies",
+    "vol": 140,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 390,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal",
+    "vol": 260,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal specialist",
+    "vol": 260,
+    "pRank": 0.508,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 129,
+  "payHi": 201,
+  "vol": 1050,
+  "calls": 1.3157595,
+  "lo": 169.7329755,
+  "hi": 264.4676595,
+  "roi": 6.9562332265625,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 5400,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 3600,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac close to me",
+    "vol": 1900,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "heating ventilation and air conditioning technician",
+    "vol": 1000,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 11,
+  "payHi": 17,
+  "vol": 11900,
+  "calls": 14.859405,
+  "lo": 159.73860375000004,
+  "hi": 248.89503375,
+  "roi": 6.487747050781252,
+  "thin": false
+ },
+ {
+  "metro": "Salt Lake City",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 1000,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumber",
+    "vol": 880,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "drain cleaning near me",
+    "vol": 110,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumbing services",
+    "vol": 110,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 75,
+  "payHi": 117,
+  "vol": 2100,
+  "calls": 2.1086010000000006,
+  "lo": 158.67222525000003,
+  "hi": 247.23346725000005,
+  "roi": 6.437760558593752,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "electrician",
+  "pages": [
+   {
+    "kw": "electrician near me",
+    "vol": 1300,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "electrician",
+    "vol": 1600,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "electrical near me",
+    "vol": 140,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 34,
+  "payHi": 54,
+  "vol": 3040,
+  "calls": 4.494798,
+  "lo": 154.6210512,
+  "hi": 240.92117280000002,
+  "roi": 6.247861775000001,
+  "thin": false
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 1900,
+    "pRank": 0.518,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 720,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door service and repair",
+    "vol": 140,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 720,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 3480,
+  "calls": 8.794863,
+  "lo": 151.2716436,
+  "hi": 235.70232840000003,
+  "roi": 6.09085829375,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "key me locksmith",
+    "vol": 1600,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "locksmith near me",
+    "vol": 2900,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 1600,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 210,
+    "pRank": 0.601,
+    "grade": "WINNABLE"
+   }
+  ],
+  "payLo": 10,
+  "payHi": 15,
+  "vol": 6310,
+  "calls": 14.771839500000002,
+  "lo": 146.093492655,
+  "hi": 227.634046695,
+  "roi": 5.848132468203126,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "sub zero refrigerator repair",
+    "vol": 480,
+    "pRank": 0.383,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "appliance repair near me",
+    "vol": 1900,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "maytag washer repair",
+    "vol": 1000,
+    "pRank": 0.124,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "refrigerator repair",
+    "vol": 1600,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 4980,
+  "calls": 8.443908,
+  "lo": 145.2352176,
+  "hi": 226.29673440000005,
+  "roi": 5.807900825,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "plumbing",
+  "pages": [
+   {
+    "kw": "plumbers near me",
+    "vol": 1000,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "plumber",
+    "vol": 1000,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "emergency plumber near me",
+    "vol": 140,
+    "pRank": 0.242,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "economy plumbing",
+    "vol": 480,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 43,
+  "payHi": 67,
+  "vol": 2620,
+  "calls": 3.2814360000000002,
+  "lo": 141.101748,
+  "hi": 219.85621199999997,
+  "roi": 5.614144437499999,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 590,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "precise garage doors",
+    "vol": 320,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 390,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 390,
+    "pRank": 0.564,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 34,
+  "payHi": 54,
+  "vol": 1690,
+  "calls": 4.0414275,
+  "lo": 139.025106,
+  "hi": 216.62051400000004,
+  "roi": 5.51680184375,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "appliance repair near me",
+    "vol": 2400,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ge dishwasher repair",
+    "vol": 480,
+    "pRank": 0.103,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "refrigerator repair",
+    "vol": 1300,
+    "pRank": 0.518,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "appliance repair",
+    "vol": 1300,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 13,
+  "payHi": 20,
+  "vol": 5480,
+  "calls": 9.876933000000001,
+  "lo": 127.41243570000002,
+  "hi": 198.5263533,
+  "roi": 4.972457923437501,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water damage restoration",
+    "vol": 110,
+    "pRank": 0.518,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 210,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 215,
+  "payHi": 335,
+  "vol": 320,
+  "calls": 0.5835060000000001,
+  "lo": 125.45379000000001,
+  "hi": 195.47451000000004,
+  "roi": 4.88064640625,
+  "thin": true
+ },
+ {
+  "metro": "Boston",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "bed bug treatment",
+    "vol": 1000,
+    "pRank": 0.528,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "cockroach exterminator",
+    "vol": 590,
+    "pRank": 0.487,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control",
+    "vol": 390,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "rodent control",
+    "vol": 140,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2120,
+  "calls": 7.1691840000000004,
+  "lo": 123.3099648,
+  "hi": 192.1341312,
+  "roi": 4.7801546,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 1300,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 880,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "air conditioning installation",
+    "vol": 390,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "air conditioner installation near me",
+    "vol": 260,
+    "pRank": 0.093,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 2830,
+  "calls": 4.398916500000001,
+  "lo": 122.949716175,
+  "hi": 191.57281357500003,
+  "roi": 4.7632679457031255,
+  "thin": false
+ },
+ {
+  "metro": "Denver",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control",
+    "vol": 880,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control services",
+    "vol": 590,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 480,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "bed bug treatment",
+    "vol": 1300,
+    "pRank": 0.269,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 3250,
+  "calls": 6.941178000000001,
+  "lo": 119.38826159999999,
+  "hi": 186.02357040000004,
+  "roi": 4.596324762499999,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "phoenix pest control",
+    "vol": 1600,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control",
+    "vol": 1000,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 720,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 3320,
+  "calls": 6.871986,
+  "lo": 118.1981592,
+  "hi": 184.1692248,
+  "roi": 4.5405387125,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 720,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac close to me",
+    "vol": 480,
+    "pRank": 0.601,
+    "grade": "WINNABLE"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 320,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac companies near me",
+    "vol": 210,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 1730,
+  "calls": 4.177008000000001,
+  "lo": 116.74737360000002,
+  "hi": 181.90869840000002,
+  "roi": 4.472533137500001,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 1000,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 170,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 390,
+    "pRank": 0.072,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration service",
+    "vol": 110,
+    "pRank": 0.093,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 86,
+  "payHi": 134,
+  "vol": 1670,
+  "calls": 1.34244,
+  "lo": 115.44984000000001,
+  "hi": 179.88696,
+  "roi": 4.411711250000001,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair near me",
+    "vol": 2400,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair",
+    "vol": 2400,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "phoenix air conditioning repair",
+    "vol": 1300,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "phoenix air conditioning service",
+    "vol": 390,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 11,
+  "payHi": 17,
+  "vol": 6490,
+  "calls": 10.165270500000002,
+  "lo": 109.27665787500003,
+  "hi": 170.26828087500004,
+  "roi": 4.1223433378906265,
+  "thin": false
+ },
+ {
+  "metro": "Nashville",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 720,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 590,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door installation",
+    "vol": 210,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "precise garage doors",
+    "vol": 110,
+    "pRank": 0.528,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 1630,
+  "calls": 3.9086190000000007,
+  "lo": 109.24590105000001,
+  "hi": 170.22035745000005,
+  "roi": 4.120901611718751,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 1300,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 880,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "emergency garage door repair",
+    "vol": 260,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door installation",
+    "vol": 390,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 2830,
+  "calls": 3.823875000000001,
+  "lo": 106.87730625000003,
+  "hi": 166.52975625000005,
+  "roi": 4.009873730468752,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control services",
+    "vol": 720,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "termite control",
+    "vol": 880,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control",
+    "vol": 720,
+    "pRank": 0.674,
+    "grade": "WINNABLE"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2320,
+  "calls": 5.743584000000001,
+  "lo": 98.78964480000002,
+  "hi": 153.92805120000003,
+  "roi": 3.6307646000000005,
+  "thin": false
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 4400,
+    "pRank": 0.591,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 2400,
+    "pRank": 0.591,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 720,
+    "pRank": 0.601,
+    "grade": "WINNABLE"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 590,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 4,
+  "payHi": 7,
+  "vol": 8110,
+  "calls": 22.791433500000004,
+  "lo": 98.00316405,
+  "hi": 152.70260445,
+  "roi": 3.59389831484375,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "fire damage",
+  "pages": [
+   {
+    "kw": "fire damage clean up",
+    "vol": 110,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 516,
+  "payHi": 804,
+  "vol": 110,
+  "calls": 0.18621900000000005,
+  "lo": 96.08900400000003,
+  "hi": 149.72007600000003,
+  "roi": 3.5041720625000017,
+  "thin": true
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 4400,
+    "pRank": 0.601,
+    "grade": "WINNABLE"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 2400,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 590,
+    "pRank": 0.611,
+    "grade": "WINNABLE"
+   },
+   {
+    "kw": "car locksmith",
+    "vol": 320,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 4,
+  "payHi": 7,
+  "vol": 7710,
+  "calls": 22.334845500000004,
+  "lo": 96.03983565000001,
+  "hi": 149.64346485000004,
+  "roi": 3.5018672960937507,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "appliance repair near me",
+    "vol": 880,
+    "pRank": 0.528,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "whirlpool washer repair",
+    "vol": 590,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "dishwasher repair",
+    "vol": 320,
+    "pRank": 0.454,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "appliance repair",
+    "vol": 590,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2380,
+  "calls": 5.557018500000002,
+  "lo": 95.5807182,
+  "hi": 148.92809580000002,
+  "roi": 3.480346165625,
+  "thin": false
+ },
+ {
+  "metro": "Dallas",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "cockroach exterminator",
+    "vol": 1300,
+    "pRank": 0.508,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 1000,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control",
+    "vol": 1300,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 3600,
+  "calls": 5.55489,
+  "lo": 95.544108,
+  "hi": 148.87105200000002,
+  "roi": 3.4786300624999997,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roof repair",
+    "vol": 210,
+    "pRank": 0.362,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofing",
+    "vol": 1000,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roof leak repair",
+    "vol": 110,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roof inspection",
+    "vol": 140,
+    "pRank": 0.653,
+    "grade": "WINNABLE"
+   }
+  ],
+  "payLo": 37,
+  "payHi": 57,
+  "vol": 1460,
+  "calls": 2.5833060000000003,
+  "lo": 94.41983429999999,
+  "hi": 147.1192767,
+  "roi": 3.4259297328124996,
+  "thin": false
+ },
+ {
+  "metro": "Austin",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "cockroach exterminator",
+    "vol": 1000,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control",
+    "vol": 1000,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 720,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2720,
+  "calls": 5.328180000000001,
+  "lo": 91.64469600000001,
+  "hi": 142.79522400000002,
+  "roi": 3.2958451250000005,
+  "thin": false
+ },
+ {
+  "metro": "Salt Lake City",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 1300,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 1000,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 480,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 110,
+    "pRank": 0.595,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 15,
+  "payHi": 23,
+  "vol": 2890,
+  "calls": 6.0318225000000005,
+  "lo": 90.778928625,
+  "hi": 141.44623762500004,
+  "roi": 3.2552622792968755,
+  "thin": false
+ },
+ {
+  "metro": "Denver",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 3600,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 2900,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 1300,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 390,
+    "pRank": 0.622,
+    "grade": "WINNABLE"
+   }
+  ],
+  "payLo": 4,
+  "payHi": 7,
+  "vol": 8190,
+  "calls": 20.851281,
+  "lo": 89.6605083,
+  "hi": 139.70358270000003,
+  "roi": 3.2028363265625,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 1900,
+    "pRank": 0.564,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 1000,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 1900,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 170,
+    "pRank": 0.584,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 9,
+  "payHi": 13,
+  "vol": 4970,
+  "calls": 10.124630999999999,
+  "lo": 87.0718266,
+  "hi": 135.6700554,
+  "roi": 3.081491871875,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "water heater repair",
+    "vol": 1000,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water heater repair near me",
+    "vol": 880,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "heater repair near me",
+    "vol": 480,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "rheem tankless water heater repair",
+    "vol": 210,
+    "pRank": 0.055,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 22,
+  "payHi": 34,
+  "vol": 2570,
+  "calls": 3.993808500000001,
+  "lo": 85.86688275,
+  "hi": 133.79258475000003,
+  "roi": 3.02501012890625,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair",
+    "vol": 1600,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 320,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door service",
+    "vol": 140,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door service and repair",
+    "vol": 170,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2230,
+  "calls": 4.8258045,
+  "lo": 83.00383740000001,
+  "hi": 129.33156060000002,
+  "roi": 2.8908048781250004,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "electrician",
+  "pages": [
+   {
+    "kw": "electrician near me",
+    "vol": 590,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "electrician",
+    "vol": 590,
+    "pRank": 0.269,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "electrical companies",
+    "vol": 210,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 39,
+  "payHi": 60,
+  "vol": 1390,
+  "calls": 2.1400335000000004,
+  "lo": 82.81929645000001,
+  "hi": 129.04402005000003,
+  "roi": 2.8821545210937507,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation service",
+    "vol": 260,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 390,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 320,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal",
+    "vol": 140,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 64,
+  "payHi": 100,
+  "vol": 1110,
+  "calls": 1.2768030000000001,
+  "lo": 82.3537935,
+  "hi": 128.3187015,
+  "roi": 2.8603340703124998,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "water heater repair",
+    "vol": 720,
+    "pRank": 0.445,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "heater repair near me",
+    "vol": 210,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water heater repair near me",
+    "vol": 260,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "tankless water heater repair",
+    "vol": 110,
+    "pRank": 0.362,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 1300,
+  "calls": 2.8969875000000007,
+  "lo": 80.970800625,
+  "hi": 126.16380562500002,
+  "roi": 2.7955062792968746,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door repair near me",
+    "vol": 590,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair",
+    "vol": 590,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door opener repair",
+    "vol": 480,
+    "pRank": 0.418,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door service near me",
+    "vol": 140,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 1800,
+  "calls": 4.544199000000001,
+  "lo": 78.1602228,
+  "hi": 121.78453320000001,
+  "roi": 2.66376044375,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "exterminator near me",
+    "vol": 480,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 720,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "cockroach exterminator",
+    "vol": 260,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control",
+    "vol": 880,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2340,
+  "calls": 4.507965,
+  "lo": 77.53699800000001,
+  "hi": 120.81346200000002,
+  "roi": 2.6345467812500005,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold removal service",
+    "vol": 1300,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold inspections near me",
+    "vol": 880,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "mold removal specialist",
+    "vol": 480,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 22,
+  "payHi": 34,
+  "vol": 2660,
+  "calls": 3.5883540000000007,
+  "lo": 77.14961100000002,
+  "hi": 120.20985900000002,
+  "roi": 2.616388015625001,
+  "thin": false
+ },
+ {
+  "metro": "Austin",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 3600,
+    "pRank": 0.362,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 2400,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 260,
+    "pRank": 0.487,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith",
+    "vol": 210,
+    "pRank": 0.487,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 6,
+  "payHi": 10,
+  "vol": 6470,
+  "calls": 11.7656055,
+  "lo": 75.88815547499999,
+  "hi": 118.244335275,
+  "roi": 2.557257287890624,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roofing companies near me",
+    "vol": 720,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofers near me",
+    "vol": 720,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofing companies",
+    "vol": 320,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roof repair near me",
+    "vol": 260,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 22,
+  "payHi": 34,
+  "vol": 2020,
+  "calls": 3.5084610000000005,
+  "lo": 75.43191150000001,
+  "hi": 117.53344350000003,
+  "roi": 2.5358708515625006,
+  "thin": false
+ },
+ {
+  "metro": "Los Angeles",
+  "trade": "fire damage",
+  "pages": [
+   {
+    "kw": "fire damage restoration",
+    "vol": 320,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 146,
+  "payHi": 228,
+  "vol": 320,
+  "calls": 0.5084640000000001,
+  "lo": 74.33743680000002,
+  "hi": 115.82809920000004,
+  "roi": 2.484567350000001,
+  "thin": true
+ },
+ {
+  "metro": "Houston",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roofing companies near me",
+    "vol": 1300,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofers near me",
+    "vol": 1600,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roof repair",
+    "vol": 1000,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofer contractors",
+    "vol": 1000,
+    "pRank": 0.093,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 13,
+  "payHi": 20,
+  "vol": 4900,
+  "calls": 5.462820000000001,
+  "lo": 70.470378,
+  "hi": 109.802682,
+  "roi": 2.30329896875,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control",
+    "vol": 880,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 480,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "termite control",
+    "vol": 590,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 1950,
+  "calls": 4.0338045000000005,
+  "lo": 69.38143740000001,
+  "hi": 108.10596060000003,
+  "roi": 2.252254878125,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "refrigerator repair",
+    "vol": 590,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "samsung refrigerator repair",
+    "vol": 320,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "appliance repair near me",
+    "vol": 590,
+    "pRank": 0.497,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "refrigerator repair service",
+    "vol": 260,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 1760,
+  "calls": 4.0193010000000005,
+  "lo": 69.13197720000001,
+  "hi": 107.7172668,
+  "roi": 2.2405614312500006,
+  "thin": false
+ },
+ {
+  "metro": "Salt Lake City",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation",
+    "vol": 140,
+    "pRank": 0.144,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold inspections near me",
+    "vol": 110,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation near me",
+    "vol": 210,
+    "pRank": 0.093,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 260,
+    "pRank": 0.072,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 140,
+  "payHi": 218,
+  "vol": 720,
+  "calls": 0.49182750000000003,
+  "lo": 68.732893125,
+  "hi": 107.09543812500002,
+  "roi": 2.2218543652343756,
+  "thin": true
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "termites",
+    "vol": 1300,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 590,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "bed bug treatment",
+    "vol": 1000,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control",
+    "vol": 720,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 3610,
+  "calls": 3.9921480000000003,
+  "lo": 68.66494560000001,
+  "hi": 106.9895664,
+  "roi": 2.2186693250000005,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "furnace repair near me",
+    "vol": 260,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "furnace repair",
+    "vol": 480,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water heater repair",
+    "vol": 210,
+    "pRank": 0.543,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "furnace maintenance",
+    "vol": 170,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 32,
+  "payHi": 50,
+  "vol": 1120,
+  "calls": 2.1210255,
+  "lo": 68.40307237500001,
+  "hi": 106.58153137500001,
+  "roi": 2.2063940175781256,
+  "thin": false
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "professional mold removal",
+    "vol": 170,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "phoenix mold removal",
+    "vol": 170,
+    "pRank": 0.248,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 260,
+    "pRank": 0.072,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal",
+    "vol": 210,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 99,
+  "payHi": 154,
+  "vol": 810,
+  "calls": 0.6814755,
+  "lo": 67.39792695,
+  "hi": 105.01537455000003,
+  "roi": 2.15927782578125,
+  "thin": true
+ },
+ {
+  "metro": "Denver",
+  "trade": "roofing",
+  "pages": [
+   {
+    "kw": "roof repair",
+    "vol": 590,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roof repair near me",
+    "vol": 260,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "roofing contractors",
+    "vol": 480,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "roof leak repair",
+    "vol": 110,
+    "pRank": 0.518,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 45,
+  "payHi": 70,
+  "vol": 1440,
+  "calls": 1.4803965000000001,
+  "lo": 66.839901975,
+  "hi": 104.14589377500003,
+  "roi": 2.133120405078125,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "furnace repair",
+    "vol": 590,
+    "pRank": 0.601,
+    "grade": "WINNABLE"
+   },
+   {
+    "kw": "water heater repair near me",
+    "vol": 110,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "furnace maintenance",
+    "vol": 140,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 32,
+  "payHi": 50,
+  "vol": 840,
+  "calls": 2.053557,
+  "lo": 66.22721325,
+  "hi": 103.19123925000001,
+  "roi": 2.1044006210937503,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 2400,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "air conditioning installation",
+    "vol": 480,
+    "pRank": 0.456,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 1300,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "air conditioner installation near me",
+    "vol": 320,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 11,
+  "payHi": 17,
+  "vol": 4500,
+  "calls": 6.115626000000002,
+  "lo": 65.74297950000002,
+  "hi": 102.43673550000001,
+  "roi": 2.081702164062501,
+  "thin": false
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "appliance repair",
+    "vol": 1300,
+    "pRank": 0.528,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "lg dryer repair",
+    "vol": 210,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "refrigerator repair",
+    "vol": 480,
+    "pRank": 0.232,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "dryer repair",
+    "vol": 320,
+    "pRank": 0.57,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 13,
+  "payHi": 20,
+  "vol": 2310,
+  "calls": 4.937031000000001,
+  "lo": 63.68769990000001,
+  "hi": 99.23432310000003,
+  "roi": 1.9853609328125006,
+  "thin": false
+ },
+ {
+  "metro": "Salt Lake City",
+  "trade": "garage door",
+  "pages": [
+   {
+    "kw": "garage door opener repair",
+    "vol": 320,
+    "pRank": 0.508,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair",
+    "vol": 390,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage door repair near me",
+    "vol": 210,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "garage doors springs",
+    "vol": 110,
+    "pRank": 0.746,
+    "grade": "WINNABLE"
+   }
+  ],
+  "payLo": 28,
+  "payHi": 44,
+  "vol": 1030,
+  "calls": 2.2615065000000003,
+  "lo": 63.209106675,
+  "hi": 98.48860807500003,
+  "roi": 1.9629268753906248,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "bed bug pest control",
+    "vol": 590,
+    "pRank": 0.279,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control",
+    "vol": 1000,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "cockroach exterminator",
+    "vol": 1300,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 2890,
+  "calls": 3.6318645000000007,
+  "lo": 62.468069400000005,
+  "hi": 97.3339686,
+  "roi": 1.9281907531250002,
+  "thin": false
+ },
+ {
+  "metro": "Denver",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold removal",
+    "vol": 320,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 390,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation near me",
+    "vol": 110,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "mold remediation companies",
+    "vol": 140,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 64,
+  "payHi": 100,
+  "vol": 960,
+  "calls": 0.9291645,
+  "lo": 59.93111025,
+  "hi": 93.38103225,
+  "roi": 1.8092707929687504,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "fire damage",
+  "pages": [
+   {
+    "kw": "fire damage restoration",
+    "vol": 210,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 172,
+  "payHi": 268,
+  "vol": 210,
+  "calls": 0.322245,
+  "lo": 55.426140000000004,
+  "hi": 86.36166,
+  "roi": 1.5981003125000002,
+  "thin": true
+ },
+ {
+  "metro": "Tampa",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation near me",
+    "vol": 260,
+    "pRank": 0.103,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 320,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold inspections near me",
+    "vol": 210,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal",
+    "vol": 170,
+    "pRank": 0.072,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 108,
+  "payHi": 168,
+  "vol": 960,
+  "calls": 0.5153445,
+  "lo": 55.39953375,
+  "hi": 86.32020375,
+  "roi": 1.59685314453125,
+  "thin": true
+ },
+ {
+  "metro": "Nashville",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control",
+    "vol": 1000,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 480,
+    "pRank": 0.362,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 1480,
+  "calls": 3.013362,
+  "lo": 51.8298264,
+  "hi": 80.7581016,
+  "roi": 1.4295231125,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control",
+    "vol": 480,
+    "pRank": 0.674,
+    "grade": "WINNABLE"
+   },
+   {
+    "kw": "pest control services",
+    "vol": 320,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control companies",
+    "vol": 170,
+    "pRank": 0.466,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 970,
+  "calls": 2.8790190000000004,
+  "lo": 49.51912680000001,
+  "hi": 77.15770920000003,
+  "roi": 1.3212090687500004,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 1900,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 1600,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 210,
+    "pRank": 0.58,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "key me locksmith",
+    "vol": 720,
+    "pRank": 0.155,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 4,
+  "payHi": 7,
+  "vol": 4430,
+  "calls": 11.203829999999998,
+  "lo": 48.176469,
+  "hi": 75.065661,
+  "roi": 1.2582719843749999,
+  "thin": false
+ },
+ {
+  "metro": "Atlanta",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "dryer repair service",
+    "vol": 320,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "bosch dishwasher repair",
+    "vol": 320,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "appliance repair near me",
+    "vol": 480,
+    "pRank": 0.559,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 19,
+  "payHi": 30,
+  "vol": 1120,
+  "calls": 2.4116400000000002,
+  "lo": 46.66523400000001,
+  "hi": 72.710946,
+  "roi": 1.1874328437500004,
+  "thin": false
+ },
+ {
+  "metro": "Minneapolis",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control services",
+    "vol": 480,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "cockroach exterminator",
+    "vol": 480,
+    "pRank": 0.176,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control",
+    "vol": 590,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 1550,
+  "calls": 2.610927,
+  "lo": 44.907944400000005,
+  "hi": 69.9728436,
+  "roi": 1.1050598937500002,
+  "thin": false
+ },
+ {
+  "metro": "Boston",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "professional mold removal",
+    "vol": 140,
+    "pRank": 0.196,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 170,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal",
+    "vol": 140,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 390,
+    "pRank": 0.217,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 54,
+  "payHi": 84,
+  "vol": 840,
+  "calls": 0.8079390000000001,
+  "lo": 43.42672125000001,
+  "hi": 67.66489125000001,
+  "roi": 1.0356275585937502,
+  "thin": false
+ },
+ {
+  "metro": "Portland",
+  "trade": "hvac",
+  "pages": [
+   {
+    "kw": "ac repair",
+    "vol": 590,
+    "pRank": 0.352,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "ac repair near me",
+    "vol": 590,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "hvac close to me",
+    "vol": 390,
+    "pRank": 0.113,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "hvac repair",
+    "vol": 210,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 15,
+  "payHi": 23,
+  "vol": 1780,
+  "calls": 2.7993240000000004,
+  "lo": 42.1298262,
+  "hi": 65.64414780000001,
+  "roi": 0.9748356031249997,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "appliance repair near me",
+    "vol": 590,
+    "pRank": 0.227,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "refrigerator repair",
+    "vol": 390,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "samsung refrigerator repair",
+    "vol": 140,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "appliance repair",
+    "vol": 590,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 20,
+  "payHi": 31,
+  "vol": 1710,
+  "calls": 2.0766105,
+  "lo": 41.07535569000001,
+  "hi": 64.00113561,
+  "roi": 0.9254072979687503,
+  "thin": false
+ },
+ {
+  "metro": "San Diego",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation service",
+    "vol": 390,
+    "pRank": 0.103,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 390,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold inspections near me",
+    "vol": 110,
+    "pRank": 0.591,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 64,
+  "payHi": 100,
+  "vol": 890,
+  "calls": 0.6190965,
+  "lo": 39.93172425,
+  "hi": 62.219198250000005,
+  "roi": 0.8717995742187501,
+  "thin": true
+ },
+ {
+  "metro": "Seattle",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "cockroach exterminator",
+    "vol": 480,
+    "pRank": 0.093,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "pest control",
+    "vol": 720,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 390,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 1590,
+  "calls": 2.1951270000000003,
+  "lo": 37.7561844,
+  "hi": 58.829403600000006,
+  "roi": 0.76982114375,
+  "thin": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "water heater repair",
+    "vol": 480,
+    "pRank": 0.207,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water heater repair near me",
+    "vol": 390,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "furnace repair",
+    "vol": 880,
+    "pRank": 0.435,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "rinnai tankless water heater repair",
+    "vol": 170,
+    "pRank": 0.186,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 11,
+  "payHi": 17,
+  "vol": 1920,
+  "calls": 3.3636735000000004,
+  "lo": 36.159490125000005,
+  "hi": 56.341531125,
+  "roi": 0.6949760996093751,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold removal",
+    "vol": 260,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 260,
+    "pRank": 0.124,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 210,
+    "pRank": 0.29,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation service",
+    "vol": 170,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 22,
+  "payHi": 34,
+  "vol": 900,
+  "calls": 1.5290865000000002,
+  "lo": 32.87535975,
+  "hi": 51.22439775,
+  "roi": 0.54103248828125,
+  "thin": false
+ },
+ {
+  "metro": "Seattle",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "whirlpool washer repair",
+    "vol": 720,
+    "pRank": 0.124,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "refrigerator repair",
+    "vol": 590,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "whirlpool refrigerator repair",
+    "vol": 170,
+    "pRank": 0.124,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "appliance repair",
+    "vol": 480,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 13,
+  "payHi": 21,
+  "vol": 1960,
+  "calls": 2.2756635000000003,
+  "lo": 30.33459445500001,
+  "hi": 47.265530895000005,
+  "roi": 0.4219341150781254,
+  "thin": false
+ },
+ {
+  "metro": "Salt Lake City",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 110,
+    "pRank": 0.076,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 699,
+  "payHi": 1089,
+  "vol": 110,
+  "calls": 0.04138200000000001,
+  "lo": 28.915672500000007,
+  "hi": 45.05465250000001,
+  "roi": 0.35542214843750025,
+  "thin": true
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "water heater repair",
+    "vol": 480,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "furnace repair near me",
+    "vol": 210,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water heater repair near me",
+    "vol": 260,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "furnace repair",
+    "vol": 320,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 11,
+  "payHi": 17,
+  "vol": 1270,
+  "calls": 2.3333805000000005,
+  "lo": 25.083840375000005,
+  "hi": 39.084123375000004,
+  "roi": 0.17580501757812517,
+  "thin": false
+ },
+ {
+  "metro": "Dallas",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation companies",
+    "vol": 170,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold inspection",
+    "vol": 210,
+    "pRank": 0.539,
+    "grade": "HARD FIGHT"
+   }
+  ],
+  "payLo": 35,
+  "payHi": 54,
+  "vol": 380,
+  "calls": 0.6991380000000001,
+  "lo": 24.350976540000005,
+  "hi": 37.94221926000001,
+  "roi": 0.14145202531250015,
+  "thin": true
+ },
+ {
+  "metro": "Salt Lake City",
+  "trade": "pest",
+  "pages": [
+   {
+    "kw": "pest control",
+    "vol": 390,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "pest control near me",
+    "vol": 210,
+    "pRank": 0.414,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "bed bug pest control",
+    "vol": 210,
+    "pRank": 0.165,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 810,
+  "calls": 1.4010975,
+  "lo": 24.098877,
+  "hi": 37.549413,
+  "roi": 0.12963485937500002,
+  "thin": false
+ },
+ {
+  "metro": "Kansas City",
+  "trade": "locksmith",
+  "pages": [
+   {
+    "kw": "locksmith near me",
+    "vol": 1900,
+    "pRank": 0.394,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "locksmith",
+    "vol": 880,
+    "pRank": 0.238,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "car locksmith near me",
+    "vol": 140,
+    "pRank": 0.497,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "brandt locksmith",
+    "vol": 210,
+    "pRank": 0.259,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 4,
+  "payHi": 7,
+  "vol": 3130,
+  "calls": 5.576229,
+  "lo": 23.9777847,
+  "hi": 37.3607343,
+  "roi": 0.12395865781249996,
+  "thin": false
+ },
+ {
+  "metro": "Tampa",
+  "trade": "water damage",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 480,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 140,
+    "pRank": 0.082,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "water damage repair near me",
+    "vol": 110,
+    "pRank": 0.072,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 86,
+  "payHi": 134,
+  "vol": 730,
+  "calls": 0.240966,
+  "lo": 20.723076,
+  "hi": 32.289444,
+  "roi": -0.02860581250000003,
+  "thin": true
+ },
+ {
+  "metro": "Portland",
+  "trade": "appliance repair",
+  "pages": [
+   {
+    "kw": "maytag washer repair",
+    "vol": 260,
+    "pRank": 0.07,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "ge dishwasher repair",
+    "vol": 170,
+    "pRank": 0.269,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "appliance repair",
+    "vol": 390,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "kitchenaid dishwasher repair",
+    "vol": 170,
+    "pRank": 0.055,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 17,
+  "payHi": 27,
+  "vol": 990,
+  "calls": 1.0017315000000002,
+  "lo": 17.2297818,
+  "hi": 26.846404200000006,
+  "roi": -0.19235397812499996,
+  "thin": false
+ },
+ {
+  "metro": "Minneapolis",
+  "trade": "mold",
+  "pages": [
+   {
+    "kw": "mold remediation",
+    "vol": 320,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 480,
+    "pRank": 0.066,
+    "grade": "BRUTAL"
+   },
+   {
+    "kw": "mold remediation near me",
+    "vol": 110,
+    "pRank": 0.051,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 41,
+  "payHi": 64,
+  "vol": 910,
+  "calls": 0.26536950000000004,
+  "lo": 10.840344075000003,
+  "hi": 16.890768675000004,
+  "roi": -0.49185887148437485,
+  "thin": true
+ },
+ {
+  "metro": "Boston",
+  "trade": "heating",
+  "pages": [
+   {
+    "kw": "furnace maintenance",
+    "vol": 140,
+    "pRank": 0.342,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "water heater repair",
+    "vol": 110,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT"
+   },
+   {
+    "kw": "navien tankless water heater repair",
+    "vol": 140,
+    "pRank": 0.061,
+    "grade": "BRUTAL"
+   }
+  ],
+  "payLo": 22,
+  "payHi": 34,
+  "vol": 390,
+  "calls": 0.45950850000000004,
+  "lo": 9.879432750000001,
+  "hi": 15.39353475,
+  "roi": -0.5369015898437499,
+  "thin": true
+ }
+]

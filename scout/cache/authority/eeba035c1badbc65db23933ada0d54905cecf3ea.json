@@ -1,0 +1,12 @@
+{
+  "key": "opr:grahamac.com",
+  "at": 1783829052,
+  "data": {
+    "domain": "grahamac.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.11,
+    "referringDomains": 6,
+    "asOf": "2026-06-01"
+  }
+}

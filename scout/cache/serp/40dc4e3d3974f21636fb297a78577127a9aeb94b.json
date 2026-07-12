@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith near me:Boston,Massachusetts,United States",
+  "at": 1783823881,
+  "data": {
+    "keyword": "locksmith near me",
+    "results": [
+      {
+        "url": "https://bostonslocksmith.com/",
+        "title": "Bostons Locksmith: Locksmiths Boston, MA | 24 HR Locksmith ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=Boston%2C+MA",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN BOSTON, MA"
+      },
+      {
+        "url": "https://www.locksmith-boston.com/",
+        "title": "Brandy Auto Locksmith | Locksmith East Boston"
+      },
+      {
+        "url": "https://bostoncitylocksmith.com/",
+        "title": "Boston Locksmith | 4.9   | On-Site in 15-30 Min | Call Ray"
+      },
+      {
+        "url": "https://www.bostonmobilelocksmith.net/",
+        "title": "MOBILE LOCKSMITH"
+      },
+      {
+        "url": "https://hmslocksmith.com/",
+        "title": "Boston Locksmith | HMS Locksmith | Residential, Commercial ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/ma/boston/locksmiths",
+        "title": "The 10 Best Locksmiths in Boston, MA (with Free Estimates)"
+      },
+      {
+        "url": "https://www.popalock.com/franchise/boston-ma/",
+        "title": "Boston Locksmith Services"
+      },
+      {
+        "url": "https://www.dorchesterlocksmith.com/",
+        "title": "Dorchester Locksmith - Dorchester, MA"
+      },
+      {
+        "url": "https://www.dorchesterlocksmith.com/",
+        "title": "Dorchester Locksmith - Dorchester, MA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

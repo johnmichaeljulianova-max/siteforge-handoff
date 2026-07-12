@@ -1,0 +1,12 @@
+{
+  "key": "opr:standardpest.com",
+  "at": 1783827907,
+  "data": {
+    "domain": "standardpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.29,
+    "referringDomains": 11,
+    "asOf": "2026-06-01"
+  }
+}

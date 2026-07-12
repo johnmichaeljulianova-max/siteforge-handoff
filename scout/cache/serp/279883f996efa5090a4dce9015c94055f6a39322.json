@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control chicago:Chicago,Illinois,United States",
+  "at": 1783828202,
+  "data": {
+    "keyword": "pest control chicago",
+    "results": [
+      {
+        "url": "https://www.rosepestcontrol.com/",
+        "title": "Rose Pest Solutions: Chicagoland's Trusted Exterminators"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control+Companies&find_loc=Chicago%2C+IL",
+        "title": "Top 10 Best Pest Control Companies Near Chicago, Illinois"
+      },
+      {
+        "url": "https://fox-pest.com/locations/illinois/chicago/",
+        "title": "Chicago, IL Pest Control & Extermination Services"
+      },
+      {
+        "url": "https://rbpestsolutions.com/",
+        "title": "R.B. Pest Solutions: Pest Control Exterminators in Chicago, IL ..."
+      },
+      {
+        "url": "https://landmarkpest.com/",
+        "title": "Landmark Pest Management"
+      },
+      {
+        "url": "https://chem-wise.com/prices",
+        "title": "Pest Control Prices In Chicago"
+      },
+      {
+        "url": "https://www.smithereen.com/about/service-areas/illinois/chicago/",
+        "title": "Chicago Chicago Pest Control Services"
+      },
+      {
+        "url": "https://www.greenixpc.com/service-areas/illinois/chicago",
+        "title": "Pest Control Chicago"
+      },
+      {
+        "url": "https://www.epschicago.com/",
+        "title": "Eco Pest Solutions: Eco Friendly Pest Control in Chicago"
+      },
+      {
+        "url": "https://www.epschicago.com/",
+        "title": "Eco Pest Solutions: Eco Friendly Pest Control in Chicago"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

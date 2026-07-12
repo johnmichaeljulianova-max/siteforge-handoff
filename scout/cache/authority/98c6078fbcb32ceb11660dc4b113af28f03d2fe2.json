@@ -1,0 +1,12 @@
+{
+  "key": "opr:epa.gov",
+  "at": 1783820929,
+  "data": {
+    "domain": "epa.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.13,
+    "referringDomains": 56269,
+    "asOf": "2026-06-01"
+  }
+}

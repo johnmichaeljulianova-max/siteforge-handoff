@@ -1,0 +1,12 @@
+{
+  "key": "opr:certainteed.com",
+  "at": 1783821100,
+  "data": {
+    "domain": "certainteed.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.36,
+    "referringDomains": 1101,
+    "asOf": "2026-06-01"
+  }
+}

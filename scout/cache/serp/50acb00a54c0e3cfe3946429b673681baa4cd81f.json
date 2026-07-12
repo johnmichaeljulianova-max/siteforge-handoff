@@ -1,0 +1,54 @@
+{
+  "key": "serp:water restoration near me:Denver,Colorado,United States",
+  "at": 1783821930,
+  "data": {
+    "keyword": "water restoration near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Water+Damage+Restoration&find_loc=Denver%2C+CO",
+        "title": "TOP 10 BEST Water Damage Restoration in Denver, CO"
+      },
+      {
+        "url": "https://www.servpro.com/locations/co/denver-restoration",
+        "title": "Denver, Colorado Cleanup Repair and Construction Services"
+      },
+      {
+        "url": "https://americanwaterdamage.com/denver",
+        "title": "Denver CO 24/7 Water Damage Restoration Services"
+      },
+      {
+        "url": "https://abbottsfireandflood.com/denver-co-water-damage-restoration/",
+        "title": "Water Damage Restoration in Denver, CO"
+      },
+      {
+        "url": "https://restoration-denver.com/",
+        "title": "Colorado Cleanup Services, Inc. | Water | Fire | Mold | Trauma"
+      },
+      {
+        "url": "https://atirestoration.com/regional-offices/denver-co/",
+        "title": "Denver, CO Office"
+      },
+      {
+        "url": "https://rainbowrestores.com/locations/denver-co-restoration",
+        "title": "Restoration Services in Denver, CO"
+      },
+      {
+        "url": "https://deltadenver.com/water-and-flood-damage-repair-in-denver-front-range-co.html",
+        "title": "Water & Flood Damage Repair in Denver, Front Range, CO"
+      },
+      {
+        "url": "https://www.belfor.com/us/en/belfor-denver/",
+        "title": "Denver, Colorado Office | BELFOR USA"
+      },
+      {
+        "url": "https://www.bbb.org/us/co/denver/category/water-damage-restoration",
+        "title": "Water Damage Restoration near Denver, CO"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

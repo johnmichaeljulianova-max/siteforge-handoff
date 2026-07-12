@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Los Angeles,California,United States",
+  "at": 1783823029,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://deweypest.com/",
+        "title": "Dewey Pest Control & Termite Control Services | Est. 1929"
+      },
+      {
+        "url": "https://www.corkyspest.com/pest-control-los-angeles/",
+        "title": "Pest Control Services in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Pest Control in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.clarkpest.com/",
+        "title": "Clark Pest Control | Trusted Pest Control in California and ..."
+      },
+      {
+        "url": "https://www.westernexterminator.com/local-branches/california/los-angeles",
+        "title": "Pest control and exterminators in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.astepabovepestcontrol.com/",
+        "title": "A Step Above Pest Control & Termite: Los Angeles Pest ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Los_Angeles.CA.-12057.html",
+        "title": "Top-Rated Pest Control Services Experts in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.pestboard.ca.gov/",
+        "title": "Department of Consumer Affairs Structural Pest Control Board"
+      },
+      {
+        "url": "https://www.facebook.com/pestsolutionsca/",
+        "title": "Pest Solutions Termite & Pest Control | South Gate CA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pest_control",
+        "title": "Pest control"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:pestmaster.com",
+  "at": 1783823397,
+  "data": {
+    "domain": "pestmaster.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.73,
+    "referringDomains": 38,
+    "asOf": "2026-06-01"
+  }
+}

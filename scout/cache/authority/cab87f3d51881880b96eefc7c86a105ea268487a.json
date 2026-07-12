@@ -1,0 +1,12 @@
+{
+  "key": "opr:brla.gov",
+  "at": 1783828470,
+  "data": {
+    "domain": "brla.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.02,
+    "referringDomains": 431,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:networx.com",
+  "at": 1783822884,
+  "data": {
+    "domain": "networx.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.52,
+    "referringDomains": 532,
+    "asOf": "2026-06-01"
+  }
+}

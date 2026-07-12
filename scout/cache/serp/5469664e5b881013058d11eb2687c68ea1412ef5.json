@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Seattle,Washington,United States",
+  "at": 1783823497,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Seattle%2C+WA",
+        "title": "THE BEST 10 PLUMBING IN SEATTLE, WA"
+      },
+      {
+        "url": "https://www.rotorooter.com/seattle/",
+        "title": "24/7 Emergency Plumbers - Seattle"
+      },
+      {
+        "url": "https://www.thumbtack.com/wa/seattle/plumbers",
+        "title": "The Best Plumbers in Seattle, WA"
+      },
+      {
+        "url": "https://oneillplumbing.com/homepage/",
+        "title": "O'Neill Plumbing | Trusted West Seattle Plumbers Since 1917"
+      },
+      {
+        "url": "https://www.beesplumbingandheating.com/",
+        "title": "Seattle Plumbing Services, 24/7 Emergency Plumber"
+      },
+      {
+        "url": "https://www.bestpickreports.com/plumbers/seattle",
+        "title": "Best Plumbing Companies in Seattle, WA"
+      },
+      {
+        "url": "https://pioneerplumbing.biz/",
+        "title": "Pioneer Plumbing: Licensed Seattle Plumbers & Sewer Services"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Seattle.WA.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Seattle, WA"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/plumbing/local-plumbers/plumbers-seattle-wa/",
+        "title": "Find The Best Plumbers In Seattle, WA"
+      },
+      {
+        "url": "https://pioneerplumbing.biz/",
+        "title": "Pioneer Plumbing: Licensed Seattle Plumbers & Sewer Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 6
+    }
+  }
+}

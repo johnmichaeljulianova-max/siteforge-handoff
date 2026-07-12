@@ -1,0 +1,12 @@
+{
+  "key": "opr:bonney.com",
+  "at": 1783827867,
+  "data": {
+    "domain": "bonney.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.88,
+    "referringDomains": 44,
+    "asOf": "2026-06-01"
+  }
+}

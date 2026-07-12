@@ -1,0 +1,12 @@
+{
+  "key": "opr:a1hc.com",
+  "at": 1783828239,
+  "data": {
+    "domain": "a1hc.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.24,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

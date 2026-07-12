@@ -1,0 +1,12 @@
+{
+  "key": "opr:expertise.com",
+  "at": 1783822385,
+  "data": {
+    "domain": "expertise.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.86,
+    "referringDomains": 2571,
+    "asOf": "2026-06-01"
+  }
+}

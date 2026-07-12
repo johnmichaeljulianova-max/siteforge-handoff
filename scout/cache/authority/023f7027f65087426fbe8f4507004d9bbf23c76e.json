@@ -1,0 +1,12 @@
+{
+  "key": "opr:merriam-webster.com",
+  "at": 1783829502,
+  "data": {
+    "domain": "merriam-webster.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.93,
+    "referringDomains": 29957,
+    "asOf": "2026-06-01"
+  }
+}

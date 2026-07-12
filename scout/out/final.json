@@ -1,0 +1,750 @@
+[
+ {
+  "metro": "Los Angeles",
+  "pages": [
+   {
+    "kw": "mold remediation companies",
+    "vol": 480,
+    "pRank": 0.186,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 110,
+    "lo": 48.4582824,
+    "hi": 75.50476560000001,
+    "cov": 1.0
+   },
+   {
+    "kw": "professional mold removal",
+    "vol": 720,
+    "pRank": 0.3,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 110,
+    "lo": 117.23778,
+    "hi": 182.67282000000006,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 1300,
+    "pRank": 0.086,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 817,
+    "lo": 452.13597,
+    "hi": 704.4909299999999,
+    "cov": 0.9
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 1300,
+    "pRank": 0.061,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 110,
+    "lo": 43.04146275,
+    "hi": 67.06460475000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 1000,
+    "pRank": 0.196,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 817,
+    "lo": 792.6534,
+    "hi": 1235.0646000000002,
+    "cov": 1.0
+   }
+  ],
+  "lo": 1453.5268951500002,
+  "hi": 2264.7977203500004,
+  "roi": 67.13407321015626,
+  "calls": 3.4272810000000002
+ },
+ {
+  "metro": "Denver",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 590,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 624,
+    "lo": 584.51909175,
+    "hi": 910.7623057500001,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal",
+    "vol": 320,
+    "pRank": 0.176,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 17.981568000000003,
+    "hi": 28.017792000000004,
+    "cov": 1.0
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 210,
+    "pRank": 0.549,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 624,
+    "lo": 355.82240925,
+    "hi": 554.4209632500001,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 390,
+    "pRank": 0.176,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 21.915036,
+    "hi": 34.146684,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation near me",
+    "vol": 110,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 11.273600250000003,
+    "hi": 17.565842250000003,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation companies",
+    "vol": 140,
+    "pRank": 0.196,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 8.760906,
+    "hi": 13.650714,
+    "cov": 1.0
+   }
+  ],
+  "lo": 1000.27261125,
+  "hi": 1558.5643012500004,
+  "roi": 45.88777865234375,
+  "calls": 2.4373305000000003
+ },
+ {
+  "metro": "Atlanta",
+  "pages": [
+   {
+    "kw": "mold removal service",
+    "vol": 720,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 86,
+    "lo": 130.26420000000002,
+    "hi": 202.96980000000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 590,
+    "pRank": 0.269,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 86,
+    "lo": 67.562847,
+    "hi": 105.27234300000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation service",
+    "vol": 480,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 86,
+    "lo": 67.63521600000001,
+    "hi": 105.38510400000003,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 260,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 430,
+    "lo": 206.42193000000003,
+    "hi": 321.63417000000004,
+    "cov": 1.0
+   },
+   {
+    "kw": "professional mold removal",
+    "vol": 260,
+    "pRank": 0.373,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 86,
+    "lo": 41.284386000000005,
+    "hi": 64.326834,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal",
+    "vol": 390,
+    "pRank": 0.165,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 86,
+    "lo": 27.393795000000004,
+    "hi": 42.683355000000006,
+    "cov": 1.0
+   }
+  ],
+  "lo": 540.562374,
+  "hi": 842.2716060000001,
+  "roi": 24.338861281249997,
+  "calls": 4.365405000000001
+ },
+ {
+  "metro": "Minneapolis",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 1000,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 301,
+    "lo": 484.23375000000004,
+    "hi": 754.5037500000001,
+    "cov": 0.9
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 320,
+    "pRank": 0.051,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 41,
+    "lo": 3.3000264000000006,
+    "hi": 5.141901600000001,
+    "cov": 0.9
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 480,
+    "pRank": 0.066,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 41,
+    "lo": 6.405933600000002,
+    "hi": 9.981338400000004,
+    "cov": 0.9
+   },
+   {
+    "kw": "mold remediation near me",
+    "vol": 110,
+    "pRank": 0.051,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 41,
+    "lo": 1.134384075,
+    "hi": 1.7675286750000003,
+    "cov": 1.0
+   }
+  ],
+  "lo": 495.07409407500006,
+  "hi": 771.3945186750001,
+  "roi": 22.206598159765626,
+  "calls": 1.8741195000000002
+ },
+ {
+  "metro": "Seattle",
+  "pages": [
+   {
+    "kw": "mold remediation companies",
+    "vol": 140,
+    "pRank": 0.217,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 129,
+    "lo": 19.399148999999998,
+    "hi": 30.226580999999996,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 390,
+    "pRank": 0.155,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 129,
+    "lo": 38.600347500000005,
+    "hi": 60.14472750000001,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal",
+    "vol": 260,
+    "pRank": 0.165,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 129,
+    "lo": 27.393795000000004,
+    "hi": 42.683355000000006,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 260,
+    "pRank": 0.186,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 559,
+    "lo": 133.814538,
+    "hi": 208.501722,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal specialist",
+    "vol": 260,
+    "pRank": 0.508,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 129,
+    "lo": 84.339684,
+    "hi": 131.41299600000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 720,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 129,
+    "lo": 147.58167600000004,
+    "hi": 229.95284400000006,
+    "cov": 1.0
+   }
+  ],
+  "lo": 451.12918950000005,
+  "hi": 702.9222255000001,
+  "roi": 20.1466807578125,
+  "calls": 2.6991855000000005
+ },
+ {
+  "metro": "Dallas",
+  "pages": [
+   {
+    "kw": "mold remediation companies",
+    "vol": 170,
+    "pRank": 0.165,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 35,
+    "lo": 4.836058425,
+    "hi": 7.535253825000001,
+    "cov": 1.0
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 320,
+    "pRank": 0.124,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 387,
+    "lo": 76.01299200000001,
+    "hi": 118.43884800000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 480,
+    "pRank": 0.118,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 387,
+    "lo": 108.502416,
+    "hi": 169.061904,
+    "cov": 0.9
+   },
+   {
+    "kw": "water damage restoration dfw",
+    "vol": 210,
+    "pRank": 0.404,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 387,
+    "lo": 162.52374600000002,
+    "hi": 253.23467400000004,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal near me",
+    "vol": 90,
+    "pRank": 0.528,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 35,
+    "lo": 8.19285192,
+    "hi": 12.765606480000002,
+    "cov": 1.0
+   }
+  ],
+  "lo": 360.06806434500004,
+  "hi": 561.0362863050001,
+  "roi": 15.878190516171879,
+  "calls": 1.2708135
+ },
+ {
+  "metro": "San Diego",
+  "pages": [
+   {
+    "kw": "water damage restoration",
+    "vol": 260,
+    "pRank": 0.325,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 796,
+    "lo": 332.73776250000003,
+    "hi": 518.4518625000001,
+    "cov": 0.9
+   },
+   {
+    "kw": "mold remediation service",
+    "vol": 390,
+    "pRank": 0.103,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 12.825276750000002,
+    "hi": 19.983570750000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 390,
+    "pRank": 0.051,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 6.350379750000001,
+    "hi": 9.894777750000001,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation near me",
+    "vol": 70,
+    "pRank": 0.082,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 1.8326385,
+    "hi": 2.8555065,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation companies",
+    "vol": 140,
+    "pRank": 0.061,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 64,
+    "lo": 2.7266084999999998,
+    "hi": 4.2484364999999995,
+    "cov": 1.0
+   }
+  ],
+  "lo": 356.472666,
+  "hi": 555.4341540000001,
+  "roi": 15.709656218750002,
+  "calls": 0.7862580000000001
+ },
+ {
+  "metro": "Austin",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 390,
+    "pRank": 0.103,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 518,
+    "lo": 103.02972322500001,
+    "hi": 160.53468502500004,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 110,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 518,
+    "lo": 87.46112925000001,
+    "hi": 136.27664325000003,
+    "cov": 1.0
+   },
+   {
+    "kw": "water mitigation",
+    "vol": 90,
+    "pRank": 0.425,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 518,
+    "lo": 98.105225625,
+    "hi": 152.86163062500003,
+    "cov": 1.0
+   },
+   {
+    "kw": "water damage repair",
+    "vol": 70,
+    "pRank": 0.31,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 518,
+    "lo": 55.657082249999995,
+    "hi": 86.72150025,
+    "cov": 1.0
+   }
+  ],
+  "lo": 344.25316035,
+  "hi": 536.3944591500001,
+  "roi": 15.136866891406248,
+  "calls": 0.6643890000000001
+ },
+ {
+  "metro": "Phoenix",
+  "pages": [
+   {
+    "kw": "professional mold removal",
+    "vol": 170,
+    "pRank": 0.207,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 99,
+    "lo": 31.322618999999996,
+    "hi": 48.80501100000001,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 320,
+    "pRank": 0.211,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 430,
+    "lo": 143.71632000000002,
+    "hi": 223.93008000000006,
+    "cov": 0.9
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 260,
+    "pRank": 0.072,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 99,
+    "lo": 9.1644696,
+    "hi": 14.279522400000003,
+    "cov": 1.0
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 140,
+    "pRank": 0.097,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 430,
+    "lo": 28.90503,
+    "hi": 45.038070000000005,
+    "cov": 0.9
+   },
+   {
+    "kw": "water restoration companies",
+    "vol": 90,
+    "pRank": 0.201,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 430,
+    "lo": 38.50456500000001,
+    "hi": 59.99548500000001,
+    "cov": 0.8
+   },
+   {
+    "kw": "mold removal",
+    "vol": 210,
+    "pRank": 0.061,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 99,
+    "lo": 6.27119955,
+    "hi": 9.771403950000003,
+    "cov": 1.0
+   }
+  ],
+  "lo": 257.88420315,
+  "hi": 401.8195723500001,
+  "roi": 11.088322022656252,
+  "calls": 0.8212545000000001
+ },
+ {
+  "metro": "Boston",
+  "pages": [
+   {
+    "kw": "water restoration near me",
+    "vol": 110,
+    "pRank": 0.227,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 516,
+    "lo": 63.778374000000014,
+    "hi": 99.37560600000002,
+    "cov": 0.8
+   },
+   {
+    "kw": "professional mold removal",
+    "vol": 140,
+    "pRank": 0.196,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 54,
+    "lo": 7.3007550000000005,
+    "hi": 11.375595,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 170,
+    "pRank": 0.165,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 54,
+    "lo": 7.463053125000001,
+    "hi": 11.628478125,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal",
+    "vol": 140,
+    "pRank": 0.165,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 54,
+    "lo": 6.1460437500000005,
+    "hi": 9.57639375,
+    "cov": 1.0
+   },
+   {
+    "kw": "water damage restoration",
+    "vol": 140,
+    "pRank": 0.331,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 516,
+    "lo": 118.361628,
+    "hi": 184.423932,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 390,
+    "pRank": 0.217,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 54,
+    "lo": 22.516869375000006,
+    "hi": 35.084424375000005,
+    "cov": 1.0
+   }
+  ],
+  "lo": 225.56672325,
+  "hi": 351.4644292500001,
+  "roi": 9.57344015234375,
+  "calls": 1.1609235000000002
+ },
+ {
+  "metro": "Kansas City",
+  "pages": [
+   {
+    "kw": "water damage restoration",
+    "vol": 110,
+    "pRank": 0.518,
+    "grade": "HARD FIGHT",
+    "trade": "water damage",
+    "payLo": 215,
+    "lo": 60.64096500000001,
+    "hi": 94.48708500000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "water restoration near me",
+    "vol": 210,
+    "pRank": 0.29,
+    "grade": "BRUTAL",
+    "trade": "water damage",
+    "payLo": 215,
+    "lo": 64.812825,
+    "hi": 100.98742500000002,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal",
+    "vol": 260,
+    "pRank": 0.259,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 22,
+    "lo": 13.03029,
+    "hi": 20.30301,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold removal service",
+    "vol": 260,
+    "pRank": 0.124,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 22,
+    "lo": 3.4311420000000004,
+    "hi": 5.346198,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation",
+    "vol": 210,
+    "pRank": 0.29,
+    "grade": "BRUTAL",
+    "trade": "mold",
+    "payLo": 22,
+    "lo": 6.481282500000001,
+    "hi": 10.0987425,
+    "cov": 1.0
+   },
+   {
+    "kw": "mold remediation companies",
+    "vol": 90,
+    "pRank": 0.321,
+    "grade": "HARD FIGHT",
+    "trade": "mold",
+    "payLo": 22,
+    "lo": 3.0746182500000008,
+    "hi": 4.790684250000001,
+    "cov": 1.0
+   }
+  ],
+  "lo": 151.47112275,
+  "hi": 236.01314475,
+  "roi": 6.100208878906249,
+  "calls": 1.5208875000000002
+ }
+]

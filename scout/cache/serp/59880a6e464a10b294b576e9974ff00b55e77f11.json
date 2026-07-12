@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith:Los Angeles,California,United States",
+  "at": 1783823007,
+  "data": {
+    "keyword": "locksmith",
+    "results": [
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/locksmiths",
+        "title": "Locksmiths near Los Angeles, CA"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=Los+Angeles%2C+CA",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN LOS ANGELES, CA"
+      },
+      {
+        "url": "https://angel-locksmith.com/",
+        "title": "Angel Locksmith | 24/7 Emergency Locksmith Services ..."
+      },
+      {
+        "url": "https://westsidelock.com/",
+        "title": "Westside Lock & Key - Los Angeles"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ljDI_vFeJCY",
+        "title": "North Hollywood locksmith business at risk of losing permit"
+      },
+      {
+        "url": "https://www.losangeleslocksmith.me/",
+        "title": "Los Angeles Locksmith"
+      },
+      {
+        "url": "https://www.yelp.com/biz/the-locksmith-guys-los-angeles",
+        "title": "THE LOCKSMITH GUYS - Updated July 2026"
+      },
+      {
+        "url": "https://www.dca.ca.gov/publications/locksmith_tips.html",
+        "title": "Consumer Tips for Hiring a Locksmith"
+      },
+      {
+        "url": "https://key.me/kiosks/california/los-angeles/hollywood/make-keys-hollywood-ca",
+        "title": "24/7 Locksmith Services in LOS ANGELES, CA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Locksmithing",
+        "title": "Locksmithing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

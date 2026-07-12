@@ -1,0 +1,54 @@
+{
+  "key": "serp:24 hour plumber near me:Las Vegas,Nevada,United States",
+  "at": 1783824724,
+  "data": {
+    "keyword": "24 hour plumber near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=24+Hour+Plumber&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST 24 Hour Plumber in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.goettl.com/location/las-vegas-nevada/las-vegas-emergency-plumber/",
+        "title": "Emergency Plumber Services Las Vegas"
+      },
+      {
+        "url": "https://www.precisionplumbinglv.com/",
+        "title": "Plumber Las Vegas - Precision Plumbing - Las Vegas Plumbing"
+      },
+      {
+        "url": "https://sincityplumbing.com/las-vegas-24-7-emergency-plumbing/",
+        "title": "Las Vegas 24/7 Emergency Plumbing"
+      },
+      {
+        "url": "https://monkeywrenchlv.com/",
+        "title": "Expert Plumber Las Vegas | 24/7 Emergency Plumbing Services"
+      },
+      {
+        "url": "https://nrs.vegas/info/plumbing-services",
+        "title": "Plumbing & Drain Services in Las Vegas | Available 24/7"
+      },
+      {
+        "url": "https://www.larkinplumbingservice.com/",
+        "title": "Larkin Plumbing - 24 Hour Plumbers in Las Vegas & Henderson"
+      },
+      {
+        "url": "https://www.rotorooter.com/lasvegas/",
+        "title": "Emergency Plumbing & Drain Services in Las Vegas"
+      },
+      {
+        "url": "https://fastplumbinglv.com/24-7-plumbing-services-fast-plumbing-las-vegas/",
+        "title": "24/7 Plumbing Services in Las Vegas"
+      },
+      {
+        "url": "https://www.citywideplumbinglv.com/",
+        "title": "City Wide Plumbing Las Vegas: Plumbers Las Vegas"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

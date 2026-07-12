@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair:Las Vegas,Nevada,United States",
+  "at": 1783821287,
+  "data": {
+    "keyword": "ac repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Air Conditioning Repair in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.goettl.com/location/las-vegas-nevada/ac-repair/",
+        "title": "AC Repair Las Vegas | Reliable Cooling Service from ..."
+      },
+      {
+        "url": "https://www.buenosairesac.com/north-las-vegas-hvac",
+        "title": "North Las Vegas HVAC – AC Repair & Emergency Service"
+      },
+      {
+        "url": "https://www.mrcoolaclv.com/",
+        "title": "Mr. Cool Heating & Air Conditioning"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/NV/las-vegas/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.johnnys.vegas/air-conditioning/ac-repair-maintenance?srsltid=AfmBOorazvEhlu5nezPMGq68uOTwO2JBxCpdpQAhpttI_o2FaR0GfDTH",
+        "title": "AC Repair & Maintenance in Las Vegas, NV"
+      },
+      {
+        "url": "https://hvacrecord.com/las-vegas/ac-repair",
+        "title": "Las Vegas AC Repair: 46 Public Profiles | HVAC Record"
+      },
+      {
+        "url": "https://airsupplyinclv.com/",
+        "title": "HVAC Services in Las Vegas & Henderson | Air Supply Inc."
+      },
+      {
+        "url": "https://www.eliteheatingandacrepair.com/",
+        "title": "AC Repair Las Vegas - AC Service | Elite Air Conditioning"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/las-vegas/",
+        "title": "Las Vegas AC Repair & HVAC Services | One Hour®"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

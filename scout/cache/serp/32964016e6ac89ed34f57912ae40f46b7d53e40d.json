@@ -1,0 +1,54 @@
+{
+  "key": "serp:key me locksmith:Houston,Texas,United States",
+  "at": 1783825151,
+  "data": {
+    "keyword": "key me locksmith",
+    "results": [
+      {
+        "url": "https://key.me/",
+        "title": "Key Me: Locksmith & Key Copy Services"
+      },
+      {
+        "url": "https://www.yelp.com/biz/keyme-locksmiths-houston-15",
+        "title": "KEYME LOCKSMITHS - Updated July 2026"
+      },
+      {
+        "url": "https://www.facebook.com/405356323411222/",
+        "title": "KeyMe Locksmiths | Houston TX"
+      },
+      {
+        "url": "https://www.mapquest.com/us/texas/keyme-locksmiths-416641486",
+        "title": "KeyMe Locksmiths, 1701 West Alabama St, Houston, TX ..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vMzx3RT7hQo",
+        "title": "KeyMe Locksmiths - Copy keys for home, office, vehicle, RFID ..."
+      },
+      {
+        "url": "https://copykeys.com/",
+        "title": "Key Copy Online | KeyMe Locksmiths"
+      },
+      {
+        "url": "https://www.mapquest.com/us/texas/keyme-locksmiths-521481270",
+        "title": "KeyMe Locksmiths - Cypress, TX"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DOeVAStktid/?hl=en",
+        "title": "KeyMe Locksmiths on Instagram: \"KeyMe is your one stop ..."
+      },
+      {
+        "url": "https://northpennnow.com/news/2026/jul/10/locksmith-near-me-in-houston-how-to-find-a-trusted-pro/",
+        "title": "Locksmith Near Me in Houston: How to Find a Trusted Pro"
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/videos/keyme-locksmiths-copy-keys-for-home-office-vehicle-rfid-and-more/673622772447076/",
+        "title": "KeyMe is your one stop shop for finding professional ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "niche": "drain cleaning",
+  "city": "Sturtevant, WI",
+  "keyword": "plumber sturtevant wi drain cleaning",
+  "verdict": "NO-GO",
+  "failedGates": [
+    "valuable"
+  ],
+  "gates": {
+    "buyer": {
+      "pass": true,
+      "payout": 40,
+      "why": "SD buyer active for drain cleaning in Sturtevant, WI ($40/call)"
+    },
+    "winnable": {
+      "pass": true,
+      "beatableSlots": 7.5,
+      "bestPosition": 1,
+      "top3Takeable": 3,
+      "why": "[HARD FIGHT, P(rank) 57%] Page 1: 8 thin/templated, 0 unknown local, 2 blocked (aggregator (yelp.com), directory (yellowpages.com))  Best reachable: #1 (3 of the top 3 displaceable).  map pack present (we are GBP-ineligible -- locked out of it entirely).",
+      "pRank": 0.572,
+      "grade": "HARD FIGHT",
+      "authorityCoverage": 0.0,
+      "needsAuthorityLookup": [
+        "sturtevant-wi.plumbers.us.com",
+        "drain-cleaning-sturtevant-wi.dallmanplumbing.com",
+        "sturtevant-wi.peoplesplumbinghouston.com",
+        "sturtevant-wi.sewageanddrainagemasters.com",
+        "yelp.com",
+        "sturtevant-wi.bestplumberbradford.com",
+        "sturtevant-wi.plumberyp.com",
+        "sturtevant-wi.plencoplumbing.com",
+        "drainsruskenosha.com",
+        "yellowpages.com"
+      ],
+      "counts": {
+        "beatable": 8,
+        "contested": 0,
+        "blocked": 2
+      }
+    },
+    "valuable": {
+      "pass": false,
+      "evLow": 8,
+      "evHigh": 24,
+      "why": "vol 40/mo x CTR@#1 15%-30% x layout 0.55 (map pack) x call-rate 10%-15% x billable 60% x $40 => $8-$24/mo.  REJECTED: pessimistic case ($8) does not clear build cost ($25).  [CPC $14.5 -- advertisers are paying real money here, which the volume tool cannot see]",
+      "assumption": "CTR bands are an ASSUMPTION -- every public CTR table failed verification. Replace with our own Search Console data once live."
+    },
+    "truthful": {
+      "pass": true,
+      "truthScore": 10,
+      "why": "Truth score 10/6 needed. Distinct sources: ownGovernment (+2), ownPermitDept (+3), ownUtility (+3), censusPlace (+1), distinctGeo (+1). Enough to write a page that CANNOT be swapped to another town."
+    }
+  },
+  "build": null
+}

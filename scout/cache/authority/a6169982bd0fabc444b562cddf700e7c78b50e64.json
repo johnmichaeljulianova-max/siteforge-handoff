@@ -1,0 +1,12 @@
+{
+  "key": "opr:tallahasseeac.com",
+  "at": 1783829430,
+  "data": {
+    "domain": "tallahasseeac.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.82,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

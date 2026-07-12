@@ -1,0 +1,12 @@
+{
+  "key": "opr:carrier.com",
+  "at": 1783823845,
+  "data": {
+    "domain": "carrier.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.71,
+    "referringDomains": 2238,
+    "asOf": "2026-06-01"
+  }
+}

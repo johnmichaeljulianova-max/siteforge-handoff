@@ -1,0 +1,12 @@
+{
+  "key": "opr:milwaukee.gov",
+  "at": 1783817334,
+  "data": {
+    "domain": "milwaukee.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.76,
+    "referringDomains": 1725,
+    "asOf": "2026-06-01"
+  }
+}

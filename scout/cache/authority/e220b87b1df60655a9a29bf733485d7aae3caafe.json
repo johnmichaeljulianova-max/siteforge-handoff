@@ -1,0 +1,12 @@
+{
+  "key": "opr:atexpest.com",
+  "at": 1783823711,
+  "data": {
+    "domain": "atexpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.43,
+    "referringDomains": 14,
+    "asOf": "2026-06-01"
+  }
+}

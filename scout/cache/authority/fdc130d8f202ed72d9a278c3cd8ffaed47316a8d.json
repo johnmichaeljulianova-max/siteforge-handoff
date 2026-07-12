@@ -1,0 +1,12 @@
+{
+  "key": "opr:atlantic-heat.com",
+  "at": 1783823836,
+  "data": {
+    "domain": "atlantic-heat.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.16,
+    "referringDomains": 18,
+    "asOf": "2026-06-01"
+  }
+}

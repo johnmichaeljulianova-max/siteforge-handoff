@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control austin:Austin,Texas,United States",
+  "at": 1783828178,
+  "data": {
+    "keyword": "pest control austin",
+    "results": [
+      {
+        "url": "https://www.atexpest.com/",
+        "title": "A-Tex Pest Management: Pest Control in Austin, TX"
+      },
+      {
+        "url": "https://www.reddit.com/r/Austin/comments/11sh8pq/new_here_but_looking_for_pest_control/",
+        "title": "New here but looking for pest control recommendations"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control+Companies&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Pest Control Companies in Austin, TX"
+      },
+      {
+        "url": "https://www.arrowexterminators.com/texas/austin-service-center",
+        "title": "Austin, TX Service Centers: Arrow Exterminators Pest Control"
+      },
+      {
+        "url": "https://pestdefense.com/austin/",
+        "title": "Pest Control Austin, Texas"
+      },
+      {
+        "url": "https://www.rxpest.com/",
+        "title": "Prescription Pest"
+      },
+      {
+        "url": "https://cleardefensepest.com/service-areas/austin-pest-control/",
+        "title": "Same-Day Pest Control Travis County, TX"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/austin/pest-control",
+        "title": "Professional Pest Control in Austin, TX"
+      },
+      {
+        "url": "https://www.chemfreepestandlawn.com/",
+        "title": "Pest Control in Austin | Organic Pest Control | Chem-Free"
+      },
+      {
+        "url": "https://www.reddit.com/r/Austin/comments/1lwhikq/who_do_you_use_for_pest_control_and_why_do_you/",
+        "title": "Who do you use for pest control and why do you like them?"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

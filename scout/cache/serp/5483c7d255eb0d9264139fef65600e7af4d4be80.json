@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Charlotte,North Carolina,United States",
+  "at": 1783821400,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://pestdefense.com/charlotte/",
+        "title": "Exterminators and Pest Control in Charlotte, North Carolina"
+      },
+      {
+        "url": "https://remedypest.com/",
+        "title": "Remedy Pest Control | Charlotte Pest Control Services | Pest ..."
+      },
+      {
+        "url": "https://www.citywideexterm.com/",
+        "title": "Pest Control in Charlotte, NC | City Wide Exterminating, Inc."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Charlotte%2C+NC",
+        "title": "THE BEST 10 Pest Control in CHARLOTTE, NC"
+      },
+      {
+        "url": "https://axiompest.com/locations/north-carolina/charlotte/",
+        "title": "Pest Control in Charlotte, NC"
+      },
+      {
+        "url": "https://homeparamount.com/service-area/charlotte-nc/",
+        "title": "Top Pest Control Company In Charlotte, NC | Termites & ..."
+      },
+      {
+        "url": "https://www.orkin.com/locations/north-carolina-nc/charlotte-pest-control/branch-462",
+        "title": "Charlotte, NC Exterminator - Branch 462"
+      },
+      {
+        "url": "https://homeguide.com/nc/charlotte/pest-control/",
+        "title": "The 10 Best Pest Control Services in Charlotte, NC (2026)"
+      },
+      {
+        "url": "https://www.go-forth.com/charlotte-pest-control/",
+        "title": "Charlotte, NC Pest Control"
+      },
+      {
+        "url": "https://www.carolinapest.com/",
+        "title": "Carolina Pest | Charlotte Pest Control Exterminators for 80+ ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

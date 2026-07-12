@@ -1,0 +1,12 @@
+{
+  "key": "opr:preferredpest.com",
+  "at": 1783828910,
+  "data": {
+    "domain": "preferredpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.39,
+    "referringDomains": 12,
+    "asOf": "2026-06-01"
+  }
+}

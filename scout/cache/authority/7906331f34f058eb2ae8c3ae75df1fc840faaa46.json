@@ -1,0 +1,12 @@
+{
+  "key": "opr:cvecorp.com",
+  "at": 1783828204,
+  "data": {
+    "domain": "cvecorp.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.63,
+    "referringDomains": 14,
+    "asOf": "2026-06-01"
+  }
+}

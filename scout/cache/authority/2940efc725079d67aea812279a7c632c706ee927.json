@@ -1,0 +1,12 @@
+{
+  "key": "opr:bosch-home.com",
+  "at": 1783824194,
+  "data": {
+    "domain": "bosch-home.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.39,
+    "referringDomains": 1232,
+    "asOf": "2026-06-01"
+  }
+}

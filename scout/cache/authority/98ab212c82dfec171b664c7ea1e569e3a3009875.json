@@ -1,0 +1,12 @@
+{
+  "key": "opr:noritz.com",
+  "at": 1783829241,
+  "data": {
+    "domain": "noritz.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.71,
+    "referringDomains": 186,
+    "asOf": "2026-06-01"
+  }
+}

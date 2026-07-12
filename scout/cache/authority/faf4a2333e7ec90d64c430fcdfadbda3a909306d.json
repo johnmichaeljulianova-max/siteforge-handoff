@@ -1,0 +1,12 @@
+{
+  "key": "opr:rsi.edu",
+  "at": 1783824315,
+  "data": {
+    "domain": "rsi.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.35,
+    "referringDomains": 198,
+    "asOf": "2026-06-01"
+  }
+}

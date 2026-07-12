@@ -1,0 +1,12 @@
+{
+  "key": "opr:arolock.com",
+  "at": 1783817340,
+  "data": {
+    "domain": "arolock.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.84,
+    "referringDomains": 6,
+    "asOf": "2026-06-01"
+  }
+}

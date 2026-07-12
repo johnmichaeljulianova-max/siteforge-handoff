@@ -1,0 +1,12 @@
+{
+  "key": "opr:jobcorps.gov",
+  "at": 1783825119,
+  "data": {
+    "domain": "jobcorps.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.47,
+    "referringDomains": 1122,
+    "asOf": "2026-06-01"
+  }
+}

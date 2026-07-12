@@ -1,0 +1,12 @@
+{
+  "key": "opr:coit.com",
+  "at": 1783821869,
+  "data": {
+    "domain": "coit.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.53,
+    "referringDomains": 184,
+    "asOf": "2026-06-01"
+  }
+}

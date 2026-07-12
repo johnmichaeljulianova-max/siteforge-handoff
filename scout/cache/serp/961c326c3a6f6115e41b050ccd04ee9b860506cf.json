@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician chattanooga:Chattanooga,Tennessee,United States",
+  "at": 1783828685,
+  "data": {
+    "keyword": "electrician chattanooga",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Chattanooga/comments/1ekwn7f/looking_for_an_electrician/",
+        "title": "Looking for an electrician : r/Chattanooga"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Chattanooga%2C+TN",
+        "title": "THE BEST 10 Electricians in CHATTANOOGA, TN"
+      },
+      {
+        "url": "https://www.utc.edu/academic-affairs/center-for-professional-education/residential-electrician",
+        "title": "Residential Electrician | University of Tennessee at ..."
+      },
+      {
+        "url": "https://www.chattanoogastate.edu/residential-commercial-electricity",
+        "title": "Residential / Commercial Electricity"
+      },
+      {
+        "url": "https://happyhiller.com/locations/chattanooga/electrician-services/",
+        "title": "Reliable Chattanooga Electrician Services"
+      },
+      {
+        "url": "https://re-newelectric.com/",
+        "title": "Electrical Services in The Greater Chattanooga Area - Call Us ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/chattanooga?hub=electrician",
+        "title": "chattanooga electricians"
+      },
+      {
+        "url": "https://lawsonelectric.com/contact",
+        "title": "Contact Us"
+      },
+      {
+        "url": "https://www.indeed.com/q-electrician-l-chattanooga,-tn-jobs.html",
+        "title": "Electrician jobs in Chattanooga, TN"
+      },
+      {
+        "url": "https://www.facebook.com/groups/chattanoogatennesseegroup/posts/1350266543505597/",
+        "title": "Electrician recommendations in Chattanooga, Tennessee"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

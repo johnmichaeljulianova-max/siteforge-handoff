@@ -1,0 +1,12 @@
+{
+  "key": "opr:domyown.com",
+  "at": 1783820930,
+  "data": {
+    "domain": "domyown.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.74,
+    "referringDomains": 178,
+    "asOf": "2026-06-01"
+  }
+}

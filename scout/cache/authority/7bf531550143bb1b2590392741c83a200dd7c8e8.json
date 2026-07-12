@@ -1,0 +1,12 @@
+{
+  "key": "opr:brownson.edu",
+  "at": 1783822961,
+  "data": {
+    "domain": "brownson.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.79,
+    "referringDomains": 31,
+    "asOf": "2026-06-01"
+  }
+}

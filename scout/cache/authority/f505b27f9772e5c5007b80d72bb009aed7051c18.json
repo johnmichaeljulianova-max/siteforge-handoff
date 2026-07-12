@@ -1,0 +1,12 @@
+{
+  "key": "opr:tamu.edu",
+  "at": 1783821122,
+  "data": {
+    "domain": "tamu.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.76,
+    "referringDomains": 17298,
+    "asOf": "2026-06-01"
+  }
+}

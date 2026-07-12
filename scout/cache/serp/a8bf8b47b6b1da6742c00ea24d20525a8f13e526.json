@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician long beach:Long Beach,California,United States",
+  "at": 1783829753,
+  "data": {
+    "keyword": "electrician long beach",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Long+Beach%2C+CA",
+        "title": "THE BEST 10 ELECTRICIANS IN LONG BEACH, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/longbeach/comments/z7f4kn/can_anyone_refer_me_a_good_electrician/",
+        "title": "Can anyone refer me a good electrician. : r/longbeach"
+      },
+      {
+        "url": "https://mariocastilloelectric.com/",
+        "title": "Mario Castillo Electric: Electrician in Long Beach | Commercial ..."
+      },
+      {
+        "url": "https://www.carterservices.com/long-beach-electrician/",
+        "title": "Top-Rated Electrician Long Beach, CA"
+      },
+      {
+        "url": "https://karmicelectrical.com/",
+        "title": "Electrician Long Beach, CA | Karmic Electrical | Call Now"
+      },
+      {
+        "url": "https://www.chesleyelectriccompany.com/",
+        "title": "Chesley Electric Company | Long Beach Electricians"
+      },
+      {
+        "url": "https://leoneelectric.com/long-beach-electrician/",
+        "title": "Long Beach Electricians"
+      },
+      {
+        "url": "https://nextdoor.com/topics/electrician/long-beach/ca",
+        "title": "Electrician in Long Beach, CA"
+      },
+      {
+        "url": "https://electricalworkany.com/",
+        "title": "electrical work (any) .com"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Electrical.Long_Beach.CA.-12026.html",
+        "title": "Top-Rated Electrical Services Experts in Long Beach, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

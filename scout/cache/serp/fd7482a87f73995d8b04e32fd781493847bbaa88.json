@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician jacksonville:Jacksonville,Florida,United States",
+  "at": 1783828146,
+  "data": {
+    "keyword": "electrician jacksonville",
+    "results": [
+      {
+        "url": "https://www.linselectric.com/",
+        "title": "Lin's Electric Inc.: Electrical Services | Jacksonville, FL"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Jacksonville%2C+FL",
+        "title": "THE BEST 10 ELECTRICIANS IN JACKSONVILLE, FL"
+      },
+      {
+        "url": "https://www.american-electrical.com/",
+        "title": "American Electrical Contracting: Jacksonville Electrical ..."
+      },
+      {
+        "url": "https://www.donovanac.com/electrical/repair",
+        "title": "Electricians in Jacksonville, FL | Electrical Repair"
+      },
+      {
+        "url": "https://www.empireelec.com/",
+        "title": "Empire Electric Inc.: Home Jacksonville Electrician"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/fl/jacksonville/electrical.htm",
+        "title": "Top 10 Best Electricians in Jacksonville, FL"
+      },
+      {
+        "url": "https://www.boltelectricnfl.com/",
+        "title": "Bolt Electric | Jacksonville Electrician"
+      },
+      {
+        "url": "https://www.facebook.com/p/Jacksonville-Electrical-Contractors-100049267856670/",
+        "title": "Jacksonville Electrical Contractors"
+      },
+      {
+        "url": "https://lenhartelectric.com/who-we-are/locations/jacksonville-fl/",
+        "title": "Electrician in Jacksonville, FL"
+      },
+      {
+        "url": "https://asejax.com/",
+        "title": "All Service Electric | Electrician in Northeast Florida"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

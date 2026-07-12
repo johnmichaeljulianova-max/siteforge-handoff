@@ -1,0 +1,12 @@
+{
+  "key": "opr:hccs.edu",
+  "at": 1783825117,
+  "data": {
+    "domain": "hccs.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.36,
+    "referringDomains": 786,
+    "asOf": "2026-06-01"
+  }
+}

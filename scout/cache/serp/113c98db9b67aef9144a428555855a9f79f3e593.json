@@ -1,0 +1,54 @@
+{
+  "key": "serp:termite control:San Diego,California,United States",
+  "at": 1783823246,
+  "data": {
+    "keyword": "termite control",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Termite+Control&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Termite Control in San Diego, CA"
+      },
+      {
+        "url": "https://www.corkyspest.com/termite-heat-treatment/",
+        "title": "Termite Heat Treatment Options"
+      },
+      {
+        "url": "https://www.agpest.com/effective-termite-treatment-options-for-san-diego-homes/",
+        "title": "Effective Termite Treatment Options for San Diego Homes"
+      },
+      {
+        "url": "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them",
+        "title": "Termites: How to Identify and Control Them"
+      },
+      {
+        "url": "https://www.domyown.com/termites-c-3.html?page=all&srsltid=AfmBOoo9lFTbZ-g9wDPzldZHHm7cl70-gy3hL8SegPAzlvw6-oIAJ2z-",
+        "title": "Termite Control Products & How to Kill Termites"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-diego/termite-companies",
+        "title": "The 10 Best Termite Companies in San Diego, CA ..."
+      },
+      {
+        "url": "https://entomology.mgcafe.uky.edu/ef604",
+        "title": "Termite Control: Answers for Homeowners - Entomology"
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/ca/san-diego-termite-control/",
+        "title": "San Diego termite control & treatment - Exterminators"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/san-diego/category/termite-control",
+        "title": "Termite Control near San Diego, CA"
+      },
+      {
+        "url": "https://majorleaguepest.com/termite-treatments/thermal-termite-treatment/",
+        "title": "Thermal Treatments San Diego County CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": true,
+      "ads": 0
+    }
+  }
+}

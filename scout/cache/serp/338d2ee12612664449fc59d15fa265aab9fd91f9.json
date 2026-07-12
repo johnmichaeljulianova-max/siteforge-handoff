@@ -1,0 +1,54 @@
+{
+  "key": "serp:key me locksmith:Tampa,Florida,United States",
+  "at": 1783824879,
+  "data": {
+    "keyword": "key me locksmith",
+    "results": [
+      {
+        "url": "https://key.me/",
+        "title": "Key Me: Locksmith & Key Copy Services"
+      },
+      {
+        "url": "https://www.mapquest.com/us/florida/keyme-locksmiths-521280948",
+        "title": "Keyme Locksmiths, 3838 Britton Plz, Tampa, FL ..."
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.key.me",
+        "title": "KeyMe Locksmiths Reviews | Read Customer Service ..."
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/",
+        "title": "KeyMe Locksmiths (@KeyMeInc)"
+      },
+      {
+        "url": "https://www.mapquest.com/us/florida/keyme-locksmiths-521281475",
+        "title": "KeyMe Locksmiths, 4056 N Armenia Ave, Tampa ..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vMzx3RT7hQo",
+        "title": "KeyMe Locksmiths - Copy keys for home, office, vehicle, RFID ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=Tampa%2C+FL",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN TAMPA, FL"
+      },
+      {
+        "url": "https://copykeys.com/",
+        "title": "Key Copy Online | KeyMe Locksmiths"
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/videos/keyme-locksmiths-copy-keys-for-home-office-vehicle-rfid-and-more/673622772447076/",
+        "title": "KeyMe is your one stop shop for finding professional ..."
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/videos/keyme-locksmiths-copy-keys-for-home-office-vehicle-rfid-and-more/673622772447076/",
+        "title": "KeyMe is your one stop shop for finding professional ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

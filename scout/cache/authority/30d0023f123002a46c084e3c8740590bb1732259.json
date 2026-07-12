@@ -1,0 +1,12 @@
+{
+  "key": "opr:umd.edu",
+  "at": 1783821398,
+  "data": {
+    "domain": "umd.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.85,
+    "referringDomains": 19992,
+    "asOf": "2026-06-01"
+  }
+}

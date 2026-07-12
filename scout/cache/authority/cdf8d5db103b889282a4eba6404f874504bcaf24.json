@@ -1,0 +1,12 @@
+{
+  "key": "opr:kingcounty.gov",
+  "at": 1783827775,
+  "data": {
+    "domain": "kingcounty.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.24,
+    "referringDomains": 3648,
+    "asOf": "2026-06-01"
+  }
+}

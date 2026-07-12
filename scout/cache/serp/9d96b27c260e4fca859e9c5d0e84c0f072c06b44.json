@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Houston,Texas,United States",
+  "at": 1783821124,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://pestdefense.com/houston/",
+        "title": "Pest Control Houston, TX"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Houston%2C+TX",
+        "title": "TOP 10 BEST Pest Control in Houston, TX - Updated 2026"
+      },
+      {
+        "url": "https://www.preventivepesthouston.com/",
+        "title": "Preventive Pest Control: Pest Control Company in Houston"
+      },
+      {
+        "url": "https://www.orkin.com/locations/texas-tx/houston-pest-control",
+        "title": "Houston, TX Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://www.groupon.com/local/houston/pest-control?srsltid=AfmBOoqOdONfetS2ZTLxokbYdeQrpVIRKvX6kb5GVQyxeQVyrYMVE4G_",
+        "title": "Affordable Pest Control in Houston: Deals Up to 70% Off"
+      },
+      {
+        "url": "https://berretthomeservices.com/houston-texas/pest-control/",
+        "title": "Pest Control Services in Houston"
+      },
+      {
+        "url": "https://www.chron.com/best/map/best-pest-control-houston-exterminator/",
+        "title": "The Best Pest Control Companies In Houston"
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/tx/houston-2331/",
+        "title": "Pest & Termite Control in North Houston - Exterminators"
+      },
+      {
+        "url": "https://homeguide.com/tx/houston/pest-control/",
+        "title": "The 10 Best Pest Control Services in Houston, TX (2026)"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/houston/pest-control",
+        "title": "Houston Exterminator & Pest Control Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

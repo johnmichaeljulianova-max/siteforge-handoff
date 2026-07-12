@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber boise:Boise,Idaho,United States",
+  "at": 1783827370,
+  "data": {
+    "keyword": "plumber boise",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Boise/comments/1jo5gmu/trusted_area_plumbers/",
+        "title": "Trusted area Plumbers : r/Boise"
+      },
+      {
+        "url": "https://www.cloverdaleplumbing.com/",
+        "title": "Emergency Plumbing Boise ID | Idaho Plumbing Services"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Boise%2C+ID",
+        "title": "Top 10 Best Plumbing Near Boise, Idaho"
+      },
+      {
+        "url": "https://westernhvac.com/plumbing-services/",
+        "title": "Residential Plumbing Services |"
+      },
+      {
+        "url": "https://www.mrrooter.com/boise/",
+        "title": "Plumbing Services in Boise, ID"
+      },
+      {
+        "url": "https://www.bbb.org/us/id/boise/category/plumber",
+        "title": "Plumber near Boise, ID"
+      },
+      {
+        "url": "https://www.callsmileplumbing.com/",
+        "title": "Smile Home Service Plumbing, Local Plumber | Call (208) 254 ..."
+      },
+      {
+        "url": "https://www.wickstromphc.com/",
+        "title": "Wickstrom Plumbing Heating & Cooling: Boise Plumbers ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/boise-id?hub=plumber",
+        "title": "plumbers near Boise, ID"
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/boise-id?hub=plumber",
+        "title": "plumbers near Boise, ID"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:cooltoday.com",
+  "at": 1783821182,
+  "data": {
+    "domain": "cooltoday.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.04,
+    "referringDomains": 93,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:forbes.com",
+  "at": 1783820916,
+  "data": {
+    "domain": "forbes.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.28,
+    "referringDomains": 189367,
+    "asOf": "2026-06-01"
+  }
+}

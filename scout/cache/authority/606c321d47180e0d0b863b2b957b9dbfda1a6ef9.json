@@ -1,0 +1,12 @@
+{
+  "key": "opr:utc.edu",
+  "at": 1783828685,
+  "data": {
+    "domain": "utc.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.46,
+    "referringDomains": 1409,
+    "asOf": "2026-06-01"
+  }
+}

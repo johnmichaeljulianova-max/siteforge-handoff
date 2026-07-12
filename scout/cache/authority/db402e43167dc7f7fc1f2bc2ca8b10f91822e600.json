@@ -1,0 +1,12 @@
+{
+  "key": "opr:prestox.com",
+  "at": 1783822765,
+  "data": {
+    "domain": "prestox.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.55,
+    "referringDomains": 22,
+    "asOf": "2026-06-01"
+  }
+}

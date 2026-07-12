@@ -1,0 +1,12 @@
+{
+  "key": "opr:bellpest.com",
+  "at": 1783829801,
+  "data": {
+    "domain": "bellpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.75,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

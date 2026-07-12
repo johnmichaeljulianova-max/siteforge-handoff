@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Phoenix,Arizona,United States",
+  "at": 1783820936,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://pestdefense.com/phoenix/",
+        "title": "Pest Control Phoenix, AZ"
+      },
+      {
+        "url": "https://phoenixpest.com/",
+        "title": "Phoenix Pest & Termite Control"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Phoenix%2C+AZ",
+        "title": "THE BEST 10 PEST CONTROL IN PHOENIX, AZ"
+      },
+      {
+        "url": "https://www.actiontermitecontrol.com/",
+        "title": "ACTION Termite & Pest Control: Pest Control Phoenix ..."
+      },
+      {
+        "url": "https://www.facebook.com/phoenixpestandtermite/",
+        "title": "Phoenix Pest Control | Phoenix AZ"
+      },
+      {
+        "url": "https://bulwarkpestcontrol.com/locations/phoenix/",
+        "title": "Pest Control In Phoenix (Scorpions, Termites & Year- ..."
+      },
+      {
+        "url": "https://www.termiopest.com/",
+        "title": "Termio Pest Control in Phoenix | Pest Solutions for Your Home"
+      },
+      {
+        "url": "https://moxieservices.com/locations/phoenix/",
+        "title": "Phoenix Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/phoenix/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Phoenix, AZ"
+      },
+      {
+        "url": "https://urbandesertpest.com/",
+        "title": "Urban Desert Pest Control: Pest Control Phoenix AZ ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:morrisjenkins.com",
+  "at": 1783821363,
+  "data": {
+    "domain": "morrisjenkins.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.69,
+    "referringDomains": 149,
+    "asOf": "2026-06-01"
+  }
+}

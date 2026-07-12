@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber carlsbad:Carlsbad,California,United States",
+  "at": 1783828319,
+  "data": {
+    "keyword": "plumber carlsbad",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Carlsbad%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN CARLSBAD, CA"
+      },
+      {
+        "url": "https://www.mhiplumbers.com/",
+        "title": "MasterCraft Plumbers"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/carlsbad/category/plumber",
+        "title": "Plumber near Carlsbad, CA"
+      },
+      {
+        "url": "https://jacksplumbingandheating.com/",
+        "title": "Plumber Carlsbad | Trusted Carlsbad Plumbing — Jack's"
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/carlsbad/ca",
+        "title": "Best Plumber in Carlsbad, CA with verified reviewers on ..."
+      },
+      {
+        "url": "https://johnstevensonplumbing.com/plumbing-services/plumbing-repair/",
+        "title": "Same-Day Emergency Plumber in Carlsbad, CA"
+      },
+      {
+        "url": "https://www.rotorooter.com/carlsbadca/",
+        "title": "Emergency Plumbing Services in Carlsbad, CA"
+      },
+      {
+        "url": "https://www.billhowe.com/resources/carlsbad-plumber/",
+        "title": "Emergency 24/7 Plumbing Services in Carlsbad, CA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/carlsbad/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Carlsbad, CA"
+      },
+      {
+        "url": "https://mauzy.com/areas-served/carlsbad/",
+        "title": "HVAC Technician, Electrician & Plumber in Carlsbad, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:homeyou.com",
+  "at": 1783823866,
+  "data": {
+    "domain": "homeyou.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.33,
+    "referringDomains": 591,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber elk grove:Elk Grove,California,United States",
+  "at": 1783829034,
+  "data": {
+    "keyword": "plumber elk grove",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Elk+Grove%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN ELK GROVE, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/ElkGrove/comments/1mplach/trustworthy_plumbers/",
+        "title": "Trustworthy plumbers? : r/ElkGrove"
+      },
+      {
+        "url": "https://elkgroveplumbinganddrain.com/",
+        "title": "Elk Grove Plumbing, Drain, Heating and Air"
+      },
+      {
+        "url": "https://www.rotorooter.com/elkgroveca/",
+        "title": "Elk Grove, CA Plumbing & Drain Services"
+      },
+      {
+        "url": "https://andersonsplumbinginc.com/elk-grove-plumber/",
+        "title": "Plumber Elk Grove CA, Commercial and Residential Plumbing"
+      },
+      {
+        "url": "https://happydogplumbers.com/",
+        "title": "Happy Dog Plumbers | Elk Grove Plumbing | Sacramento ..."
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/elk-grove/ca",
+        "title": "Plumber in Elk Grove, CA"
+      },
+      {
+        "url": "https://www.benjaminfranklinplumbing.com/areas-we-service/elk-grove-ca/",
+        "title": "Plumber in Elk Grove, CA"
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/elk-grove-ca?hub=plumber",
+        "title": "plumbers near Elk Grove, CA"
+      },
+      {
+        "url": "https://www.facebook.com/groups/912080819143403/posts/2497417447276391/",
+        "title": "Who can recommend a good quality but affordable ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

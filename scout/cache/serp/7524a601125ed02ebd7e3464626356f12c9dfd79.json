@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair near me:Atlanta,Georgia,United States",
+  "at": 1783824200,
+  "data": {
+    "keyword": "appliance repair near me",
+    "results": [
+      {
+        "url": "https://atlantaappliance.com/",
+        "title": "Atlanta Appliance"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Appliances+%26+Repair&find_loc=Atlanta%2C+GA",
+        "title": "TOP 10 BEST Appliances & Repair in Atlanta, GA"
+      },
+      {
+        "url": "https://aplusappliancerepairsolutions.com/",
+        "title": "Your Local Appliance Repair Services in Atlanta, GA"
+      },
+      {
+        "url": "https://repair.geappliances.com/service-area/a5O4P0000049oSsUAI/atlanta",
+        "title": "GE Appliance Repair in Atlanta, GA"
+      },
+      {
+        "url": "https://www.thumbtack.com/ga/atlanta/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Atlanta, GA ..."
+      },
+      {
+        "url": "https://theappliancegals.com/",
+        "title": "The Appliance Gals: Home Appliance Repair and Service"
+      },
+      {
+        "url": "https://www.mrappliance.com/greater-atlanta/",
+        "title": "Appliance Repair in Atlanta, GA"
+      },
+      {
+        "url": "https://comfortappliancerepair.com/atlanta/",
+        "title": "Appliance Repair Atlanta, GA"
+      },
+      {
+        "url": "https://www.appliancerepairatlantaga.org/contact-us/",
+        "title": "Contact Us - Appliance Repair"
+      },
+      {
+        "url": "https://www.myappliancedoctor.com/",
+        "title": "The Appliance Doctor: New Appliance Sales and Appliance ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

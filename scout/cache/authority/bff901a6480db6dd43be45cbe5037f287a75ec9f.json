@@ -1,0 +1,12 @@
+{
+  "key": "opr:blackpest.com",
+  "at": 1783821405,
+  "data": {
+    "domain": "blackpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.16,
+    "referringDomains": 77,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Charlotte,North Carolina,United States",
+  "at": 1783821354,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://queencityplumbingcharlotte.com/",
+        "title": "Queen City Plumbing: Plumber Charlotte NC"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumber&find_loc=Charlotte%2C+NC",
+        "title": "TOP 10 BEST Plumber in Charlotte, NC - Updated 2026"
+      },
+      {
+        "url": "https://wyattworks.com/charlotte",
+        "title": "Top Local Plumbers in Charlotte, NC - WyattWorks Plumbing"
+      },
+      {
+        "url": "https://www.erservicesclt.com/charlotte/",
+        "title": "Charlotte Residential Plumbing Repair ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/Charlotte/comments/1foqpik/need_a_plumber/",
+        "title": "Need a plumber : r/Charlotte"
+      },
+      {
+        "url": "https://michaelandson.com/charlotte/plumbing",
+        "title": "Plumbing Services in Charlotte, NC"
+      },
+      {
+        "url": "https://www.thumbtack.com/nc/charlotte/plumbers",
+        "title": "The Best Plumbers in Charlotte, NC"
+      },
+      {
+        "url": "https://ronsteeleplumbing.com/",
+        "title": "Ron Steele Plumbing | Service and Repair Plumbers Charlotte ..."
+      },
+      {
+        "url": "https://plumbingbliss.com/",
+        "title": "Plumber, Emergency Plumbing Service: Charlotte, NC: Bliss ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/nc/charlotte/category/plumber",
+        "title": "Plumber near Charlotte, NC"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:umn.edu",
+  "at": 1783824472,
+  "data": {
+    "domain": "umn.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.96,
+    "referringDomains": 33545,
+    "asOf": "2026-06-01"
+  }
+}

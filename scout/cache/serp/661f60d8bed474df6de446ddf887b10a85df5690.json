@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber beaumont:Beaumont,Texas,United States",
+  "at": 1783829070,
+  "data": {
+    "keyword": "plumber beaumont",
+    "results": [
+      {
+        "url": "https://www.beaumontplumbingllc.com/",
+        "title": "Beaumont Plumbing LLC | Master Plumbers | Beaumont, TX"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Beaumont%2C+TX",
+        "title": "THE BEST 10 PLUMBING IN BEAUMONT, TX"
+      },
+      {
+        "url": "https://portersplumbingtx.com/",
+        "title": "Porters Plumbing Solutions, LLC.: Plumbing Experts in ..."
+      },
+      {
+        "url": "https://www.mrrooter.com/beaumont/",
+        "title": "Plumbing & Drain Cleaning Services in Beaumont, TX"
+      },
+      {
+        "url": "https://ecoworksplumbing.com/",
+        "title": "Plumber in Beaumont, TX | EcoWorks Plumbing | (409) 207 ..."
+      },
+      {
+        "url": "https://www.setxplumbing.com/",
+        "title": "Southeast Texas Plumbing Inc | Plumber | Beaumont, TX"
+      },
+      {
+        "url": "https://www.bbb.org/us/tx/beaumont/category/plumber",
+        "title": "Plumber near Beaumont, TX"
+      },
+      {
+        "url": "https://www.texaslonestarplumbingllc.com/",
+        "title": "Plumbing Services Beaumont, TX | Texas Lone Star Plumbing"
+      },
+      {
+        "url": "https://www.efficient-systems.com/plumbing/bathroom-plumbing/",
+        "title": "Bathroom Plumbing Beaumont, TX"
+      },
+      {
+        "url": "https://www.marathonplumbinginc.com/",
+        "title": "Marathon Plumbing: Plumbing Services | Austin & Southeast, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

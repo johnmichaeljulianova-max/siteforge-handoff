@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber seattle:Seattle,Washington,United States",
+  "at": 1783827822,
+  "data": {
+    "keyword": "plumber seattle",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/SeattleWA/comments/1j3pbue/can_anyone_recommend_a_good_plumber_in_king/",
+        "title": "Can anyone recommend a good plumber in King County ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Seattle%2C+WA",
+        "title": "THE BEST 10 PLUMBING IN SEATTLE, WA"
+      },
+      {
+        "url": "https://www.beesplumbingandheating.com/",
+        "title": "Seattle Plumbing Services, 24/7 Emergency Plumber"
+      },
+      {
+        "url": "https://www.bestpickreports.com/plumbers/seattle",
+        "title": "Best Plumbing Companies in Seattle, WA"
+      },
+      {
+        "url": "https://www.thumbtack.com/wa/seattle/plumbers",
+        "title": "The Best Plumbers in Seattle, WA"
+      },
+      {
+        "url": "https://www.indeed.com/q-plumber-l-seattle,-wa-jobs.html",
+        "title": "Plumber jobs in Seattle, WA"
+      },
+      {
+        "url": "https://qualityplumbing.cc/",
+        "title": "Plumber in Seattle WA | Quality Plumbing: Trusted Since 1978"
+      },
+      {
+        "url": "https://www.rotorooter.com/seattle/",
+        "title": "24/7 Emergency Plumbers - Seattle"
+      },
+      {
+        "url": "https://oneillplumbing.com/homepage/",
+        "title": "O'Neill Plumbing | Trusted West Seattle Plumbers Since 1917"
+      },
+      {
+        "url": "https://www.beaconplumbing.net/",
+        "title": "Beacon Plumbing: Seattle Plumber - 24/7 Emergency Plumbing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

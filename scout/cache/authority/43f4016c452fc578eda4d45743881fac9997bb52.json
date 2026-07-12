@@ -1,0 +1,12 @@
+{
+  "key": "opr:mo.gov",
+  "at": 1783825390,
+  "data": {
+    "domain": "mo.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.75,
+    "referringDomains": 12955,
+    "asOf": "2026-06-01"
+  }
+}

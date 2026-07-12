@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair:Portland,Oregon,United States",
+  "at": 1783824663,
+  "data": {
+    "keyword": "appliance repair",
+    "results": [
+      {
+        "url": "https://www.aappliancerepairportland.com/",
+        "title": "A ~ Appliance Repair Service in the Greater Portland, Oregon ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Appliance+Repair+Service&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Appliance Repair Service in Portland, OR"
+      },
+      {
+        "url": "https://www.mrappliance.com/portland/",
+        "title": "Expert Appliance Repair Portland, OR"
+      },
+      {
+        "url": "https://aaa-applianceinc.com/",
+        "title": "AAA Appliance Service Inc.: Appliance Repair Service Portland"
+      },
+      {
+        "url": "https://alltechappliance.com/",
+        "title": "Appliance Repair Portland | Appliance Service, Warranty Work"
+      },
+      {
+        "url": "https://www.applianceguysinc.com/",
+        "title": "Appliance Guys Inc. | Appliance Repair & HVAC - Portland"
+      },
+      {
+        "url": "https://www.thumbtack.com/or/portland/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Portland, OR ..."
+      },
+      {
+        "url": "https://www.yelp.com/biz/aa-appliance-repair-portland",
+        "title": "AA APPLIANCE REPAIR - Updated July 2026 - 11 Photos"
+      },
+      {
+        "url": "https://appliance-repair-services.portland-biz.com/",
+        "title": "Appliance Repair, Refrigerator Repair, Oven Repair ... - Portland"
+      },
+      {
+        "url": "https://www.ifixit.com/Device/Appliance",
+        "title": "Appliance Repair Help: Learn How to Fix It Yourself."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

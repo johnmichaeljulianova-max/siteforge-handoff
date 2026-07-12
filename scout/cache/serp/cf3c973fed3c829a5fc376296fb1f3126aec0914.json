@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Tampa,Florida,United States",
+  "at": 1783821221,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://pestdefense.com/tampa/",
+        "title": "Pest Control Tampa, Florida"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Tampa%2C+FL",
+        "title": "THE BEST 10 PEST CONTROL IN TAMPA, FL"
+      },
+      {
+        "url": "https://proforcepest.com/service-areas/tampa-fl-pest-control/",
+        "title": "Local Pest Control Pros In Tampa, FL"
+      },
+      {
+        "url": "https://www.arrowservices.com/branch-offices/tampa/",
+        "title": "Tampa - Arrow Environmental - Pest Control & Extermination"
+      },
+      {
+        "url": "https://www.reddit.com/r/tampa/comments/vqxg9f/good_pest_control_company/",
+        "title": "Good Pest Control Company? : r/tampa"
+      },
+      {
+        "url": "https://www.hughes-exterminators.com/florida/tampa-service-center",
+        "title": "Tampa Service Center"
+      },
+      {
+        "url": "https://chetspest.com/",
+        "title": "Tampa Pest Control & Termite Exterminator Service."
+      },
+      {
+        "url": "https://www.flapest.com/locations/tampa/",
+        "title": "Pest Control Services in Tampa FL"
+      },
+      {
+        "url": "https://www.tri-spestcontrol.com/",
+        "title": "Tri-S Pest Control Service: Residential & Commercial ... - Tampa"
+      },
+      {
+        "url": "https://chetspest.com/",
+        "title": "Tampa Pest Control & Termite Exterminator Service."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

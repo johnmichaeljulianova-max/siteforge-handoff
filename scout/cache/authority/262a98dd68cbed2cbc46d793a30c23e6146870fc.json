@@ -1,0 +1,12 @@
+{
+  "key": "opr:serviceagent.ai",
+  "at": 1783828527,
+  "data": {
+    "domain": "serviceagent.ai",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.18,
+    "referringDomains": 51,
+    "asOf": "2026-06-01"
+  }
+}

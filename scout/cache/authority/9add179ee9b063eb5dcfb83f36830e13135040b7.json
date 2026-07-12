@@ -1,0 +1,12 @@
+{
+  "key": "opr:tiktok.com",
+  "at": 1783823552,
+  "data": {
+    "domain": "tiktok.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.51,
+    "referringDomains": 348219,
+    "asOf": "2026-06-01"
+  }
+}

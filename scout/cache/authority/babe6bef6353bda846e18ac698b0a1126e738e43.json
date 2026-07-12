@@ -1,0 +1,12 @@
+{
+  "key": "opr:ars.com",
+  "at": 1783823173,
+  "data": {
+    "domain": "ars.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.3,
+    "referringDomains": 263,
+    "asOf": "2026-06-01"
+  }
+}

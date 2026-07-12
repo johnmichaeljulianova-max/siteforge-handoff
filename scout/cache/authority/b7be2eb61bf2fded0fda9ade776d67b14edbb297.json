@@ -1,0 +1,12 @@
+{
+  "key": "opr:ge.com",
+  "at": 1783824659,
+  "data": {
+    "domain": "ge.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.34,
+    "referringDomains": 6361,
+    "asOf": "2026-06-01"
+  }
+}

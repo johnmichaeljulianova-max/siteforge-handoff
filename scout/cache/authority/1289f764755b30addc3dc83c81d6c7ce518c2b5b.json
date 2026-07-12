@@ -1,0 +1,12 @@
+{
+  "key": "opr:johnnys.vegas",
+  "at": 1783821287,
+  "data": {
+    "domain": "johnnys.vegas",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.14,
+    "referringDomains": 20,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:trustanalytica.org",
+  "at": 1783828060,
+  "data": {
+    "domain": "trustanalytica.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.37,
+    "referringDomains": 141,
+    "asOf": "2026-06-01"
+  }
+}

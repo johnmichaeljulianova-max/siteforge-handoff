@@ -1,0 +1,12 @@
+{
+  "key": "opr:bbb.org",
+  "at": 1783816594,
+  "data": {
+    "domain": "bbb.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.01,
+    "referringDomains": 29494,
+    "asOf": "2026-06-01"
+  }
+}

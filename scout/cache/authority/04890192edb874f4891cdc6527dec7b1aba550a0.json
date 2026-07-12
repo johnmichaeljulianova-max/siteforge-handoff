@@ -1,0 +1,12 @@
+{
+  "key": "opr:puroclean.com",
+  "at": 1783816595,
+  "data": {
+    "domain": "puroclean.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.71,
+    "referringDomains": 567,
+    "asOf": "2026-06-01"
+  }
+}

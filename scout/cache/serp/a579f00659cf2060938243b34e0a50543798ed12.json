@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Houston,Texas,United States",
+  "at": 1783821133,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://pestdefense.com/houston/",
+        "title": "Pest Control Houston, TX"
+      },
+      {
+        "url": "https://www.preventivepesthouston.com/",
+        "title": "Preventive Pest Control: Pest Control Company in Houston"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Houston%2C+TX",
+        "title": "TOP 10 BEST Pest Control in Houston, TX - Updated 2026"
+      },
+      {
+        "url": "https://berretthomeservices.com/houston-texas/pest-control/",
+        "title": "Pest Control Services in Houston"
+      },
+      {
+        "url": "https://www.groupon.com/local/houston/pest-control?srsltid=AfmBOoqX7DTetS51o_53xhXatDdxGFOCNMn8nB3_GmKvIgMq45p7eA9I",
+        "title": "Affordable Pest Control in Houston: Deals Up to 70% Off"
+      },
+      {
+        "url": "https://solvepestpros.com/houston-texas",
+        "title": "Pest Control Houston TX"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/houston",
+        "title": "ABC Pest Control Of Houston"
+      },
+      {
+        "url": "https://mcgrathpestcontrol.com/",
+        "title": "McGrath Pest Control: Houston Pest Control | Cypress Pest ..."
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/tx/houston-pest-control/",
+        "title": "Houston Pest Control Services & Exterminators"
+      },
+      {
+        "url": "https://itsbugsorus.com/",
+        "title": "It's Bugs Or Us - Pest Control Services in Houston, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

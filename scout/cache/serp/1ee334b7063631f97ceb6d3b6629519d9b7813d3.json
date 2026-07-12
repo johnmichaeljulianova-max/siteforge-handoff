@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Atlanta,Georgia,United States",
+  "at": 1783824134,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://www.peachtreepestcontrol.com/",
+        "title": "Pest Control Atlanta, GA | Top-Rated Exterminators | Pest ..."
+      },
+      {
+        "url": "https://www.ridd.com/locations/georgia/atlanta-ga",
+        "title": "Pest Control & Exterminator Atlanta, GA"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Atlanta%2C+GA",
+        "title": "TOP 10 BEST Pest Control in Atlanta, GA - Updated 2026"
+      },
+      {
+        "url": "https://www.redcoatservices.com/",
+        "title": "Red Coat Pest Solutions: Pest Control Company in Atlanta, GA"
+      },
+      {
+        "url": "https://moxieservices.com/locations/atlanta/",
+        "title": "Atlanta Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.arrowexterminators.com/georgia/midtown-atlanta-service-center",
+        "title": "Midtown Atlanta Service Center"
+      },
+      {
+        "url": "https://pestusa.com/atlanta",
+        "title": "Atlanta, GA | Pest Control Services"
+      },
+      {
+        "url": "https://www.consumeraffairs.com/homeowners/pest-control-atlanta.html",
+        "title": "The 3 Best Pest Control in Atlanta, GA of 2026"
+      },
+      {
+        "url": "https://www.orkin.com/locations/georgia-ga/atlanta-pest-control",
+        "title": "Atlanta, GA Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://www.reddit.com/r/Atlanta/comments/1uq4e8g/breda_or_arrow_for_pest_control/",
+        "title": "Breda or Arrow for Pest Control : r/Atlanta"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

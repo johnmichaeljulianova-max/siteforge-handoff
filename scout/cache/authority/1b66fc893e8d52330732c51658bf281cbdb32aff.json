@@ -1,0 +1,12 @@
+{
+  "key": "opr:myroofsmith.com",
+  "at": 1783829548,
+  "data": {
+    "domain": "myroofsmith.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.9,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

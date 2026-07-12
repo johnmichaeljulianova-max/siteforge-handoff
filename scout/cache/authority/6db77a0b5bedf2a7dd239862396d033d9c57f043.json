@@ -1,0 +1,12 @@
+{
+  "key": "opr:unitedairtemp.com",
+  "at": 1783824110,
+  "data": {
+    "domain": "unitedairtemp.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.31,
+    "referringDomains": 33,
+    "asOf": "2026-06-01"
+  }
+}

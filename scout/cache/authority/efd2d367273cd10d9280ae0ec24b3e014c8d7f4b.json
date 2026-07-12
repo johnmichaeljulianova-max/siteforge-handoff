@@ -1,0 +1,12 @@
+{
+  "key": "opr:mass.gov",
+  "at": 1783822579,
+  "data": {
+    "domain": "mass.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.82,
+    "referringDomains": 16272,
+    "asOf": "2026-06-01"
+  }
+}

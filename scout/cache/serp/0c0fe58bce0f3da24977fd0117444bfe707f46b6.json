@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Austin,Texas,United States",
+  "at": 1783823672,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.rotorooter.com/austin/",
+        "title": "Austin, TX Plumbing Services | 24/7 Emergency Help"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumbers+Near+Me&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Plumbers Near Me in Austin, TX"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/austin/plumbers",
+        "title": "The Best Plumbers in Austin, TX"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/austin/plumbing",
+        "title": "Master Plumbing in Austin, TX"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/plumbing/austin-tx/",
+        "title": "Find 15 Trusted plumbers in Austin"
+      },
+      {
+        "url": "https://www.statesman.com/best/map/best-plumbers-austin/",
+        "title": "The Best Plumbers Near Austin, According to Locals"
+      },
+      {
+        "url": "https://theplumberaustintx.com/",
+        "title": "Austin Texas Plumber | Plumbing Company Austin (512) 690 ..."
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/plumbing/local-plumbers/plumbers-austin-tx/",
+        "title": "Find The 10 Best Plumbers In Austin, Texas"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://reliantplumbing.com/",
+        "title": "Plumbing Repairs 24/7- Free Estimates"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

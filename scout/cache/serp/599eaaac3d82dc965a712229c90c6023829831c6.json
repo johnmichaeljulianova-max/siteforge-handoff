@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber naples:Naples,Florida,United States",
+  "at": 1783827932,
+  "data": {
+    "keyword": "plumber naples",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Naples%2C+FL",
+        "title": "THE BEST 10 Plumbing in NAPLES, FL - Updated 2026"
+      },
+      {
+        "url": "https://colvenbackplumbing.com/",
+        "title": "Colvenback Plumbing - Naples Plumber | Plumbing Services"
+      },
+      {
+        "url": "https://www.facebook.com/groups/naplesareacommunityinformation/posts/3845828119064354/",
+        "title": "Who are some recommended plumbers in Naples, FL?"
+      },
+      {
+        "url": "https://www.dorianplumbing.com/",
+        "title": "Dorian Plumbing: Plumber Naples, FL"
+      },
+      {
+        "url": "https://bobhillplumbing.com/",
+        "title": "Naples Plumber Since 1951 | Plumbing Service and Repair"
+      },
+      {
+        "url": "https://www.rotorooter.com/naplesfl/",
+        "title": "Emergency Plumbing Services in Naples, FL"
+      },
+      {
+        "url": "https://www.bbb.org/us/fl/naples/category/plumber",
+        "title": "Plumber near Naples, FL"
+      },
+      {
+        "url": "https://www.mcgrathplumbingnaples.com/",
+        "title": "McGrath Plumbing Naples FL | Plumber, Drains & Water Heaters"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/fl/naples/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Naples, FL"
+      },
+      {
+        "url": "https://strongplumbingsolutions.com/",
+        "title": "Strong Plumbing Solutions: SWFL Residential and ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

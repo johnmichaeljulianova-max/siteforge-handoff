@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair:Charlotte,North Carolina,United States",
+  "at": 1783821375,
+  "data": {
+    "keyword": "ac repair",
+    "results": [
+      {
+        "url": "https://morrisjenkins.com/cooling/air-conditioning-repair",
+        "title": "AC Repair Services | Charlotte, NC Air Conditioning ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Charlotte%2C+NC",
+        "title": "TOP 10 BEST Air Conditioning Repair in Charlotte, NC"
+      },
+      {
+        "url": "https://traviscrawfordhvac.com/ac-services/ac-repair/",
+        "title": "AC Repair in Charlotte, NC | AC Service | Travis Crawford"
+      },
+      {
+        "url": "https://www.varsityzone.com/charlotte-nc/cooling/ac-repair/",
+        "title": "AC Repair Company in Charlotte, NC"
+      },
+      {
+        "url": "https://michaelandson.com/charlotte/cooling/central-ac-repair",
+        "title": "Expert AC Repair in Charlotte, NC"
+      },
+      {
+        "url": "https://www.mcclintockhvac.com/hvac-repair-charlotte-nc.aspx",
+        "title": "HVAC Repair in Charlotte, NC"
+      },
+      {
+        "url": "https://www.acostainc.com/air-conditioning/",
+        "title": "Air Conditioning Contractor in Charlotte, NC"
+      },
+      {
+        "url": "https://brotherair.com/cooling/air-conditioning-repair",
+        "title": "Emergency AC Repair in Charlotte, NC & SC"
+      },
+      {
+        "url": "https://charlotteheatingandair.com/repair/",
+        "title": "Heating and Air Conditioner Repair Charlotte NC"
+      },
+      {
+        "url": "https://www.robyservicesnow.com/hvac/air-conditioning/repair/",
+        "title": "Air Conditioning Repair in Charlotte, NC - HVAC"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:San Diego,California,United States",
+  "at": 1783823161,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Licensed+Plumber&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Licensed Plumber in San Diego, CA"
+      },
+      {
+        "url": "https://www.mrrooter.com/san-diego-county/",
+        "title": "San Diego Plumbing & Drain Repair Services"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-diego/plumbers",
+        "title": "The Best Plumbers in San Diego, CA"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/sandiego?hub=plumber",
+        "title": "san diego plumbers"
+      },
+      {
+        "url": "https://www.discountplumbingsandiego.com/",
+        "title": "San Diego Plumbing & Drain Services | 24/7 Plumber ..."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.hannaplumbing.com/",
+        "title": "Plumber Escondido CA | Water Heater Installation, Repair ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/san-diego/category/plumber",
+        "title": "Plumber near San Diego, CA"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.San_Diego.CA.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in San Diego, CA"
+      },
+      {
+        "url": "https://www.yelp.com/biz/chris-plumbing-san-diego",
+        "title": "CHRIS PLUMBING - Updated July 2026 - San Diego, ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

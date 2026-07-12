@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control tucson:Tucson,Arizona,United States",
+  "at": 1783828000,
+  "data": {
+    "keyword": "pest control tucson",
+    "results": [
+      {
+        "url": "https://www.mytucsonpestcontrol.com/",
+        "title": "Tucson Pest Control | Pest Control Company in Tucson, AZ"
+      },
+      {
+        "url": "https://www.azpest.com/",
+        "title": "Arizona Pest Control | Tucson Pest Control & Termite Control"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Tucson%2C+AZ",
+        "title": "THE BEST 10 PEST CONTROL IN TUCSON, AZ"
+      },
+      {
+        "url": "https://locations.trulynolen.com/az/tucson/tucson-020.html",
+        "title": "Pest, Termite & Rodent Control in Tucson, AZ"
+      },
+      {
+        "url": "https://www.reddit.com/r/Tucson/comments/13qd4iz/pest_control_recommendations/",
+        "title": "Pest control recommendations : r/Tucson"
+      },
+      {
+        "url": "https://www.arrowexterminators.com/arizona/tucson-service-center",
+        "title": "Tucson, AZ Pest Control: Arrow Exterminators Service Center"
+      },
+      {
+        "url": "https://pestdefense.com/tucson/",
+        "title": "Pest Control Tucson, Arizona"
+      },
+      {
+        "url": "https://www.diypestandweed.com/",
+        "title": "DIY Pest and Weed Tucson"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/tucson/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Tucson, AZ"
+      },
+      {
+        "url": "https://moxieservices.com/locations/tucson/",
+        "title": "Tucson Pest Control & Home Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

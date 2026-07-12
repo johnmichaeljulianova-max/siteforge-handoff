@@ -1,0 +1,5187 @@
+[
+ {
+  "keyword": "ac repair near me",
+  "volume": 2400,
+  "cpc": 97.75,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 234600.0,
+  "aliases": [
+   "air conditioner repair near me",
+   "repair air conditioner near me",
+   "fix air conditioner near me",
+   "ac repair in near me",
+   "aircon repair near me",
+   "air cond repair near me",
+   "air cooler repair near me"
+  ]
+ },
+ {
+  "keyword": "plumber",
+  "volume": 3600,
+  "cpc": 62.92,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 226512.0,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbers near me",
+  "volume": 3600,
+  "cpc": 60.52,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 217872.0,
+  "aliases": [
+   "plumbers close to me",
+   "near me plumber"
+  ]
+ },
+ {
+  "keyword": "ac repair",
+  "volume": 2400,
+  "cpc": 80.61,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 193464.0,
+  "aliases": [
+   "air conditioner repair",
+   "air conditioning fix",
+   "ac air conditioner repair",
+   "air conditioning repair",
+   "ac fix",
+   "fix air conditioner",
+   "aircon repair",
+   "air cond repair",
+   "aircon fix",
+   "air con fix",
+   "air cooler repair"
+  ]
+ },
+ {
+  "keyword": "phoenix plumbing",
+  "volume": 2400,
+  "cpc": 74.08,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 177792.0,
+  "aliases": []
+ },
+ {
+  "keyword": "locksmith near me",
+  "volume": 4400,
+  "cpc": 22.76,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 100144.0,
+  "aliases": [
+   "locksmith close to me"
+  ]
+ },
+ {
+  "keyword": "phoenix air conditioning repair",
+  "volume": 1300,
+  "cpc": 75.59,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 98267.0,
+  "aliases": []
+ },
+ {
+  "keyword": "phoenix pest control",
+  "volume": 1600,
+  "cpc": 48.1,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 76960.0,
+  "aliases": []
+ },
+ {
+  "keyword": "air conditioner servicing",
+  "volume": 590,
+  "cpc": 121.04,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 71413.6,
+  "aliases": [
+   "aircon servicing",
+   "air con servicing"
+  ]
+ },
+ {
+  "keyword": "emergency plumber",
+  "volume": 320,
+  "cpc": 221.68,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 70937.6,
+  "aliases": []
+ },
+ {
+  "keyword": "locksmith",
+  "volume": 2900,
+  "cpc": 23.33,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 67657.0,
+  "aliases": []
+ },
+ {
+  "keyword": "termites",
+  "volume": 2900,
+  "cpc": 21.76,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 63104.00000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "pest control",
+  "volume": 1000,
+  "cpc": 61.02,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 61020.0,
+  "aliases": [
+   "pest exterminator"
+  ]
+ },
+ {
+  "keyword": "emergency plumber near me",
+  "volume": 480,
+  "cpc": 122.7,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 58896.0,
+  "aliases": []
+ },
+ {
+  "keyword": "air conditioner repair service near me",
+  "volume": 480,
+  "cpc": 116.67,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 56001.6,
+  "aliases": [
+   "air conditioner servicing near me",
+   "aircon servicing near me",
+   "ac servicing near by me"
+  ]
+ },
+ {
+  "keyword": "garage door repairman near me",
+  "volume": 880,
+  "cpc": 62.26,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 54788.799999999996,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater repair",
+  "volume": 480,
+  "cpc": 99.23,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 47630.4,
+  "aliases": []
+ },
+ {
+  "keyword": "ac repair service",
+  "volume": 320,
+  "cpc": 147.81,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 47299.2,
+  "aliases": [
+   "air conditioner repair service",
+   "ac repair and service",
+   "air conditioner service and repair",
+   "aircon repair service",
+   "ac repair & services",
+   "repair ac service",
+   "ac service & repairing",
+   "ac service & repair",
+   "ac service repairing"
+  ]
+ },
+ {
+  "keyword": "tow truck near me",
+  "volume": 2400,
+  "cpc": 18.99,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 45575.99999999999,
+  "aliases": [
+   "truck towing near me",
+   "toll truck near me"
+  ]
+ },
+ {
+  "keyword": "renewalbyandersen",
+  "volume": 480,
+  "cpc": 89.45,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 42936.0,
+  "aliases": []
+ },
+ {
+  "keyword": "windshield replacement",
+  "volume": 1900,
+  "cpc": 22.1,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 41990.0,
+  "aliases": []
+ },
+ {
+  "keyword": "roofer contractors",
+  "volume": 720,
+  "cpc": 55.15,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 39708.0,
+  "aliases": []
+ },
+ {
+  "keyword": "air conditioner installation near me",
+  "volume": 390,
+  "cpc": 98.99,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 38606.1,
+  "aliases": [
+   "aircon installation near me",
+   "ac installer near me"
+  ]
+ },
+ {
+  "keyword": "pest control near me",
+  "volume": 720,
+  "cpc": 52.83,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 38037.6,
+  "aliases": [
+   "pest exterminator near me",
+   "insect control near me"
+  ]
+ },
+ {
+  "keyword": "furnace repair near me",
+  "volume": 210,
+  "cpc": 179,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 37590,
+  "aliases": []
+ },
+ {
+  "keyword": "termite treatment",
+  "volume": 590,
+  "cpc": 60.92,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 35942.8,
+  "aliases": []
+ },
+ {
+  "keyword": "electrician near me",
+  "volume": 1300,
+  "cpc": 27.52,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 35776.0,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbing services",
+  "volume": 390,
+  "cpc": 90.96,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": false,
+  "money": 35474.399999999994,
+  "aliases": []
+ },
+ {
+  "keyword": "roofing companies near me",
+  "volume": 590,
+  "cpc": 58.78,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 34680.2,
+  "aliases": []
+ },
+ {
+  "keyword": "professional mold removal",
+  "volume": 170,
+  "cpc": 199.62,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 33935.4,
+  "aliases": [
+   "professional mold remediation"
+  ]
+ },
+ {
+  "keyword": "termite inspection",
+  "volume": 480,
+  "cpc": 69.11,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 33172.8,
+  "aliases": []
+ },
+ {
+  "keyword": "ac unit maintenance",
+  "volume": 590,
+  "cpc": 55.74,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 32886.6,
+  "aliases": [
+   "air conditioner maintenance",
+   "air conditioning unit maintenance"
+  ]
+ },
+ {
+  "keyword": "ac unit repair",
+  "volume": 260,
+  "cpc": 123.25,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 32045.0,
+  "aliases": [
+   "air conditioner unit repair",
+   "ac unit fix",
+   "air conditioning unit repair"
+  ]
+ },
+ {
+  "keyword": "electrician",
+  "volume": 1600,
+  "cpc": 19.36,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 30976.0,
+  "aliases": []
+ },
+ {
+  "keyword": "bed bugs",
+  "volume": 5400,
+  "cpc": 5.6,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 30239.999999999996,
+  "aliases": [
+   "bed bugs in bed"
+  ]
+ },
+ {
+  "keyword": "heating and cooling emergency repair",
+  "volume": 110,
+  "cpc": 273.22,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 30054.200000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "hvac repair near me",
+  "volume": 260,
+  "cpc": 106.68,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 27736.800000000003,
+  "aliases": [
+   "heating and air repair near me",
+   "hvac near me repair"
+  ]
+ },
+ {
+  "keyword": "cockroach exterminator",
+  "volume": 1000,
+  "cpc": 27.39,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 27390.0,
+  "aliases": [
+   "cockroach pest control",
+   "roach pest control"
+  ]
+ },
+ {
+  "keyword": "emergency plumbing services",
+  "volume": 210,
+  "cpc": 116.97,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 24563.7,
+  "aliases": []
+ },
+ {
+  "keyword": "towing near me",
+  "volume": 1600,
+  "cpc": 15.06,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 24096.0,
+  "aliases": []
+ },
+ {
+  "keyword": "air conditioning installation",
+  "volume": 480,
+  "cpc": 49.65,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 23832.0,
+  "aliases": [
+   "ac installer"
+  ]
+ },
+ {
+  "keyword": "hvac companies near me",
+  "volume": 590,
+  "cpc": 39.37,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 23228.3,
+  "aliases": []
+ },
+ {
+  "keyword": "exterminator near me",
+  "volume": 320,
+  "cpc": 72.04,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 23052.800000000003,
+  "aliases": []
+ },
+ {
+  "keyword": "phoenix ac replacement",
+  "volume": 260,
+  "cpc": 88.06,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 22895.600000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbing services near me",
+  "volume": 210,
+  "cpc": 107.29,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 22530.9,
+  "aliases": []
+ },
+ {
+  "keyword": "roof repair near me",
+  "volume": 390,
+  "cpc": 57.66,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 22487.399999999998,
+  "aliases": []
+ },
+ {
+  "keyword": "air conditioner maintenance near me",
+  "volume": 210,
+  "cpc": 103.2,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 21672.0,
+  "aliases": []
+ },
+ {
+  "keyword": "hvac close to me",
+  "volume": 720,
+  "cpc": 29.93,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 21549.6,
+  "aliases": []
+ },
+ {
+  "keyword": "drain cleaning",
+  "volume": 720,
+  "cpc": 29.12,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 20966.4,
+  "aliases": []
+ },
+ {
+  "keyword": "bathroom remodel",
+  "volume": 590,
+  "cpc": 35.51,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 20950.899999999998,
+  "aliases": []
+ },
+ {
+  "keyword": "termite control",
+  "volume": 720,
+  "cpc": 28.69,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 20656.8,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbing leak detection",
+  "volume": 140,
+  "cpc": 145.98,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 20437.199999999997,
+  "aliases": []
+ },
+ {
+  "keyword": "cockroaches",
+  "volume": 1600,
+  "cpc": 12.72,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 20352.0,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater replacement",
+  "volume": 480,
+  "cpc": 41.09,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 19723.2,
+  "aliases": []
+ },
+ {
+  "keyword": "bed bug pest control",
+  "volume": 590,
+  "cpc": 32.78,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 19340.2,
+  "aliases": []
+ },
+ {
+  "keyword": "drain cleaning near me",
+  "volume": 210,
+  "cpc": 90,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 18900,
+  "aliases": [
+   "drain near me"
+  ]
+ },
+ {
+  "keyword": "bed bug treatment",
+  "volume": 1300,
+  "cpc": 14.51,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 18863.0,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbing repair",
+  "volume": 210,
+  "cpc": 89.06,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 18702.600000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "roofing",
+  "volume": 1300,
+  "cpc": 14.06,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 18278.0,
+  "aliases": []
+ },
+ {
+  "keyword": "key me locksmith",
+  "volume": 1300,
+  "cpc": 13.95,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 18135.0,
+  "aliases": []
+ },
+ {
+  "keyword": "window replacement companies",
+  "volume": 140,
+  "cpc": 126.93,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 17770.2,
+  "aliases": [
+   "window replacement contractors"
+  ]
+ },
+ {
+  "keyword": "towing",
+  "volume": 1300,
+  "cpc": 13.62,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 17706.0,
+  "aliases": []
+ },
+ {
+  "keyword": "emergency air conditioner repair",
+  "volume": 140,
+  "cpc": 126.4,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 17696.0,
+  "aliases": [
+   "emergency ac repair",
+   "hvac emergency repair",
+   "emergency aircon repair",
+   "hvac repair emergency"
+  ]
+ },
+ {
+  "keyword": "flooring",
+  "volume": 880,
+  "cpc": 20.1,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 17688.0,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater repair near me",
+  "volume": 260,
+  "cpc": 67.48,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 17544.8,
+  "aliases": [
+   "hot water repair near me",
+   "hot water tank repair near me"
+  ]
+ },
+ {
+  "keyword": "tow truck",
+  "volume": 1000,
+  "cpc": 17.41,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 17410.0,
+  "aliases": [
+   "truck towing",
+   "truck tow"
+  ]
+ },
+ {
+  "keyword": "water heater installation",
+  "volume": 480,
+  "cpc": 35.98,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 17270.399999999998,
+  "aliases": []
+ },
+ {
+  "keyword": "roof inspection",
+  "volume": 170,
+  "cpc": 97.14,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 16513.8,
+  "aliases": []
+ },
+ {
+  "keyword": "24 hour plumber near me",
+  "volume": 110,
+  "cpc": 149.74,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 16471.4,
+  "aliases": []
+ },
+ {
+  "keyword": "24 hour ac repair near me",
+  "volume": 110,
+  "cpc": 149.11,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 16402.100000000002,
+  "aliases": [
+   "24 hour air conditioning repair near me"
+  ]
+ },
+ {
+  "keyword": "solar energy",
+  "volume": 720,
+  "cpc": 22.71,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 16351.2,
+  "aliases": []
+ },
+ {
+  "keyword": "scorpion pest control",
+  "volume": 390,
+  "cpc": 40.89,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 15947.1,
+  "aliases": []
+ },
+ {
+  "keyword": "hvac servicing near me",
+  "volume": 140,
+  "cpc": 112.46,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 15744.4,
+  "aliases": []
+ },
+ {
+  "keyword": "water restoration near me",
+  "volume": 320,
+  "cpc": 49.01,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 15683.199999999999,
+  "aliases": [
+   "water damage restoration near me",
+   "water damage restoration services near me",
+   "water damage restoration companies near me",
+   "water damage restoration service near me"
+  ]
+ },
+ {
+  "keyword": "emergency ac repair near me",
+  "volume": 210,
+  "cpc": 73.73,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 15483.300000000001,
+  "aliases": [
+   "emergency air conditioner repair near me",
+   "ac emergency repair near me"
+  ]
+ },
+ {
+  "keyword": "towing company near me",
+  "volume": 880,
+  "cpc": 17.55,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 15444.0,
+  "aliases": []
+ },
+ {
+  "keyword": "bed bug heat treatment",
+  "volume": 320,
+  "cpc": 48.21,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 15427.2,
+  "aliases": []
+ },
+ {
+  "keyword": "roofing contractors",
+  "volume": 390,
+  "cpc": 38.77,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 15120.300000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "phoenix mold removal",
+  "volume": 170,
+  "cpc": 88.16,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 14987.199999999999,
+  "aliases": [
+   "phoenix mold remediation"
+  ]
+ },
+ {
+  "keyword": "appliance repair near me",
+  "volume": 880,
+  "cpc": 16.77,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 14757.6,
+  "aliases": [
+   "home appliance repair near me",
+   "kitchen appliance repair near me"
+  ]
+ },
+ {
+  "keyword": "hvac servicing",
+  "volume": 260,
+  "cpc": 56.62,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 14721.199999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "ac companies near me",
+  "volume": 170,
+  "cpc": 85.4,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 14518.000000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "septic tank pumped",
+  "volume": 320,
+  "cpc": 44.67,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 14294.400000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "bed bug exterminator",
+  "volume": 260,
+  "cpc": 54.33,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 14125.8,
+  "aliases": []
+ },
+ {
+  "keyword": "german roaches",
+  "volume": 480,
+  "cpc": 28.71,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 13780.800000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbing companies",
+  "volume": 210,
+  "cpc": 64.15,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 13471.500000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "hot water heater replacement",
+  "volume": 110,
+  "cpc": 121.95,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 13414.5,
+  "aliases": []
+ },
+ {
+  "keyword": "unclog drain",
+  "volume": 140,
+  "cpc": 95.37,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 13351.800000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "road side assistance",
+  "volume": 1000,
+  "cpc": 13.08,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 13080.0,
+  "aliases": [
+   "emergency roadside service"
+  ]
+ },
+ {
+  "keyword": "washing machine repair",
+  "volume": 880,
+  "cpc": 14.32,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 12601.6,
+  "aliases": [
+   "fix washing machine",
+   "laundry machine repair",
+   "washer fixer",
+   "clothes washer repair"
+  ]
+ },
+ {
+  "keyword": "windshield repair",
+  "volume": 880,
+  "cpc": 14.22,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 12513.6,
+  "aliases": []
+ },
+ {
+  "keyword": "window replacement",
+  "volume": 320,
+  "cpc": 38.06,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 12179.2,
+  "aliases": []
+ },
+ {
+  "keyword": "ac repair service near me",
+  "volume": 140,
+  "cpc": 84.76,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 11866.400000000001,
+  "aliases": [
+   "ac service and repair near me",
+   "air conditioning service and repair near me",
+   "ac repair services near me"
+  ]
+ },
+ {
+  "keyword": "bathroom remodel near me",
+  "volume": 320,
+  "cpc": 36.65,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 11728.0,
+  "aliases": [
+   "bathroom renovations near me",
+   "bath renovations near me"
+  ]
+ },
+ {
+  "keyword": "jacuzzi bath remodel",
+  "volume": 320,
+  "cpc": 36.03,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 11529.6,
+  "aliases": []
+ },
+ {
+  "keyword": "ac companies",
+  "volume": 260,
+  "cpc": 44.25,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 11505.0,
+  "aliases": []
+ },
+ {
+  "keyword": "mold remediation",
+  "volume": 260,
+  "cpc": 42.86,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 11143.6,
+  "aliases": [
+   "mold eradication"
+  ]
+ },
+ {
+  "keyword": "roofers near me",
+  "volume": 590,
+  "cpc": 18.43,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 10873.7,
+  "aliases": []
+ },
+ {
+  "keyword": "water damage restoration",
+  "volume": 140,
+  "cpc": 76.56,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 10718.4,
+  "aliases": [
+   "water damage and restoration",
+   "restoration of water damage",
+   "water restoration damage",
+   "damage restoration water",
+   "water damage & restoration",
+   "water restoration restoration"
+  ]
+ },
+ {
+  "keyword": "water heater",
+  "volume": 1000,
+  "cpc": 10.68,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 10680.0,
+  "aliases": []
+ },
+ {
+  "keyword": "auto glass",
+  "volume": 590,
+  "cpc": 17.95,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 10590.5,
+  "aliases": [
+   "autoglass",
+   "automotive glass"
+  ]
+ },
+ {
+  "keyword": "water heater leaking",
+  "volume": 140,
+  "cpc": 75.22,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 10530.8,
+  "aliases": [
+   "water leaking from water heater"
+  ]
+ },
+ {
+  "keyword": "exterminator",
+  "volume": 260,
+  "cpc": 39.86,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 10363.6,
+  "aliases": []
+ },
+ {
+  "keyword": "mosquitoes",
+  "volume": 1900,
+  "cpc": 5.41,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 10279.0,
+  "aliases": []
+ },
+ {
+  "keyword": "carpet",
+  "volume": 720,
+  "cpc": 14.24,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 10252.8,
+  "aliases": []
+ },
+ {
+  "keyword": "affordable plumbers near me",
+  "volume": 110,
+  "cpc": 92.22,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 10144.2,
+  "aliases": []
+ },
+ {
+  "keyword": "whirlpool washer repair",
+  "volume": 590,
+  "cpc": 17.07,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 10071.3,
+  "aliases": []
+ },
+ {
+  "keyword": "tankless water heater",
+  "volume": 1300,
+  "cpc": 7.51,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 9763.0,
+  "aliases": [
+   "waterless tank heater",
+   "continuous water heater"
+  ]
+ },
+ {
+  "keyword": "carpet installation",
+  "volume": 110,
+  "cpc": 86.59,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 9524.9,
+  "aliases": []
+ },
+ {
+  "keyword": "plumbing companies near me",
+  "volume": 170,
+  "cpc": 55.1,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 9367.0,
+  "aliases": []
+ },
+ {
+  "keyword": "dishwasher repair",
+  "volume": 320,
+  "cpc": 29.2,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 9344.0,
+  "aliases": []
+ },
+ {
+  "keyword": "appliance repair",
+  "volume": 590,
+  "cpc": 15.69,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 9257.1,
+  "aliases": []
+ },
+ {
+  "keyword": "solar near me",
+  "volume": 110,
+  "cpc": 83.74,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 9211.4,
+  "aliases": []
+ },
+ {
+  "keyword": "car locksmith near me",
+  "volume": 390,
+  "cpc": 23.51,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 9168.900000000001,
+  "aliases": [
+   "auto locksmith near me",
+   "automotive locksmith near me",
+   "car key locksmith near me"
+  ]
+ },
+ {
+  "keyword": "roof inspection near me",
+  "volume": 260,
+  "cpc": 35.06,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 9115.6,
+  "aliases": []
+ },
+ {
+  "keyword": "handyman",
+  "volume": 880,
+  "cpc": 10.19,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 8967.199999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "hvac repair",
+  "volume": 390,
+  "cpc": 22.82,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 8899.8,
+  "aliases": [
+   "hvac repairman"
+  ]
+ },
+ {
+  "keyword": "tow service near me",
+  "volume": 480,
+  "cpc": 18.48,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 8870.4,
+  "aliases": []
+ },
+ {
+  "keyword": "hvac system repair",
+  "volume": 210,
+  "cpc": 41.7,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 8757.0,
+  "aliases": [
+   "hvac unit repair"
+  ]
+ },
+ {
+  "keyword": "dryer repair",
+  "volume": 320,
+  "cpc": 26.81,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 8579.199999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "aaa roadside assistance",
+  "volume": 1600,
+  "cpc": 5.29,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 8464.0,
+  "aliases": [
+   "aaa roadside service"
+  ]
+ },
+ {
+  "keyword": "air duct replacement",
+  "volume": 140,
+  "cpc": 59.8,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 8372.0,
+  "aliases": []
+ },
+ {
+  "keyword": "all city towing",
+  "volume": 1900,
+  "cpc": 4.27,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 8112.999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "car key replacement",
+  "volume": 320,
+  "cpc": 24.95,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 7984.0,
+  "aliases": [
+   "auto key replacement",
+   "vehicle key replacement",
+   "automotive key replacement",
+   "spare keys for cars"
+  ]
+ },
+ {
+  "keyword": "replacement windows near me",
+  "volume": 110,
+  "cpc": 72.16,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7937.599999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "roofing companies",
+  "volume": 390,
+  "cpc": 20.14,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7854.6,
+  "aliases": []
+ },
+ {
+  "keyword": "ac repair company near me",
+  "volume": 170,
+  "cpc": 46.19,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7852.299999999999,
+  "aliases": [
+   "air conditioning repair companies near me"
+  ]
+ },
+ {
+  "keyword": "ant exterminator",
+  "volume": 110,
+  "cpc": 71.08,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 7818.8,
+  "aliases": [
+   "ant pest control"
+  ]
+ },
+ {
+  "keyword": "phoenix roofing",
+  "volume": 170,
+  "cpc": 45.38,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 7714.6,
+  "aliases": []
+ },
+ {
+  "keyword": "electrical near me",
+  "volume": 140,
+  "cpc": 54.69,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7656.599999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "ge washer repair",
+  "volume": 390,
+  "cpc": 18.98,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7402.2,
+  "aliases": [
+   "ge washing machine repair"
+  ]
+ },
+ {
+  "keyword": "roof repair",
+  "volume": 260,
+  "cpc": 28.23,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7339.8,
+  "aliases": []
+ },
+ {
+  "keyword": "polished concrete floors",
+  "volume": 140,
+  "cpc": 52.37,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 7331.799999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "refrigerator repair",
+  "volume": 480,
+  "cpc": 14.97,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7185.6,
+  "aliases": []
+ },
+ {
+  "keyword": "spider control",
+  "volume": 110,
+  "cpc": 64.91,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 7140.099999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "pest control services near me",
+  "volume": 170,
+  "cpc": 41.99,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7138.3,
+  "aliases": []
+ },
+ {
+  "keyword": "towing company",
+  "volume": 390,
+  "cpc": 18.19,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7094.1,
+  "aliases": []
+ },
+ {
+  "keyword": "car locksmith",
+  "volume": 260,
+  "cpc": 27.22,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 7077.2,
+  "aliases": []
+ },
+ {
+  "keyword": "refrigerator repair near me",
+  "volume": 390,
+  "cpc": 17.99,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 7016.099999999999,
+  "aliases": [
+   "fridge repair near me",
+   "repair fridge near me",
+   "near me refrigerator repair"
+  ]
+ },
+ {
+  "keyword": "carpet installation cost",
+  "volume": 210,
+  "cpc": 33.29,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": false,
+  "money": 6990.9,
+  "aliases": []
+ },
+ {
+  "keyword": "samsung dryer repair",
+  "volume": 320,
+  "cpc": 21.68,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6937.6,
+  "aliases": []
+ },
+ {
+  "keyword": "handyman near me",
+  "volume": 590,
+  "cpc": 11.31,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6672.900000000001,
+  "aliases": [
+   "handyperson near me"
+  ]
+ },
+ {
+  "keyword": "auto window repair",
+  "volume": 320,
+  "cpc": 20.83,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6665.599999999999,
+  "aliases": [
+   "automotive window repair",
+   "auto glass window repair"
+  ]
+ },
+ {
+  "keyword": "termite treatment cost",
+  "volume": 210,
+  "cpc": 31.73,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 6663.3,
+  "aliases": []
+ },
+ {
+  "keyword": "local plumber near me",
+  "volume": 170,
+  "cpc": 39.04,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6636.8,
+  "aliases": []
+ },
+ {
+  "keyword": "window fixer near me",
+  "volume": 210,
+  "cpc": 31.52,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6619.2,
+  "aliases": [
+   "window repairman near me"
+  ]
+ },
+ {
+  "keyword": "polished concrete",
+  "volume": 110,
+  "cpc": 59.07,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 6497.7,
+  "aliases": []
+ },
+ {
+  "keyword": "ac compressor repair",
+  "volume": 720,
+  "cpc": 9,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6480,
+  "aliases": [
+   "fix ac compressor",
+   "air con compressor repair",
+   "aircon compressor repair"
+  ]
+ },
+ {
+  "keyword": "windshield replacement near me",
+  "volume": 480,
+  "cpc": 13.19,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6331.2,
+  "aliases": [
+   "windscreen replacement near me",
+   "windshield glass replacement near me",
+   "windshield change near me"
+  ]
+ },
+ {
+  "keyword": "bathroom remodel contractors",
+  "volume": 390,
+  "cpc": 16.04,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": false,
+  "money": 6255.599999999999,
+  "aliases": [
+   "bathroom renovation contractors"
+  ]
+ },
+ {
+  "keyword": "kitchen remodel contractors",
+  "volume": 260,
+  "cpc": 23.81,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": false,
+  "money": 6190.599999999999,
+  "aliases": [
+   "contractor for kitchen remodel"
+  ]
+ },
+ {
+  "keyword": "tankless water heater install",
+  "volume": 210,
+  "cpc": 29.39,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 6171.900000000001,
+  "aliases": [
+   "tankless hot water heater installation"
+  ]
+ },
+ {
+  "keyword": "pest control for rats",
+  "volume": 110,
+  "cpc": 55.96,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 6155.6,
+  "aliases": []
+ },
+ {
+  "keyword": "mobile locksmith",
+  "volume": 210,
+  "cpc": 29.16,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 6123.6,
+  "aliases": []
+ },
+ {
+  "keyword": "pest",
+  "volume": 170,
+  "cpc": 35.22,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5987.4,
+  "aliases": []
+ },
+ {
+  "keyword": "phoenix towing",
+  "volume": 390,
+  "cpc": 15.26,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5951.4,
+  "aliases": []
+ },
+ {
+  "keyword": "affordable towing near me",
+  "volume": 390,
+  "cpc": 15.07,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5877.3,
+  "aliases": []
+ },
+ {
+  "keyword": "auto glass repair",
+  "volume": 320,
+  "cpc": 18.17,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5814.400000000001,
+  "aliases": [
+   "automotive glass repair",
+   "auto repair glass"
+  ]
+ },
+ {
+  "keyword": "earwigs",
+  "volume": 1300,
+  "cpc": 4.46,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 5798.0,
+  "aliases": [
+   "earwig insect"
+  ]
+ },
+ {
+  "keyword": "spider pest control",
+  "volume": 140,
+  "cpc": 40.91,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5727.4,
+  "aliases": [
+   "spider exterminator"
+  ]
+ },
+ {
+  "keyword": "autoglass replacement",
+  "volume": 260,
+  "cpc": 21.94,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5704.400000000001,
+  "aliases": [
+   "glass replacement auto"
+  ]
+ },
+ {
+  "keyword": "towing service",
+  "volume": 390,
+  "cpc": 14.48,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5647.2,
+  "aliases": []
+ },
+ {
+  "keyword": "phoenix home remodeling",
+  "volume": 480,
+  "cpc": 11.69,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5611.2,
+  "aliases": []
+ },
+ {
+  "keyword": "samsung refrigerator repair",
+  "volume": 320,
+  "cpc": 17.49,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5596.799999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "solar panels",
+  "volume": 1300,
+  "cpc": 4.28,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5564.0,
+  "aliases": []
+ },
+ {
+  "keyword": "hot water heater",
+  "volume": 390,
+  "cpc": 14.24,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5553.6,
+  "aliases": [
+   "hotwater heater"
+  ]
+ },
+ {
+  "keyword": "auto glass repair near me",
+  "volume": 390,
+  "cpc": 13.88,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5413.200000000001,
+  "aliases": [
+   "car glass repair near me",
+   "car window glass repair near me",
+   "vehicle window repair near me",
+   "repair car window near me",
+   "auto glass window repair near me"
+  ]
+ },
+ {
+  "keyword": "rinnai tankless water heater",
+  "volume": 260,
+  "cpc": 20.8,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 5408.0,
+  "aliases": [
+   "rinnai on demand water heater"
+  ]
+ },
+ {
+  "keyword": "ac repair companies",
+  "volume": 110,
+  "cpc": 48.97,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5386.7,
+  "aliases": [
+   "air conditioning repair companies"
+  ]
+ },
+ {
+  "keyword": "rodent control",
+  "volume": 170,
+  "cpc": 31.22,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 5307.4,
+  "aliases": [
+   "rodent exterminator",
+   "rodent pest control"
+  ]
+ },
+ {
+  "keyword": "window screen replacement",
+  "volume": 260,
+  "cpc": 20.07,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 5218.2,
+  "aliases": []
+ },
+ {
+  "keyword": "flooring stores near me",
+  "volume": 260,
+  "cpc": 19.16,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4981.6,
+  "aliases": [
+   "flooring places near me",
+   "flooring shops near me"
+  ]
+ },
+ {
+  "keyword": "lg refrigerator repair",
+  "volume": 320,
+  "cpc": 14.79,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4732.799999999999,
+  "aliases": [
+   "lg fridge repair"
+  ]
+ },
+ {
+  "keyword": "powerhome remodeling",
+  "volume": 590,
+  "cpc": 7.81,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 4607.9,
+  "aliases": []
+ },
+ {
+  "keyword": "windshield repair near me",
+  "volume": 390,
+  "cpc": 11.79,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4598.099999999999,
+  "aliases": [
+   "windshield glass repair near me",
+   "windshield fix near me"
+  ]
+ },
+ {
+  "keyword": "ac compressor replacement cost",
+  "volume": 170,
+  "cpc": 26.53,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 4510.1,
+  "aliases": [
+   "air conditioner compressor replacement cost",
+   "cost to replace compressor in ac unit"
+  ]
+ },
+ {
+  "keyword": "liberty plumbing",
+  "volume": 480,
+  "cpc": 9.37,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 4497.599999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "remodeling contractors near me",
+  "volume": 320,
+  "cpc": 13.97,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4470.400000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "tankless water heater installation cost",
+  "volume": 170,
+  "cpc": 26.12,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4440.400000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "solar",
+  "volume": 590,
+  "cpc": 7.51,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 4430.9,
+  "aliases": []
+ },
+ {
+  "keyword": "whirlpool refrigerator repair",
+  "volume": 170,
+  "cpc": 25.66,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4362.2,
+  "aliases": [
+   "whirlpool fridge repair"
+  ]
+ },
+ {
+  "keyword": "pest control services",
+  "volume": 720,
+  "cpc": 5.94,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4276.8,
+  "aliases": []
+ },
+ {
+  "keyword": "car window replacement",
+  "volume": 210,
+  "cpc": 20.36,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4275.599999999999,
+  "aliases": [
+   "auto window replacement",
+   "auto glass window replacement",
+   "automobile window replacement"
+  ]
+ },
+ {
+  "keyword": "solar panel installation cost",
+  "volume": 480,
+  "cpc": 8.87,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4257.599999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "epoxy floor",
+  "volume": 590,
+  "cpc": 7.16,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 4224.4,
+  "aliases": []
+ },
+ {
+  "keyword": "kitchen remodel",
+  "volume": 260,
+  "cpc": 15.73,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 4089.8,
+  "aliases": []
+ },
+ {
+  "keyword": "solar power",
+  "volume": 170,
+  "cpc": 24.04,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 4086.7999999999997,
+  "aliases": []
+ },
+ {
+  "keyword": "window glass replacement",
+  "volume": 140,
+  "cpc": 28.71,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4019.4,
+  "aliases": []
+ },
+ {
+  "keyword": "autoglass near me",
+  "volume": 390,
+  "cpc": 10.26,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 4001.4,
+  "aliases": [
+   "auto glass near me",
+   "glass for cars near me"
+  ]
+ },
+ {
+  "keyword": "replacement front door",
+  "volume": 140,
+  "cpc": 28.41,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 3977.4,
+  "aliases": []
+ },
+ {
+  "keyword": "affordable locksmith near me",
+  "volume": 170,
+  "cpc": 23.23,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3949.1,
+  "aliases": []
+ },
+ {
+  "keyword": "carpet stores near me",
+  "volume": 210,
+  "cpc": 18.71,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3929.1000000000004,
+  "aliases": [
+   "carpet places near me",
+   "carpet dealers near me"
+  ]
+ },
+ {
+  "keyword": "epoxy flooring near me",
+  "volume": 260,
+  "cpc": 14.96,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3889.6000000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "wasp nest removal",
+  "volume": 170,
+  "cpc": 22.81,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 3877.7,
+  "aliases": []
+ },
+ {
+  "keyword": "metal roofing",
+  "volume": 320,
+  "cpc": 11.91,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3811.2,
+  "aliases": []
+ },
+ {
+  "keyword": "solar panels for home",
+  "volume": 590,
+  "cpc": 6.44,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3799.6000000000004,
+  "aliases": [
+   "solar panels for house",
+   "solar panels for your home",
+   "solar for home"
+  ]
+ },
+ {
+  "keyword": "lg dryer repair",
+  "volume": 210,
+  "cpc": 17.91,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3761.1,
+  "aliases": []
+ },
+ {
+  "keyword": "aptive pest control",
+  "volume": 260,
+  "cpc": 14.46,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3759.6000000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "roof leak repair",
+  "volume": 170,
+  "cpc": 22.11,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3758.7,
+  "aliases": [
+   "fix roof leak"
+  ]
+ },
+ {
+  "keyword": "sub zero refrigerator repair",
+  "volume": 110,
+  "cpc": 33.9,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3729.0,
+  "aliases": [
+   "sub zero fridge repair"
+  ]
+ },
+ {
+  "keyword": "asphalt shingle roof",
+  "volume": 260,
+  "cpc": 14.19,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3689.4,
+  "aliases": []
+ },
+ {
+  "keyword": "carpet near me",
+  "volume": 140,
+  "cpc": 26.24,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3673.6,
+  "aliases": [
+   "carpet and flooring near me",
+   "carpet flooring near me"
+  ]
+ },
+ {
+  "keyword": "emergency roadside assistance near me",
+  "volume": 260,
+  "cpc": 14.08,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3660.8,
+  "aliases": []
+ },
+ {
+  "keyword": "kitchen remodel near me",
+  "volume": 210,
+  "cpc": 16.84,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3536.4,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater ao smith",
+  "volume": 170,
+  "cpc": 20.62,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3505.4,
+  "aliases": []
+ },
+ {
+  "keyword": "roof shingles",
+  "volume": 320,
+  "cpc": 10.88,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3481.6000000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater replacement cost",
+  "volume": 170,
+  "cpc": 20.29,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3449.2999999999997,
+  "aliases": []
+ },
+ {
+  "keyword": "tile stores near me",
+  "volume": 590,
+  "cpc": 5.69,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3357.1000000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "safelite windshield replacement",
+  "volume": 390,
+  "cpc": 8.54,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 3330.5999999999995,
+  "aliases": []
+ },
+ {
+  "keyword": "key maker near me",
+  "volume": 170,
+  "cpc": 19.56,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3325.2,
+  "aliases": [
+   "near me key maker",
+   "key maker near by me"
+  ]
+ },
+ {
+  "keyword": "roof tiling",
+  "volume": 320,
+  "cpc": 10.36,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3315.2,
+  "aliases": []
+ },
+ {
+  "keyword": "mobile windshield replacement",
+  "volume": 110,
+  "cpc": 30.12,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 3313.2000000000003,
+  "aliases": []
+ },
+ {
+  "keyword": "asphalt shingles",
+  "volume": 260,
+  "cpc": 12.72,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 3307.2000000000003,
+  "aliases": []
+ },
+ {
+  "keyword": "roofing contractors near me",
+  "volume": 170,
+  "cpc": 18.72,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3182.3999999999996,
+  "aliases": []
+ },
+ {
+  "keyword": "flatbed tow truck",
+  "volume": 210,
+  "cpc": 15.01,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 3152.1,
+  "aliases": []
+ },
+ {
+  "keyword": "oven repairs",
+  "volume": 110,
+  "cpc": 28.26,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 3108.6000000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "remodeling companies near me",
+  "volume": 140,
+  "cpc": 22.13,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3098.2,
+  "aliases": [
+   "renovation companies near me"
+  ]
+ },
+ {
+  "keyword": "bee removal",
+  "volume": 140,
+  "cpc": 22.04,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 3085.6,
+  "aliases": []
+ },
+ {
+  "keyword": "bee removal near me",
+  "volume": 140,
+  "cpc": 21.97,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3075.7999999999997,
+  "aliases": []
+ },
+ {
+  "keyword": "semi truck towing near me",
+  "volume": 110,
+  "cpc": 27.96,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3075.6,
+  "aliases": [
+   "semi towing near me"
+  ]
+ },
+ {
+  "keyword": "handyman services",
+  "volume": 210,
+  "cpc": 14.61,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3068.1,
+  "aliases": []
+ },
+ {
+  "keyword": "safelite near me",
+  "volume": 720,
+  "cpc": 4.26,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3067.2,
+  "aliases": [
+   "safelite glass near me"
+  ]
+ },
+ {
+  "keyword": "mobile locksmith near me",
+  "volume": 110,
+  "cpc": 27.7,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 3047.0,
+  "aliases": []
+ },
+ {
+  "keyword": "car windshield replacement",
+  "volume": 140,
+  "cpc": 21.29,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 2980.6,
+  "aliases": [
+   "auto windshield replacement",
+   "car front window replacement",
+   "automobile windshield replacement",
+   "vehicle windshield replacement"
+  ]
+ },
+ {
+  "keyword": "pest control companies",
+  "volume": 210,
+  "cpc": 13.92,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2923.2,
+  "aliases": []
+ },
+ {
+  "keyword": "tesla solar",
+  "volume": 210,
+  "cpc": 13.8,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2898.0,
+  "aliases": []
+ },
+ {
+  "keyword": "journeyman electrician",
+  "volume": 110,
+  "cpc": 25.49,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2803.8999999999996,
+  "aliases": []
+ },
+ {
+  "keyword": "auto glass 2020",
+  "volume": 170,
+  "cpc": 16.31,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2772.7,
+  "aliases": []
+ },
+ {
+  "keyword": "garage floor coatings",
+  "volume": 260,
+  "cpc": 10.62,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2761.2,
+  "aliases": [
+   "painting garage floor"
+  ]
+ },
+ {
+  "keyword": "mold removal",
+  "volume": 210,
+  "cpc": 13.03,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2736.2999999999997,
+  "aliases": [
+   "mold mitigation",
+   "mold clean up",
+   "mold and remediation",
+   "mold damage",
+   "mold remediation removal",
+   "mold damage removal"
+  ]
+ },
+ {
+  "keyword": "bathroom remodel cost",
+  "volume": 140,
+  "cpc": 19.29,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 2700.6,
+  "aliases": [
+   "bathroom renovation cost",
+   "bath remodel cost",
+   "bathroom remodel price",
+   "bathroom reno cost",
+   "cost of redoing bathroom"
+  ]
+ },
+ {
+  "keyword": "electrical companies",
+  "volume": 320,
+  "cpc": 8.41,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 2691.2,
+  "aliases": []
+ },
+ {
+  "keyword": "wasp nest",
+  "volume": 260,
+  "cpc": 10.32,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2683.2000000000003,
+  "aliases": []
+ },
+ {
+  "keyword": "home remodeling near me",
+  "volume": 170,
+  "cpc": 15.72,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2672.4,
+  "aliases": []
+ },
+ {
+  "keyword": "renovation",
+  "volume": 260,
+  "cpc": 10.19,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2649.4,
+  "aliases": []
+ },
+ {
+  "keyword": "car window repair near me",
+  "volume": 110,
+  "cpc": 23.94,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2633.4,
+  "aliases": [
+   "auto window repair near me",
+   "fix car windows near me"
+  ]
+ },
+ {
+  "keyword": "roadside assistance flat tire",
+  "volume": 260,
+  "cpc": 10.08,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2620.8,
+  "aliases": []
+ },
+ {
+  "keyword": "electric companies near me",
+  "volume": 170,
+  "cpc": 15.39,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2616.3,
+  "aliases": []
+ },
+ {
+  "keyword": "carpet flooring",
+  "volume": 110,
+  "cpc": 23.53,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2588.3,
+  "aliases": [
+   "carpet and flooring"
+  ]
+ },
+ {
+  "keyword": "windshield chip repair",
+  "volume": 210,
+  "cpc": 12.25,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2572.5,
+  "aliases": [
+   "windshield nick repair"
+  ]
+ },
+ {
+  "keyword": "affordable windshield replacement",
+  "volume": 140,
+  "cpc": 18.11,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": false,
+  "money": 2535.4,
+  "aliases": []
+ },
+ {
+  "keyword": "solar companies",
+  "volume": 110,
+  "cpc": 22.87,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2515.7000000000003,
+  "aliases": [
+   "solar power companies"
+  ]
+ },
+ {
+  "keyword": "samsung washing machine repair",
+  "volume": 590,
+  "cpc": 4.22,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2489.7999999999997,
+  "aliases": [
+   "samsung washer repair"
+  ]
+ },
+ {
+  "keyword": "testing for mould",
+  "volume": 140,
+  "cpc": 17.68,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2475.2,
+  "aliases": []
+ },
+ {
+  "keyword": "wood flooring",
+  "volume": 390,
+  "cpc": 6.3,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2457.0,
+  "aliases": []
+ },
+ {
+  "keyword": "epoxy garage floor",
+  "volume": 320,
+  "cpc": 7.59,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2428.8,
+  "aliases": []
+ },
+ {
+  "keyword": "affordable locksmith",
+  "volume": 110,
+  "cpc": 21.97,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2416.7,
+  "aliases": []
+ },
+ {
+  "keyword": "architectural shingles",
+  "volume": 110,
+  "cpc": 21.84,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2402.4,
+  "aliases": [
+   "architectural roof shingles"
+  ]
+ },
+ {
+  "keyword": "washer repair near me",
+  "volume": 110,
+  "cpc": 21.05,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2315.5,
+  "aliases": [
+   "washer repair service near me",
+   "fix washing machine near me",
+   "washer fixer near me",
+   "clothes washer repair near me",
+   "laundry machine repair near me",
+   "near me washing machine repair"
+  ]
+ },
+ {
+  "keyword": "glass repair near me",
+  "volume": 110,
+  "cpc": 20.88,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2296.7999999999997,
+  "aliases": []
+ },
+ {
+  "keyword": "roof rats",
+  "volume": 390,
+  "cpc": 5.77,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2250.2999999999997,
+  "aliases": []
+ },
+ {
+  "keyword": "dryer repair near me",
+  "volume": 140,
+  "cpc": 16.07,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2249.8,
+  "aliases": [
+   "washer dryer repair near me",
+   "fix dryer near me",
+   "dryer appliance repair near me"
+  ]
+ },
+ {
+  "keyword": "pool remodeling near me",
+  "volume": 140,
+  "cpc": 16.04,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2245.6,
+  "aliases": []
+ },
+ {
+  "keyword": "orkins",
+  "volume": 390,
+  "cpc": 5.67,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2211.3,
+  "aliases": []
+ },
+ {
+  "keyword": "frigidaire refrigerator repair",
+  "volume": 260,
+  "cpc": 8.25,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2145.0,
+  "aliases": []
+ },
+ {
+  "keyword": "ice machine repair",
+  "volume": 210,
+  "cpc": 10.19,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2139.9,
+  "aliases": [
+   "ice maker repair",
+   "fix ice maker"
+  ]
+ },
+ {
+  "keyword": "tow truck company near me",
+  "volume": 110,
+  "cpc": 19.39,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2132.9,
+  "aliases": []
+ },
+ {
+  "keyword": "mosquito repellents",
+  "volume": 1900,
+  "cpc": 1.1,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2090.0,
+  "aliases": []
+ },
+ {
+  "keyword": "laminate flooring",
+  "volume": 590,
+  "cpc": 3.52,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2076.8,
+  "aliases": []
+ },
+ {
+  "keyword": "auto glass shops near me",
+  "volume": 260,
+  "cpc": 7.97,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2072.2,
+  "aliases": [
+   "automotive glass shops near me"
+  ]
+ },
+ {
+  "keyword": "mold inspection",
+  "volume": 170,
+  "cpc": 12.09,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2055.3,
+  "aliases": []
+ },
+ {
+  "keyword": "waterproof laminate flooring",
+  "volume": 140,
+  "cpc": 14.68,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2055.2,
+  "aliases": []
+ },
+ {
+  "keyword": "luxury vinyl plank flooring",
+  "volume": 480,
+  "cpc": 4.25,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2040.0,
+  "aliases": []
+ },
+ {
+  "keyword": "auto locksmith",
+  "volume": 140,
+  "cpc": 14.57,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2039.8,
+  "aliases": [
+   "automotive locksmith"
+  ]
+ },
+ {
+  "keyword": "rheem water heater",
+  "volume": 390,
+  "cpc": 5.22,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2035.8,
+  "aliases": []
+ },
+ {
+  "keyword": "vinyl plank flooring",
+  "volume": 260,
+  "cpc": 7.8,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 2028.0,
+  "aliases": []
+ },
+ {
+  "keyword": "tankless water heater cost",
+  "volume": 210,
+  "cpc": 9.59,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 2013.8999999999999,
+  "aliases": [
+   "tankless hot water heater cost"
+  ]
+ },
+ {
+  "keyword": "carpenter bee",
+  "volume": 1000,
+  "cpc": 2,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 2000,
+  "aliases": []
+ },
+ {
+  "keyword": "reimagine roofing",
+  "volume": 260,
+  "cpc": 7.63,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1983.8,
+  "aliases": []
+ },
+ {
+  "keyword": "heater",
+  "volume": 390,
+  "cpc": 5.03,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1961.7,
+  "aliases": []
+ },
+ {
+  "keyword": "bed bug inspection",
+  "volume": 320,
+  "cpc": 6.12,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1958.4,
+  "aliases": []
+ },
+ {
+  "keyword": "electric water heater",
+  "volume": 390,
+  "cpc": 4.94,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1926.6000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "maytag washer repair",
+  "volume": 480,
+  "cpc": 4,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1920,
+  "aliases": [
+   "maytag washing machine repair"
+  ]
+ },
+ {
+  "keyword": "lvp flooring",
+  "volume": 590,
+  "cpc": 3.25,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1917.5,
+  "aliases": []
+ },
+ {
+  "keyword": "car key replacement near me",
+  "volume": 170,
+  "cpc": 11.23,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1909.1000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "remodeling",
+  "volume": 390,
+  "cpc": 4.76,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1856.3999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "vinyl flooring",
+  "volume": 590,
+  "cpc": 3.12,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1840.8,
+  "aliases": []
+ },
+ {
+  "keyword": "pest control prices",
+  "volume": 110,
+  "cpc": 16.63,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1829.3,
+  "aliases": [
+   "pest control cost",
+   "exterminator prices",
+   "exterminator cost"
+  ]
+ },
+ {
+  "keyword": "flooring near me",
+  "volume": 260,
+  "cpc": 6.99,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1817.4,
+  "aliases": []
+ },
+ {
+  "keyword": "freezer repair",
+  "volume": 110,
+  "cpc": 16.24,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1786.3999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "hardwood flooring",
+  "volume": 320,
+  "cpc": 5.48,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1753.6000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "floor and decor near me",
+  "volume": 1000,
+  "cpc": 1.72,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1720.0,
+  "aliases": []
+ },
+ {
+  "keyword": "mold removal service",
+  "volume": 590,
+  "cpc": 2.88,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1699.2,
+  "aliases": [
+   "mold clean up services",
+   "mould remediation services"
+  ]
+ },
+ {
+  "keyword": "lg washing machine repair",
+  "volume": 170,
+  "cpc": 9.8,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1666.0000000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "tpo roofing",
+  "volume": 210,
+  "cpc": 7.84,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1646.3999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "bradford white water heater",
+  "volume": 260,
+  "cpc": 6.29,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1635.4,
+  "aliases": []
+ },
+ {
+  "keyword": "freeway towing",
+  "volume": 210,
+  "cpc": 7.78,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1633.8,
+  "aliases": []
+ },
+ {
+  "keyword": "whirlpool washing machine repair",
+  "volume": 140,
+  "cpc": 11.62,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1626.8,
+  "aliases": []
+ },
+ {
+  "keyword": "abc roofing",
+  "volume": 140,
+  "cpc": 11.46,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1604.4,
+  "aliases": []
+ },
+ {
+  "keyword": "call aaa roadside assistance",
+  "volume": 390,
+  "cpc": 4.11,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1602.9,
+  "aliases": []
+ },
+ {
+  "keyword": "dryer repair service",
+  "volume": 260,
+  "cpc": 6.07,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1578.2,
+  "aliases": []
+ },
+ {
+  "keyword": "lg washer repair",
+  "volume": 320,
+  "cpc": 4.85,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1552.0,
+  "aliases": []
+ },
+ {
+  "keyword": "ge refrigerator repair",
+  "volume": 140,
+  "cpc": 10.93,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1530.2,
+  "aliases": [
+   "ge refrigerator repairman"
+  ]
+ },
+ {
+  "keyword": "bed bug control",
+  "volume": 880,
+  "cpc": 1.73,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1522.4,
+  "aliases": [
+   "bedbugs control"
+  ]
+ },
+ {
+  "keyword": "navien tankless water heater",
+  "volume": 260,
+  "cpc": 5.67,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1474.2,
+  "aliases": []
+ },
+ {
+  "keyword": "windshield crack repair",
+  "volume": 170,
+  "cpc": 8.66,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1472.2,
+  "aliases": [
+   "window crack repair",
+   "fix windshield chip",
+   "auto glass crack repair",
+   "car glass crack repair"
+  ]
+ },
+ {
+  "keyword": "front window replacement cost",
+  "volume": 210,
+  "cpc": 6.9,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1449.0,
+  "aliases": [
+   "windshield replacement cost",
+   "windshield replacement price"
+  ]
+ },
+ {
+  "keyword": "quick tow",
+  "volume": 210,
+  "cpc": 6.76,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1419.6,
+  "aliases": []
+ },
+ {
+  "keyword": "electrical contractor",
+  "volume": 140,
+  "cpc": 9.95,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": false,
+  "money": 1393.0,
+  "aliases": []
+ },
+ {
+  "keyword": "abcsupply",
+  "volume": 1900,
+  "cpc": 0.73,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1387.0,
+  "aliases": []
+ },
+ {
+  "keyword": "fix windshield crack",
+  "volume": 110,
+  "cpc": 12.56,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1381.6000000000001,
+  "aliases": [
+   "windscreen crack repair",
+   "fix windscreen crack",
+   "car windscreen crack repair"
+  ]
+ },
+ {
+  "keyword": "silverfish",
+  "volume": 1900,
+  "cpc": 0.71,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1349.0,
+  "aliases": [
+   "silverfish insect"
+  ]
+ },
+ {
+  "keyword": "aaa tow",
+  "volume": 210,
+  "cpc": 6.42,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1348.2,
+  "aliases": []
+ },
+ {
+  "keyword": "integrity electrical services",
+  "volume": 110,
+  "cpc": 11.74,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": false,
+  "money": 1291.4,
+  "aliases": []
+ },
+ {
+  "keyword": "electrical contractors near me",
+  "volume": 140,
+  "cpc": 9.18,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1285.2,
+  "aliases": []
+ },
+ {
+  "keyword": "el pariente locksmith",
+  "volume": 110,
+  "cpc": 11.61,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1277.1,
+  "aliases": []
+ },
+ {
+  "keyword": "microwave repair",
+  "volume": 260,
+  "cpc": 4.91,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1276.6000000000001,
+  "aliases": [
+   "microwave oven repair",
+   "fix microwave",
+   "micro oven repair"
+  ]
+ },
+ {
+  "keyword": "cockroach control",
+  "volume": 720,
+  "cpc": 1.76,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1267.2,
+  "aliases": []
+ },
+ {
+  "keyword": "ge dishwasher repair",
+  "volume": 260,
+  "cpc": 4.86,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1263.6000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "state 48 roofing",
+  "volume": 170,
+  "cpc": 7.32,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1244.4,
+  "aliases": []
+ },
+ {
+  "keyword": "gruas near me",
+  "volume": 110,
+  "cpc": 11.27,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1239.7,
+  "aliases": []
+ },
+ {
+  "keyword": "rwc roofing",
+  "volume": 590,
+  "cpc": 1.93,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1138.7,
+  "aliases": []
+ },
+ {
+  "keyword": "high tech auto glass",
+  "volume": 260,
+  "cpc": 4.15,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1079.0,
+  "aliases": []
+ },
+ {
+  "keyword": "pest control for mice",
+  "volume": 110,
+  "cpc": 9.75,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1072.5,
+  "aliases": [
+   "mouse pest control"
+  ]
+ },
+ {
+  "keyword": "solar water heater",
+  "volume": 720,
+  "cpc": 1.46,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1051.2,
+  "aliases": [
+   "solar hot water heater",
+   "solar powered water heater",
+   "solar water boiler",
+   "german cockroach"
+  ]
+ },
+ {
+  "keyword": "tile flooring near me",
+  "volume": 210,
+  "cpc": 4.98,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1045.8000000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "gas water heater",
+  "volume": 320,
+  "cpc": 3.24,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1036.8000000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "laminate",
+  "volume": 260,
+  "cpc": 3.95,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1027.0,
+  "aliases": []
+ },
+ {
+  "keyword": "pergo flooring",
+  "volume": 110,
+  "cpc": 9.29,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 1021.8999999999999,
+  "aliases": [
+   "pergo laminate flooring"
+  ]
+ },
+ {
+  "keyword": "tile store",
+  "volume": 260,
+  "cpc": 3.93,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 1021.8000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "home remodeling contractors near me",
+  "volume": 170,
+  "cpc": 5.9,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 1003.0000000000001,
+  "aliases": [
+   "home improvement contractors near me",
+   "house renovation contractor near me"
+  ]
+ },
+ {
+  "keyword": "home remodeling",
+  "volume": 140,
+  "cpc": 6.88,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 963.1999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "water damage restoration service",
+  "volume": 170,
+  "cpc": 5.56,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 945.1999999999999,
+  "aliases": [
+   "water restoration services",
+   "restoration services water damage"
+  ]
+ },
+ {
+  "keyword": "ferguson plumbing near me",
+  "volume": 210,
+  "cpc": 4.5,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 945.0,
+  "aliases": []
+ },
+ {
+  "keyword": "50 gallon gas water heater",
+  "volume": 140,
+  "cpc": 6.53,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 914.2,
+  "aliases": [
+   "50 gallon gas hot water heater"
+  ]
+ },
+ {
+  "keyword": "windshields near me",
+  "volume": 110,
+  "cpc": 8.1,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 891.0,
+  "aliases": []
+ },
+ {
+  "keyword": "floor&decor",
+  "volume": 590,
+  "cpc": 1.51,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 890.9,
+  "aliases": []
+ },
+ {
+  "keyword": "solar installation",
+  "volume": 140,
+  "cpc": 6.12,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 856.8000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "sundial locksmith",
+  "volume": 110,
+  "cpc": 7.75,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 852.5,
+  "aliases": []
+ },
+ {
+  "keyword": "keys made near me",
+  "volume": 140,
+  "cpc": 6.08,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 851.2,
+  "aliases": []
+ },
+ {
+  "keyword": "gerber collision near me",
+  "volume": 210,
+  "cpc": 4.01,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 842.0999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "solar panel installation",
+  "volume": 590,
+  "cpc": 1.42,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 837.8,
+  "aliases": [
+   "solar power installation"
+  ]
+ },
+ {
+  "keyword": "tesla solar panels",
+  "volume": 260,
+  "cpc": 3.18,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 826.8000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "ruud water heater",
+  "volume": 110,
+  "cpc": 7.34,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 807.4,
+  "aliases": []
+ },
+ {
+  "keyword": "flooring contractor",
+  "volume": 140,
+  "cpc": 5.72,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 800.8,
+  "aliases": []
+ },
+ {
+  "keyword": "bosch dishwasher repair",
+  "volume": 210,
+  "cpc": 3.81,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 800.1,
+  "aliases": []
+ },
+ {
+  "keyword": "safelite auto glass near me",
+  "volume": 140,
+  "cpc": 5.71,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 799.4,
+  "aliases": []
+ },
+ {
+  "keyword": "50 gallon water heater",
+  "volume": 170,
+  "cpc": 4.67,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 793.9,
+  "aliases": []
+ },
+ {
+  "keyword": "mold remediation service",
+  "volume": 320,
+  "cpc": 2.48,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 793.6,
+  "aliases": [
+   "mold mitigation services",
+   "mold abatement services",
+   "mold damage services"
+  ]
+ },
+ {
+  "keyword": "pump heater",
+  "volume": 210,
+  "cpc": 3.7,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 777.0,
+  "aliases": []
+ },
+ {
+  "keyword": "safelite windshield repair",
+  "volume": 110,
+  "cpc": 7,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 770,
+  "aliases": []
+ },
+ {
+  "keyword": "roach killer",
+  "volume": 210,
+  "cpc": 3.58,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 751.8000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "standing seam metal roof",
+  "volume": 210,
+  "cpc": 3.49,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 732.9000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "power window repair",
+  "volume": 170,
+  "cpc": 4.25,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 722.5,
+  "aliases": []
+ },
+ {
+  "keyword": "remodelers near me",
+  "volume": 110,
+  "cpc": 6.55,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 720.5,
+  "aliases": [
+   "near me remodeling"
+  ]
+ },
+ {
+  "keyword": "tow yard near me",
+  "volume": 140,
+  "cpc": 5.08,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 711.2,
+  "aliases": []
+ },
+ {
+  "keyword": "triple a roadside assistance",
+  "volume": 110,
+  "cpc": 6.42,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 706.2,
+  "aliases": [
+   "call triple a roadside assistance"
+  ]
+ },
+ {
+  "keyword": "luxury vinyl flooring",
+  "volume": 140,
+  "cpc": 5,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 700,
+  "aliases": []
+ },
+ {
+  "keyword": "porcelain tiles",
+  "volume": 320,
+  "cpc": 2.17,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 694.4,
+  "aliases": []
+ },
+ {
+  "keyword": "solar energy companies",
+  "volume": 140,
+  "cpc": 4.82,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 674.8000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "ant killer",
+  "volume": 210,
+  "cpc": 3.21,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 674.1,
+  "aliases": []
+ },
+ {
+  "keyword": "lvt flooring",
+  "volume": 140,
+  "cpc": 4.78,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 669.2,
+  "aliases": []
+ },
+ {
+  "keyword": "electric tankless water heater",
+  "volume": 320,
+  "cpc": 2.09,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 668.8,
+  "aliases": [
+   "electric on demand water heater",
+   "instant water heater electric",
+   "electric tankless"
+  ]
+ },
+ {
+  "keyword": "40 gallon gas water heater",
+  "volume": 140,
+  "cpc": 4.75,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 665.0,
+  "aliases": [
+   "40 gallon gas hot water heater"
+  ]
+ },
+ {
+  "keyword": "sheetrock contractors",
+  "volume": 110,
+  "cpc": 5.83,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": false,
+  "money": 641.3,
+  "aliases": []
+ },
+ {
+  "keyword": "window casement",
+  "volume": 140,
+  "cpc": 4.58,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 641.2,
+  "aliases": [
+   "hinged windows"
+  ]
+ },
+ {
+  "keyword": "floor tiles",
+  "volume": 260,
+  "cpc": 2.38,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 618.8,
+  "aliases": [
+   "floor and tile"
+  ]
+ },
+ {
+  "keyword": "aaa towing service",
+  "volume": 110,
+  "cpc": 5.61,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 617.1,
+  "aliases": []
+ },
+ {
+  "keyword": "engineered hardwood flooring",
+  "volume": 170,
+  "cpc": 3.5,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 595.0,
+  "aliases": []
+ },
+ {
+  "keyword": "air conditioning duct replacement",
+  "volume": 110,
+  "cpc": 5.4,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 594.0,
+  "aliases": [
+   "ac ductwork replacement",
+   "ac air duct replacement"
+  ]
+ },
+ {
+  "keyword": "vacuum repair near me",
+  "volume": 170,
+  "cpc": 3.43,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 583.1,
+  "aliases": [
+   "repair vacuum near me",
+   "fix vacuum near me"
+  ]
+ },
+ {
+  "keyword": "tesla powerwall",
+  "volume": 210,
+  "cpc": 2.69,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 564.9,
+  "aliases": []
+ },
+ {
+  "keyword": "windshield repair service",
+  "volume": 110,
+  "cpc": 5.1,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 561.0,
+  "aliases": []
+ },
+ {
+  "keyword": "whirlpool dishwasher repair",
+  "volume": 210,
+  "cpc": 2.62,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 550.2,
+  "aliases": []
+ },
+ {
+  "keyword": "travertine tile",
+  "volume": 320,
+  "cpc": 1.7,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 544.0,
+  "aliases": []
+ },
+ {
+  "keyword": "solar generators",
+  "volume": 320,
+  "cpc": 1.67,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 534.4,
+  "aliases": []
+ },
+ {
+  "keyword": "berber carpet",
+  "volume": 140,
+  "cpc": 3.81,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 533.4,
+  "aliases": []
+ },
+ {
+  "keyword": "key duplication near me",
+  "volume": 480,
+  "cpc": 1.09,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 523.2,
+  "aliases": []
+ },
+ {
+  "keyword": "solar panel cost",
+  "volume": 110,
+  "cpc": 4.74,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 521.4,
+  "aliases": []
+ },
+ {
+  "keyword": "kitchenaid dishwasher repair",
+  "volume": 140,
+  "cpc": 3.68,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 515.2,
+  "aliases": []
+ },
+ {
+  "keyword": "waterproof vinyl flooring",
+  "volume": 110,
+  "cpc": 4.66,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 512.6,
+  "aliases": []
+ },
+ {
+  "keyword": "tesla powerwall 3",
+  "volume": 210,
+  "cpc": 2.42,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 508.2,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater cost",
+  "volume": 140,
+  "cpc": 3.62,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 506.8,
+  "aliases": []
+ },
+ {
+  "keyword": "50 gallon electric water heater",
+  "volume": 210,
+  "cpc": 2.39,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 501.90000000000003,
+  "aliases": [
+   "50 gallon electric hot water heater"
+  ]
+ },
+ {
+  "keyword": "plank wood",
+  "volume": 170,
+  "cpc": 2.95,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 501.50000000000006,
+  "aliases": []
+ },
+ {
+  "keyword": "fiber cement siding",
+  "volume": 210,
+  "cpc": 2.26,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 474.59999999999997,
+  "aliases": [
+   "hardiplank siding",
+   "fiber siding"
+  ]
+ },
+ {
+  "keyword": "kitchen redesign",
+  "volume": 140,
+  "cpc": 3.33,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 466.2,
+  "aliases": []
+ },
+ {
+  "keyword": "solar companies near me",
+  "volume": 110,
+  "cpc": 4.21,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 463.1,
+  "aliases": [
+   "solar providers near me"
+  ]
+ },
+ {
+  "keyword": "bradfordwhite",
+  "volume": 110,
+  "cpc": 4.11,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 452.1,
+  "aliases": []
+ },
+ {
+  "keyword": "santan solar",
+  "volume": 320,
+  "cpc": 1.41,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 451.2,
+  "aliases": []
+ },
+ {
+  "keyword": "star roofing",
+  "volume": 170,
+  "cpc": 2.5,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 425.0,
+  "aliases": []
+ },
+ {
+  "keyword": "ceramic tile flooring",
+  "volume": 170,
+  "cpc": 2.41,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 409.70000000000005,
+  "aliases": []
+ },
+ {
+  "keyword": "home depot flooring",
+  "volume": 110,
+  "cpc": 3.63,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 399.3,
+  "aliases": []
+ },
+ {
+  "keyword": "rodent",
+  "volume": 390,
+  "cpc": 1,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 390,
+  "aliases": []
+ },
+ {
+  "keyword": "solar powered generators",
+  "volume": 260,
+  "cpc": 1.45,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 377.0,
+  "aliases": []
+ },
+ {
+  "keyword": "bathroom tiling",
+  "volume": 260,
+  "cpc": 1.44,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 374.4,
+  "aliases": []
+ },
+ {
+  "keyword": "carpet tiles",
+  "volume": 140,
+  "cpc": 2.63,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 368.2,
+  "aliases": []
+ },
+ {
+  "keyword": "ceramic tile",
+  "volume": 260,
+  "cpc": 1.4,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 364.0,
+  "aliases": []
+ },
+ {
+  "keyword": "cockroach killer",
+  "volume": 140,
+  "cpc": 2.53,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 354.2,
+  "aliases": []
+ },
+ {
+  "keyword": "marble flooring",
+  "volume": 110,
+  "cpc": 3.16,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 347.6,
+  "aliases": []
+ },
+ {
+  "keyword": "garage floor tiles",
+  "volume": 110,
+  "cpc": 3.12,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 343.2,
+  "aliases": []
+ },
+ {
+  "keyword": "3 tab shingles",
+  "volume": 110,
+  "cpc": 3.09,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 339.9,
+  "aliases": [
+   "three tab shingles",
+   "3 tab roof shingles"
+  ]
+ },
+ {
+  "keyword": "heat pump water heater",
+  "volume": 170,
+  "cpc": 1.96,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 333.2,
+  "aliases": []
+ },
+ {
+  "keyword": "whirlpool dryer repair",
+  "volume": 210,
+  "cpc": 1.58,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 331.8,
+  "aliases": []
+ },
+ {
+  "keyword": "refrigerator repair service",
+  "volume": 260,
+  "cpc": 1.27,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 330.2,
+  "aliases": [
+   "fridge repair services"
+  ]
+ },
+ {
+  "keyword": "terrazzo tiles",
+  "volume": 140,
+  "cpc": 2.29,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 320.6,
+  "aliases": []
+ },
+ {
+  "keyword": "board and batten",
+  "volume": 1600,
+  "cpc": 0.19,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 304.0,
+  "aliases": []
+ },
+ {
+  "keyword": "tankless gas hot water heater",
+  "volume": 110,
+  "cpc": 2.73,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 300.3,
+  "aliases": [
+   "instant water heater gas"
+  ]
+ },
+ {
+  "keyword": "lg dishwasher repair",
+  "volume": 210,
+  "cpc": 1.42,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 298.2,
+  "aliases": []
+ },
+ {
+  "keyword": "carpenter ants",
+  "volume": 390,
+  "cpc": 0.76,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 296.4,
+  "aliases": [
+   "large ants"
+  ]
+ },
+ {
+  "keyword": "sugar ants",
+  "volume": 110,
+  "cpc": 2.67,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 293.7,
+  "aliases": []
+ },
+ {
+  "keyword": "rheem tankless water heater",
+  "volume": 110,
+  "cpc": 2.65,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 291.5,
+  "aliases": []
+ },
+ {
+  "keyword": "40 gallon electric water heater",
+  "volume": 110,
+  "cpc": 2.52,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 277.2,
+  "aliases": [
+   "40 gallon electric hot water heater",
+   "40 gallon electric hot water tank"
+  ]
+ },
+ {
+  "keyword": "geico roadside assistance",
+  "volume": 170,
+  "cpc": 1.62,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 275.40000000000003,
+  "aliases": [
+   "geico emergency roadside assistance"
+  ]
+ },
+ {
+  "keyword": "ac replacement near me",
+  "volume": 140,
+  "cpc": 1.91,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 267.4,
+  "aliases": [
+   "air conditioner replacement near me"
+  ]
+ },
+ {
+  "keyword": "tile mosaic",
+  "volume": 170,
+  "cpc": 1.56,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 265.2,
+  "aliases": []
+ },
+ {
+  "keyword": "american cockroaches",
+  "volume": 260,
+  "cpc": 1,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 260,
+  "aliases": []
+ },
+ {
+  "keyword": "solar panel kits",
+  "volume": 110,
+  "cpc": 2.33,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 256.3,
+  "aliases": []
+ },
+ {
+  "keyword": "40 gallon water heater",
+  "volume": 140,
+  "cpc": 1.73,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 242.2,
+  "aliases": []
+ },
+ {
+  "keyword": "stone veneer",
+  "volume": 140,
+  "cpc": 1.69,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 236.6,
+  "aliases": []
+ },
+ {
+  "keyword": "siding for house",
+  "volume": 170,
+  "cpc": 1.39,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 236.29999999999998,
+  "aliases": [
+   "siding for homes"
+  ]
+ },
+ {
+  "keyword": "portable solar panels",
+  "volume": 110,
+  "cpc": 2.14,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 235.4,
+  "aliases": []
+ },
+ {
+  "keyword": "home depot water heater",
+  "volume": 170,
+  "cpc": 1.37,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 232.9,
+  "aliases": []
+ },
+ {
+  "keyword": "terrazzo",
+  "volume": 110,
+  "cpc": 2.1,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 231.0,
+  "aliases": []
+ },
+ {
+  "keyword": "german cockroach killer",
+  "volume": 210,
+  "cpc": 1.07,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 224.70000000000002,
+  "aliases": [
+   "german roach killer"
+  ]
+ },
+ {
+  "keyword": "parquet flooring",
+  "volume": 140,
+  "cpc": 1.6,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 224.0,
+  "aliases": []
+ },
+ {
+  "keyword": "mosquito killers",
+  "volume": 170,
+  "cpc": 1.28,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 217.6,
+  "aliases": []
+ },
+ {
+  "keyword": "ant baits",
+  "volume": 390,
+  "cpc": 0.55,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 214.50000000000003,
+  "aliases": []
+ },
+ {
+  "keyword": "yellow jacket wasp",
+  "volume": 170,
+  "cpc": 1.22,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 207.4,
+  "aliases": []
+ },
+ {
+  "keyword": "wood tile floor",
+  "volume": 140,
+  "cpc": 1.48,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 207.2,
+  "aliases": [
+   "auto glass shops"
+  ]
+ },
+ {
+  "keyword": "centimark corporation",
+  "volume": 140,
+  "cpc": 1.46,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 204.4,
+  "aliases": []
+ },
+ {
+  "keyword": "subterranean termites",
+  "volume": 170,
+  "cpc": 1.19,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 202.29999999999998,
+  "aliases": []
+ },
+ {
+  "keyword": "shower floor tile",
+  "volume": 110,
+  "cpc": 1.78,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 195.8,
+  "aliases": []
+ },
+ {
+  "keyword": "gaf shingles",
+  "volume": 110,
+  "cpc": 1.76,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 193.6,
+  "aliases": [
+   "gaf roofing shingles"
+  ]
+ },
+ {
+  "keyword": "vinyl siding",
+  "volume": 170,
+  "cpc": 1.11,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 188.70000000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "linoleum flooring",
+  "volume": 210,
+  "cpc": 0.86,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 180.6,
+  "aliases": [
+   "lino flooring"
+  ]
+ },
+ {
+  "keyword": "solid hardwood flooring",
+  "volume": 110,
+  "cpc": 1.64,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 180.39999999999998,
+  "aliases": []
+ },
+ {
+  "keyword": "mosquito dunks",
+  "volume": 480,
+  "cpc": 0.35,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 168.0,
+  "aliases": []
+ },
+ {
+  "keyword": "hardwood",
+  "volume": 140,
+  "cpc": 1.19,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 166.6,
+  "aliases": []
+ },
+ {
+  "keyword": "subway tiles",
+  "volume": 110,
+  "cpc": 1.51,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 166.1,
+  "aliases": []
+ },
+ {
+  "keyword": "samsung dishwasher repair",
+  "volume": 170,
+  "cpc": 0.94,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 159.79999999999998,
+  "aliases": []
+ },
+ {
+  "keyword": "roof underlayment",
+  "volume": 140,
+  "cpc": 1.08,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 151.20000000000002,
+  "aliases": []
+ },
+ {
+  "keyword": "terrazzo floor",
+  "volume": 140,
+  "cpc": 1.05,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 147.0,
+  "aliases": []
+ },
+ {
+  "keyword": "furnace repair",
+  "volume": 320,
+  "cpc": 0.4,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 128.0,
+  "aliases": []
+ },
+ {
+  "keyword": "terro liquid ant baits",
+  "volume": 390,
+  "cpc": 0.32,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 124.8,
+  "aliases": []
+ },
+ {
+  "keyword": "maytag dryer repair",
+  "volume": 110,
+  "cpc": 1.05,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 115.5,
+  "aliases": []
+ },
+ {
+  "keyword": "solar inverter",
+  "volume": 140,
+  "cpc": 0.8,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 112.0,
+  "aliases": []
+ },
+ {
+  "keyword": "double hung windows",
+  "volume": 110,
+  "cpc": 0.97,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 106.7,
+  "aliases": []
+ },
+ {
+  "keyword": "mold remediation near me",
+  "volume": 110,
+  "cpc": 0.95,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 104.5,
+  "aliases": [
+   "mold remediation companies near me",
+   "mold mitigation near me",
+   "mold abatement near me",
+   "mold treatment near me",
+   "mould remediation near me",
+   "mold damage near me"
+  ]
+ },
+ {
+  "keyword": "hot water recirculating pump",
+  "volume": 170,
+  "cpc": 0.6,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 102.0,
+  "aliases": [
+   "hot water circulation pump",
+   "recirculating pump for water heater",
+   "circulation pump for water heater",
+   "hot water heater recirculating pump",
+   "monocrystalline solar panels"
+  ]
+ },
+ {
+  "keyword": "gas stove repair",
+  "volume": 170,
+  "cpc": 0.56,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 95.2,
+  "aliases": [
+   "gas oven repair",
+   "gas range repair"
+  ]
+ },
+ {
+  "keyword": "mosquito spraying",
+  "volume": 140,
+  "cpc": 0.61,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 85.39999999999999,
+  "aliases": []
+ },
+ {
+  "keyword": "solar air conditioning",
+  "volume": 140,
+  "cpc": 0.59,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 82.6,
+  "aliases": []
+ },
+ {
+  "keyword": "water heater expansion tank",
+  "volume": 140,
+  "cpc": 0.58,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 81.19999999999999,
+  "aliases": [
+   "hot water expansion tank"
+  ]
+ },
+ {
+  "keyword": "centipedes",
+  "volume": 1600,
+  "cpc": 0.05,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 80.0,
+  "aliases": []
+ },
+ {
+  "keyword": "corrugated metal",
+  "volume": 170,
+  "cpc": 0.46,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 78.2,
+  "aliases": []
+ },
+ {
+  "keyword": "granite tiles",
+  "volume": 110,
+  "cpc": 0.64,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 70.4,
+  "aliases": []
+ },
+ {
+  "keyword": "sheet vinyl flooring",
+  "volume": 110,
+  "cpc": 0.56,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 61.60000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "corrugated metal roofing",
+  "volume": 110,
+  "cpc": 0.48,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 52.8,
+  "aliases": [
+   "board and batten siding"
+  ]
+ },
+ {
+  "keyword": "siding",
+  "volume": 210,
+  "cpc": 0.25,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": true,
+  "money": 52.5,
+  "aliases": []
+ },
+ {
+  "keyword": "key copying",
+  "volume": 140,
+  "cpc": 0.31,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 43.4,
+  "aliases": []
+ },
+ {
+  "keyword": "fungus gnats control",
+  "volume": 170,
+  "cpc": 0.24,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 40.8,
+  "aliases": []
+ },
+ {
+  "keyword": "electrical wiring",
+  "volume": 110,
+  "cpc": 0.29,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 31.9,
+  "aliases": [
+   "wired electrical"
+  ]
+ },
+ {
+  "keyword": "mosquito control",
+  "volume": 210,
+  "cpc": 0.15,
+  "competition": "MEDIUM",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 31.5,
+  "aliases": []
+ },
+ {
+  "keyword": "home depot tiles",
+  "volume": 110,
+  "cpc": 0.28,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 30.800000000000004,
+  "aliases": []
+ },
+ {
+  "keyword": "natural insecticide",
+  "volume": 140,
+  "cpc": 0.21,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 29.4,
+  "aliases": []
+ },
+ {
+  "keyword": "samsung refrigerator ice maker repair",
+  "volume": 210,
+  "cpc": 0.12,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 25.2,
+  "aliases": []
+ },
+ {
+  "keyword": "ant control",
+  "volume": 210,
+  "cpc": 0.09,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 18.9,
+  "aliases": []
+ },
+ {
+  "keyword": "plant that repels mosquitoes",
+  "volume": 210,
+  "cpc": 0.07,
+  "competition": "HIGH",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 14.700000000000001,
+  "aliases": []
+ },
+ {
+  "keyword": "house centipede",
+  "volume": 480,
+  "cpc": 0.03,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 14.399999999999999,
+  "aliases": [
+   "home centipede"
+  ]
+ },
+ {
+  "keyword": "carpet beetle larvae",
+  "volume": 390,
+  "cpc": 0.03,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 11.7,
+  "aliases": []
+ },
+ {
+  "keyword": "sewer repair",
+  "volume": 260,
+  "cpc": 0.0,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 0,
+  "aliases": [
+   "repair sewer"
+  ]
+ },
+ {
+  "keyword": "plumbing repair services",
+  "volume": 170,
+  "cpc": 0.0,
+  "competition": "MEDIUM",
+  "intent": "BUYER",
+  "local": true,
+  "money": 0,
+  "aliases": [
+   "silverfish control",
+   "pharaoh ants",
+   "black carpet beetle",
+   "flying cockroaches",
+   "mold removal specialist",
+   "mold remediation specialist",
+   "mould remediation specialist"
+  ]
+ },
+ {
+  "keyword": "heater repair near me",
+  "volume": 140,
+  "cpc": 0.0,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 0,
+  "aliases": [
+   "home heater repair near me",
+   "energy efficient water heater",
+   "repair furnace near me",
+   "heating and furnace repair near me",
+   "heating furnace repair near me",
+   "furnace heating repair near me",
+   "water boiler tank",
+   "furnace repair close to me",
+   "renewal by andersen window replacement",
+   "flying termites",
+   "appliance repair services",
+   "ge dryer repair",
+   "frigidaire dishwasher repair",
+   "firstsolar"
+  ]
+ },
+ {
+  "keyword": "heating and ac repair near me",
+  "volume": 110,
+  "cpc": 0.0,
+  "competition": "HIGH",
+  "intent": "BUYER",
+  "local": true,
+  "money": 0,
+  "aliases": [
+   "ac heater repair near me",
+   "heat and air conditioning repair near me",
+   "sewer replacement",
+   "heating ac repair near me",
+   "heating air conditioning repair near me",
+   "kitchen plumbing",
+   "heating & air conditioning repair near me",
+   "repair heating system",
+   "sewer plumbing repair",
+   "plumbing and sewer repair",
+   "sewer repair plumber",
+   "sewer and plumbing repair",
+   "termite control near me",
+   "rats and mice",
+   "mold remediation companies",
+   "whirlpool oven repair",
+   "mold treatment companies",
+   "mold mitigation companies",
+   "mold abatement companies",
+   "speed queen washer repair",
+   "yelp locksmith near me",
+   "mould remediation company",
+   "bathroom remodel contractors near me",
+   "bathroom remodel companies near me",
+   "bath remodeling companies near me",
+   "bath remodeling contractors near me",
+   "car back window",
+   "car back windshield",
+   "rear car window"
+  ]
+ },
+ {
+  "keyword": "stink bugs",
+  "volume": 720,
+  "cpc": 0.0,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 0,
+  "aliases": []
+ },
+ {
+  "keyword": "fire ants",
+  "volume": 320,
+  "cpc": 0.0,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 0,
+  "aliases": [
+   "water damage near me"
+  ]
+ },
+ {
+  "keyword": "termites in house",
+  "volume": 210,
+  "cpc": 0.0,
+  "competition": "LOW",
+  "intent": "NEUTRAL",
+  "local": false,
+  "money": 0,
+  "aliases": [
+   "gable roof",
+   "earwig bug",
+   "mosquito larvae",
+   "waterproof flooring"
+  ]
+ },
+ {
+  "keyword": "mold removal near me",
+  "volume": 390,
+  "cpc": 0.0,
+  "competition": "LOW",
+  "intent": "BUYER",
+  "local": true,
+  "money": 0,
+  "aliases": [
+   "mold cleanup near me",
+   "mold testing and removal near me"
+  ]
+ }
+]

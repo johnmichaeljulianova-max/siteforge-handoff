@@ -1,0 +1,54 @@
+{
+  "key": "serp:refrigerator repair:San Diego,California,United States",
+  "at": 1783823290,
+  "data": {
+    "keyword": "refrigerator repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Refrigerator+Repair&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Refrigerator Repair in San Diego, CA"
+      },
+      {
+        "url": "https://www.hellosuper.com/local/ca/san-diego/appliances/refrigerator",
+        "title": "Refrigerator Repair San Diego, CA – Book Fast Repairs Now!"
+      },
+      {
+        "url": "https://premierappliancesandiego.com/",
+        "title": "Appliance Repair San Diego Refrigerator | Premier Appliance"
+      },
+      {
+        "url": "https://www.yelp.com/biz/appliance-repair-service-of-san-diego-san-diego",
+        "title": "Appliance Repair Service of San Diego"
+      },
+      {
+        "url": "https://www.858appliance.com/refrigerator-repair-san-diego/",
+        "title": "Refrigerator Repair San Diego | Fast & Reliable Service"
+      },
+      {
+        "url": "https://samsungappliancerepairsd.com/",
+        "title": "Samsung Appliance Repair Refrigerator San Diego"
+      },
+      {
+        "url": "https://drappliancessd.com/",
+        "title": "Superior San Diego Appliance Repair from Dr. Appliances"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/sandiego?cat=hss&query=appliance%20repair",
+        "title": "san diego household services \"appliance repair\""
+      },
+      {
+        "url": "https://www.ifixit.com/Device/Refrigerator",
+        "title": "Refrigerator Repair Help: Learn How to Fix It Yourself."
+      },
+      {
+        "url": "https://resetappliance.com/san-diego/refrigerator-repair",
+        "title": "refrigerator repair san diego Reset Appliance"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

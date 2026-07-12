@@ -1,0 +1,12 @@
+{
+  "key": "opr:blakebrothers.com",
+  "at": 1783828949,
+  "data": {
+    "domain": "blakebrothers.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.65,
+    "referringDomains": 19,
+    "asOf": "2026-06-01"
+  }
+}

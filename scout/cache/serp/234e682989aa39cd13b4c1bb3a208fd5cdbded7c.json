@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician roseville:Roseville,California,United States",
+  "at": 1783829231,
+  "data": {
+    "keyword": "electrician roseville",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Roseville/comments/10pb2wq/anyone_have_a_recommendation_for_a_good/",
+        "title": "Anyone have a recommendation for a good electrician in ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Roseville%2C+CA",
+        "title": "THE BEST 10 ELECTRICIANS IN ROSEVILLE, CA"
+      },
+      {
+        "url": "https://www.griffinelectric.com/roseville-electrician/",
+        "title": "Electrician Near Me in Roseville"
+      },
+      {
+        "url": "https://www.brockelectricians.com/",
+        "title": "Brock Electric | Residential & Commercial Electrician in ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/roseville/electricians",
+        "title": "Electricians near Roseville, CA"
+      },
+      {
+        "url": "https://www.mistersparky.com/roseville-rocklin/?srsltid=AfmBOopzo2sShlDHIRGT2CKDobCxH3CFKsw6uh54CyWYKg9JUX6sUMWd",
+        "title": "Electrical Services in Roseville, CA"
+      },
+      {
+        "url": "https://callamaverick.com/roseville-ca/",
+        "title": "Electrician and HVAC in Roseville, CA"
+      },
+      {
+        "url": "https://www.oconnorelectric.net/",
+        "title": "Electrician | Roseville | O'Connor Electric"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/roseville/category/electrician",
+        "title": "Electrician near Roseville, CA"
+      },
+      {
+        "url": "https://larsonelectricbiz.com/",
+        "title": "Larson Electric - Electrician in Roseville - Granite Bay, California"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

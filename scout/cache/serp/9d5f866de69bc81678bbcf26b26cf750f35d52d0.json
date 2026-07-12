@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith near me:Los Angeles,California,United States",
+  "at": 1783822998,
+  "data": {
+    "keyword": "locksmith near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=Los+Angeles%2C+CA",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN LOS ANGELES, CA"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/locksmiths",
+        "title": "Locksmiths near Los Angeles, CA"
+      },
+      {
+        "url": "https://losangeleslockandsafe.com/",
+        "title": "$29 Los Angeles Lock & Safe - 24/7 Cheap Mobile Locksmith ..."
+      },
+      {
+        "url": "https://www.losangeleslocksmith.me/",
+        "title": "Los Angeles Locksmith"
+      },
+      {
+        "url": "https://www.yelp.com/biz/the-locksmith-guys-los-angeles",
+        "title": "THE LOCKSMITH GUYS - Updated July 2026"
+      },
+      {
+        "url": "https://westsidelock.com/",
+        "title": "Westside Lock & Key - Los Angeles"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Locksmith.Los_Angeles.CA.-12048.html",
+        "title": "Top-Rated Locksmith Services Experts in Los Angeles, CA"
+      },
+      {
+        "url": "https://key.me/kiosks/california/los-angeles/baldwin-village/copy-keys-baldwin-village-ca",
+        "title": "Locksmith and Key Copy Services in Los Angeles, California"
+      },
+      {
+        "url": "https://homeguide.com/ca/los-angeles/locksmiths/",
+        "title": "Top 10 locksmiths in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.cheaplocksmithla.com/",
+        "title": "Locksmith Los Angeles CA – Fast, Affordable 24/7 Assistance"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

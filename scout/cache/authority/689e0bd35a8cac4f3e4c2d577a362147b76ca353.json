@@ -1,0 +1,12 @@
+{
+  "key": "opr:oklahoma.gov",
+  "at": 1783829085,
+  "data": {
+    "domain": "oklahoma.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.39,
+    "referringDomains": 3989,
+    "asOf": "2026-06-01"
+  }
+}

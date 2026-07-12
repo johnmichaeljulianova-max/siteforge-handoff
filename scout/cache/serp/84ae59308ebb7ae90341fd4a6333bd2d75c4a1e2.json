@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:San Diego,California,United States",
+  "at": 1783823225,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Air Conditioning Repair in San Diego, CA"
+      },
+      {
+        "url": "https://www.andersonplumbingheatingandair.com/air-conditioning/",
+        "title": "Expert Air Conditioning Services in San Diego County"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/san-diego/",
+        "title": "San Diego HVAC Services"
+      },
+      {
+        "url": "https://samedaysd.com/",
+        "title": "Expert AC Repair, Heating Repair, and Plumbing in San Diego"
+      },
+      {
+        "url": "https://www.carinihome.com/air-conditioning/ac-repair/",
+        "title": "AC Repair in San Diego, CA"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/ca/san-diego/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in San Diego, CA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/san-diego/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in San ..."
+      },
+      {
+        "url": "https://www.westcoastheatingairsolar.com/air-conditioning/ac-repair-san-diego-ca",
+        "title": "Air Conditioning - AC Repair Services in San Diego, CA"
+      },
+      {
+        "url": "https://samedaysd.com/blog/ac-repair-in-san-diego-guide/",
+        "title": "AC Repair In San Diego: The Ultimate Guide"
+      },
+      {
+        "url": "https://www.billhowe.com/services/heating-and-air-conditioning/",
+        "title": "HVAC Repair & Maintenance in San Diego, CA | 24/7 Experts"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

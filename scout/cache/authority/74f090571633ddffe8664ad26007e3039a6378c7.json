@@ -1,0 +1,12 @@
+{
+  "key": "opr:utdrs.com",
+  "at": 1783823391,
+  "data": {
+    "domain": "utdrs.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.23,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

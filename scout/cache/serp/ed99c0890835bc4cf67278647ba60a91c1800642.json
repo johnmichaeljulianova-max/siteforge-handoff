@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber hayward:Hayward,California,United States",
+  "at": 1783828237,
+  "data": {
+    "keyword": "plumber hayward",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Hayward%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN HAYWARD, CA"
+      },
+      {
+        "url": "https://www.rotorooter.com/haywardca/",
+        "title": "Hayward, CA Plumber - Plumbing, Drain & Water Cleanup"
+      },
+      {
+        "url": "https://www.aplusplumbingrooter.com/",
+        "title": "APLUS Plumbing & Drain Service - Plumber Hayward CA"
+      },
+      {
+        "url": "https://www.waveplumbing-heating.com/",
+        "title": "Wave Plumbing & Heating-Hayward Plumber: Best Plumbers"
+      },
+      {
+        "url": "https://friendlyplumbingteam.com/",
+        "title": "Friendly Plumbing Team | Bay Area Expert Plumbing Services"
+      },
+      {
+        "url": "https://starrooter.com/",
+        "title": "Star Rooter & Plumbing | Expert Emergency & 24-Hour ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/hayward-ca?hub=plumber",
+        "title": "plumbers near Hayward, CA"
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/hayward/ca",
+        "title": "Best Plumber in Hayward, CA with verified reviewers"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/hayward/plumbing",
+        "title": "Plumbers near Hayward, CA"
+      },
+      {
+        "url": "https://www.serviceheros.com/local-plumber-hayward-ca",
+        "title": "Local Commercial Plumber in Hayward, CA - Service Hero"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

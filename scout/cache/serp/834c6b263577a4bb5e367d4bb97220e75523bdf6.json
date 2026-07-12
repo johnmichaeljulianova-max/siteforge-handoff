@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair service:Tampa,Florida,United States",
+  "at": 1783824862,
+  "data": {
+    "keyword": "ac repair service",
+    "results": [
+      {
+        "url": "https://www.hawkinsserviceco.com/air-conditioning/repair/",
+        "title": "24/7 Air Conditioning Repairs in Tampa and Fort Myers, FL"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Tampa%2C+FL",
+        "title": "TOP 10 BEST Air Conditioning Repair in Tampa, FL"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/FL/tampa/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Tampa, FL"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/tampa/services/air-conditioning/",
+        "title": "Tampa AC Services | One Hour Heat and Air"
+      },
+      {
+        "url": "https://www.remairconditioning.com/",
+        "title": "REM Air Conditioning of Tampa: Tampa AC Repair & Air ..."
+      },
+      {
+        "url": "https://tampa-acservices.com/",
+        "title": "TAMPA AC Services"
+      },
+      {
+        "url": "https://www.yellowpages.com/tampa-fl/air-conditioning-service-repair",
+        "title": "Air conditioning service repair in Tampa, FL"
+      },
+      {
+        "url": "https://www.aasoftampa.com/services/",
+        "title": "AC Repair Services Tampa, FL"
+      },
+      {
+        "url": "https://www.acshomeservices.com/emergency-ac-repair-24-7/",
+        "title": "AC Repair Services in Tampa, FL"
+      },
+      {
+        "url": "https://air247.com/emergency-ac-repair-tampa-fl/",
+        "title": "Fast Emergency AC Repair Services in Tampa, FL"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

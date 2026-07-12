@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith near me:Austin,Texas,United States",
+  "at": 1783823697,
+  "data": {
+    "keyword": "locksmith near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=Austin%2C+TX",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN AUSTIN, TX"
+      },
+      {
+        "url": "https://www.popalock.com/franchise/austin-tx/",
+        "title": "Pop-A-Lock of Austin - 24 Hour Locksmith"
+      },
+      {
+        "url": "https://a-1locksmith.com/austin/?srsltid=AfmBOooY6ZvHXTZuwk_8foDTgb2Sm6K-S5MrO1lrpWd-pZW0QiwsXBkm",
+        "title": "A-1 Locksmith Austin | Trusted South Texas ..."
+      },
+      {
+        "url": "https://www.automotivelocksmithaustin.com/",
+        "title": "HENRYS LOCK AND KEY | 512-400-0004 ... - Austin"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/austin/locksmiths",
+        "title": "The 10 Best Locksmiths in Austin, TX (with Free Estimates)"
+      },
+      {
+        "url": "https://austinexpresskeys.com/",
+        "title": "Locksmith in Austin TX | 24/7 Mobile Locksmith Service"
+      },
+      {
+        "url": "https://locksmithsfinder.com/near/austin/texas",
+        "title": "Find local locksmiths near Austin, TX"
+      },
+      {
+        "url": "https://austinsnapkeys.com/",
+        "title": "Austin Locksmith Services | 24/7 Mobile, Auto & Emergency ..."
+      },
+      {
+        "url": "https://locksolidtx.com/",
+        "title": "Lock Solid TX | Locksmith in Austin, TX"
+      },
+      {
+        "url": "https://noblelocksmithaustin.com/",
+        "title": "Noble Locksmith Austin: Locksmith Austin, Texas"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

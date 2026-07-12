@@ -1,0 +1,12 @@
+{
+  "key": "opr:ksl.com",
+  "at": 1783823356,
+  "data": {
+    "domain": "ksl.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.9,
+    "referringDomains": 4796,
+    "asOf": "2026-06-01"
+  }
+}

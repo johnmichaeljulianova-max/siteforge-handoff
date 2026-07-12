@@ -1,0 +1,54 @@
+{
+  "key": "serp:roofing:Seattle,Washington,United States",
+  "at": 1783823538,
+  "data": {
+    "keyword": "roofing",
+    "results": [
+      {
+        "url": "https://www.valentineroof.com/",
+        "title": "Valentine Roofing: Roofing & exterior remodeling ... - Seattle"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Roofing&find_loc=Seattle%2C+WA",
+        "title": "TOP 10 BEST Roofing in Seattle, WA - Updated 2026"
+      },
+      {
+        "url": "https://www.threetreeroofing.com/",
+        "title": "Seattle Roofers: Install & Replacement Roofing Company"
+      },
+      {
+        "url": "https://www.rainierroofingcompany.com/",
+        "title": "Rainier Roofing Company: Roofers Seattle, WA | Bellevue, WA"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Roofing.Seattle.WA.-12061.html",
+        "title": "Top-Rated Roofing Services Experts in Seattle, WA"
+      },
+      {
+        "url": "https://seattleroofsystems.com/",
+        "title": "Seattle Roof Systems: Trusted Roofing Contractor Seattle WA"
+      },
+      {
+        "url": "https://www.nrca.net/",
+        "title": "National Roofing Contractors Association Home - NRCA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/seattle/roofing.htm",
+        "title": "Top 10 Best Roofers in Seattle, WA"
+      },
+      {
+        "url": "https://www.homedepot.com/b/Building-Materials-Roofing/N-5yc1vZaq7m",
+        "title": "Roofing - The Home Depot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Roofing",
+        "title": "Roofing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

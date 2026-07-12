@@ -1,0 +1,12 @@
+{
+  "key": "opr:waze.com",
+  "at": 1783823818,
+  "data": {
+    "domain": "waze.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.65,
+    "referringDomains": 10606,
+    "asOf": "2026-06-01"
+  }
+}

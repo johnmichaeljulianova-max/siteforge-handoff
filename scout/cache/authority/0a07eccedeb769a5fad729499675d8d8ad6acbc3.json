@@ -1,0 +1,12 @@
+{
+  "key": "opr:glassdoor.com",
+  "at": 1783822829,
+  "data": {
+    "domain": "glassdoor.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.78,
+    "referringDomains": 21317,
+    "asOf": "2026-06-01"
+  }
+}

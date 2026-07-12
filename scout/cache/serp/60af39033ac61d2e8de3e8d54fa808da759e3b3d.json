@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber poughkeepsie:Poughkeepsie,New York,United States",
+  "at": 1783829604,
+  "data": {
+    "keyword": "plumber poughkeepsie",
+    "results": [
+      {
+        "url": "https://twebber.com/plumbing-services/",
+        "title": "Plumber in Poughkeepsie & the Hudson Valley"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Poughkeepsie%2C+NY",
+        "title": "THE BEST 10 Plumbing in POUGHKEEPSIE, NY"
+      },
+      {
+        "url": "https://www.rotorooter.com/poughkeepsie/",
+        "title": "Poughkeepsie, NY Plumbers Near Me | 24/7 Emergency ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/hudsonvalley/comments/1s8a12p/looking_for_a_plumber_recs_in_poughkeepsie/",
+        "title": "Looking for a plumber recs in Poughkeepsie : r/hudsonvalley"
+      },
+      {
+        "url": "https://www.fandfplumbingandheating.com/",
+        "title": "F&F Plumbing and Heating: Local Plumber – Poughkeepsie, NY"
+      },
+      {
+        "url": "https://www.townofpoughkeepsie-ny.gov/DocumentCenter/View/4242/Plumbing-Contractors-2025-PDF",
+        "title": "Town of Poughkeepsie Plumbing Contractors as of March ..."
+      },
+      {
+        "url": "https://drtotherescue.com/",
+        "title": "D. Rohde Heating, Plumbing & Air Conditioning Services in ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ny/poughkeepsie/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Poughkeepsie, NY"
+      },
+      {
+        "url": "https://davidtheplumberny.com/",
+        "title": "David the Plumber: Home"
+      },
+      {
+        "url": "https://www.bbb.org/us/ny/poughkeepsie/category/plumber",
+        "title": "Plumber near Poughkeepsie, NY"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

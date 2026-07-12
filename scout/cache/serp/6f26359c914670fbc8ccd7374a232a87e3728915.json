@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Los Angeles,California,United States",
+  "at": 1783822893,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Licensed+Plumber&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Licensed Plumber in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.rotorooter.com/losangeles/",
+        "title": "Plumber in Los Angeles | 24/7 Emergency Plumbing"
+      },
+      {
+        "url": "https://www.networx.com/plumbers/ca/los-angeles",
+        "title": "Los Angeles CA Plumbers - Networx"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/losangeles?hub=plumber",
+        "title": "los angeles plumbers"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/plumbers",
+        "title": "The Best Plumbers in Los Angeles, CA"
+      },
+      {
+        "url": "https://salsplumbing.com/",
+        "title": "Sals Plumbing - Torrance Plumber, South Bay, Drain Clean"
+      },
+      {
+        "url": "https://localplumbersla.com/",
+        "title": "Local Plumbers Los Angeles | 24/7 Expert Repair & Drain ..."
+      },
+      {
+        "url": "https://meetaplumber.com/plumbers/los-angeles,california",
+        "title": "Plumbers in Los Angeles, California- Find Plumbers Near Me"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/plumbing/local-plumbers/plumbers-los-angeles-ca/",
+        "title": "Find The Best Plumbers In Los Angeles, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

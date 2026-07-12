@@ -1,0 +1,12 @@
+{
+  "key": "opr:4abc.com",
+  "at": 1783824816,
+  "data": {
+    "domain": "4abc.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.83,
+    "referringDomains": 65,
+    "asOf": "2026-06-01"
+  }
+}

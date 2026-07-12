@@ -1,0 +1,12 @@
+{
+  "key": "opr:cityappliance.repair",
+  "at": 1783829585,
+  "data": {
+    "domain": "cityappliance.repair",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.38,
+    "referringDomains": 27,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:consumerreports.org",
+  "at": 1783820997,
+  "data": {
+    "domain": "consumerreports.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.76,
+    "referringDomains": 19845,
+    "asOf": "2026-06-01"
+  }
+}

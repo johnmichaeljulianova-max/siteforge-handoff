@@ -1,0 +1,12 @@
+{
+  "key": "opr:boston.gov",
+  "at": 1783823877,
+  "data": {
+    "domain": "boston.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.25,
+    "referringDomains": 3959,
+    "asOf": "2026-06-01"
+  }
+}

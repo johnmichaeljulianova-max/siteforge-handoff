@@ -1,0 +1,54 @@
+{
+  "key": "serp:furnace repair:Kansas City,Missouri,United States",
+  "at": 1783825346,
+  "data": {
+    "keyword": "furnace repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Furnace+Repair&find_loc=Kansas+City%2C+MO",
+        "title": "TOP 10 BEST Furnace Repair in Kansas City, MO"
+      },
+      {
+        "url": "https://www.midwestheating.com/",
+        "title": "Heating, Cooling & Plumbing in Kansas City, MO | Midwest ..."
+      },
+      {
+        "url": "https://homeguide.com/mo/kansas-city/furnace-installation/",
+        "title": "Find furnace installers in Kansas City, MO"
+      },
+      {
+        "url": "https://www.climatecontrolkc.com/hvac/kansas-city-mo/furnace-repair/",
+        "title": "24/7 Emergency Furnace Repair in Kansas City"
+      },
+      {
+        "url": "https://themvpkc.com/heating-repair-kansas-city/",
+        "title": "Furnace Repair - Kansas City | 24/7 Heating Service"
+      },
+      {
+        "url": "https://summithckc.com/furnace-maintenance-kansas-city-mo/",
+        "title": "Furnace Maintenance Kansas City, MO"
+      },
+      {
+        "url": "https://bucknershc.com/air-conditioning/repair",
+        "title": "24/7 Air Conditioning Repairs in Kansas City, MO"
+      },
+      {
+        "url": "https://ableappliance.net/appliance-repair-services/furnace-repair-kansas-city/",
+        "title": "Kansas City Furnace and Heating Repair"
+      },
+      {
+        "url": "https://www.bbb.org/us/mo/kansas-city/category/furnace-repair",
+        "title": "Furnace Repair near Kansas City, MO"
+      },
+      {
+        "url": "https://www.myersfurnace.com/locations/kansas-city/air-conditioning-repair-kansas-city/",
+        "title": "Air Conditioning Repair in Kansas City, Missouri"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

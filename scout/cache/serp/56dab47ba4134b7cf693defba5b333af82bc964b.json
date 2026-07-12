@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Atlanta,Georgia,United States",
+  "at": 1783824119,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Atlanta%2C+GA",
+        "title": "TOP 10 BEST Air Conditioning Repair in Atlanta, GA"
+      },
+      {
+        "url": "https://reliableair.com/cooling",
+        "title": "Air Conditioning Service in Atlanta, GA - Same Day AC ..."
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/ga/atlanta/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Atlanta, GA"
+      },
+      {
+        "url": "https://berrygoodheatingandair.com/",
+        "title": "HVAC Services in Atlanta | AC & Furnace Repair Pros"
+      },
+      {
+        "url": "https://www.coolray.com/hvac-repair",
+        "title": "Atlanta HVAC Repair | 24 Hour HVAC Services"
+      },
+      {
+        "url": "https://www.rsandrews.com/air-conditioning/",
+        "title": "Air Conditioning Installation & Repair in Metro Atlanta"
+      },
+      {
+        "url": "https://airmedicsnow.com/ac-repair-in-atlanta-georgia/",
+        "title": "AC Repair in Atlanta, Georgia | Air Medics Heating & Air"
+      },
+      {
+        "url": "https://www.callallgood.com/heating-cooling/cooling-repairs",
+        "title": "Reliable AC Repair Atlanta"
+      },
+      {
+        "url": "https://www.unitedairtemp.com/atlanta-ga-area/air-conditioning/repair/",
+        "title": "24/7 AC Repair In Atlanta, Marietta & Alpharetta, GA"
+      },
+      {
+        "url": "https://www.estesair.com/ac/repair",
+        "title": "AC Repair Services Atlanta, GA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

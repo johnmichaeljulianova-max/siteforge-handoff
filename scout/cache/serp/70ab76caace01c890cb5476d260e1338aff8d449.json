@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician madison:Madison,Alabama,United States",
+  "at": 1783828477,
+  "data": {
+    "keyword": "electrician madison",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Madison%2C+AL+35758",
+        "title": "THE BEST 10 ELECTRICIANS NEAR MADISON, AL 35758"
+      },
+      {
+        "url": "https://www.bbb.org/us/al/madison/category/electrician/accredited",
+        "title": "BBB Accredited Electrician near Madison, AL"
+      },
+      {
+        "url": "https://madisonelectriciannow.com/",
+        "title": "Electrician Madison, AL | Residential & Commercial Electrical ..."
+      },
+      {
+        "url": "https://madisonelec.com/",
+        "title": "Madison Electric, Inc. | Madison, AL"
+      },
+      {
+        "url": "https://www.hbpelectrical.com/electrical-services-madison--al",
+        "title": "Residential Electrical Services In Madison, AL"
+      },
+      {
+        "url": "https://www.abelectricalcontractors.com/",
+        "title": "A&B Electrical Contractors • Huntsville, Madison AL"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/al/madison/electrical.htm",
+        "title": "Top 10 Best Electricians in Madison, AL"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Electrical.Madison.AL.-12026.html",
+        "title": "Top-Rated Electrical Services Experts in Madison, AL"
+      },
+      {
+        "url": "https://nextdoor.com/topics/electrician/madison/al",
+        "title": "Best Electrician in Madison, AL with verified reviewers on ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/al/madison/electricians",
+        "title": "The 10 Best Electricians in Madison, AL (with Free Estimates)"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

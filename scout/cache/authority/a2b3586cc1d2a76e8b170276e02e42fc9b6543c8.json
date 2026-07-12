@@ -1,0 +1,12 @@
+{
+  "key": "opr:chron.com",
+  "at": 1783818757,
+  "data": {
+    "domain": "chron.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.62,
+    "referringDomains": 19587,
+    "asOf": "2026-06-01"
+  }
+}

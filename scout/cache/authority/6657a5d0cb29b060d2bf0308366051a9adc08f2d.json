@@ -1,0 +1,12 @@
+{
+  "key": "opr:goettl.com",
+  "at": 1783820726,
+  "data": {
+    "domain": "goettl.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.65,
+    "referringDomains": 97,
+    "asOf": "2026-06-01"
+  }
+}

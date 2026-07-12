@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber houston:Houston,Texas,United States",
+  "at": 1783818757,
+  "data": {
+    "keyword": "plumber houston",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/houston/comments/1hpouwl/plumbers_for_houston/",
+        "title": "Plumbers for Houston? : r/houston"
+      },
+      {
+        "url": "https://www.abacusplumbing.net/",
+        "title": "Plumber Houston 713-766-3605 Abacus Plumbing, Air ..."
+      },
+      {
+        "url": "https://www.johnmooreservices.com/plumbing/",
+        "title": "Houston Plumber | John Moore Plumbing"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/houston/plumbers",
+        "title": "The Best Plumbers in Houston, TX"
+      },
+      {
+        "url": "https://www.chron.com/best/map/best-plumbers-houston/",
+        "title": "The Best Plumbers In Houston"
+      },
+      {
+        "url": "https://www.nicksplumbing.com/",
+        "title": "Nick's Plumbing Services Houston | Find a Plumber in Houston"
+      },
+      {
+        "url": "https://www.allthetimeplumbing.com/",
+        "title": "Master Plumber | Houston, TX | All the Time Plumbing"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Houston%2C+TX",
+        "title": "THE BEST 10 PLUMBING IN HOUSTON, TX"
+      },
+      {
+        "url": "https://www.geiplumbingservices.com/",
+        "title": "Plumber Houston, TX | GEI Plumbing Services | Same Day ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/houston?hub=plumber",
+        "title": "houston plumbers"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

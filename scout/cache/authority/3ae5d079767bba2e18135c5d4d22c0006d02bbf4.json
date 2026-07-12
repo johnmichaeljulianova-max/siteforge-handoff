@@ -1,0 +1,12 @@
+{
+  "key": "opr:myapluspest.com",
+  "at": 1783828821,
+  "data": {
+    "domain": "myapluspest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.35,
+    "referringDomains": 12,
+    "asOf": "2026-06-01"
+  }
+}

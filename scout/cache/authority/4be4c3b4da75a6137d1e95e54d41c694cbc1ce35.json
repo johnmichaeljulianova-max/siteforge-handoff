@@ -1,0 +1,12 @@
+{
+  "key": "opr:statesman.com",
+  "at": 1783823672,
+  "data": {
+    "domain": "statesman.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.25,
+    "referringDomains": 5701,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber torrance:Torrance,California,United States",
+  "at": 1783828588,
+  "data": {
+    "keyword": "plumber torrance",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Torrance%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN TORRANCE, CA"
+      },
+      {
+        "url": "https://cornettplumbing.com/",
+        "title": "Cornett Plumbing | Cornett Plumbing & Heating in Torrance ..."
+      },
+      {
+        "url": "https://www.rotorooter.com/torranceca/",
+        "title": "Torrance, CA Plumber & Drain Cleaning Services"
+      },
+      {
+        "url": "https://salsplumbing.com/",
+        "title": "Sals Plumbing - Torrance Plumber, South Bay, Drain Clean"
+      },
+      {
+        "url": "https://www.goodguyplumbing.com/",
+        "title": "Good Guy Plumbing: Torrance Plumber & Plumbing Contractor"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/torrance/plumbing",
+        "title": "Plumbers near Torrance, CA"
+      },
+      {
+        "url": "https://www.tonysplumbingpro.com/",
+        "title": "Tony's Plumbing, Inc.: Torrance Plumber"
+      },
+      {
+        "url": "https://soohippplumbing.com/torrance/",
+        "title": "Plumber Torrance CA | Emergency Plumbing"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/torrance/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Torrance, CA"
+      },
+      {
+        "url": "https://www.yelp.com/biz/good-guy-plumbing-torrance",
+        "title": "GOOD GUY PLUMBING - Updated July 2026"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:localprobook.com",
+  "at": 1783821097,
+  "data": {
+    "domain": "localprobook.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.28,
+    "referringDomains": 94,
+    "asOf": "2026-06-01"
+  }
+}

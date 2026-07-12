@@ -1,0 +1,12 @@
+{
+  "key": "opr:termite.com",
+  "at": 1783828800,
+  "data": {
+    "domain": "termite.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.3,
+    "referringDomains": 70,
+    "asOf": "2026-06-01"
+  }
+}

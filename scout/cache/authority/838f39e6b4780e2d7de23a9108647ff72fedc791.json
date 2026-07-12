@@ -1,0 +1,12 @@
+{
+  "key": "opr:stopbuggingmenow.com",
+  "at": 1783823565,
+  "data": {
+    "domain": "stopbuggingmenow.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.97,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

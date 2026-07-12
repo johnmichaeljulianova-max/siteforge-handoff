@@ -1,0 +1,12 @@
+{
+  "key": "opr:msstate.edu",
+  "at": 1783820930,
+  "data": {
+    "domain": "msstate.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.24,
+    "referringDomains": 4488,
+    "asOf": "2026-06-01"
+  }
+}

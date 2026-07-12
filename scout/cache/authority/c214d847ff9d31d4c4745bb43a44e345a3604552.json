@@ -1,0 +1,12 @@
+{
+  "key": "opr:thelocalbest.com",
+  "at": 1783829364,
+  "data": {
+    "domain": "thelocalbest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.79,
+    "referringDomains": 22,
+    "asOf": "2026-06-01"
+  }
+}

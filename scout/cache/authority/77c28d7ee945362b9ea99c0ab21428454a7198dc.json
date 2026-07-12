@@ -1,0 +1,12 @@
+{
+  "key": "opr:wa.gov",
+  "at": 1783829619,
+  "data": {
+    "domain": "wa.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.93,
+    "referringDomains": 23703,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "business": {
+    "name": "Drain Pros Racine",
+    "domain": "drainprosracine.com",
+    "legalType": "HomeAndConstructionBusiness",
+    "phone": {
+      "display": "(262) 555-0142",
+      "tel": "+12625550142",
+      "href": "tel:2625550142",
+      "trackingNumber": null
+    },
+    "address": {
+      "street": "",
+      "city": "Racine",
+      "state": "WI",
+      "zip": "53403",
+      "country": "US"
+    },
+    "founded": "2011",
+    "priceRange": "$$",
+    "hours": [],
+    "emergency": "",
+    "sameAs": []
+  },
+  "trustBadges": [],
+  "ctaSubline": "",
+  "strapline": "",
+  "serviceArea": [
+    "Racine",
+    "Mount Pleasant",
+    "Sturtevant",
+    "Caledonia"
+  ],
+  "serviceAreaLabel": "Racine County & southeastern Wisconsin",
+  "brand": {
+    "colors": {
+      "primary": "#0f3d6b",
+      "primaryDark": "#0a2c4d",
+      "accent": "#e8792a",
+      "accentDark": "#c9631a",
+      "ink": "#16202b",
+      "muted": "#5b6a78",
+      "line": "#e2e8f0",
+      "bg": "#ffffff",
+      "bgSoft": "#f5f8fc"
+    }
+  },
+  "integrations": {
+    "brevo": {
+      "enabled": false
+    }
+  },
+  "meta": {
+    "defaultOgImage": "/og-default.png",
+    "locale": "en_US"
+  },
+  "niche": {
+    "noun": "drain cleaning",
+    "category": "Plumbing",
+    "plural": "plumbing",
+    "tagline": "Fast drain cleaning, pipe repair, and water heater service",
+    "trustLine": "",
+    "areaServed": "Racine County, Wisconsin",
+    "region": "Racine County",
+    "estimateLabel": "Free Plumbing Quote",
+    "icon": "🚿",
+    "urgencyProfile": {
+      "now": 0.7,
+      "soon": 0.2,
+      "comparing": 0.1
+    }
+  },
+  "services": [
+    {
+      "key": "drain",
+      "name": "Drain Cleaning",
+      "slug": "drain-cleaning",
+      "short": "Clogged sinks, tubs, and main sewer lines cleared fast.",
+      "focusKeyword": "drain cleaning racine"
+    },
+    {
+      "key": "pipe",
+      "name": "Pipe Repair",
+      "slug": "pipe-repair",
+      "short": "Leaks, burst pipes, and full repiping.",
+      "focusKeyword": "pipe repair racine"
+    },
+    {
+      "key": "heater",
+      "name": "Water Heater Service",
+      "slug": "water-heater",
+      "short": "Repair and replacement, gas or electric.",
+      "focusKeyword": "water heater repair racine"
+    }
+  ],
+  "cities": [
+    {
+      "name": "Racine",
+      "slug": "racine",
+      "state": "WI"
+    },
+    {
+      "name": "Mount Pleasant",
+      "slug": "mount-pleasant",
+      "state": "WI"
+    },
+    {
+      "name": "Caledonia",
+      "slug": "caledonia",
+      "state": "WI"
+    },
+    {
+      "name": "Sturtevant",
+      "slug": "sturtevant",
+      "state": "WI"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "index",
+      "type": "home",
+      "focusKeyword": "plumber racine wi",
+      "why": "hub — owns the head term, routes to every service and city | absorbs the Racine city page (primary city — no separate page)",
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing",
+        "racine"
+      ],
+      "clusteredKeywords": [
+        "plumber near me racine",
+        "plumber racine wi",
+        "racine plumber"
+      ],
+      "scout": {
+        "volume": 320,
+        "position": 1,
+        "beatableSlots": 7.5,
+        "truthScore": 10,
+        "evLow": 63,
+        "evHigh": 190
+      }
+    },
+    {
+      "slug": "drain-cleaning",
+      "type": "service",
+      "focusKeyword": "drain cleaning racine",
+      "why": "service page — deep on Drain Cleaning, distinct intent from the hub",
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing"
+      ]
+    },
+    {
+      "slug": "pipe-repair",
+      "type": "service",
+      "focusKeyword": "pipe repair racine",
+      "why": "service page — deep on Pipe Repair, distinct intent from the hub",
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing"
+      ]
+    },
+    {
+      "slug": "water-heater",
+      "type": "service",
+      "focusKeyword": "water heater repair racine",
+      "why": "service page — deep on Water Heater Service, distinct intent from the hub",
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing"
+      ]
+    },
+    {
+      "slug": "mount-pleasant",
+      "type": "city",
+      "focusKeyword": "plumber mount-pleasant wi",
+      "clusteredKeywords": [
+        "drain cleaning mount pleasant",
+        "mount pleasant plumber",
+        "plumber mount pleasant wi"
+      ],
+      "why": "scout GO — 7 beatable slots, reachable #1, truth 10, est $14-$42/mo",
+      "scout": {
+        "volume": 70,
+        "position": 1,
+        "beatableSlots": 7.0,
+        "truthScore": 10,
+        "evLow": 14,
+        "evHigh": 42
+      },
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing",
+        "mount-pleasant"
+      ],
+      "requiredFacts": [
+        "sewer",
+        "permit",
+        "housing",
+        "water",
+        "geo"
+      ]
+    },
+    {
+      "slug": "caledonia",
+      "type": "city",
+      "focusKeyword": "plumber caledonia wi",
+      "clusteredKeywords": [
+        "drain cleaning caledonia wi",
+        "plumber caledonia wi",
+        "septic caledonia wi"
+      ],
+      "why": "scout GO — 7.5 beatable slots, reachable #1, truth 13, est $10-$30/mo",
+      "scout": {
+        "volume": 50,
+        "position": 1,
+        "beatableSlots": 7.5,
+        "truthScore": 13,
+        "evLow": 10,
+        "evHigh": 30
+      },
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing",
+        "caledonia"
+      ],
+      "requiredFacts": [
+        "sewer",
+        "permit",
+        "housing",
+        "water",
+        "geo"
+      ]
+    },
+    {
+      "slug": "sturtevant",
+      "type": "city",
+      "focusKeyword": "plumber sturtevant wi drain cleaning",
+      "clusteredKeywords": [
+        "drain cleaning sturtevant wi",
+        "plumber sturtevant wi"
+      ],
+      "why": "scout GO — 7.5 beatable slots, reachable #1, truth 10, est $8-$24/mo",
+      "scout": {
+        "volume": 40,
+        "position": 1,
+        "beatableSlots": 7.5,
+        "truthScore": 10,
+        "evLow": 8,
+        "evHigh": 24
+      },
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing",
+        "sturtevant"
+      ],
+      "requiredFacts": [
+        "sewer",
+        "permit",
+        "housing",
+        "water",
+        "geo"
+      ]
+    },
+    {
+      "slug": "about",
+      "type": "about",
+      "focusKeyword": "about drain pros racine",
+      "why": "trust/E-E-A-T — competence SHOWN, not claimed",
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing"
+      ]
+    },
+    {
+      "slug": "contact",
+      "type": "contact",
+      "focusKeyword": "contact drain pros racine",
+      "why": "the conversion destination",
+      "factSubjects": [
+        "business",
+        "region",
+        "plumbing"
+      ]
+    }
+  ],
+  "_scout": {
+    "verdict": "NO-GO",
+    "evMonthly": [
+      95,
+      286
+    ],
+    "cost": 60,
+    "droppedCities": [
+      {
+        "city": "Husher, WI",
+        "failed": [
+          "truthful"
+        ]
+      }
+    ],
+    "$comment": "The sitemap is DERIVED from these gates, not chosen. A dropped city never becomes a page -- at any volume."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control albany:Albany,New York,United States",
+  "at": 1783828664,
+  "data": {
+    "keyword": "pest control albany",
+    "results": [
+      {
+        "url": "https://fox-pest.com/locations/new-york/albany/",
+        "title": "BEST Albany Pest Control & Exterminators Near You"
+      },
+      {
+        "url": "https://www.reddit.com/r/Albany/comments/18fx07w/pest_control/",
+        "title": "Pest Control : r/Albany"
+      },
+      {
+        "url": "https://www.timesunion.com/best/map/best-pest-control-companies-albany/",
+        "title": "The Best Pest Control Companies in the Capital Region"
+      },
+      {
+        "url": "https://www.pestcontrolalb.com/",
+        "title": "Albany Pest Control | Licensed Exterminator & Rodent Removal"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Albany%2C+NY",
+        "title": "THE BEST 10 PEST CONTROL IN ALBANY, NY"
+      },
+      {
+        "url": "https://axiompest.com/locations/oregon/albany/",
+        "title": "Pest Control in Albany, OR"
+      },
+      {
+        "url": "https://www.meerkatpestcontrol.com/albany-ny-pest-control-near-me",
+        "title": "pest control albany, ny"
+      },
+      {
+        "url": "https://www.jcehrlich.com/local-branches/albany-ny",
+        "title": "Pest Control & Exterminators in Albany, NY"
+      },
+      {
+        "url": "https://thomaspestservices.com/",
+        "title": "Thomas Pest Services"
+      },
+      {
+        "url": "https://www.nepestcontrol.com/",
+        "title": "Northeast Pest Control: Pest Control in Albany"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

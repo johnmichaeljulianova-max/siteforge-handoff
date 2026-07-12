@@ -1,0 +1,54 @@
+{
+  "key": "serp:roof repair omaha:Omaha,Nebraska,United States",
+  "at": 1783829027,
+  "data": {
+    "keyword": "roof repair omaha",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=roofing&find_loc=Omaha%2C+NE",
+        "title": "THE BEST 10 ROOFING IN OMAHA, NE"
+      },
+      {
+        "url": "https://www.reddit.com/r/Omaha/comments/1lwzqd7/roofing_company_recommendations_please/",
+        "title": "r/Omaha - Roofing company recommendations, please."
+      },
+      {
+        "url": "https://pyramidroof.com/",
+        "title": "OMAHA ROOFING CONTRACTOR - PYRAMID ..."
+      },
+      {
+        "url": "https://royaltyroofing.org/",
+        "title": "Royalty Roofing | #1 Roofing Contractor in Omaha, NE"
+      },
+      {
+        "url": "https://www.bbb.org/us/ne/omaha/category/roofing-contractors",
+        "title": "Roofing Contractors near Omaha, NE"
+      },
+      {
+        "url": "https://mooseroofing.com/",
+        "title": "Roofing & Siding Company Serving Omaha & Surrounding ..."
+      },
+      {
+        "url": "https://turtleroofing.com/",
+        "title": "Turtle Roofing: Roofing Contractor in Omaha NE"
+      },
+      {
+        "url": "https://www.mccoyroofing.com/locations/omaha-roofing-contractors",
+        "title": "Professional Roofing Contractors in Omaha, NE"
+      },
+      {
+        "url": "https://huskerroofing.com/",
+        "title": "Husker Roofing | Omaha Roofing Contractor — Free Inspection"
+      },
+      {
+        "url": "https://www.innovativeroofusa.com/",
+        "title": "Innovative Roofing | The Midwest's Most Trusted Roofers"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

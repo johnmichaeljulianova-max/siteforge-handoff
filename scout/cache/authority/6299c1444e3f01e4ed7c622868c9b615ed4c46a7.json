@@ -1,0 +1,12 @@
+{
+  "key": "opr:epm1.net",
+  "at": 1783828163,
+  "data": {
+    "domain": "epm1.net",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.5,
+    "referringDomains": 4,
+    "asOf": "2026-06-01"
+  }
+}

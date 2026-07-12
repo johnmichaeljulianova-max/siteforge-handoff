@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber punta gorda:Punta Gorda,Florida,United States",
+  "at": 1783829456,
+  "data": {
+    "keyword": "plumber punta gorda",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Punta+Gorda%2C+FL+33950",
+        "title": "THE BEST 10 PLUMBING NEAR PUNTA GORDA, FL 33950"
+      },
+      {
+        "url": "https://www.rotorooter.com/puntagordafl/",
+        "title": "Emergency Plumbing Services in Punta Gorda, FL"
+      },
+      {
+        "url": "https://www.raysplumbinginc.com/",
+        "title": "Ray's Complete Plumbing Since 1957 | Charlotte & Sarasota ..."
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/punta-gorda/fl",
+        "title": "Plumber in Punta Gorda, FL"
+      },
+      {
+        "url": "https://henryplumbingservices.com/",
+        "title": "Plumbers In Punta Gorda, Florida | Best Plumbing Services"
+      },
+      {
+        "url": "https://cm.puntagordachamber.com/list/category/plumbing-528",
+        "title": "Plumbing Category"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/fl/punta-gorda/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Punta Gorda, FL"
+      },
+      {
+        "url": "https://www.thepeoplesplumber.com/",
+        "title": "The People's Plumber | Expert Plumber in Punta Gorda FL ..."
+      },
+      {
+        "url": "https://www.facebook.com/groups/puntagordaportcharlottecommunity/posts/1352734896118341/",
+        "title": "Recommended Plumbers in Punta Gorda and Port Charlotte"
+      },
+      {
+        "url": "https://www.tarponplumbingdrains.com/",
+        "title": "Plumbing Services | Tarpon Plumbing & Drains | Port ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

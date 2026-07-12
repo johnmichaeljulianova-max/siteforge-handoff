@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Tampa,Florida,United States",
+  "at": 1783821172,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.rotorooter.com/tampa/",
+        "title": "Plumber Tampa, FL | 24/7 Emergency Plumbing"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumbers&find_loc=Tampa%2C+FL",
+        "title": "TOP 10 BEST Plumbers in Tampa, FL - Updated 2026"
+      },
+      {
+        "url": "https://everydayplumber.com/",
+        "title": "Tampa Plumbing Company | Family Owned, Professionally ..."
+      },
+      {
+        "url": "https://www.plumberstampa.com/",
+        "title": "Plumbers Tampa: Olin Plumbing ☎️ (813) 443-5820"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.thumbtack.com/fl/tampa/plumbers",
+        "title": "The Best Plumbers in Tampa, FL"
+      },
+      {
+        "url": "https://www.bbb.org/us/fl/tampa/category/plumber",
+        "title": "Plumber near Tampa, FL"
+      },
+      {
+        "url": "https://allhoursplumber.com/",
+        "title": "Professional Local Tampa Plumbers - 24/7 Plumbing Services"
+      },
+      {
+        "url": "https://expertsplumbingservices.com/",
+        "title": "Plumbers Tampa - Experts Plumbing Services LLC (813) 363 ..."
+      },
+      {
+        "url": "https://www.plumberstampa.com/tampa-plumbing-videos/tampa-plumber-sends-real-plumbers-not-service-techs.php",
+        "title": "Tampa Plumber Sends Real Plumbers, Not Service Techs"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

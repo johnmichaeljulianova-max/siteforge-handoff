@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Charlotte,North Carolina,United States",
+  "at": 1783821357,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://plumbingbliss.com/",
+        "title": "Plumber, Emergency Plumbing Service: Charlotte, NC: Bliss ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumber&find_loc=Charlotte%2C+NC",
+        "title": "TOP 10 BEST Plumber in Charlotte, NC - Updated 2026"
+      },
+      {
+        "url": "https://www.thumbtack.com/nc/charlotte/plumbers",
+        "title": "The Best Plumbers in Charlotte, NC"
+      },
+      {
+        "url": "https://wyattworks.com/charlotte",
+        "title": "Top Local Plumbers in Charlotte, NC - WyattWorks Plumbing"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/charlotte?hub=plumber",
+        "title": "charlotte plumbers"
+      },
+      {
+        "url": "https://queencityplumbingcharlotte.com/",
+        "title": "Queen City Plumbing: Plumber Charlotte NC"
+      },
+      {
+        "url": "https://www.reddit.com/r/Charlotte/comments/1foqpik/need_a_plumber/",
+        "title": "Need a plumber : r/Charlotte"
+      },
+      {
+        "url": "https://rideoutplumbing.com/",
+        "title": "Rideout Plumbing: Plumbing Services Charlotte"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Charlotte.NC.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Charlotte, NC"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

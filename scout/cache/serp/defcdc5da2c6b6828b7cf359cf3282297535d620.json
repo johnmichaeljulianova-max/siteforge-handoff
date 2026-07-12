@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber escondido:Escondido,California,United States",
+  "at": 1783828361,
+  "data": {
+    "keyword": "plumber escondido",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Escondido%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN ESCONDIDO, CA"
+      },
+      {
+        "url": "https://aelott.com/plumbing",
+        "title": "Plumbing Services for North County and Escondido, CA"
+      },
+      {
+        "url": "https://topnotchplumber.com/",
+        "title": "Top Notch Plumbing | Escondido, CA"
+      },
+      {
+        "url": "https://www.andersonplumbingheatingandair.com/service-areas/escondido/",
+        "title": "Trusted Escondido Plumbers & HVAC Services"
+      },
+      {
+        "url": "https://www.reddit.com/r/escondido/comments/1mmzrg3/ripoff_plumbers/",
+        "title": "Ripoff plumbers... : r/escondido"
+      },
+      {
+        "url": "https://www.billhowe.com/resources/escondido-plumber/",
+        "title": "Emergency 24/7 Plumbing Services in Escondido, CA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/escondido/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Escondido, CA"
+      },
+      {
+        "url": "https://www.mrrooter.com/escondido/",
+        "title": "Mr. Rooter Plumbers in Escondido"
+      },
+      {
+        "url": "https://www.mikecarrollplumbinginc.com/",
+        "title": "Carroll Plumbing: Hot Water Heater Repair Escondido, CA"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/escondido/category/plumber",
+        "title": "Plumber near Escondido, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

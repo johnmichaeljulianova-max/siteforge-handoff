@@ -1,0 +1,12 @@
+{
+  "key": "opr:croach.com",
+  "at": 1783823408,
+  "data": {
+    "domain": "croach.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.45,
+    "referringDomains": 15,
+    "asOf": "2026-06-01"
+  }
+}

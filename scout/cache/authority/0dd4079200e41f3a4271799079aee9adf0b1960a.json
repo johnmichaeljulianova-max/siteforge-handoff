@@ -1,0 +1,12 @@
+{
+  "key": "opr:yahoo.com",
+  "at": 1783820997,
+  "data": {
+    "domain": "yahoo.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.27,
+    "referringDomains": 147274,
+    "asOf": "2026-06-01"
+  }
+}

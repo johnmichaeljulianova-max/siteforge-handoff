@@ -1,0 +1,12 @@
+{
+  "key": "opr:kitchenaid.com",
+  "at": 1783824666,
+  "data": {
+    "domain": "kitchenaid.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.57,
+    "referringDomains": 1609,
+    "asOf": "2026-06-01"
+  }
+}

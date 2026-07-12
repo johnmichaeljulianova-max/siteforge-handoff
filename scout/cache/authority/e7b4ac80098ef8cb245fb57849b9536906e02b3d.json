@@ -1,0 +1,12 @@
+{
+  "key": "opr:apple.com",
+  "at": 1783823819,
+  "data": {
+    "domain": "apple.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.66,
+    "referringDomains": 669791,
+    "asOf": "2026-06-01"
+  }
+}

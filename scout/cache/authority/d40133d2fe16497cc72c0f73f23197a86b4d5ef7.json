@@ -1,0 +1,12 @@
+{
+  "key": "opr:taskrabbit.com",
+  "at": 1783823221,
+  "data": {
+    "domain": "taskrabbit.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.76,
+    "referringDomains": 2168,
+    "asOf": "2026-06-01"
+  }
+}

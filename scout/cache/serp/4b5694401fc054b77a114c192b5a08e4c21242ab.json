@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber kirkland:Kirkland,Washington,United States",
+  "at": 1783829260,
+  "data": {
+    "keyword": "plumber kirkland",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Kirkland/comments/g72w57/plumber_service_in_kirkland/",
+        "title": "Plumber service in Kirkland"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Kirkland%2C+WA",
+        "title": "THE BEST 10 PLUMBING IN KIRKLAND, WA"
+      },
+      {
+        "url": "https://kevinsplumbingservices.com/kevins-plumbing-full-service-plumbers-in-kirkland-wa/",
+        "title": "Kevin's Plumbing – Full Service Plumbers in Kirkland, WA"
+      },
+      {
+        "url": "https://www.rotorooter.com/kirklandwa/",
+        "title": "Plumbing & Drain Services in Kirkland, WA"
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/kirkland-wa?hub=plumber",
+        "title": "plumbers near Kirkland, WA"
+      },
+      {
+        "url": "https://www.beaconplumbing.net/plumbing-kirkland-wa",
+        "title": "Kirkland Plumber"
+      },
+      {
+        "url": "https://www.bbb.org/us/wa/kirkland/category/plumber/accredited",
+        "title": "BBB Accredited Plumber near Kirkland, WA"
+      },
+      {
+        "url": "https://allyplumbing.com/kirkland-plumbing/",
+        "title": "Kirkland Plumbing"
+      },
+      {
+        "url": "https://www.apolloplumbing.net/service-areas/kirkland-wa-plumber/",
+        "title": "Professional Kirkland Plumbing Company & Contractors"
+      },
+      {
+        "url": "https://www.thumbtack.com/wa/kirkland/plumbing",
+        "title": "Plumbers near Kirkland, WA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:orkin.com",
+  "at": 1783818454,
+  "data": {
+    "domain": "orkin.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.03,
+    "referringDomains": 1328,
+    "asOf": "2026-06-01"
+  }
+}

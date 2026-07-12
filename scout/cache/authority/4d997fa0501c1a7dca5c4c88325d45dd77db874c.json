@@ -1,0 +1,12 @@
+{
+  "key": "opr:phoenix.gov",
+  "at": 1783824314,
+  "data": {
+    "domain": "phoenix.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.03,
+    "referringDomains": 2640,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:termites:Los Angeles,California,United States",
+  "at": 1783823023,
+  "data": {
+    "keyword": "termites",
+    "results": [
+      {
+        "url": "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them",
+        "title": "Termites: How to Identify and Control Them"
+      },
+      {
+        "url": "https://entomology.mgcafe.uky.edu/ef604",
+        "title": "Termite Control: Answers for Homeowners - Entomology"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Termite",
+        "title": "Termite"
+      },
+      {
+        "url": "https://acwm.lacounty.gov/termite-treatments-and-fumigations/",
+        "title": "Termite Treatments and Fumigations"
+      },
+      {
+        "url": "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Termites",
+        "title": "Termites"
+      },
+      {
+        "url": "https://extension.msstate.edu/insects/termites/signs-termite-infestation",
+        "title": "Signs of Termite Infestation"
+      },
+      {
+        "url": "https://www.terminix.com/termites/",
+        "title": "Termites: Identification, Signs & What to Do"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/home-and-landscape/drywood-termites/",
+        "title": "Drywood Termites / Home and Landscape ..."
+      },
+      {
+        "url": "https://www.domyown.com/termite-identification-guide-a-476.html?srsltid=AfmBOooukfsb_MAfQwuvzTCxQR3aREOrm2w2TWa3_s3q8EBe2Lz_XFuj",
+        "title": "What Do Termites Look Like | Termite Identification Guide"
+      },
+      {
+        "url": "https://www.pestworld.org/pest-guide/termites/",
+        "title": "Termites: Facts, Photos, & Extermination"
+      }
+    ],
+    "features": {
+      "mapPack": false,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

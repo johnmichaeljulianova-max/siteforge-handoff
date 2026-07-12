@@ -1,0 +1,12 @@
+{
+  "key": "opr:mydoorteam.com",
+  "at": 1783823578,
+  "data": {
+    "domain": "mydoorteam.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.86,
+    "referringDomains": 4,
+    "asOf": "2026-06-01"
+  }
+}

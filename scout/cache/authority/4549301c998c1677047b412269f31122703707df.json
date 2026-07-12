@@ -1,0 +1,12 @@
+{
+  "key": "opr:curbed.com",
+  "at": 1783827906,
+  "data": {
+    "domain": "curbed.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.46,
+    "referringDomains": 8365,
+    "asOf": "2026-06-01"
+  }
+}

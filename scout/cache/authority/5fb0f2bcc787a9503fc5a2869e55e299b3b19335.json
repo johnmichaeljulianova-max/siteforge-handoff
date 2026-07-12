@@ -1,0 +1,12 @@
+{
+  "key": "opr:jdservicenow.com",
+  "at": 1783828509,
+  "data": {
+    "domain": "jdservicenow.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.02,
+    "referringDomains": 20,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:smc.edu",
+  "at": 1783822961,
+  "data": {
+    "domain": "smc.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.02,
+    "referringDomains": 701,
+    "asOf": "2026-06-01"
+  }
+}

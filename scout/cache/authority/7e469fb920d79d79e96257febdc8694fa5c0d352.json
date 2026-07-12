@@ -1,0 +1,12 @@
+{
+  "key": "opr:myplumbernearme.com",
+  "at": 1783823671,
+  "data": {
+    "domain": "myplumbernearme.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.88,
+    "referringDomains": 6,
+    "asOf": "2026-06-01"
+  }
+}

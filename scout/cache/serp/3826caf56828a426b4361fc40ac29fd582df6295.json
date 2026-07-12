@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Austin,Texas,United States",
+  "at": 1783823721,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://www.atexpest.com/",
+        "title": "A-Tex Pest Management: Pest Control in Austin, TX"
+      },
+      {
+        "url": "https://pestdefense.com/austin/",
+        "title": "Pest Control Austin, Texas"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control+Companies&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Pest Control Companies in Austin, TX"
+      },
+      {
+        "url": "https://www.stridepestcontrol.com/austin-pest-control/",
+        "title": "Austin Pest Control"
+      },
+      {
+        "url": "https://www.orkin.com/locations/texas-tx/austin-pest-control",
+        "title": "Austin, TX Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://berretthomeservices.com/austin-texas/pest-control/",
+        "title": "Pest Control Services in Austin"
+      },
+      {
+        "url": "https://moxieservices.com/locations/austin/",
+        "title": "Austin Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.robertspestcontrol.com/",
+        "title": "Roberts Termite & Pest Control: Exterminator in Austin, TX"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/tx/austin/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Austin, TX"
+      },
+      {
+        "url": "https://www.robertspestcontrol.com/",
+        "title": "Roberts Termite & Pest Control: Exterminator in Austin, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

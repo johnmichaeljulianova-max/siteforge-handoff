@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber mesa:Mesa,Arizona,United States",
+  "at": 1783827380,
+  "data": {
+    "keyword": "plumber mesa",
+    "results": [
+      {
+        "url": "https://www.jimmyjoesplumbing.com/",
+        "title": "Jimmy Joe's Plumbing: Plumbers Mesa, AZ | Emergency ..."
+      },
+      {
+        "url": "https://theplumberaz.com/",
+        "title": "The Plumber: Quality Plumber in Mesa, AZ"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Mesa%2C+AZ",
+        "title": "THE BEST 10 PLUMBING IN MESA, AZ"
+      },
+      {
+        "url": "https://www.rotorooter.com/mesaaz/",
+        "title": "Emergency Plumbing & Drain Services in Mesa, AZ"
+      },
+      {
+        "url": "https://collinscomfort.com/mesa-plumbing",
+        "title": "Mesa Plumbing: Reliable Plumber Services in Mesa, AZ"
+      },
+      {
+        "url": "https://www.thumbtack.com/az/mesa/plumbers",
+        "title": "The 10 Best Plumbers in Mesa, AZ"
+      },
+      {
+        "url": "https://www.davisplumbingservice.com/service-areas/mesa/",
+        "title": "Plumbing Services in Mesa, AZ"
+      },
+      {
+        "url": "https://www.reddit.com/r/mesaaz/comments/104iwrs/plumber/",
+        "title": "Plumber? : r/mesaaz"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/mesa/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Mesa, AZ"
+      },
+      {
+        "url": "https://juddsplumbingaz.com/",
+        "title": "Mesa Plumber - Judds Plumbing | 623-304-5833"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Las Vegas,Nevada,United States",
+  "at": 1783821309,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://pestdefense.com/las-vegas/",
+        "title": "Pest Control Las Vegas, Nevada"
+      },
+      {
+        "url": "https://preventivepestvegas.com/",
+        "title": "Preventive Pest Control: Las Vegas Pest Control"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Las+Vegas%2C+NV",
+        "title": "THE BEST 10 PEST CONTROL IN LAS VEGAS, NV"
+      },
+      {
+        "url": "https://bulwarkpestcontrol.com/locations/las-vegas/",
+        "title": "Bulwark Pest Control In Las Vegas [Highly Rated]"
+      },
+      {
+        "url": "https://www.369bugs.com/",
+        "title": "Las Vegas Pest Control | Top Rated Exterminator in Las Vegas"
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/nv/las-vegas-2312/",
+        "title": "North Las Vegas Exterminators, Pest & Termite Control"
+      },
+      {
+        "url": "https://moxieservices.com/locations/las-vegas/",
+        "title": "Las Vegas Pest Control & Home Services"
+      },
+      {
+        "url": "https://locations.trulynolen.com/nv/lasvegas/las-vegas-050.html",
+        "title": "Pest, Rodent & Termite Control in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.redrockpest.com/",
+        "title": "Red Rock Pest Control: Pest Control Las Vegas, NV | Top ..."
+      },
+      {
+        "url": "https://www.redrockpest.com/",
+        "title": "Red Rock Pest Control: Pest Control Las Vegas, NV | Top ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

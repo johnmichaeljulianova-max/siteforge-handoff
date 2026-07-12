@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair near me:Tampa,Florida,United States",
+  "at": 1783824908,
+  "data": {
+    "keyword": "appliance repair near me",
+    "results": [
+      {
+        "url": "https://www.thumbtack.com/fl/tampa/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Tampa, FL ..."
+      },
+      {
+        "url": "https://appliancerepairoptimal.com/",
+        "title": "Appliance Repair Tampa Bay – Same-Day Service | Free ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=homeappliancerepair&find_loc=Tampa%2C+FL",
+        "title": "THE BEST 10 APPLIANCES & REPAIR IN TAMPA, FL"
+      },
+      {
+        "url": "https://nextdoor.com/topics/appliance-repair-service/tampa/fl",
+        "title": "Appliance Repair Service in Tampa, FL"
+      },
+      {
+        "url": "https://dichristopherappliance.com/",
+        "title": "Tampa's Best Appliance Repair - A Dichristopher Appliance ..."
+      },
+      {
+        "url": "https://appliancemedicstampa.com/",
+        "title": "Appliance Repair Tampa FL | Same-Day Service | Appliance ..."
+      },
+      {
+        "url": "https://www.mrappliance.com/tampa-bay/geo/south-tampa/",
+        "title": "Appliance Repair in South Tampa, Florida"
+      },
+      {
+        "url": "https://813appliancerepair.com/",
+        "title": "Tampa Bay Appliance Repair – Trusted Service in Tampa Bay"
+      },
+      {
+        "url": "https://andrewappliancerepair.com/",
+        "title": "Andrew Appliance Repair"
+      },
+      {
+        "url": "https://www.erappliance.com/",
+        "title": "ER Appliance Repair: Tampa Appliance Repair Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

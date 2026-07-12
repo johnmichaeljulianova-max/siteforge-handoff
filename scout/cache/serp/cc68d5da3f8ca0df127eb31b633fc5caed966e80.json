@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair:Tampa,Florida,United States",
+  "at": 1783824928,
+  "data": {
+    "keyword": "appliance repair",
+    "results": [
+      {
+        "url": "https://813appliancerepair.com/",
+        "title": "Tampa Bay Appliance Repair – Trusted Service in Tampa Bay"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=homeappliancerepair&find_loc=Tampa%2C+FL",
+        "title": "THE BEST 10 APPLIANCES & REPAIR IN TAMPA, FL"
+      },
+      {
+        "url": "https://www.mrappliance.com/tampa-bay/",
+        "title": "Appliance Repair Service in Tampa Bay, FL"
+      },
+      {
+        "url": "https://nextdoor.com/topics/appliance-repair-service/tampa/fl",
+        "title": "Appliance Repair Service in Tampa, FL"
+      },
+      {
+        "url": "https://www.masterappliancetampa.com/",
+        "title": "Appliance Repair & Installation Services | Greater Tampa Bay ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/fl/tampa/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Tampa, FL ..."
+      },
+      {
+        "url": "https://dichristopherappliance.com/",
+        "title": "Tampa's Best Appliance Repair - A Dichristopher Appliance ..."
+      },
+      {
+        "url": "https://appliancemedicstampa.com/",
+        "title": "Appliance Repair Tampa FL | Same-Day Service | Appliance ..."
+      },
+      {
+        "url": "https://www.ifixit.com/Device/Appliance",
+        "title": "Appliance Repair Help: Learn How to Fix It Yourself."
+      },
+      {
+        "url": "https://www.perfectappliancerepairtampa.com/",
+        "title": "Perfect Appliance Repair Tampa, FL"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

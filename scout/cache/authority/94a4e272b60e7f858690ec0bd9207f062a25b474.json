@@ -1,0 +1,12 @@
+{
+  "key": "opr:yellowpages.com",
+  "at": 1783821194,
+  "data": {
+    "domain": "yellowpages.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.12,
+    "referringDomains": 3863,
+    "asOf": "2026-06-01"
+  }
+}

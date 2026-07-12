@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician:Boston,Massachusetts,United States",
+  "at": 1783823917,
+  "data": {
+    "keyword": "electrician",
+    "results": [
+      {
+        "url": "https://www.kuhlmanelectricalservices.com/service-areas/boston-ma",
+        "title": "Electrician in Boston, MA | 1700+ 5-Star Google Reviews"
+      },
+      {
+        "url": "https://www.indeed.com/q-electrician-l-boston,-ma-jobs.html",
+        "title": "Electrician jobs in Boston, MA"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Boston%2C+MA",
+        "title": "THE BEST 10 ELECTRICIANS IN BOSTON, MA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Electrician",
+        "title": "Electrician"
+      },
+      {
+        "url": "https://www.ziprecruiter.com/Jobs/Electrician/-in-Boston,MA",
+        "title": "$26-$57/hr Electrician Jobs in Boston, MA (NOW HIRING)"
+      },
+      {
+        "url": "https://www.taskrabbit.com/locations/boston/electrical-work",
+        "title": "Professional Electrical Services in Boston | Taskrabbit"
+      },
+      {
+        "url": "https://www.thumbtack.com/ma/boston/electricians",
+        "title": "The 10 Best Electricians in Boston, MA (with Free Estimates)"
+      },
+      {
+        "url": "https://www.homelightboston.com/",
+        "title": "Homelight Boston: Electrical Service and Maintenance in Boston"
+      },
+      {
+        "url": "https://www.linkedin.com/jobs/electrician-jobs-boston-ma",
+        "title": "508 Electrician jobs in Boston"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+        "title": "Electricians : Occupational Outlook Handbook"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

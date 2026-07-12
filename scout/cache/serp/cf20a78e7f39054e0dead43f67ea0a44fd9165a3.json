@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber tacoma:Tacoma,Washington,United States",
+  "at": 1783828108,
+  "data": {
+    "keyword": "plumber tacoma",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Tacoma/comments/16nlw68/anyone_know_of_a_good_plumber_in_tacoma/",
+        "title": "Anyone know of a good plumber in Tacoma?"
+      },
+      {
+        "url": "https://hartsservices.com/plumber-tacoma/",
+        "title": "Tacoma Plumbing"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Tacoma%2C+WA",
+        "title": "THE BEST 10 PLUMBING IN TACOMA, WA"
+      },
+      {
+        "url": "https://www.boblarsonplumbing.com/",
+        "title": "Bob Larson Plumbing: Professional Plumber in Tacoma, WA"
+      },
+      {
+        "url": "https://www.plumbingtacoma.com/",
+        "title": "Scottco Plumbing - Tacoma Plumber"
+      },
+      {
+        "url": "https://www.huntsservices.com/plumbing-plumbers/",
+        "title": "Tacoma Emergency Plumbing, Sewer & Drain Repair ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/tacoma/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Tacoma, WA"
+      },
+      {
+        "url": "https://www.mrrooter.com/tacoma/",
+        "title": "Tacoma Plumber With Clear Answers and Courteous Service"
+      },
+      {
+        "url": "https://www.beaconplumbing.net/tacoma-emergency-plumber",
+        "title": "24 Hour Emergency Plumbers Tacoma"
+      },
+      {
+        "url": "https://allyplumbing.com/tacoma-plumbing/",
+        "title": "Tacoma Plumber | Water Heater | Drain Cleaning"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

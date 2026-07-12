@@ -1,0 +1,12 @@
+{
+  "key": "opr:limric.com",
+  "at": 1783828785,
+  "data": {
+    "domain": "limric.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.43,
+    "referringDomains": 33,
+    "asOf": "2026-06-01"
+  }
+}

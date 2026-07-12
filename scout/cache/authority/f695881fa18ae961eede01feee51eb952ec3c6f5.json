@@ -1,0 +1,12 @@
+{
+  "key": "opr:craigslist.org",
+  "at": 1783817323,
+  "data": {
+    "domain": "craigslist.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.62,
+    "referringDomains": 9809,
+    "asOf": "2026-06-01"
+  }
+}

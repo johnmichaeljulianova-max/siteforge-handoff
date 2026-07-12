@@ -1,0 +1,12 @@
+{
+  "key": "opr:webmd.com",
+  "at": 1783823402,
+  "data": {
+    "domain": "webmd.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.96,
+    "referringDomains": 45020,
+    "asOf": "2026-06-01"
+  }
+}

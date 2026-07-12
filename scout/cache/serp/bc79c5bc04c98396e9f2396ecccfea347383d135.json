@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber meridian:Meridian,Idaho,United States",
+  "at": 1783827805,
+  "data": {
+    "keyword": "plumber meridian",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Meridian%2C+ID",
+        "title": "Top 10 Best Plumbing Near Meridian, Idaho"
+      },
+      {
+        "url": "https://meridian-plumbing.com/",
+        "title": "Meridian Plumbing – Safe Choice Plumbers"
+      },
+      {
+        "url": "https://www.rotorooter.com/meridianid/",
+        "title": "Meridian Plumbers Near You"
+      },
+      {
+        "url": "https://www.proficientplumbingservice.com/",
+        "title": "Proficient Plumbing Service | Boise & Treasure Valley ..."
+      },
+      {
+        "url": "https://www.facebook.com/plumbingsolutionsofidaho/",
+        "title": "Plumbing Solutions of Idaho | Meridian ID"
+      },
+      {
+        "url": "http://www.idaholandcan.org/local-resources/Meridian-Plumbing/35550",
+        "title": "Meridian Plumbing"
+      },
+      {
+        "url": "https://masterrooter.com/meridian-plumbing-services/",
+        "title": "Meridian, Idaho Plumbing Services"
+      },
+      {
+        "url": "https://www.bbb.org/us/id/meridian/category/plumber",
+        "title": "Plumber near Meridian, ID"
+      },
+      {
+        "url": "https://www.wickstromphc.com/meridian-id/",
+        "title": "Heating, AC & Plumbing in Meridian, ID"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/id/meridian/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Meridian, ID"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

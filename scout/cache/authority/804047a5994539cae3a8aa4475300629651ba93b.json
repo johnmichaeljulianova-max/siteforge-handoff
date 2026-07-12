@@ -1,0 +1,12 @@
+{
+  "key": "opr:fixomega.com",
+  "at": 1783823294,
+  "data": {
+    "domain": "fixomega.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.13,
+    "referringDomains": 9,
+    "asOf": "2026-06-01"
+  }
+}

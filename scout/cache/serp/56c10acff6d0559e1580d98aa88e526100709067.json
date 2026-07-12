@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac close to me:Houston,Texas,United States",
+  "at": 1783821096,
+  "data": {
+    "keyword": "hvac close to me",
+    "results": [
+      {
+        "url": "https://www.onehourheatandair.com/houston/",
+        "title": "Fast & Reliable HVAC Services in Houston"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Houston%2C+TX",
+        "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN ..."
+      },
+      {
+        "url": "https://www.trane.com/residential/en/find-a-dealer/texas/houston/",
+        "title": "Find HVAC Services Near Me in Houston, Texas"
+      },
+      {
+        "url": "https://greaterhoustonhvac.com/",
+        "title": "Total HVAC Houston | Heating and Cooling Repairs & Installs"
+      },
+      {
+        "url": "https://www.serviceexperts.com/houston-tx/",
+        "title": "HVAC and Plumbing Services in Houston"
+      },
+      {
+        "url": "https://villageplumbing.com/",
+        "title": "HVAC, Plumbing & Electrical Services in Houston, TX | Village ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Houston.TX.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Houston, TX"
+      },
+      {
+        "url": "https://www.lowes.com/store/1131-houston-tx/hvac-supply",
+        "title": "HVAC Supply in Houston, TX, 2610 KIRKWOOD DRIVE"
+      },
+      {
+        "url": "https://www.localprobook.com/nearme/heating-cooling/houston.tx.html",
+        "title": "HVAC companies near me - Houston, TX"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/tx/houston/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Houston, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

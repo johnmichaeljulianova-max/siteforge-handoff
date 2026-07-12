@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac companies near me:Tampa,Florida,United States",
+  "at": 1783824859,
+  "data": {
+    "keyword": "hvac companies near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Tampa%2C+FL",
+        "title": "Top 10 Best Heating & Air Conditioning/HVAC Near Tampa ..."
+      },
+      {
+        "url": "https://www.cooltoday.com/tampa",
+        "title": "AC Repair, Service & Installation in Tampa | 24/7 HVAC Help"
+      },
+      {
+        "url": "https://www.acshomeservices.com/tampa-air-conditioning-plumbing-electrical/",
+        "title": "Tampa Air Conditioning, Plumbing & Electrical | ACS"
+      },
+      {
+        "url": "https://www.consumeraffairs.com/homeowners/hvac-companies-tampa.html",
+        "title": "13 Best HVAC Companies in Tampa, FL of 2026"
+      },
+      {
+        "url": "https://www.thumbtack.com/fl/tampa/hvac-contractors",
+        "title": "HVAC contractors near Tampa, FL"
+      },
+      {
+        "url": "https://mechanicalone.com/locations/tampa-fl/",
+        "title": "Tampa HVAC Company: AC, Plumbing, Gas, Electric"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/tampa/",
+        "title": "HVAC Repair Near Me | AC Repair in Tampa, FL"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/hvac/local-hvac/hvac-tampa-fl/",
+        "title": "Best HVAC Contractors In Tampa Bay, Florida"
+      },
+      {
+        "url": "https://www.alvarezplumbing.com/",
+        "title": "Alvarez Plumbing and Air Conditioning | Tampa | Brandon"
+      },
+      {
+        "url": "https://www.bbb.org/us/fl/tampa/category/air-conditioning-contractor",
+        "title": "Air Conditioning Contractors near Tampa, FL"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

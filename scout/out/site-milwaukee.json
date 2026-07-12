@@ -1,0 +1,20 @@
+{
+  "niche": "drain cleaning",
+  "metro": "Milwaukee, WI",
+  "pages": [],
+  "dropped": [
+    {
+      "city": "Milwaukee, WI",
+      "keyword": "plumber milwaukee",
+      "failed": [
+        "winnable"
+      ],
+      "why": "Page 1: 0 thin/templated, 1 unknown local, 9 blocked (national brand (rotorooter.com), aggregator (angi.com), aggregator (yelp.com), national brand (mrrooter.com), aggregator (homeadvisor.com), aggregator (thumbtack.com), national brand (benjaminfranklinplumbing.com), directory (bbb.org), big box (homedepot.com))  Best position we could realistically reach: #8 (0 of the top 3 are displaceable).  ~0 beatable slots.  REJECTED: everything above #8 is locked -- we would be pinned below the fold, where the clicks are not.  map pack present (we are GBP-ineligible -- locked out of it entirely); AI Overview present (~58% fewer clicks to the top organic result); 4 ads above the fold."
+    }
+  ],
+  "evLow": 0,
+  "evHigh": 0,
+  "cost": 60,
+  "verdict": "NO-GO",
+  "why": "0 viable pages earn only $0-$0/mo against a $60/mo cost. Needs 2x to be worth the risk. Add more towns/services, or pick a metro with more demand."
+}

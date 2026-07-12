@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Phoenix,Arizona,United States",
+  "at": 1783824298,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://phoenixpest.com/",
+        "title": "Phoenix Pest & Termite Control"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Phoenix%2C+AZ",
+        "title": "THE BEST 10 PEST CONTROL IN PHOENIX, AZ"
+      },
+      {
+        "url": "https://pestdefense.com/phoenix/",
+        "title": "Pest Control Phoenix, AZ"
+      },
+      {
+        "url": "https://www.blueskypest.com/",
+        "title": "Blue Sky Pest Control: Pest Control Phoenix | Exterminators"
+      },
+      {
+        "url": "https://www.facebook.com/phoenixpestandtermite/",
+        "title": "Phoenix Pest Control | Phoenix AZ"
+      },
+      {
+        "url": "https://bulwarkpestcontrol.com/locations/phoenix/",
+        "title": "Pest Control In Phoenix (Scorpions, Termites & Year- ..."
+      },
+      {
+        "url": "https://urbandesertpest.com/",
+        "title": "Urban Desert Pest Control: Pest Control Phoenix AZ ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/phoenix/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/phoenix/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.arrowexterminators.com/arizona/phoenix-service-center",
+        "title": "Phoenix, AZ Service Center"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

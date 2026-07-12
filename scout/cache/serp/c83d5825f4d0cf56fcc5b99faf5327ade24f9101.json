@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Las Vegas,Nevada,United States",
+  "at": 1783821293,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Ac+Repair&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Ac Repair in Las Vegas, NV - Updated 2026"
+      },
+      {
+        "url": "https://fastaffordableair.com/",
+        "title": "Las Vegas AC Repair - Home AC Repair | Fast Affordable AC ..."
+      },
+      {
+        "url": "https://www.eliteheatingandacrepair.com/",
+        "title": "AC Repair Las Vegas - AC Service | Elite Air Conditioning"
+      },
+      {
+        "url": "https://nrs.vegas/service-areas/las-vegas-89147",
+        "title": "Air Conditioning Service in Las Vegas, Spring Valley 89147"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/areas-we-service/north-las-vegas-nv/",
+        "title": "North Las Vegas AC Repair & HVAC Services"
+      },
+      {
+        "url": "https://www.goettl.com/location/las-vegas-nevada/",
+        "title": "Goettl Las Vegas | Your Home Comfort Experts ..."
+      },
+      {
+        "url": "https://www.mrcoolaclv.com/",
+        "title": "Mr. Cool Heating & Air Conditioning"
+      },
+      {
+        "url": "https://www.johnnys.vegas/air-conditioning/ac-repair-maintenance?srsltid=AfmBOoqzvPHSGOTHz6PwomVgNRUFnO3y8ety1WIbzxPR_e4r8b63QJQ-",
+        "title": "AC Repair & Maintenance in Las Vegas, NV"
+      },
+      {
+        "url": "https://airsupplyinclv.com/",
+        "title": "HVAC Services in Las Vegas & Henderson | Air Supply Inc."
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/NV/las-vegas/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Las Vegas, NV"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

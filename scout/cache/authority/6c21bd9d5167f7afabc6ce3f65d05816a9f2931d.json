@@ -1,0 +1,12 @@
+{
+  "key": "opr:houstonwaterdamage.repair",
+  "at": 1783825092,
+  "data": {
+    "domain": "houstonwaterdamage.repair",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.25,
+    "referringDomains": 0,
+    "asOf": "2026-06-01"
+  }
+}

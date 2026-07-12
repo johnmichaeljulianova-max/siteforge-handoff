@@ -1,0 +1,12 @@
+{
+  "key": "opr:calpest.com",
+  "at": 1783829579,
+  "data": {
+    "domain": "calpest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.29,
+    "referringDomains": 1,
+    "asOf": "2026-06-01"
+  }
+}

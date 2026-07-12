@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician sacramento:Sacramento,California,United States",
+  "at": 1783828682,
+  "data": {
+    "keyword": "electrician sacramento",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Sacramento/comments/15v15kv/electricians_recommendation/",
+        "title": "Electricians recommendation : r/Sacramento"
+      },
+      {
+        "url": "https://peach-electric.com/",
+        "title": "Peach Electric: Home"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Sacramento%2C+CA",
+        "title": "THE BEST 10 ELECTRICIANS IN SACRAMENTO, CA"
+      },
+      {
+        "url": "https://www.griffinelectric.com/",
+        "title": "Electrical Service Contractor for Sacramento | Griffin Electric"
+      },
+      {
+        "url": "https://alecoelectric.com/electrician-sacramento/",
+        "title": "Electrician in Sacramento, CA | Free Estimate"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/sacramento/electricians",
+        "title": "The 10 Best Electricians in Sacramento, CA ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/sacramento?hub=electrician",
+        "title": "sacramento electricians"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/sacramento/electrical.htm",
+        "title": "Top 10 Best Electricians in Sacramento, CA"
+      },
+      {
+        "url": "https://oldtownelectricinc.com/",
+        "title": "Sacramento Electrician | Old Town Electric | Licensed & Insured"
+      },
+      {
+        "url": "https://www.callmainstream.com/sacramento-electrician/",
+        "title": "Sacramento Electrician - Residential - Commercial"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

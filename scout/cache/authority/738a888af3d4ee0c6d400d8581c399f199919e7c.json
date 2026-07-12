@@ -1,0 +1,12 @@
+{
+  "key": "opr:bugoutservice.com",
+  "at": 1783829556,
+  "data": {
+    "domain": "bugoutservice.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.47,
+    "referringDomains": 48,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:bugs.com",
+  "at": 1783828611,
+  "data": {
+    "domain": "bugs.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.97,
+    "referringDomains": 51,
+    "asOf": "2026-06-01"
+  }
+}

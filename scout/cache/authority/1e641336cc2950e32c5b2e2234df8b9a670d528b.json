@@ -1,0 +1,12 @@
+{
+  "key": "opr:ferran-services.com",
+  "at": 1783827825,
+  "data": {
+    "domain": "ferran-services.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.83,
+    "referringDomains": 21,
+    "asOf": "2026-06-01"
+  }
+}

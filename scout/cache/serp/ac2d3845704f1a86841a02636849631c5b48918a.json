@@ -1,0 +1,54 @@
+{
+  "key": "serp:garage door repair:Los Angeles,California,United States",
+  "at": 1783823071,
+  "data": {
+    "keyword": "garage door repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Garage+Door+Repair&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Garage Door Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://precisiondoorla.com/",
+        "title": "Precision Door Services of Southern California | Repair ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/garage-door-repair",
+        "title": "Garage door repair professionals near Los Angeles, CA"
+      },
+      {
+        "url": "https://home.howstuffworks.com/home-improvement/repair/how-to-repair-a-garage-door.htm",
+        "title": "How to Repair a Garage Door - Home and Garden"
+      },
+      {
+        "url": "https://www.garagedoor4less.com/",
+        "title": "Los Angeles Garage Doors Repair & Installation | Best price ..."
+      },
+      {
+        "url": "https://precisiondoorlosangeles.com/",
+        "title": "Precision Garage Door Service Los Angeles"
+      },
+      {
+        "url": "http://www.samedaygaragedoorrepairlosangeles.com/",
+        "title": "Same Day Garage Door Repair Of Los Angeles"
+      },
+      {
+        "url": "https://www.mesagaragedoors.com/service-areas/garage-doors-los-angeles/",
+        "title": "Garage Doors & Garage Door Repair Los Angeles 24/7"
+      },
+      {
+        "url": "https://www.reddit.com/r/irvine/comments/1ko64fq/garage_door_repair_recommendations/",
+        "title": "Garage Door Repair Recommendations : r/irvine"
+      },
+      {
+        "url": "https://www.losangeles.net/garage-door-contractors",
+        "title": "Garage Door Contractors in Los Angeles"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

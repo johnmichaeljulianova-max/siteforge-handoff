@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician:Nashville,Tennessee,United States",
+  "at": 1783825260,
+  "data": {
+    "keyword": "electrician",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Nashville%2C+TN",
+        "title": "THE BEST 10 ELECTRICIANS IN NASHVILLE, TN"
+      },
+      {
+        "url": "https://westsideelectricservice.com/",
+        "title": "WestSide Electric Nashville TN: Best Electricians Nashville"
+      },
+      {
+        "url": "https://jacobtheelectrician.com/",
+        "title": "#1 Reliable Nashville Electrician | Jacob the Electrician"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Electrician",
+        "title": "Electrician"
+      },
+      {
+        "url": "https://www.thumbtack.com/tn/nashville/electricians",
+        "title": "Electricians near Nashville, TN"
+      },
+      {
+        "url": "https://happyhiller.com/locations/nashville/electrician-services/",
+        "title": "Electrical Services in Nashville, TN | You're Happy or It's Free"
+      },
+      {
+        "url": "https://www.hardyelectric.net/",
+        "title": "Best Electrician Nashville, TN - Same Day Service for 50+ years."
+      },
+      {
+        "url": "https://www.bbb.org/us/tn/nashville/category/electrician",
+        "title": "Electrician near Nashville, TN"
+      },
+      {
+        "url": "https://www.hardyelectric.net/",
+        "title": "Best Electrician Nashville, TN - Same Day Service for 50+ years."
+      },
+      {
+        "url": "https://www.bbb.org/us/tn/nashville/category/electrician",
+        "title": "Electrician near Nashville, TN"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

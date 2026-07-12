@@ -1,0 +1,12 @@
+{
+  "key": "opr:ca.gov",
+  "at": 1783823008,
+  "data": {
+    "domain": "ca.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.23,
+    "referringDomains": 71635,
+    "asOf": "2026-06-01"
+  }
+}

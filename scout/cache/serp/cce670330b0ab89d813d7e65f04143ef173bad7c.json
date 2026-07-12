@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Los Angeles,California,United States",
+  "at": 1783822884,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumbing&find_loc=Los+Angeles%2C+CA",
+        "title": "Plumbing Los Angeles, CA - Last Updated July 2026"
+      },
+      {
+        "url": "https://www.networx.com/plumbers/ca/los-angeles",
+        "title": "Los Angeles CA Plumbers - Networx"
+      },
+      {
+        "url": "https://meetaplumber.com/plumbers/los-angeles,california",
+        "title": "Plumbers in Los Angeles, California- Find Plumbers Near Me"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/losangeles?hub=plumber",
+        "title": "los angeles plumbers"
+      },
+      {
+        "url": "https://localplumbersla.com/",
+        "title": "Local Plumbers Los Angeles | 24/7 Expert Repair & Drain ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/los-angeles/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/plumbers",
+        "title": "The Best Plumbers in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.yellowpages.com/los-angeles-ca/plumbers",
+        "title": "Best 30 Plumbers in Los Angeles, CA with Reviews"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/plumbing/local-plumbers/plumbers-los-angeles-ca/",
+        "title": "Find The Best Plumbers In Los Angeles, CA"
+      },
+      {
+        "url": "https://www.monkeywrenchplumbers.com/plumbing-services/",
+        "title": "Plumbing Repair & Installation in Los Angeles"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

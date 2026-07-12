@@ -1,0 +1,54 @@
+{
+  "key": "serp:emergency plumber:Los Angeles,California,United States",
+  "at": 1783822904,
+  "data": {
+    "keyword": "emergency plumber",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Emergency+Plumber&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Emergency Plumber in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.rotorooter.com/losangeles/",
+        "title": "Plumber in Los Angeles | 24/7 Emergency Plumbing"
+      },
+      {
+        "url": "https://www.moeplumbing.com/plumbing-services/emergency-plumbing/",
+        "title": "24 Hour Emergency Plumber in Los Angeles"
+      },
+      {
+        "url": "https://royesmithplumbingco.com/emergency/",
+        "title": "Emergency Plumber - West Los Angeles"
+      },
+      {
+        "url": "https://ritzplumbing.com/service/emergency-plumber/",
+        "title": "Emergency Plumber & 24 Hour Plumbing Services, Los Angeles"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jw0_hvSdRaA",
+        "title": "Emergency Plumber Cerritos, Whittier & Norwalk | Water ..."
+      },
+      {
+        "url": "https://mikediamondservices.com/emergency-plumbing-los-angeles-ca/",
+        "title": "Emergency Plumbing Los Angeles, CA | 24/7 Plumber ..."
+      },
+      {
+        "url": "https://www.rootermanla.com/plumber-los-angeles-ca",
+        "title": "Emergency Plumber in Los Angeles, CA - Rooter Man Plumbing"
+      },
+      {
+        "url": "https://floodbrothersplumbing.com/areas-served/los-angeles-plumbers/",
+        "title": "Plumbers Los Angeles & 24/7 Emergency Rooter Plumbing ..."
+      },
+      {
+        "url": "https://www.nbclosangeles.com/video/news/local/los-angeles-man-says-he-was-duped-by-culver-city-plumbing-business/3413451/",
+        "title": "Los Angeles man says he was duped by Culver City plumbing ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

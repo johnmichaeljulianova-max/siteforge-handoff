@@ -1,0 +1,12 @@
+{
+  "key": "opr:walmart.com",
+  "at": 1783823224,
+  "data": {
+    "domain": "walmart.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.91,
+    "referringDomains": 30648,
+    "asOf": "2026-06-01"
+  }
+}

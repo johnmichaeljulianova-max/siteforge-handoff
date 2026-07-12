@@ -1,0 +1,12 @@
+{
+  "key": "opr:doorsys.com",
+  "at": 1783823907,
+  "data": {
+    "domain": "doorsys.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.09,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

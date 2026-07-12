@@ -1,0 +1,12 @@
+{
+  "key": "opr:q1es.com",
+  "at": 1783823991,
+  "data": {
+    "domain": "q1es.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.61,
+    "referringDomains": 12,
+    "asOf": "2026-06-01"
+  }
+}

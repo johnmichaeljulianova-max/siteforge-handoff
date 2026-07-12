@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Portland,Oregon,United States",
+  "at": 1783824600,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.portlandheatandac.com/",
+        "title": "Portland Heating & Air Conditioning | Portland, OR"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Air Conditioning Repair in Portland, OR"
+      },
+      {
+        "url": "https://jacobsheating.com/hvac-services/ac-repair/",
+        "title": "AC Repair in Portland, OR"
+      },
+      {
+        "url": "https://www.aireserv.com/locations/oregon/portland/",
+        "title": "Local AC Repair Service in Portland, Oregon"
+      },
+      {
+        "url": "https://www.atempheating.com/air-conditioning/ac-repair",
+        "title": "AC Repair in Portland, OR — Available 24/7"
+      },
+      {
+        "url": "https://nwairsolutions.com/ac-repair/",
+        "title": "Air Conditioner Repair Portland | AC Repair Service near Me"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Portland.OR.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Portland, OR"
+      },
+      {
+        "url": "https://rosecityheating.com/portland-or-97219-air-conditioning-services.php",
+        "title": "Portland, OR 97219 Air Conditioning Services"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/or/portland/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Portland ..."
+      },
+      {
+        "url": "https://integrityairllc.com/",
+        "title": "Integrity Air | Best HVAC Services in Portland, Oregon"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

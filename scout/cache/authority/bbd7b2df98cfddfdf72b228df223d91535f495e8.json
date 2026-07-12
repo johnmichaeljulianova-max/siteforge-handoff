@@ -1,0 +1,12 @@
+{
+  "key": "opr:checkbook.org",
+  "at": 1783828383,
+  "data": {
+    "domain": "checkbook.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.55,
+    "referringDomains": 416,
+    "asOf": "2026-06-01"
+  }
+}

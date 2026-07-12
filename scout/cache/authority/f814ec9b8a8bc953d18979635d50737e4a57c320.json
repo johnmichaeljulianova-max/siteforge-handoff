@@ -1,0 +1,12 @@
+{
+  "key": "opr:youtube.com",
+  "at": 1783820909,
+  "data": {
+    "domain": "youtube.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.88,
+    "referringDomains": 1930100,
+    "asOf": "2026-06-01"
+  }
+}

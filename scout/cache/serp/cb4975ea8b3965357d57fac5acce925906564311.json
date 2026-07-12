@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control boston:Boston,Massachusetts,United States",
+  "at": 1783828854,
+  "data": {
+    "keyword": "pest control boston",
+    "results": [
+      {
+        "url": "https://fox-pest.com/locations/massachusetts/boston/",
+        "title": "Boston, MA Pest Control & Extermination Services"
+      },
+      {
+        "url": "https://www.boston.gov/departments/inspectional-services/pest-management",
+        "title": "Pest Management"
+      },
+      {
+        "url": "https://www.reddit.com/r/boston/comments/1nvhy0b/pest_control/",
+        "title": "Pest control? : r/boston"
+      },
+      {
+        "url": "https://www.greenplanetpest.com/",
+        "title": "Exterminator Boston, MA | Green Planet Pest Control, Inc."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Boston%2C+MA",
+        "title": "THE BEST 10 Pest Control in BOSTON, MA"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-boston-ma/",
+        "title": "Best Pest Control Companies In Boston, MA"
+      },
+      {
+        "url": "https://www.clancybrospestcontrol.com/",
+        "title": "Pest Control Boston | Boston Exterminator | Clancy Brothers ..."
+      },
+      {
+        "url": "https://www.catseyepest.com/locations/massachusetts/boston/",
+        "title": "Pest Control Services in Boston, MA"
+      },
+      {
+        "url": "https://www.modernpest.com/exterminator/massachusetts/boston-ma/",
+        "title": "Boston MA Pest Control Services"
+      },
+      {
+        "url": "https://www.yankeepestcontrol.com/",
+        "title": "Yankee Pest Control: Pest Management Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber salt lake city:Salt Lake City,Utah,United States",
+  "at": 1783827701,
+  "data": {
+    "keyword": "plumber salt lake city",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/SaltLakeCity/comments/ghs8ut/anyone_have_a_good_slc_plumber_who_isnt_part_of_a/",
+        "title": "Anyone have a good SLC plumber who isn't part of a huge ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Salt+Lake+City%2C+UT",
+        "title": "THE BEST 10 Plumbing in SALT LAKE CITY, UT"
+      },
+      {
+        "url": "https://www.copperpeaksplumbing.com/",
+        "title": "Copper Peaks: Salt Lake City's Plumbing, Drains, and HVAC ..."
+      },
+      {
+        "url": "https://millcreekplumbinginc.com/",
+        "title": "Millcreek Plumbing: Plumbers in Salt Lake City, Utah"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Salt_Lake_City.UT.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Salt Lake City, UT"
+      },
+      {
+        "url": "https://justrightair.com/residential/plumbing/",
+        "title": "Salt Lake City Plumber | Installation & Repairs"
+      },
+      {
+        "url": "https://www.rotorooter.com/saltlakecity/",
+        "title": "Emergency Plumbing Services in Salt Lake City, UT"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ut/salt-lake-city/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Salt Lake City, UT"
+      },
+      {
+        "url": "https://cavalierplumbing.com/",
+        "title": "Salt Lake City Plumber | Same-Day Service | Cavalier ..."
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/salt-lake-city-ut?hub=plumber",
+        "title": "plumbers near Salt Lake City, UT"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

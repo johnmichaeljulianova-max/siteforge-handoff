@@ -1,0 +1,23 @@
+{
+  "ranked": [],
+  "killed": [
+    {
+      "niche": "drain cleaning",
+      "city": "Milwaukee, WI",
+      "gate": "WALL",
+      "why": "[WALL, P(rank) 3%] Page 1: 0 thin/templated, 1 unknown local, 9 blocked (national brand (rotorooter.com), aggregator (angi.com), aggregator (yelp.com), national brand (mrrooter.com), aggregator (homeadvisor.com), aggregator (thumbtack.com), national brand (benjaminfranklinplumbing.com), directory (bbb.org), big box (homedepot.com))  Best reachable: #8 (0 of the top 3 displaceable).  WALL: page 1 is owned by brands we cannot displace. No payout fixes this.  map pack present (we are GBP-ineligible -- locked out of it entirely); AI Overview present (~58% fewer clicks to the top organic result); 4 ads above the fold."
+    },
+    {
+      "niche": "drain cleaning",
+      "city": "Husher, WI",
+      "gate": "TRUTHFUL",
+      "why": "Truth score 1, need 6. Missing: ownGovernment, ownPermitDept, ownUtility, septicOrWells, censusPlace. REJECTED: too little distinctive local fact -- any page we build here would be a template with the town name swapped, i.e. a DOORWAY PAGE. Do not build at any volume."
+    },
+    {
+      "niche": "pool service",
+      "city": "Racine, WI",
+      "gate": "BUYER",
+      "why": "NO BUYER for pool service in Racine, WI. Every call we generate earns $0. Nothing else matters."
+    }
+  ]
+}

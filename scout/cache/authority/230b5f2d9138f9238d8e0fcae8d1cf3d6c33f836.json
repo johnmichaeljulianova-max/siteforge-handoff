@@ -1,0 +1,12 @@
+{
+  "key": "opr:aaa-applianceinc.com",
+  "at": 1783824662,
+  "data": {
+    "domain": "aaa-applianceinc.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.75,
+    "referringDomains": 3,
+    "asOf": "2026-06-01"
+  }
+}

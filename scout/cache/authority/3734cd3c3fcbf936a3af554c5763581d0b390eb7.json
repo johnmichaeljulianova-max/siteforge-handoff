@@ -1,0 +1,12 @@
+{
+  "key": "opr:instagram.com",
+  "at": 1783822791,
+  "data": {
+    "domain": "instagram.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.89,
+    "referringDomains": 1772619,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:callgoodguys.com",
+  "at": 1783823272,
+  "data": {
+    "domain": "callgoodguys.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.95,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

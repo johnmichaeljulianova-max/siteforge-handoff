@@ -1,0 +1,12 @@
+{
+  "key": "opr:cdc.gov",
+  "at": 1783822189,
+  "data": {
+    "domain": "cdc.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.31,
+    "referringDomains": 120806,
+    "asOf": "2026-06-01"
+  }
+}

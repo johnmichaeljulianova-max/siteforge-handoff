@@ -1,0 +1,12 @@
+{
+  "key": "opr:meineke.com",
+  "at": 1783821382,
+  "data": {
+    "domain": "meineke.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.43,
+    "referringDomains": 329,
+    "asOf": "2026-06-01"
+  }
+}

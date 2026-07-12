@@ -1,0 +1,12 @@
+{
+  "key": "opr:sandiegocounty.gov",
+  "at": 1783823230,
+  "data": {
+    "domain": "sandiegocounty.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.92,
+    "referringDomains": 1852,
+    "asOf": "2026-06-01"
+  }
+}

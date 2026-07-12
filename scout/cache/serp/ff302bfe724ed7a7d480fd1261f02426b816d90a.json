@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control cleveland:Cleveland,Ohio,United States",
+  "at": 1783828858,
+  "data": {
+    "keyword": "pest control cleveland",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Cleveland%2C+OH",
+        "title": "THE BEST 10 PEST CONTROL IN CLEVELAND, OH"
+      },
+      {
+        "url": "https://heightspestcontrol.com/",
+        "title": "Heights Pest Control & Termite"
+      },
+      {
+        "url": "https://www.generalpest-ohio.com/",
+        "title": "The General Pest Control Company of Cleveland, Ohio"
+      },
+      {
+        "url": "https://www.speedexterminating.com/",
+        "title": "Speed Exterminating - Cleveland's Pest Control Experts"
+      },
+      {
+        "url": "https://moxieservices.com/locations/cleveland/",
+        "title": "Cleveland Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/oh/cleveland/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Cleveland, OH"
+      },
+      {
+        "url": "https://www.rosepestsolutions.com/locations/ohio/cleveland-ohio-pest-control",
+        "title": "Cleveland, Ohio Pest Control"
+      },
+      {
+        "url": "https://www.cityof.com/oh/cleveland/pest-control",
+        "title": "Pest Control in Cleveland, OH"
+      },
+      {
+        "url": "https://www.orkin.com/locations/ohio-oh/cleveland-pest-control",
+        "title": "Cleveland, OH Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://www.abellpestcontrol.com/en-us/locations/cleveland",
+        "title": "Pest Control Cleveland"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

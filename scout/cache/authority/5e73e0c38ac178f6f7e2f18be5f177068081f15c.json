@@ -1,0 +1,12 @@
+{
+  "key": "opr:usaelectric.com",
+  "at": 1783823059,
+  "data": {
+    "domain": "usaelectric.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.06,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

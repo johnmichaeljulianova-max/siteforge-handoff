@@ -1,0 +1,12 @@
+{
+  "key": "opr:callamaverick.com",
+  "at": 1783829230,
+  "data": {
+    "domain": "callamaverick.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.27,
+    "referringDomains": 3,
+    "asOf": "2026-06-01"
+  }
+}

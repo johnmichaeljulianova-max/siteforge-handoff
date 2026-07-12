@@ -1,0 +1,12 @@
+{
+  "key": "opr:nrs.vegas",
+  "at": 1783821281,
+  "data": {
+    "domain": "nrs.vegas",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.75,
+    "referringDomains": 35,
+    "asOf": "2026-06-01"
+  }
+}

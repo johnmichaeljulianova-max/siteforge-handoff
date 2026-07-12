@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control san francisco:San Francisco,California,United States",
+  "at": 1783829141,
+  "data": {
+    "keyword": "pest control san francisco",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=San+Francisco%2C+CA",
+        "title": "THE BEST 10 PEST CONTROL IN SAN FRANCISCO, CA"
+      },
+      {
+        "url": "https://www.sfgate.com/best/map/best-pest-control-bay-area/",
+        "title": "The best pest control companies in the Bay Area"
+      },
+      {
+        "url": "https://www.pestec.com/",
+        "title": "Bay Area Pest Management"
+      },
+      {
+        "url": "https://www.sfenvironment.org/pest-management-residents",
+        "title": "Pest Management for Residents | San Francisco ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/sanfrancisco/comments/18yi67d/pest_control_recommendation/",
+        "title": "Pest control recommendation : r/sanfrancisco"
+      },
+      {
+        "url": "https://www.orkin.com/locations/california-ca/san-francisco-pest-control",
+        "title": "San Francisco, CA Pest Control: Bed Bug & Termite ..."
+      },
+      {
+        "url": "https://www.cranepestcontrol.com/",
+        "title": "Crane Pest Control - Commercial Pest Control | San Francisco ..."
+      },
+      {
+        "url": "https://www.atcopestcontrol.com/",
+        "title": "Pest Control | Marin, Sonoma, Napa and SF, Diamond Certified"
+      },
+      {
+        "url": "https://www.sf.gov/get-help-vermin-your-building",
+        "title": "Get help with vermin in your building"
+      },
+      {
+        "url": "https://deweypest.com/location/san-francisco/",
+        "title": "Pest Control in San Francisco, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

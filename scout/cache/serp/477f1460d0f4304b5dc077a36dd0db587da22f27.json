@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac service:Charlotte,North Carolina,United States",
+  "at": 1783821381,
+  "data": {
+    "keyword": "ac service",
+    "results": [
+      {
+        "url": "https://traviscrawfordhvac.com/ac-services/ac-repair/",
+        "title": "AC Repair in Charlotte, NC | AC Service | Travis Crawford"
+      },
+      {
+        "url": "https://morrisjenkins.com/cooling/emergency-ac-repair",
+        "title": "Emergency AC Repair in Charlotte, NC"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Charlotte%2C+NC",
+        "title": "TOP 10 BEST Air Conditioning Repair in Charlotte, NC"
+      },
+      {
+        "url": "https://www.meineke.com/locations/nc/charlotte-49/ac-repair/",
+        "title": "Auto AC Repair Services at 3124 Monroe Rd in Charlotte, NC"
+      },
+      {
+        "url": "https://www.serviceexperts.com/charlotte-nc/services/emergency-ac-services/",
+        "title": "Emergency AC Services in Charlotte"
+      },
+      {
+        "url": "https://www.aireserv.com/south-charlotte/",
+        "title": "HVAC & AC Repair Services in Charlotte, NC"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Charlotte.NC.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Charlotte, NC"
+      },
+      {
+        "url": "https://www.varsityzone.com/charlotte-nc/cooling/ac-repair/",
+        "title": "AC Repair Company in Charlotte, NC"
+      },
+      {
+        "url": "https://www.parkshvac.com/air-conditioning/",
+        "title": "Same-Day Air Conditioning Services in Charlotte, NC"
+      },
+      {
+        "url": "https://www.acostainc.com/air-conditioning/repair/",
+        "title": "Air Conditioner Repair Charlotte, NC - AC Maintenance"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

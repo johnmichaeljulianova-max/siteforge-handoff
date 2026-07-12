@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician near me:Phoenix,Arizona,United States",
+  "at": 1783824306,
+  "data": {
+    "keyword": "electrician near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Phoenix%2C+AZ",
+        "title": "THE BEST 10 Electricians in PHOENIX, AZ - Updated 2026"
+      },
+      {
+        "url": "https://www.parkerandsons.com/electrical",
+        "title": "Electrical - Phoenix"
+      },
+      {
+        "url": "https://www.justrightphx.com/",
+        "title": "Just Right Electric PHX: Licensed Electrician in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.thumbtack.com/az/phoenix/electricians",
+        "title": "The 10 Best Electricians in Phoenix, AZ (with Free Estimates)"
+      },
+      {
+        "url": "https://www.reddit.com/r/phoenix/comments/1hs2lg0/who_do_you_all_use_for_electrical_work/",
+        "title": "Who do you all use for electrical work? - Phoenix"
+      },
+      {
+        "url": "https://tapandsons.com/",
+        "title": "Tap and Sons – Arizona Electricians – Residential and ..."
+      },
+      {
+        "url": "https://www.hobaica.com/electrician/",
+        "title": "Electrical Services near Phoenix - Best Licensed Electricians"
+      },
+      {
+        "url": "http://themightyelectricians.com/",
+        "title": "The Mighty Electricians: Best Electrical Contractors in Phoenix ..."
+      },
+      {
+        "url": "https://valecityelectric.com/phoenix-az/electrician/",
+        "title": "Electrician Phoenix, AZ | Licensed Local Pros"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Electrical.Phoenix.AZ.-12026.html",
+        "title": "Top-Rated Electrical Services Experts in Phoenix, AZ"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

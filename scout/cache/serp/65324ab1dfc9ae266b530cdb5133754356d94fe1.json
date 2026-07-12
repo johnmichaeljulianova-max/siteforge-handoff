@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber katy:Katy,Texas,United States",
+  "at": 1783828039,
+  "data": {
+    "keyword": "plumber katy",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Katy%2C+TX",
+        "title": "THE BEST 10 PLUMBING IN KATY, TX"
+      },
+      {
+        "url": "https://katyplumbers.com/",
+        "title": "Katy Plumbing Company: Plumber in Katy TX"
+      },
+      {
+        "url": "https://www.reddit.com/r/houston/comments/w3m9hp/anybody_know_of_any_competent_and_honest_plumbers/",
+        "title": "Anybody know of any competent and honest plumbers in ..."
+      },
+      {
+        "url": "https://www.rotorooter.com/katytx/",
+        "title": "Katy TX Plumbing, Drains & Water Cleanup Services"
+      },
+      {
+        "url": "https://obstaplumbinginc.com/",
+        "title": "Obsta Plumbing | Katy & Houston Plumbers Since 1990"
+      },
+      {
+        "url": "https://www.abacusplumbing.net/katy-plumbing/",
+        "title": "Need A Local Katy Plumber"
+      },
+      {
+        "url": "https://www.johnmooreservices.com/service-area/katy-plumbing/",
+        "title": "Katy Plumbing Service"
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/katy/tx",
+        "title": "Best Plumber in Katy, TX with verified reviewers on ..."
+      },
+      {
+        "url": "https://katy-plumber.com/",
+        "title": "Katy Plumber | Emergency Plumbing & Drain Services"
+      },
+      {
+        "url": "https://www.facebook.com/plumberkatytx/",
+        "title": "Plumber Katy TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

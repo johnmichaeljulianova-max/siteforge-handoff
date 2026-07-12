@@ -1,0 +1,54 @@
+{
+  "key": "serp:dishwasher repair:Phoenix,Arizona,United States",
+  "at": 1783824353,
+  "data": {
+    "keyword": "dishwasher repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Dishwasher+Repair&find_loc=Phoenix%2C+AZ",
+        "title": "TOP 10 BEST Dishwasher Repair in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.hellosuper.com/local/az/phoenix/appliances/dishwasher",
+        "title": "Dishwasher Repair Phoenix, AZ – Reliable, Quick Fixes!"
+      },
+      {
+        "url": "https://phoenix.steves-appliancerepair.com/",
+        "title": "Same Day Appliance Repaire, Home Appliances Repair in ..."
+      },
+      {
+        "url": "https://fastphoenixappliancerepair.com/",
+        "title": "Phoenix Appliance Services: Refrigerators & Washer Repair |"
+      },
+      {
+        "url": "https://www.thumbtack.com/az/phoenix/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Phoenix, AZ ..."
+      },
+      {
+        "url": "https://www.appliancecareandrepair.com/",
+        "title": "Appliance Care & Repair: Appliance Repair Phoenix and ..."
+      },
+      {
+        "url": "https://goodtechapplianceservices.com/",
+        "title": "Good Tech Appliance Services: Appliance Repair Experts in ..."
+      },
+      {
+        "url": "https://phoenixappliancerepairmore.com/dishwasher-repair",
+        "title": "Dishwasher repair in Phoenix AZ - (602) 671-3716"
+      },
+      {
+        "url": "https://www.lowes.com/n/how-to/how-to-repair-dishwasher",
+        "title": "Repairing a Dishwasher"
+      },
+      {
+        "url": "https://phoenixappliancerepairmore.com/dishwasher-repair",
+        "title": "Dishwasher repair in Phoenix AZ - (602) 671-3716"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:healthline.com",
+  "at": 1783823861,
+  "data": {
+    "domain": "healthline.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.98,
+    "referringDomains": 49678,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:fdacs.gov",
+  "at": 1783821225,
+  "data": {
+    "domain": "fdacs.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.02,
+    "referringDomains": 2100,
+    "asOf": "2026-06-01"
+  }
+}

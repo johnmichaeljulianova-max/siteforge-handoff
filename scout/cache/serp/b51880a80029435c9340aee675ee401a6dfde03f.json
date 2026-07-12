@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Houston,Texas,United States",
+  "at": 1783821073,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Licensed+Plumber&find_loc=Houston%2C+TX",
+        "title": "TOP 10 BEST Licensed Plumber in Houston, TX"
+      },
+      {
+        "url": "https://www.nicksplumbing.com/",
+        "title": "Nick's Plumbing Services Houston | Find a Plumber in Houston"
+      },
+      {
+        "url": "https://texaspremierplumbing.com/",
+        "title": "Plumbing Services Houston, TX Drain Cleaning 713-955-1919"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/houston/plumbers",
+        "title": "The Best Plumbers in Houston, TX"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/houston?hub=plumber",
+        "title": "houston plumbers"
+      },
+      {
+        "url": "https://www.theplumbingguy.com/",
+        "title": "Plumber Houston drain cleaning water heaters gas ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/tx/houston/category/plumber",
+        "title": "Plumber near Houston, TX"
+      },
+      {
+        "url": "https://www.johnmooreservices.com/plumbing/",
+        "title": "Houston Plumber | John Moore Plumbing"
+      },
+      {
+        "url": "https://www.lindsayplumbing.com/",
+        "title": "Local Plumber & Emergency Plumbing Cypress TX"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:callprogressive.com",
+  "at": 1783827726,
+  "data": {
+    "domain": "callprogressive.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.35,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

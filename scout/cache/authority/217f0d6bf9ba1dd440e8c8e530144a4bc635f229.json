@@ -1,0 +1,12 @@
+{
+  "key": "opr:trustpilot.com",
+  "at": 1783823426,
+  "data": {
+    "domain": "trustpilot.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.14,
+    "referringDomains": 61397,
+    "asOf": "2026-06-01"
+  }
+}

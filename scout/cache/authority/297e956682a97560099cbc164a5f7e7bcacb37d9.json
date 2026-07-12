@@ -1,0 +1,12 @@
+{
+  "key": "opr:lg.com",
+  "at": 1783824191,
+  "data": {
+    "domain": "lg.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.53,
+    "referringDomains": 9885,
+    "asOf": "2026-06-01"
+  }
+}

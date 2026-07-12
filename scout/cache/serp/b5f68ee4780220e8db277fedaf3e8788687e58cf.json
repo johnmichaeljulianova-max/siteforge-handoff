@@ -1,0 +1,54 @@
+{
+  "key": "serp:key me locksmith:Minneapolis,Minnesota,United States",
+  "at": 1783824446,
+  "data": {
+    "keyword": "key me locksmith",
+    "results": [
+      {
+        "url": "https://key.me/",
+        "title": "Key Me: Locksmith & Key Copy Services"
+      },
+      {
+        "url": "https://www.mapquest.com/us/minnesota/keyme-locksmiths-522176131",
+        "title": "KeyMe Locksmiths, 7701 Nicollet Ave, Minneapolis, MN ..."
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/",
+        "title": "KeyMe Locksmiths (@KeyMeInc)"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.key.me",
+        "title": "KeyMe Locksmiths Reviews | Read Customer Service ..."
+      },
+      {
+        "url": "https://keyme-locksmiths-282.wheree.com/",
+        "title": "KEYME LOCKSMITHS - Reviews, Photos & Phone Number ..."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vMzx3RT7hQo",
+        "title": "KeyMe Locksmiths - Copy keys for home, office, vehicle, RFID ..."
+      },
+      {
+        "url": "https://copykeys.com/",
+        "title": "Key Copy Online | KeyMe Locksmiths"
+      },
+      {
+        "url": "https://www.facebook.com/KeyMe25110thAveS56387/",
+        "title": "KeyMe Locksmiths | Waite Park MN"
+      },
+      {
+        "url": "https://keyme-locksmiths-194.wheree.com/",
+        "title": "KEYME LOCKSMITHS - Reviews, Photos & Phone Number ..."
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/videos/keyme-locksmiths-copy-keys-for-home-office-vehicle-rfid-and-more/673622772447076/",
+        "title": "KeyMe is your one stop shop for finding professional ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

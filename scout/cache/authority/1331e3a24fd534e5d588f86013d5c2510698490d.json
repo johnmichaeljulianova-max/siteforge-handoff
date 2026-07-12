@@ -1,0 +1,12 @@
+{
+  "key": "opr:edu2.com",
+  "at": 1783823831,
+  "data": {
+    "domain": "edu2.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.01,
+    "referringDomains": 105,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber henderson:Henderson,Nevada,United States",
+  "at": 1783828034,
+  "data": {
+    "keyword": "plumber henderson",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Henderson%2C+NV",
+        "title": "THE BEST 10 PLUMBING IN HENDERSON, NV"
+      },
+      {
+        "url": "https://www.jackdishplumbing.com/",
+        "title": "Jack Dish Plumbing Residential Service Plumber Henderson ..."
+      },
+      {
+        "url": "https://www.pureplumbinglv.com/henderson-plumber/",
+        "title": "Plumbers in Henderson NV"
+      },
+      {
+        "url": "https://villageplumbinglv.com/",
+        "title": "Village Plumbing | Las Vegas & Henderson Plumber"
+      },
+      {
+        "url": "https://www.rotorooter.com/hendersonnv/",
+        "title": "Plumber Henderson NV | Emergency Plumbing"
+      },
+      {
+        "url": "https://www.atlasplumbinglv.com/",
+        "title": "Atlas Plumbing: Plumbing Services in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.bbb.org/us/nv/henderson/category/plumber",
+        "title": "Plumber near Henderson, NV"
+      },
+      {
+        "url": "https://www.drplv.com/",
+        "title": "Full-Service Plumbing | Done Right Plumbing | Henderson"
+      },
+      {
+        "url": "https://www.thumbtack.com/nv/henderson/plumbers",
+        "title": "The 10 Best Plumbers in Henderson, NV"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/plumbing/henderson-nv/",
+        "title": "Find 8 Trusted plumbers in Henderson"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

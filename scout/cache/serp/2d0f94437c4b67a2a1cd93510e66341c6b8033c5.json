@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber palm springs:Palm Springs,California,United States",
+  "at": 1783828497,
+  "data": {
+    "keyword": "plumber palm springs",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Palm+Springs%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN PALM SPRINGS, CA"
+      },
+      {
+        "url": "https://www.rotorooter.com/palmsprings/",
+        "title": "Plumbing & Drain Services in Palm Springs, CA"
+      },
+      {
+        "url": "https://www.valley-plumbing.com/palm-springs/",
+        "title": "Plumber in Palm Springs | Valley Plumbing"
+      },
+      {
+        "url": "https://timos.com/plumbing/",
+        "title": "Plumbing Services in Palm Springs, CA"
+      },
+      {
+        "url": "https://www.yelp.com/biz/best-price-plumbers-palm-springs-2",
+        "title": "BEST PRICE PLUMBERS - Updated July 2026"
+      },
+      {
+        "url": "https://kcs23.com/palm-springs-ca/",
+        "title": "Palm Springs HVAC & Plumbing"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/palm-springs/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Palm Springs, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/palmsprings/comments/1fgot97/best_plumber_recommendations/",
+        "title": "Best Plumber Recommendations : r/palmsprings"
+      },
+      {
+        "url": "https://palmspringsplumbingandseptic.com/",
+        "title": "Reliable Plumber in Cornelia GA-Same-Day Service Available"
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/palm-springs/ca",
+        "title": "Plumber in Palm Springs, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

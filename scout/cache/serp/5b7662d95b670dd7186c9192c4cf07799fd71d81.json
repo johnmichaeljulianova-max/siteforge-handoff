@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrical near me:Phoenix,Arizona,United States",
+  "at": 1783824313,
+  "data": {
+    "keyword": "electrical near me",
+    "results": [
+      {
+        "url": "https://summit.com/locations/service-centers/phoenix?srsltid=AfmBOoorAoV0wo7BNJqNd_pnRyPsJeh4syFRfSARM_HJsYcQuPTndFwS",
+        "title": "Phoenix, AZ Electrical Supplies"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Electricians&find_loc=Phoenix%2C+AZ",
+        "title": "TOP 10 BEST Electricians in Phoenix, AZ - Updated 2026"
+      },
+      {
+        "url": "https://www.parkerandsons.com/electrical",
+        "title": "Electrical - Phoenix"
+      },
+      {
+        "url": "https://tapandsons.com/",
+        "title": "Tap and Sons – Arizona Electricians – Residential and ..."
+      },
+      {
+        "url": "https://www.cityelectricsupply.com/branches/az/phoenix/phoenix-north?srsltid=AfmBOooDXV-p9ZwgwaeU82CCiT3wb_XTpHSgs0SKf38yZMjgySVsGh_l",
+        "title": "City Electric Supply Phoenix North"
+      },
+      {
+        "url": "https://www.justrightphx.com/",
+        "title": "Just Right Electric PHX: Licensed Electrician in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Electrical.Phoenix.AZ.-12026.html",
+        "title": "Top-Rated Electrical Services Experts in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.crescentelectric.com/locations/az/phoenix?srsltid=AfmBOorMphtR-jzjN_H2YDYSFDYzsD4Ernr_akqIBNaKMhjJbGWPWwMN",
+        "title": "Electrical Supply Store in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.bbb.org/us/az/phoenix/category/electrical-contractors",
+        "title": "Electrical Contractors near Phoenix, AZ"
+      },
+      {
+        "url": "https://www.elliottelectric.com/locations/148/AZ/Phoenix.aspx",
+        "title": "Phoenix - Locations"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber tallahassee:Tallahassee,Florida,United States",
+  "at": 1783828331,
+  "data": {
+    "keyword": "plumber tallahassee",
+    "results": [
+      {
+        "url": "https://mcneillplumbing.com/",
+        "title": "McNeill Plumbing | Reliable Plumbing Company in Tallahassee"
+      },
+      {
+        "url": "https://whitesplumbing.net/",
+        "title": "White's Plumbing - Tallahassee"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Tallahassee%2C+FL",
+        "title": "THE BEST 10 Plumbing in TALLAHASSEE, FL"
+      },
+      {
+        "url": "https://www.reddit.com/r/Tallahassee/comments/1d8uhjf/does_anyone_have_any_good_plumber_recommendations/",
+        "title": "Does anyone have any good plumber recommendations?"
+      },
+      {
+        "url": "https://www.rotorooter.com/tallahasseefl/",
+        "title": "Emergency Plumbing & Drain Services in Tallahassee"
+      },
+      {
+        "url": "https://lancemaxwellplumbing.com/",
+        "title": "Tallahassee Plumbers | Lance Maxwell Plumbing | (850) 562 ..."
+      },
+      {
+        "url": "https://www.seminoleplumbing.com/",
+        "title": "Plumbing Service In Tallahassee FL - Seminole Plumbing Inc ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/fl/tallahassee/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Tallahassee, FL"
+      },
+      {
+        "url": "https://www.mikeseedersplumbing.com/",
+        "title": "Mike Seeders Plumbing Inc"
+      },
+      {
+        "url": "https://www.reddit.com/r/Tallahassee/comments/1d8uhjf/does_anyone_have_any_good_plumber_recommendations/",
+        "title": "Does anyone have any good plumber recommendations?"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

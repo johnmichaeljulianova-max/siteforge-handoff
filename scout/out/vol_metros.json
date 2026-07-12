@@ -1,0 +1,834 @@
+{
+ "Madison,Wisconsin,United States": {
+  "plumber madison wi": {
+   "volume": 320,
+   "cpc": 20.54,
+   "lowBid": 12.52,
+   "highBid": 77.81,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 320
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 320
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 320
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 390
+    }
+   ]
+  },
+  "drain cleaning madison wi": {
+   "volume": 30,
+   "cpc": 50.79,
+   "lowBid": 10.74,
+   "highBid": 43.42,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 10
+    }
+   ]
+  },
+  "locksmith madison wi": {
+   "volume": 590,
+   "cpc": 9.89,
+   "lowBid": 4.13,
+   "highBid": 13.5,
+   "competition": "MEDIUM",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 590
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 590
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 590
+    }
+   ]
+  },
+  "garage door repair madison wi": {
+   "volume": 260,
+   "cpc": 43.1,
+   "lowBid": 26.74,
+   "highBid": 72.15,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 260
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 320
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 260
+    }
+   ]
+  },
+  "pest control madison wi": {
+   "volume": 480,
+   "cpc": 13.8,
+   "lowBid": 10.23,
+   "highBid": 41.78,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 320
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 720
+    }
+   ]
+  },
+  "appliance repair madison wi": {
+   "volume": 480,
+   "cpc": 8.02,
+   "lowBid": 3.36,
+   "highBid": 10.78,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 480
+    }
+   ]
+  },
+  "emergency plumber madison": {
+   "volume": 20,
+   "cpc": 104.65,
+   "lowBid": null,
+   "highBid": null,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 10
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 20
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 20
+    }
+   ]
+  }
+ },
+ "Green Bay,Wisconsin,United States": {
+  "plumber green bay": {
+   "volume": 720,
+   "cpc": 17.73,
+   "lowBid": 7.15,
+   "highBid": 66.65,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 720
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 720
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 1000
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 590
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 590
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 880
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 720
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 880
+    }
+   ]
+  },
+  "drain cleaning green bay": {
+   "volume": 40,
+   "cpc": 22.49,
+   "lowBid": 8.5,
+   "highBid": 48.19,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 70
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 40
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 30
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 30
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 40
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 50
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 20
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 10
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 10
+    }
+   ]
+  },
+  "locksmith green bay": {
+   "volume": 480,
+   "cpc": 9.42,
+   "lowBid": 4.82,
+   "highBid": 12.86,
+   "competition": "MEDIUM",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 320
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 480
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 390
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 590
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 390
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 480
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 480
+    }
+   ]
+  },
+  "garage door repair green bay": {
+   "volume": 170,
+   "cpc": 37.26,
+   "lowBid": 7.18,
+   "highBid": 70.34,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 140
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 260
+    }
+   ]
+  },
+  "pest control green bay": {
+   "volume": 170,
+   "cpc": 13.72,
+   "lowBid": 6.56,
+   "highBid": 30.44,
+   "competition": "HIGH",
+   "monthly": [
+    {
+     "year": 2026,
+     "month": 6,
+     "search_volume": 210
+    },
+    {
+     "year": 2026,
+     "month": 5,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 4,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 3,
+     "search_volume": 170
+    },
+    {
+     "year": 2026,
+     "month": 2,
+     "search_volume": 110
+    },
+    {
+     "year": 2026,
+     "month": 1,
+     "search_volume": 140
+    },
+    {
+     "year": 2025,
+     "month": 12,
+     "search_volume": 110
+    },
+    {
+     "year": 2025,
+     "month": 11,
+     "search_volume": 170
+    },
+    {
+     "year": 2025,
+     "month": 10,
+     "search_volume": 210
+    },
+    {
+     "year": 2025,
+     "month": 9,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 8,
+     "search_volume": 260
+    },
+    {
+     "year": 2025,
+     "month": 7,
+     "search_volume": 260
+    }
+   ]
+  }
+ }
+}

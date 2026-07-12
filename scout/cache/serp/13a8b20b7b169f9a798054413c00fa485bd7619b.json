@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Seattle,Washington,United States",
+  "at": 1783823507,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.rotorooter.com/seattle/",
+        "title": "24/7 Emergency Plumbers - Seattle"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Seattle%2C+WA",
+        "title": "THE BEST 10 PLUMBING IN SEATTLE, WA"
+      },
+      {
+        "url": "https://www.thumbtack.com/wa/seattle/plumbers",
+        "title": "The Best Plumbers in Seattle, WA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://simpleplumber.biz/",
+        "title": "Simple Plumber: Home"
+      },
+      {
+        "url": "https://www.beesplumbingandheating.com/",
+        "title": "Seattle Plumbing Services, 24/7 Emergency Plumber"
+      },
+      {
+        "url": "https://www.bbb.org/us/wa/seattle/category/plumber",
+        "title": "Plumber near Seattle, WA"
+      },
+      {
+        "url": "https://www.huntsservices.com/seattle-plumber/",
+        "title": "Seattle, WA Plumber - Hot Water Heater Repair & Drain ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Seattle.WA.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Seattle, WA"
+      },
+      {
+        "url": "https://www.bbb.org/us/wa/seattle/category/plumber",
+        "title": "Plumber near Seattle, WA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

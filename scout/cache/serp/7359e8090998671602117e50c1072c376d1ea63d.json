@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Boston,Massachusetts,United States",
+  "at": 1783823843,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Boston%2C+MA",
+        "title": "TOP 10 BEST Air Conditioning Repair in Boston, MA"
+      },
+      {
+        "url": "https://suburban-hvac.com/residential/service-area/south-boston-ma/",
+        "title": "Residential Heating & Cooling Services In South Boston, MA"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/ma/boston/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Boston, MA"
+      },
+      {
+        "url": "https://www.bostonstandardplumbing.com/hvac-services/cooling/maintenance-repair/",
+        "title": "AC Maintenance & Repair Boston, MA"
+      },
+      {
+        "url": "https://www.firestonecompleteautocare.com/massachusetts/boston/air-conditioning/",
+        "title": "Car A/C Repair in Boston, MA"
+      },
+      {
+        "url": "https://bostonuniqueindoorcomfort.com/air-conditioning/repair/",
+        "title": "AC Repair in Boston MA | Unique Indoor Comfort"
+      },
+      {
+        "url": "https://www.backbaymechanical.com/",
+        "title": "24/7 Heating & Air Conditioning Services in Boston, MA"
+      },
+      {
+        "url": "https://www.akianplumbing.com/air-conditioning-repair-boston-ma/",
+        "title": "Top Rated AC Repair Services in Boston, MA"
+      },
+      {
+        "url": "https://servicerightllc.com/",
+        "title": "Service Right, LLC: Home HVAC Contractor in Boston, MA"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Boston.MA.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Boston, MA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

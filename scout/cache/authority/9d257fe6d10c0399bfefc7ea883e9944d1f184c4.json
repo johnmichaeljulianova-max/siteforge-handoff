@@ -1,0 +1,12 @@
+{
+  "key": "opr:midas.com",
+  "at": 1783828239,
+  "data": {
+    "domain": "midas.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.44,
+    "referringDomains": 293,
+    "asOf": "2026-06-01"
+  }
+}

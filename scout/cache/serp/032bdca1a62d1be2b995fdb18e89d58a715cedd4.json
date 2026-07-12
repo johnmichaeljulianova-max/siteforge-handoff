@@ -1,0 +1,54 @@
+{
+  "key": "serp:emergency plumber:Austin,Texas,United States",
+  "at": 1783823685,
+  "data": {
+    "keyword": "emergency plumber",
+    "results": [
+      {
+        "url": "https://www.abacusplumbing.com/plumbing/",
+        "title": "Plumbers Austin Tx (512) 305-1109 Emergency 24 Hour ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Emergency+Plumber&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Emergency Plumber in Austin, TX"
+      },
+      {
+        "url": "https://www.rotorooter.com/austin/",
+        "title": "Austin, TX Plumbing Services | 24/7 Emergency Help"
+      },
+      {
+        "url": "https://reliantplumbing.com/plumbing/emergency-plumbing/",
+        "title": "24 Hour Emergency Plumbing"
+      },
+      {
+        "url": "https://www.coldisontheright.com/emergency-plumbing",
+        "title": "Emergency Plumbing in Austin, TX"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/austin/plumbing",
+        "title": "Master Plumbing in Austin, TX"
+      },
+      {
+        "url": "https://www.goettl.com/location/austin-texas/austin-emergency-plumber/",
+        "title": "Emergency Plumbing Service Austin TX | 24/7 Fast Help"
+      },
+      {
+        "url": "https://efficienttexas.com/emergency-plumber-austin/",
+        "title": "Emergency Plumbing Service in Austin Metro"
+      },
+      {
+        "url": "https://radiantplumbing.com/austin/emergency-plumbing-service/",
+        "title": "Austin Emergency Plumber"
+      },
+      {
+        "url": "https://theplumberaustintx.com/",
+        "title": "Best emergency plumber in austin, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

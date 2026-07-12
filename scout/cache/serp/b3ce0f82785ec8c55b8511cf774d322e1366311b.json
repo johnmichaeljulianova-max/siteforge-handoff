@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Dallas,Texas,United States",
+  "at": 1783824000,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Dallas%2C+TX",
+        "title": "TOP 10 BEST Air Conditioning Repair in Dallas, TX"
+      },
+      {
+        "url": "https://bakerbrothersplumbing.com/air-conditioning/",
+        "title": "The Best Air Conditioning Repair & Replacement in Dallas ..."
+      },
+      {
+        "url": "https://www.aireserv.com/dallas/services/cooling/air-conditioner-repair/",
+        "title": "Professional AC Repair Dallas, TX"
+      },
+      {
+        "url": "https://www.metroacs.com/",
+        "title": "Metro Air Conditioning Heating & Services | Dallas, TX"
+      },
+      {
+        "url": "https://www.airconditioningdallas.com/locations-air-conditioning-dallas/ac-repair-dallas/",
+        "title": "AC Repair Dallas, Texas"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/tx/dallas/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Dallas, TX"
+      },
+      {
+        "url": "https://greenleafair.com/ac-repair-dallas/?srsltid=AfmBOopLdmfq7PabOcq1A91-OmMj1psnFFk5T21-V3azqwNbBbla5lfL",
+        "title": "AC Repair Dallas, TX With Same-Day Service And Fair ..."
+      },
+      {
+        "url": "https://www.serviceexperts.com/dallas-tx/",
+        "title": "HVAC & Plumbing Services | Service Experts Dallas"
+      },
+      {
+        "url": "https://www.askmoss.com/cooling/ac-repair/",
+        "title": "AC Repair in Dallas, TX - Moss Heating, Cooling & Plumbing"
+      },
+      {
+        "url": "https://greenleafair.com/ac-repair-dallas/?srsltid=AfmBOoqv5ObHlcWyetQg4TcLgOskQIA8zVVKTipZg8cpzf1nCdc3EoiK",
+        "title": "AC Repair Dallas, TX With Same-Day Service And Fair ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

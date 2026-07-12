@@ -1,0 +1,12 @@
+{
+  "key": "opr:northwindac.com",
+  "at": 1783825105,
+  "data": {
+    "domain": "northwindac.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.05,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

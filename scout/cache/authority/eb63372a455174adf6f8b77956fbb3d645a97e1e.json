@@ -1,0 +1,12 @@
+{
+  "key": "opr:hartsservices.com",
+  "at": 1783828104,
+  "data": {
+    "domain": "hartsservices.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.22,
+    "referringDomains": 38,
+    "asOf": "2026-06-01"
+  }
+}

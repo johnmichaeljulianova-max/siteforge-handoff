@@ -1,0 +1,692 @@
+[
+ {
+  "metro": "Phoenix",
+  "trade": "plumbing",
+  "vol": 7520,
+  "pages": [
+   [
+    "plumber",
+    3600,
+    0.394,
+    62.92
+   ],
+   [
+    "plumbers near me",
+    3600,
+    0.321,
+    60.52
+   ],
+   [
+    "emergency plumber",
+    320,
+    0.238,
+    221.68
+   ]
+  ],
+  "lo": 327.95730000000003,
+  "hi": 721.50606,
+  "roiLo": 14.372998437500002,
+  "roiHi": 32.8205965625,
+  "robust": true
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "hvac",
+  "vol": 6100,
+  "pages": [
+   [
+    "ac repair near me",
+    2400,
+    0.31,
+    97.75
+   ],
+   [
+    "ac repair",
+    2400,
+    0.331,
+    80.61
+   ],
+   [
+    "phoenix air conditioning repair",
+    1300,
+    0.3,
+    75.59
+   ]
+  ],
+  "lo": 238.63950000000006,
+  "hi": 525.0069000000001,
+  "roiLo": 10.186226562500002,
+  "roiHi": 23.609698437500004,
+  "robust": true
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "roofing",
+  "vol": 1700,
+  "pages": [
+   [
+    "roofer contractors",
+    720,
+    0.31,
+    55.15
+   ],
+   [
+    "roofing companies near me",
+    590,
+    0.435,
+    58.78
+   ],
+   [
+    "roof repair near me",
+    390,
+    0.425,
+    57.66
+   ]
+  ],
+  "lo": 79.893,
+  "hi": 175.7646,
+  "roiLo": 2.744984375,
+  "roiHi": 7.2389656250000005,
+  "robust": true
+ },
+ {
+  "metro": "Phoenix",
+  "trade": "pest",
+  "vol": 2600,
+  "pages": [
+   [
+    "phoenix pest control",
+    1600,
+    0.414,
+    48.1
+   ],
+   [
+    "pest control",
+    1000,
+    0.435,
+    61.02
+   ]
+  ],
+  "lo": 135.80325,
+  "hi": 298.76715,
+  "roiLo": 5.36577734375,
+  "roiHi": 13.004710156250002,
+  "robust": true
+ },
+ {
+  "metro": "Milwaukee",
+  "trade": "plumbing",
+  "vol": 2180,
+  "pages": [
+   [
+    "plumbers near me",
+    1300,
+    0.331,
+    23.19
+   ],
+   [
+    "plumber",
+    880,
+    0.31,
+    22.68
+   ]
+  ],
+  "lo": 130.5765,
+  "hi": 287.2683,
+  "roiLo": 5.1207734375000005,
+  "roiHi": 12.465701562500001,
+  "robust": true
+ },
+ {
+  "metro": "Milwaukee",
+  "trade": "hvac",
+  "vol": 1370,
+  "pages": [
+   [
+    "ac repair",
+    720,
+    0.757,
+    65.31
+   ],
+   [
+    "hvac close to me",
+    390,
+    0.435,
+    50.46
+   ],
+   [
+    "ac repair near me",
+    260,
+    0.591,
+    49.24
+   ]
+  ],
+  "lo": 107.4583125,
+  "hi": 236.40828750000003,
+  "roiLo": 4.037108398437501,
+  "roiHi": 10.081638476562501,
+  "robust": true
+ },
+ {
+  "metro": "Milwaukee",
+  "trade": "roofing",
+  "vol": 740,
+  "pages": [
+   [
+    "roofers near me",
+    390,
+    0.207,
+    27.38
+   ],
+   [
+    "roofing",
+    210,
+    0.29,
+    40.42
+   ],
+   [
+    "roof repair near me",
+    140,
+    0.321,
+    40.17
+   ]
+  ],
+  "lo": 23.088037500000002,
+  "hi": 50.7936825,
+  "roiLo": 0.08225175781250016,
+  "roiHi": 1.3809538671875,
+  "robust": false
+ },
+ {
+  "metro": "Milwaukee",
+  "trade": "pest",
+  "vol": 900,
+  "pages": [
+   [
+    "pest control",
+    320,
+    0.321,
+    31.32
+   ],
+   [
+    "pest control services",
+    260,
+    0.29,
+    35.08
+   ],
+   [
+    "bed bug pest control",
+    320,
+    0.414,
+    20.24
+   ]
+  ],
+  "lo": 38.43675,
+  "hi": 84.56085000000002,
+  "roiLo": 0.8017226562500003,
+  "roiHi": 2.9637898437500008,
+  "robust": false
+ },
+ {
+  "metro": "Houston",
+  "trade": "plumbing",
+  "vol": 12480,
+  "pages": [
+   [
+    "plumbers near me",
+    6600,
+    0.373,
+    42.31
+   ],
+   [
+    "plumber",
+    5400,
+    0.414,
+    28.54
+   ],
+   [
+    "water heater repair",
+    480,
+    0.207,
+    77.91
+   ]
+  ],
+  "lo": 593.59905,
+  "hi": 1305.9179100000001,
+  "roiLo": 26.824955468749998,
+  "roiHi": 60.214902031250006,
+  "robust": true
+ },
+ {
+  "metro": "Houston",
+  "trade": "hvac",
+  "vol": 10900,
+  "pages": [
+   [
+    "ac repair",
+    5400,
+    0.29,
+    26.73
+   ],
+   [
+    "ac repair near me",
+    3600,
+    0.3,
+    37.12
+   ],
+   [
+    "hvac close to me",
+    1900,
+    0.051,
+    29.11
+   ]
+  ],
+  "lo": 339.43387500000006,
+  "hi": 746.7545250000001,
+  "roiLo": 14.910962890625004,
+  "roiHi": 34.004118359375,
+  "robust": true
+ },
+ {
+  "metro": "Houston",
+  "trade": "roofing",
+  "vol": 3900,
+  "pages": [
+   [
+    "roofing companies near me",
+    1300,
+    0.31,
+    37.16
+   ],
+   [
+    "roofers near me",
+    1600,
+    0.186,
+    25.7
+   ],
+   [
+    "roof repair",
+    1000,
+    0.31,
+    38.94
+   ]
+  ],
+  "lo": 125.06175,
+  "hi": 275.13585,
+  "roiLo": 4.86226953125,
+  "roiHi": 11.896992968750002,
+  "robust": true
+ },
+ {
+  "metro": "Houston",
+  "trade": "pest",
+  "vol": 4300,
+  "pages": [
+   [
+    "pest control near me",
+    1900,
+    0.383,
+    46.9
+   ],
+   [
+    "pest control",
+    2400,
+    0.425,
+    31.31
+   ]
+  ],
+  "lo": 216.277875,
+  "hi": 475.811325,
+  "roiLo": 9.138025390625,
+  "roiHi": 21.303655859375002,
+  "robust": true
+ },
+ {
+  "metro": "Tampa",
+  "trade": "plumbing",
+  "vol": 4140,
+  "pages": [
+   [
+    "plumber",
+    2400,
+    0.217,
+    35.39
+   ],
+   [
+    "plumbers near me",
+    1600,
+    0.321,
+    37.38
+   ],
+   [
+    "drain cleaning near me",
+    140,
+    0.103,
+    203.71
+   ]
+  ],
+  "lo": 129.791475,
+  "hi": 285.541245,
+  "roiLo": 5.083975390625,
+  "roiHi": 12.384745859374998,
+  "robust": true
+ },
+ {
+  "metro": "Tampa",
+  "trade": "hvac",
+  "vol": 2770,
+  "pages": [
+   [
+    "ac repair near me",
+    1300,
+    0.217,
+    69.08
+   ],
+   [
+    "ac repair",
+    1300,
+    0.331,
+    46.6
+   ],
+   [
+    "ac unit repair",
+    170,
+    0.331,
+    217.94
+   ]
+  ],
+  "lo": 95.12291250000001,
+  "hi": 209.27040750000003,
+  "roiLo": 3.4588865234375006,
+  "roiHi": 8.809550351562502,
+  "robust": true
+ },
+ {
+  "metro": "Tampa",
+  "trade": "roofing",
+  "vol": 1760,
+  "pages": [
+   [
+    "roofing companies near me",
+    720,
+    0.321,
+    37.14
+   ],
+   [
+    "roofers near me",
+    720,
+    0.331,
+    32.87
+   ],
+   [
+    "roofing companies",
+    320,
+    0.31,
+    59.43
+   ]
+  ],
+  "lo": 70.3692,
+  "hi": 154.81224000000003,
+  "roiLo": 2.29855625,
+  "roiHi": 6.256823750000001,
+  "robust": true
+ },
+ {
+  "metro": "Tampa",
+  "trade": "pest",
+  "vol": 1360,
+  "pages": [
+   [
+    "pest control",
+    880,
+    0.466,
+    33.7
+   ],
+   [
+    "pest control near me",
+    480,
+    0.321,
+    46.51
+   ]
+  ],
+  "lo": 69.81480000000002,
+  "hi": 153.59256000000002,
+  "roiLo": 2.2725687500000005,
+  "roiHi": 6.1996512500000005,
+  "robust": true
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "plumbing",
+  "vol": 5190,
+  "pages": [
+   [
+    "plumbers near me",
+    2400,
+    0.394,
+    71.93
+   ],
+   [
+    "plumber",
+    2400,
+    0.29,
+    59.78
+   ],
+   [
+    "water heater repair",
+    390,
+    0.559,
+    171.52
+   ]
+  ],
+  "lo": 230.12673750000005,
+  "hi": 506.27882250000005,
+  "roiLo": 9.787190820312501,
+  "roiHi": 22.7318198046875,
+  "robust": true
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "hvac",
+  "vol": 3290,
+  "pages": [
+   [
+    "water heater repair",
+    390,
+    0.559,
+    171.52
+   ],
+   [
+    "ac repair",
+    1600,
+    0.435,
+    36.79
+   ],
+   [
+    "ac repair near me",
+    1300,
+    0.435,
+    44.79
+   ]
+  ],
+  "lo": 183.0893625,
+  "hi": 402.7965975000001,
+  "roiLo": 7.5823138671875,
+  "roiHi": 17.881090507812505,
+  "robust": true
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "roofing",
+  "vol": 660,
+  "pages": [
+   [
+    "roofing contractors",
+    320,
+    0.331,
+    16.43
+   ],
+   [
+    "roof repair",
+    170,
+    0.539,
+    25.79
+   ],
+   [
+    "roofing companies near me",
+    170,
+    0.539,
+    22.01
+   ]
+  ],
+  "lo": 35.78602500000001,
+  "hi": 78.72925500000001,
+  "roiLo": 0.6774699218750004,
+  "roiHi": 2.6904338281250006,
+  "robust": false
+ },
+ {
+  "metro": "Las Vegas",
+  "trade": "pest",
+  "vol": 2610,
+  "pages": [
+   [
+    "termites",
+    1300,
+    0.051,
+    23.89
+   ],
+   [
+    "pest control near me",
+    590,
+    0.456,
+    40.64
+   ],
+   [
+    "pest control",
+    720,
+    0.425,
+    26.74
+   ]
+  ],
+  "lo": 86.0787,
+  "hi": 189.37314,
+  "roiLo": 3.0349390625,
+  "roiHi": 7.8768659375,
+  "robust": true
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "plumbing",
+  "vol": 5060,
+  "pages": [
+   [
+    "plumbers near me",
+    2400,
+    0.549,
+    51.05
+   ],
+   [
+    "plumber",
+    2400,
+    0.31,
+    41.45
+   ],
+   [
+    "emergency plumber",
+    260,
+    0.342,
+    99.36
+   ]
+  ],
+  "lo": 266.1268500000001,
+  "hi": 585.4790700000001,
+  "roiLo": 11.474696093750005,
+  "roiHi": 26.444331406250008,
+  "robust": true
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "hvac",
+  "vol": 2620,
+  "pages": [
+   [
+    "ac repair near me",
+    1000,
+    0.352,
+    70.86
+   ],
+   [
+    "ac repair",
+    1300,
+    0.487,
+    45.34
+   ],
+   [
+    "ac service",
+    320,
+    0.414,
+    97.5
+   ]
+  ],
+  "lo": 138.300525,
+  "hi": 304.26115500000003,
+  "roiLo": 5.482837109375,
+  "roiHi": 13.262241640625001,
+  "robust": true
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "roofing",
+  "vol": 1100,
+  "pages": [
+   [
+    "roofing companies",
+    390,
+    0.539,
+    75.13
+   ],
+   [
+    "roofing contractors",
+    390,
+    0.331,
+    69.05
+   ],
+   [
+    "roof repair",
+    320,
+    0.186,
+    76.2
+   ]
+  ],
+  "lo": 49.35397500000001,
+  "hi": 108.57874500000003,
+  "roiLo": 1.3134675781250007,
+  "roiHi": 4.089628671875001,
+  "robust": true
+ },
+ {
+  "metro": "Charlotte",
+  "trade": "pest",
+  "vol": 1470,
+  "pages": [
+   [
+    "pest control",
+    880,
+    0.632,
+    38.78
+   ],
+   [
+    "pest control services",
+    590,
+    0.518,
+    51.33
+   ]
+  ],
+  "lo": 106.64527500000001,
+  "hi": 234.61960500000004,
+  "roiLo": 3.9989972656250004,
+  "roiHi": 9.997793984375003,
+  "robust": true
+ }
+]

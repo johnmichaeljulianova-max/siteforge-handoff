@@ -1,0 +1,12 @@
+{
+  "key": "opr:myaire.com",
+  "at": 1783824114,
+  "data": {
+    "domain": "myaire.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.3,
+    "referringDomains": 13,
+    "asOf": "2026-06-01"
+  }
+}

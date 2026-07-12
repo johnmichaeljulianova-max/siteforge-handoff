@@ -1,0 +1,54 @@
+{
+  "key": "serp:slate roof:Seattle,Washington,United States",
+  "at": 1783823544,
+  "data": {
+    "keyword": "slate roof",
+    "results": [
+      {
+        "url": "https://www.slateassociation.org/types-slate-roofs/",
+        "title": "Types of Slate Roofs"
+      },
+      {
+        "url": "https://www.westlakeroyalbuildingproducts.com/blog/slate-roof-tiles-pros-and-cons",
+        "title": "Slate Roof Tiles Pros and Cons"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2rwH3EdV_rE",
+        "title": "Why Roofers Are Switching to This New Slate System"
+      },
+      {
+        "url": "https://www.provia.com/metal-roofing/slate/",
+        "title": "Metal Slate Roof"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Roofing_slates",
+        "title": "Roofing slates"
+      },
+      {
+        "url": "https://www.thespruce.com/slate-shingle-installation-1821948",
+        "title": "Slate Roof Review: Pros, Cons, and Costs"
+      },
+      {
+        "url": "https://www.greenbuildingsupply.com/products/ecostar-traditional-slate-roof-tiles?srsltid=AfmBOopgWmYgp0rUuFjJtiGcFtLRMphmLoBQtkUPEkgVX1jSWGVJpzHd",
+        "title": "EcoStar, Traditional Slate Roof Tiles"
+      },
+      {
+        "url": "https://vermontslateco.com/roofing-slates/",
+        "title": "Roofing slates - Vermont Slate Co ..."
+      },
+      {
+        "url": "https://www.finehomebuilding.com/project-guides/roofing/secrets-of-slate-roofing",
+        "title": "Secrets of Slate Roofing - Fine Homebuilding"
+      },
+      {
+        "url": "https://www.homeadvisor.com/tloc/Seattle-WA/Natural-Slate-Roofing-Install-or-Replace/",
+        "title": "Find Natural slate roofing installers and replacers in Seattle"
+      }
+    ],
+    "features": {
+      "mapPack": false,
+      "aiOverview": true,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Phoenix,Arizona,United States",
+  "at": 1783820738,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.parkerandsons.com/plumbing",
+        "title": "Plumber Phoenix, AZ - Parker & Sons - 24/7 Plumbing ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Phoenix%2C+AZ",
+        "title": "THE BEST 10 Plumbing in PHOENIX, AZ - Updated 2026"
+      },
+      {
+        "url": "https://www.theplumberguy.com/service-area/phoenix-az/",
+        "title": "Plumber Phoenix AZ, Plumbing Services Company"
+      },
+      {
+        "url": "https://www.goettl.com/location/phoenix-arizona/plumbing-repair/",
+        "title": "Plumbing Repair Phoenix AZ | Fast, Reliable Fixes 24/7"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/phoenix/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Phoenix, AZ"
+      },
+      {
+        "url": "https://jpplumbingaz.com/",
+        "title": "JP Plumbing: Plumber Phoenix AZ | Home Plumbing & Leak ..."
+      },
+      {
+        "url": "https://www.theaussieplumber.com/",
+        "title": "The Aussie Plumber: Plumbing Services in Phoenix AZ"
+      },
+      {
+        "url": "https://www.thumbtack.com/az/phoenix/plumbers",
+        "title": "The Best Plumbers in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.apacheplumbingservices.com/",
+        "title": "Apache Plumbing Services: Plumbing | Phoenix, AZ"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Phoenix.AZ.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Phoenix, AZ"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

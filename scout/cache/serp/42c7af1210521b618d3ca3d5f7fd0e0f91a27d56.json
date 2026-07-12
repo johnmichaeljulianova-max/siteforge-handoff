@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair:Portland,Oregon,United States",
+  "at": 1783824593,
+  "data": {
+    "keyword": "ac repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Air Conditioning Repair in Portland, OR"
+      },
+      {
+        "url": "https://www.aireserv.com/locations/oregon/portland/",
+        "title": "Local AC Repair Service in Portland, Oregon"
+      },
+      {
+        "url": "https://jacobsheating.com/hvac-services/ac-repair/",
+        "title": "AC Repair in Portland, OR"
+      },
+      {
+        "url": "https://www.specautocare.com/AC-repair-Portland.html",
+        "title": "Air Conditioning Repairs in Portland, OR - Specialty Auto Care"
+      },
+      {
+        "url": "https://integrityairllc.com/air-conditioning-repair-portland-or/",
+        "title": "Air Conditioning Repair | Portland, OR"
+      },
+      {
+        "url": "https://www.portlandheatandac.com/",
+        "title": "Portland Heating & Air Conditioning | Portland, OR"
+      },
+      {
+        "url": "https://www.atempheating.com/air-conditioning/ac-repair",
+        "title": "AC Repair in Portland, OR — Available 24/7"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Portland.OR.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Portland, OR"
+      },
+      {
+        "url": "https://www.mycomfortheating.com/ac-maintenance-portland/",
+        "title": "AC Tune-Up, Maintenance & Check-Ups in Portland, OR"
+      },
+      {
+        "url": "https://nwairsolutions.com/ac-repair/",
+        "title": "Air Conditioner Repair Portland | AC Repair Service near Me"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

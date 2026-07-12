@@ -1,0 +1,12 @@
+{
+  "key": "opr:reddit.com",
+  "at": 1783817323,
+  "data": {
+    "domain": "reddit.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.31,
+    "referringDomains": 160311,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber north las vegas:North Las Vegas,Nevada,United States",
+  "at": 1783828790,
+  "data": {
+    "keyword": "plumber north las vegas",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=North+Las+Vegas%2C+NV",
+        "title": "THE BEST 10 PLUMBING IN NORTH LAS VEGAS, NV"
+      },
+      {
+        "url": "https://vegasvalleyplumbing.com/areas-we-serve/north-las-vegas/",
+        "title": "Plumber in North Las Vegas, NV"
+      },
+      {
+        "url": "https://sentinelplumbinglv.com/",
+        "title": "Sentinel Plumbing: Plumber in North Las Vegas, NV"
+      },
+      {
+        "url": "https://www.goettl.com/location/las-vegas-nevada/plumbing-repair/",
+        "title": "Plumbing Repair Las Vegas NV | Fast, Reliable Fixes 24/7"
+      },
+      {
+        "url": "https://homeguide.com/nv/north-las-vegas/plumbers/",
+        "title": "Find plumbers in North Las Vegas, NV"
+      },
+      {
+        "url": "https://www.rotorooter.com/northlasvegasnv/",
+        "title": "North Las Vegas Plumber: Emergency Services"
+      },
+      {
+        "url": "https://www.atlasplumbinglv.com/areas-we-serve/north-las-vegas/",
+        "title": "Plumbing Services in North Las Vegas, NV"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/nv/north-las-vegas/plumbing.htm",
+        "title": "Top 10 Best Plumbers in North Las Vegas, NV"
+      },
+      {
+        "url": "https://www.dignityplumbing.com/",
+        "title": "Dignity Plumbing"
+      },
+      {
+        "url": "https://www.thumbtack.com/nv/las-vegas/plumbers",
+        "title": "The Best Plumbers in Las Vegas, NV"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

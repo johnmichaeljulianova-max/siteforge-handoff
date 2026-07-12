@@ -1,0 +1,54 @@
+{
+  "key": "serp:heating ventilation and air conditioning technician:Houston,Texas,United States",
+  "at": 1783825119,
+  "data": {
+    "keyword": "heating ventilation and air conditioning technician",
+    "results": [
+      {
+        "url": "https://www.hccs.edu/programs--courses/explore-all-programs/heating-air-conditioning--refrigeration/",
+        "title": "Heating, Air Conditioning & Refrigeration"
+      },
+      {
+        "url": "https://www.thetrainingcenterofairconditioningandheating.com/",
+        "title": "The Training Center of Air Conditioning and Heating | Houston ..."
+      },
+      {
+        "url": "https://www.uei.edu/trade-school/texas/houston/heating-ventilation-and-air-conditioning-in-houston/",
+        "title": "Heating, Ventilation and Air Conditioning (HVAC) in Houston"
+      },
+      {
+        "url": "https://www.ziprecruiter.com/Jobs/Hvac-Technician/-in-Houston,TX",
+        "title": "$20-$34/hr Hvac Technician Jobs Houston, TX Hiring Now"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm",
+        "title": "Heating, Air Conditioning, and Refrigeration Mechanics ..."
+      },
+      {
+        "url": "http://www.jobcorps.gov/jobs/heating-ventilation-and-air-conditioning-hvac",
+        "title": "Heating, Ventilation and Air Conditioning (HVAC)"
+      },
+      {
+        "url": "https://skillpointe.com/careers/construction/hvac-technician",
+        "title": "What Does an HVAC Technician Do?"
+      },
+      {
+        "url": "https://careertraining.uh.edu/training-programs/hvacr-technician/",
+        "title": "Online HVAC/R Technician Training"
+      },
+      {
+        "url": "https://www.indeed.com/q-hvac-technician-training-l-houston,-tx-jobs.html",
+        "title": "HVAC Technician Training Jobs, Employment in Houston, TX"
+      },
+      {
+        "url": "https://www.uei.edu/trade-school/texas/houston/heating-ventilation-and-air-conditioning-in-houston/",
+        "title": "Heating, Ventilation and Air Conditioning (HVAC) in Houston"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": true,
+      "ads": 0
+    }
+  }
+}

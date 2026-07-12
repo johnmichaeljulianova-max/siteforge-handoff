@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber simi valley:Simi Valley,California,United States",
+  "at": 1783829287,
+  "data": {
+    "keyword": "plumber simi valley",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Simi+Valley%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN SIMI VALLEY, CA"
+      },
+      {
+        "url": "https://www.highsmithplumbing.com/",
+        "title": "Highsmith & Daughters Plumbing Inc.: Simi Valley Plumbing ..."
+      },
+      {
+        "url": "https://barcenaplumbing.com/",
+        "title": "Barcena Plumbing: Simi Valley, CA Plumbing Services ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/simi-valley/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Simi Valley, CA"
+      },
+      {
+        "url": "https://www.simivalleyemergencyplumbing.com/",
+        "title": "Simi Valley Emergency Plumbing"
+      },
+      {
+        "url": "https://www.duttonplumbing.com/",
+        "title": "Simi Valley Plumbers | Dutton Plumbing, Cooling, & Heating"
+      },
+      {
+        "url": "https://www.whrpplumbinginc.com/",
+        "title": "Simi Valley Plumber | WHRP Plumbing | Water Heaters ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/simi-valley/plumbing",
+        "title": "Plumbers near Simi Valley, CA"
+      },
+      {
+        "url": "https://davesqualityplumbing.com/",
+        "title": "Dave's Quality Plumbing LLC: Plumber in Simi Valley, CA"
+      },
+      {
+        "url": "https://www.lloydsplumbing.net/areas-we-serve/simi-valley/",
+        "title": "Plumber in Simi Valley | 24-Hour Plumbing Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

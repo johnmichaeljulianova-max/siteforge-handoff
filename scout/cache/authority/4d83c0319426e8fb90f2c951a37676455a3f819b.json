@@ -1,0 +1,12 @@
+{
+  "key": "opr:barkerac.com",
+  "at": 1783828532,
+  "data": {
+    "domain": "barkerac.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.97,
+    "referringDomains": 31,
+    "asOf": "2026-06-01"
+  }
+}

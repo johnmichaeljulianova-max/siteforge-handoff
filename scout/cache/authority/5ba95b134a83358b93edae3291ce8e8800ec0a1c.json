@@ -1,0 +1,12 @@
+{
+  "key": "opr:myalldry.com",
+  "at": 1783822246,
+  "data": {
+    "domain": "myalldry.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.65,
+    "referringDomains": 84,
+    "asOf": "2026-06-01"
+  }
+}

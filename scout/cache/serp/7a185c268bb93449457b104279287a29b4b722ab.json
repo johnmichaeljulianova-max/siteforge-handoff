@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair oceanside:Oceanside,California,United States",
+  "at": 1783829713,
+  "data": {
+    "keyword": "ac repair oceanside",
+    "results": [
+      {
+        "url": "https://samedaysd.com/locations/oceanside/",
+        "title": "AC Repair and Heating Services in Oceanside, CA"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Oceanside%2C+CA",
+        "title": "TOP 10 BEST Air Conditioning Repair in Oceanside, CA"
+      },
+      {
+        "url": "https://www.djautodoctors.com/AC-repair-Oceanside.html",
+        "title": "Air Conditioning Repairs in Oceanside, CA"
+      },
+      {
+        "url": "https://straightshooter.ac/service-areas/oceanside-ca-hvac-services/",
+        "title": "HVAC Services in Oceanside, CA | Coastal HVAC Experts"
+      },
+      {
+        "url": "https://www.andersonplumbingheatingandair.com/service-areas/oceanside/",
+        "title": "HVAC & Plumbing Services in Oceanside, CA"
+      },
+      {
+        "url": "https://www.bryant.com/en/us/dealers/ca/oceanside/4055-oceanside-blvd-bry-114776-loc/air-conditioner-repair-service",
+        "title": "Air Conditioner Repair & Service in Oceanside, CA"
+      },
+      {
+        "url": "https://actionac.net/ac-maintenance-oceanside-ca/",
+        "title": "AC Maintenance Oceanside, CA"
+      },
+      {
+        "url": "https://www.aamcooceanside.com/Service/Car-Air-Condition-Repair",
+        "title": "AAMCO | Auto AC Repair & Service in Oceanside, CA 92054"
+      },
+      {
+        "url": "https://thirdgenhvac.com/oceanside-california/",
+        "title": "Oceanside, California Heating & Air Conditioning Services"
+      },
+      {
+        "url": "https://www.thacc.net/",
+        "title": "Heating, Air Conditioning & Plumber In Oceanside, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": true,
+      "ads": 0
+    }
+  }
+}

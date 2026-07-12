@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac repair:Portland,Oregon,United States",
+  "at": 1783824603,
+  "data": {
+    "keyword": "hvac repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Air Conditioning Repair in Portland, OR"
+      },
+      {
+        "url": "https://www.aireserv.com/locations/oregon/portland/",
+        "title": "Local AC Repair Service in Portland, Oregon"
+      },
+      {
+        "url": "https://integrityairllc.com/",
+        "title": "Integrity Air | Best HVAC Services in Portland, Oregon"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/or/portland/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Portland ..."
+      },
+      {
+        "url": "https://www.portlandheatandac.com/",
+        "title": "Portland Heating & Air Conditioning | Portland, OR"
+      },
+      {
+        "url": "https://hvacinportland.com/",
+        "title": "HVAC Portland, Oregon | Professional Heating & Cooling ..."
+      },
+      {
+        "url": "https://www.atempheating.com/air-conditioning/ac-repair",
+        "title": "AC Repair in Portland, OR — Available 24/7"
+      },
+      {
+        "url": "https://jacobsheating.com/",
+        "title": "Jacobs Heating & Air Conditioning: HVAC Portland • Vancouver"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Portland.OR.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Portland, OR"
+      },
+      {
+        "url": "https://precisionheatingco.com/portland-heating-cooling/",
+        "title": "Portland Heating & Cooling"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

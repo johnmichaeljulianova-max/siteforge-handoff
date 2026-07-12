@@ -1,0 +1,12 @@
+{
+  "key": "opr:guinco.com",
+  "at": 1783824346,
+  "data": {
+    "domain": "guinco.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.89,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

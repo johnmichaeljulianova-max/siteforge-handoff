@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Dallas,Texas,United States",
+  "at": 1783824020,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control+No+Contract&find_loc=Dallas%2C+TX",
+        "title": "TOP 10 BEST Pest Control No Contract in Dallas, TX"
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/tx/dallas-25235/",
+        "title": "Dallas, TX Pest Control: Rodents, Termites & Other Pests"
+      },
+      {
+        "url": "https://axiompest.com/locations/texas/dallas/",
+        "title": "Pest Control in Dallas, TX"
+      },
+      {
+        "url": "https://www.orkin.com/locations/texas-tx/dallas-pest-control",
+        "title": "Dallas, TX Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://berretthomeservices.com/dfw-texas/",
+        "title": "Pest Control, HVAC & Plumbing Services - Dallas, TX"
+      },
+      {
+        "url": "https://moxieservices.com/locations/dallas/",
+        "title": "Dallas Pest Control & Home Services"
+      },
+      {
+        "url": "https://pestdefense.com/dallas/",
+        "title": "Pest Control Dallas, TX"
+      },
+      {
+        "url": "https://romexpest.com/locations/dallas-tx",
+        "title": "Dallas, TX Pest Control | Exterminator Near Me"
+      },
+      {
+        "url": "https://www.pestcontroldallastx.com/",
+        "title": "Pest Management of Texas, Inc. Dallas TX"
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/tx/dallas-25235/",
+        "title": "Dallas, TX Pest Control: Rodents, Termites & Other Pests"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

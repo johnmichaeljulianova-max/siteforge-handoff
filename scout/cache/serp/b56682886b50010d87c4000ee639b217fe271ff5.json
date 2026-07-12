@@ -1,0 +1,54 @@
+{
+  "key": "serp:furnace repair:Phoenix,Arizona,United States",
+  "at": 1783824289,
+  "data": {
+    "keyword": "furnace repair",
+    "results": [
+      {
+        "url": "https://www.justcalljohns.com/hvac-repair-replacement-phoenix-az",
+        "title": "Furnace and Air Conditioning Repair in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.getyourbucksworth.com/phoenix-az/air-conditioning-and-heating/heating-repair",
+        "title": "Phoenix Heating Repair — Fast Furnace & Heat Pump ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Phoenix%2C+AZ",
+        "title": "TOP 10 BEST Air Conditioning Repair in Phoenix, AZ"
+      },
+      {
+        "url": "https://scottsdaleair.com/service-areas/phoenix/",
+        "title": "HVAC & Plumbing Phoenix AZ | Emergency AC Repair"
+      },
+      {
+        "url": "https://www.goettl.com/location/phoenix-arizona/",
+        "title": "Goettl Phoenix | Your Home Comfort Experts in Tempe ..."
+      },
+      {
+        "url": "https://aqualityhvac.org/areas-we-serve/phoenix-az/heating-repair-services/",
+        "title": "Best Heating Repair Service in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.parkerandsons.com/",
+        "title": "Parker & Sons – Air Conditioning Phoenix - HVAC, Plumbing ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Phoenix.AZ.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=tO5HTnrmNAA",
+        "title": "Semper Fi Heating and Cooling | Expert Air Conditioning ..."
+      },
+      {
+        "url": "https://www.northphoenixhvac.com/",
+        "title": "North Phoenix HVAC Service, Air Conditioning Service and ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

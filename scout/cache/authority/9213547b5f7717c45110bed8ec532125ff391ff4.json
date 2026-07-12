@@ -1,0 +1,12 @@
+{
+  "key": "opr:happyhiller.com",
+  "at": 1783825252,
+  "data": {
+    "domain": "happyhiller.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.29,
+    "referringDomains": 344,
+    "asOf": "2026-06-01"
+  }
+}

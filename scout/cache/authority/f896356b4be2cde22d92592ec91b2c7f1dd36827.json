@@ -1,0 +1,12 @@
+{
+  "key": "opr:key.me",
+  "at": 1783822790,
+  "data": {
+    "domain": "key.me",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.74,
+    "referringDomains": 225,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:car locksmith near me:Salt Lake City,Utah,United States",
+  "at": 1783823428,
+  "data": {
+    "keyword": "car locksmith near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Cheap+Locksmith&find_loc=Salt+Lake+City%2C+UT",
+        "title": "TOP 10 BEST Cheap Locksmith in Salt Lake City, UT"
+      },
+      {
+        "url": "https://glenskey.com/automotive/",
+        "title": "Auto Locksmith in Salt Lake City, Utah"
+      },
+      {
+        "url": "http://allhourlocksmith.com/",
+        "title": "All Hour Locksmith Salt Lake City, UT Locksmith Services"
+      },
+      {
+        "url": "https://www.thumbtack.com/ut/salt-lake-city/locksmiths",
+        "title": "Locksmiths near Salt Lake City, UT"
+      },
+      {
+        "url": "https://mrkeylocksmith.com/salt-lake-city-utah/",
+        "title": "Salt Lake City Locksmith"
+      },
+      {
+        "url": "https://bobslockshop.com/",
+        "title": "Locksmith Salt Lake City, Utah | Bob's Lock Safe & Key | 24 Hour"
+      },
+      {
+        "url": "https://saltlakecityutlocksmith.com/",
+        "title": "Locksmith Salt Lake City - (801) 893-9714 - Best Locksmith!"
+      },
+      {
+        "url": "https://www.actionlocksmith.com/",
+        "title": "Action Locksmith - Salt Lake City, Utah"
+      },
+      {
+        "url": "https://soslocksmithut.com/",
+        "title": "Mobile Locksmith Salt Lake City | 24/7 SOS (801) 960-5591"
+      },
+      {
+        "url": "https://mrlocksmithutah.com/salt-lake-city-locksmith",
+        "title": "Locksmith Salt Lake City UT | Car Key Replacement"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

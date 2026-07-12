@@ -1,0 +1,12 @@
+{
+  "key": "opr:nextdoor.com",
+  "at": 1783822790,
+  "data": {
+    "domain": "nextdoor.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.45,
+    "referringDomains": 7911,
+    "asOf": "2026-06-01"
+  }
+}

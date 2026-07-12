@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith:Portland,Oregon,United States",
+  "at": 1783824614,
+  "data": {
+    "keyword": "locksmith",
+    "results": [
+      {
+        "url": "https://www.eastportlandlocksmith.com/",
+        "title": "East Portland Locksmith"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Auto+Locksmith&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Auto Locksmith in Portland, OR"
+      },
+      {
+        "url": "https://abclockandsafe.com/",
+        "title": "ABC Lock and Safe — Portland Locksmith, 24/7 Service"
+      },
+      {
+        "url": "https://www.thumbtack.com/or/portland/locksmiths",
+        "title": "The 10 Best Locksmiths in Portland, OR (with Free Estimates)"
+      },
+      {
+        "url": "https://www.bbb.org/us/or/portland/category/locksmith",
+        "title": "Locksmith near Portland, OR"
+      },
+      {
+        "url": "https://www.locksmithmonkey.com/",
+        "title": "Portland Locksmith OR (503) 866-9922 Locksmith Monkey"
+      },
+      {
+        "url": "https://locksmithportlands.com/",
+        "title": "Portland Locksmith & Garage Door Repair | 503-400-7565"
+      },
+      {
+        "url": "https://locksmithplusincportlandor.com/",
+        "title": "Locksmith Portland | Providing 24/7 Portland Locksmiths ..."
+      },
+      {
+        "url": "https://davislock.com/",
+        "title": "Davis Lock & Safe - Trusted Locksmith Services in ... - Beaverton"
+      },
+      {
+        "url": "https://www.24-hourlockandkey.com/",
+        "title": "24/7 Locksmith Service | 24 Hour Lock and Key - Portland, OR"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

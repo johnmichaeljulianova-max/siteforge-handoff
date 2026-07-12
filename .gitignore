@@ -5,8 +5,9 @@ dist/
 *.log
 .env
 .env.*
-scout/out/
 score-report.json
 cage-*.txt
-scout/cache/
 _scratch_*
+scout/out/*.log
+__pycache__/
+*.pyc

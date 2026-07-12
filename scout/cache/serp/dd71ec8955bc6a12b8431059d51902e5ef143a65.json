@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber phoenix:Phoenix,Arizona,United States",
+  "at": 1783818746,
+  "data": {
+    "keyword": "plumber phoenix",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/phoenix/comments/xkocvj/plumber_recommendations_in_central_phoenix/",
+        "title": "Plumber recommendations in central Phoenix"
+      },
+      {
+        "url": "https://www.parkerandsons.com/plumbing",
+        "title": "Plumber Phoenix, AZ - Parker & Sons - 24/7 Plumbing ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Phoenix%2C+AZ",
+        "title": "THE BEST 10 Plumbing in PHOENIX, AZ - Updated 2026"
+      },
+      {
+        "url": "https://pinkplumbingandsewer.com/",
+        "title": "Plumber Gilbert Arizona| Drain Cleaning Phoenix |"
+      },
+      {
+        "url": "https://www.rotorooter.com/phoenix/",
+        "title": "Phoenix Plumber | 24/7 Emergency Plumbing"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/phoenix/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.theaussieplumber.com/",
+        "title": "The Aussie Plumber: Plumbing Services in Phoenix AZ"
+      },
+      {
+        "url": "https://www.wyman-services.com/",
+        "title": "Plumbing Company in Phoenix, AZ - Plumber Phoenix, AZ"
+      },
+      {
+        "url": "https://www.bbb.org/us/az/phoenix/category/plumber",
+        "title": "Plumber near Phoenix, AZ"
+      },
+      {
+        "url": "https://www.robinsplumbing.com/",
+        "title": "Robins Plumbing, Inc - Plumbing Services in Phoenix, AZ"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:egds.com",
+  "at": 1783822802,
+  "data": {
+    "domain": "egds.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.86,
+    "referringDomains": 6,
+    "asOf": "2026-06-01"
+  }
+}

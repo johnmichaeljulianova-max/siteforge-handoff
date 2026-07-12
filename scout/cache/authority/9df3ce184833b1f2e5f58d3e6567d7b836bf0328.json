@@ -1,0 +1,12 @@
+{
+  "key": "opr:precisiontemperature.net",
+  "at": 1783823224,
+  "data": {
+    "domain": "precisiontemperature.net",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.24,
+    "referringDomains": 12,
+    "asOf": "2026-06-01"
+  }
+}

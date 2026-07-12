@@ -1,0 +1,12 @@
+{
+  "key": "opr:utah.gov",
+  "at": 1783823412,
+  "data": {
+    "domain": "utah.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.8,
+    "referringDomains": 13416,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:apprenticeship.gov",
+  "at": 1783823055,
+  "data": {
+    "domain": "apprenticeship.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.84,
+    "referringDomains": 1636,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:longbeach.gov",
+  "at": 1783829292,
+  "data": {
+    "domain": "longbeach.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.85,
+    "referringDomains": 1665,
+    "asOf": "2026-06-01"
+  }
+}

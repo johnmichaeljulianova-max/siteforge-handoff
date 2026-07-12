@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control plano:Plano,Texas,United States",
+  "at": 1783829185,
+  "data": {
+    "keyword": "pest control plano",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/plano/comments/ut242w/pest_control/",
+        "title": "Pest control : r/plano"
+      },
+      {
+        "url": "https://planopestcontrol.com/",
+        "title": "Plano Pest Control - Pest Control - Dallas, Texas"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Plano%2C+TX",
+        "title": "THE BEST 10 PEST CONTROL IN PLANO, TX"
+      },
+      {
+        "url": "https://www.masseyservices.com/plano/pest-control/",
+        "title": "Pest Control in Plano"
+      },
+      {
+        "url": "https://axiompest.com/locations/texas/plano/",
+        "title": "Pest Control in Plano, TX"
+      },
+      {
+        "url": "https://buckarooservices.com/",
+        "title": "Pest Control Plano, TX | Plano Rodent, Pest, Mosquito ..."
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/tx/plano-228952/",
+        "title": "Pest & Termite Control in Plano, TX - Exterminators"
+      },
+      {
+        "url": "https://www.pestshop.com/",
+        "title": "The Pest Shop: DIY-Pest Control | Plano-Mckinney ..."
+      },
+      {
+        "url": "https://www.facebook.com/PlanoPestControl/",
+        "title": "Plano Pest Control, Inc | Murphy TX"
+      },
+      {
+        "url": "https://www.all-safe-pest.com/",
+        "title": "All-Safe Pest & Termite: Pest Control in Dallas, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

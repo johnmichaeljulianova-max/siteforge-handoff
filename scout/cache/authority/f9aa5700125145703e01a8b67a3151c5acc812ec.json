@@ -1,0 +1,12 @@
+{
+  "key": "opr:gofirstresponse.com",
+  "at": 1783827993,
+  "data": {
+    "domain": "gofirstresponse.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.74,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

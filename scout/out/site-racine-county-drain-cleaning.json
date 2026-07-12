@@ -1,0 +1,85 @@
+{
+  "niche": "drain cleaning",
+  "metro": "Racine County, WI",
+  "pages": [
+    {
+      "city": "Racine, WI",
+      "keyword": "plumber racine wi",
+      "keywords": [
+        "plumber racine wi",
+        "racine plumber",
+        "drain cleaning racine",
+        "plumber near me racine"
+      ],
+      "volume": 320,
+      "position": 1,
+      "evLow": 63,
+      "evHigh": 190,
+      "beatableSlots": 7.5,
+      "truthScore": 10,
+      "payout": 40
+    },
+    {
+      "city": "Mount Pleasant, WI",
+      "keyword": "plumber mount-pleasant wi",
+      "keywords": [
+        "plumber mount pleasant wi",
+        "drain cleaning mount pleasant",
+        "mount pleasant plumber"
+      ],
+      "volume": 70,
+      "position": 1,
+      "evLow": 14,
+      "evHigh": 42,
+      "beatableSlots": 7.0,
+      "truthScore": 10,
+      "payout": 40
+    },
+    {
+      "city": "Caledonia, WI",
+      "keyword": "plumber caledonia wi",
+      "keywords": [
+        "plumber caledonia wi",
+        "drain cleaning caledonia wi",
+        "septic caledonia wi"
+      ],
+      "volume": 50,
+      "position": 1,
+      "evLow": 10,
+      "evHigh": 30,
+      "beatableSlots": 7.5,
+      "truthScore": 13,
+      "payout": 40
+    },
+    {
+      "city": "Sturtevant, WI",
+      "keyword": "plumber sturtevant wi drain cleaning",
+      "keywords": [
+        "plumber sturtevant wi",
+        "drain cleaning sturtevant wi"
+      ],
+      "volume": 40,
+      "position": 1,
+      "evLow": 8,
+      "evHigh": 24,
+      "beatableSlots": 7.5,
+      "truthScore": 10,
+      "payout": 40
+    }
+  ],
+  "dropped": [
+    {
+      "city": "Husher, WI",
+      "keyword": "plumber husher wi",
+      "failed": [
+        "truthful"
+      ],
+      "why": "Truth score 1, need 6. Missing: ownGovernment, ownPermitDept, ownUtility, septicOrWells, censusPlace. REJECTED: too little distinctive local fact -- any page we build here would be a template with the town name swapped, i.e. a DOORWAY PAGE. Do not build at any volume."
+    }
+  ],
+  "evLow": 95,
+  "evHigh": 286,
+  "cost": 60,
+  "verdict": "NO-GO",
+  "why": "4 viable pages earn only $95-$286/mo against a $60/mo cost. Needs 2x to be worth the risk. Add more towns/services, or pick a metro with more demand."
+}

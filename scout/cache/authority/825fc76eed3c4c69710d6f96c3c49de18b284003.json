@@ -1,0 +1,12 @@
+{
+  "key": "opr:aaa-furnace.com",
+  "at": 1783829551,
+  "data": {
+    "domain": "aaa-furnace.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.81,
+    "referringDomains": 5,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:water damage repair:Austin,Texas,United States",
+  "at": 1783822524,
+  "data": {
+    "keyword": "water damage repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Water+Damage+Repair&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Water Damage Repair in Austin, TX"
+      },
+      {
+        "url": "https://www.waterdamageaustin.com/",
+        "title": "Water Damage Austin | Water Damage, Austin, Restoration"
+      },
+      {
+        "url": "https://www.servpro.com/locations/tx/servpro-of-southeast-austin/services/water-damage",
+        "title": "Water Damage Restoration Repair near Austin, TX"
+      },
+      {
+        "url": "https://www.fixatx.com/",
+        "title": "Affordable Restoration Austin | Austin, TX"
+      },
+      {
+        "url": "https://austinwaterdamagerestorationservice.org/",
+        "title": "Water Damage Restoration of Austin"
+      },
+      {
+        "url": "https://www.drymedic.com/blog/nw-austin/water-damage-restoration-in-austin-common-causes-of-water-damage/",
+        "title": "Water Damage Restoration in Austin"
+      },
+      {
+        "url": "https://www.facebook.com/AustinWaterDamages/",
+        "title": "Austin Water Damage | Austin TX"
+      },
+      {
+        "url": "https://www.waterdamagerepair.tech/",
+        "title": "Water Damage Repair Tech"
+      },
+      {
+        "url": "https://www.bbb.org/us/tx/austin/category/water-damage-restoration",
+        "title": "Water Damage Restoration near Austin, TX"
+      },
+      {
+        "url": "https://www.bbb.org/us/tx/austin/category/water-damage-restoration",
+        "title": "Water Damage Restoration near Austin, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:badgerbobs.com",
+  "at": 1783828943,
+  "data": {
+    "domain": "badgerbobs.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.62,
+    "referringDomains": 16,
+    "asOf": "2026-06-01"
+  }
+}

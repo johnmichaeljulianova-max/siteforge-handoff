@@ -1,0 +1,12 @@
+{
+  "key": "opr:mysuperservice.com",
+  "at": 1783821281,
+  "data": {
+    "domain": "mysuperservice.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.16,
+    "referringDomains": 9,
+    "asOf": "2026-06-01"
+  }
+}

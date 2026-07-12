@@ -1,0 +1,12 @@
+{
+  "key": "opr:psu.edu",
+  "at": 1783823403,
+  "data": {
+    "domain": "psu.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.01,
+    "referringDomains": 35710,
+    "asOf": "2026-06-01"
+  }
+}

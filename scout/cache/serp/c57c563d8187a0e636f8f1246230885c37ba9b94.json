@@ -1,0 +1,54 @@
+{
+  "key": "serp:roofers near me:Houston,Texas,United States",
+  "at": 1783821104,
+  "data": {
+    "keyword": "roofers near me",
+    "results": [
+      {
+        "url": "https://www.gaf.com/en-us/roofing-contractors/residential/usa/tx/houston",
+        "title": "Best Roofers in Houston, TX | GAF Roofing Contractors"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Roofing&find_loc=Houston%2C+TX",
+        "title": "Top 10 Best Roofing Near Houston, Texas"
+      },
+      {
+        "url": "https://www.myroofimprovement.com/",
+        "title": "Roof Repair & Replacement in Northwest Houston | JC&C ..."
+      },
+      {
+        "url": "https://amstillroofing.com/houston-roofing/",
+        "title": "Roof Replacement Near You In Houston - Residential Roofer"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/houston/roofing",
+        "title": "Roofing professionals near Houston, TX"
+      },
+      {
+        "url": "https://www.bbb.org/us/tx/houston/category/roofing-contractors",
+        "title": "Roofing Contractors near Houston, TX"
+      },
+      {
+        "url": "https://properroof.com/",
+        "title": "Greater Houston's Most Trusted Roofing Contractor"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/tx/houston/roofing.htm",
+        "title": "Top 10 Best Roofers in Houston, TX"
+      },
+      {
+        "url": "https://314roofing.com/",
+        "title": "314 Roofing: Houston's Residential & Commercial Roofing Pros"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Roofing.Houston.TX.-12061.html",
+        "title": "Top-Rated Roofing Services Experts in Houston, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

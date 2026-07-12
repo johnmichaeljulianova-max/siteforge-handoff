@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber clifton:Clifton,New Jersey,United States",
+  "at": 1783829522,
+  "data": {
+    "keyword": "plumber clifton",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Clifton%2C+NJ",
+        "title": "THE BEST 10 PLUMBING IN CLIFTON, NJ"
+      },
+      {
+        "url": "https://russobrosplumbing.com/service-area/clifton-nj/",
+        "title": "AC, Heating, And Plumbing Services In Clifton, NJ"
+      },
+      {
+        "url": "https://www.rotorooter.com/cliftonnj/",
+        "title": "Emergency Plumbing & Drain Services in Clifton, NJ"
+      },
+      {
+        "url": "https://thecliftonplumber.com/",
+        "title": "The Clifton Plumber: Michael Cook Plumbing"
+      },
+      {
+        "url": "https://www.bbb.org/us/nj/clifton/category/plumber",
+        "title": "Plumber near Clifton, NJ"
+      },
+      {
+        "url": "https://onsitenewjersey.com/plumbing/clifton-nj/",
+        "title": "Plumber in Clifton NJ | On Site Plumbing and HVAC"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/nj/clifton/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Clifton, NJ"
+      },
+      {
+        "url": "https://www.majkaoil.com/plumbing/",
+        "title": "Reliable Plumbers in Clifton NJ | Repairs & Renovations"
+      },
+      {
+        "url": "https://nextdoor.com/pages/mike-vanek-clifton-nj/",
+        "title": "Mike Vanek"
+      },
+      {
+        "url": "https://windheimplumbing.com/plumber-in-clifton%2C-nj",
+        "title": "Plumber in Clifton, NJ - Nutley - Windheim Plumbing & Heating"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

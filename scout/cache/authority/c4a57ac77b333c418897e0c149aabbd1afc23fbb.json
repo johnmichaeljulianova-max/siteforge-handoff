@@ -1,0 +1,12 @@
+{
+  "key": "opr:phila.gov",
+  "at": 1783828387,
+  "data": {
+    "domain": "phila.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.27,
+    "referringDomains": 4031,
+    "asOf": "2026-06-01"
+  }
+}

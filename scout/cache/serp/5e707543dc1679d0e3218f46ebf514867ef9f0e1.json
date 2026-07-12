@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrical contractor:Los Angeles,California,United States",
+  "at": 1783823058,
+  "data": {
+    "keyword": "electrical contractor",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Electrical+Contractors&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Electrical Contractors in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/los-angeles/category/electrical-contractors",
+        "title": "Electrical Contractors near Los Angeles, CA"
+      },
+      {
+        "url": "https://www.theelectricconnection.com/",
+        "title": "The Electric Connection - Los Angeles"
+      },
+      {
+        "url": "https://mikediamondservices.com/electrician-in-los-angeles-ca/",
+        "title": "#1 Electrician in Los Angeles, CA | 24/7 Electrical Services"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=QbTzHfjTeNw",
+        "title": "C-10 Electrical Contractor Scope in California Explained"
+      },
+      {
+        "url": "https://www.usaelectric.com/",
+        "title": "USA Electric | Los Angeles Electricians | Electrical Contractors ..."
+      },
+      {
+        "url": "https://www.procore.com/network/us/de/electrical?sectors=commercial",
+        "title": "Find Electrical Contractors in Delaware"
+      },
+      {
+        "url": "https://www.houzz.com/professionals/electrical-contractors/los-angeles-ca-us-probr0-bo~t_11818~r_5368361",
+        "title": "TOP Local Electricians, Contractors & Companies in Los ..."
+      },
+      {
+        "url": "https://powell-electric.com/service-area/los-angeles-county/",
+        "title": "Electrician in Los Angeles County"
+      },
+      {
+        "url": "https://www.diamondcertified.org/video/company-profile/california-power-and-light/",
+        "title": "California Power and Light in Diamond Certified Company ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

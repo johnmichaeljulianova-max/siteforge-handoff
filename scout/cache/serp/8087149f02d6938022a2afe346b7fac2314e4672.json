@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Las Vegas,Nevada,United States",
+  "at": 1783821312,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://pestdefense.com/las-vegas/",
+        "title": "Pest Control Las Vegas, Nevada"
+      },
+      {
+        "url": "https://preventivepestvegas.com/",
+        "title": "Preventive Pest Control: Las Vegas Pest Control"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Pest Control in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.accuratepestcontrolnv.com/",
+        "title": "Accurate Pest Control: Pest Control | Las Vegas, NV"
+      },
+      {
+        "url": "https://lasvegas.rentokil.com/",
+        "title": "Pest Control & Exterminator Services | Las Vegas ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Las_Vegas.NV.-12057.html",
+        "title": "Top-Rated Pest Control Services Experts in Las Vegas, NV"
+      },
+      {
+        "url": "https://primepestco.com/",
+        "title": "#1 Residential and Commercial Pest Control Company in Las ..."
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/nv/las-vegas-pest-control/",
+        "title": "Pest control services and exterminators in Las Vegas"
+      },
+      {
+        "url": "https://www.reddit.com/r/vegaslocals/comments/1oa8qgh/best_pest_control_in_the_valley/",
+        "title": "Best pest control in the valley : r/vegaslocals"
+      },
+      {
+        "url": "https://www.controlthebugs.com/",
+        "title": "Anderson Pest Control - Las Vegas"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

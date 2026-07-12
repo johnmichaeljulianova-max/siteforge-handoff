@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control greenville:Greenville,Texas,United States",
+  "at": 1783828922,
+  "data": {
+    "keyword": "pest control greenville",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Greenville%2C+TX",
+        "title": "THE BEST 10 PEST CONTROL IN GREENVILLE, TX"
+      },
+      {
+        "url": "https://www.walkerpestmanagement.com/",
+        "title": "Pest Control Greenville SC"
+      },
+      {
+        "url": "https://www.reddit.com/r/greenville/comments/177f9gb/iso_good_pest_control_company/",
+        "title": "ISO Good Pest Control Company : r/greenville"
+      },
+      {
+        "url": "https://www.redstonepestcontrol.com/greenville-tx/",
+        "title": "Pest Control in Greenville, TX"
+      },
+      {
+        "url": "https://www.facebook.com/aaronspestcontroltx/",
+        "title": "Aarons Pest Control | Greenville TX"
+      },
+      {
+        "url": "https://pestdefense.com/greenville/",
+        "title": "Pest Control Greenville, SC"
+      },
+      {
+        "url": "https://www.spidermenservices.com/locations/greenville/",
+        "title": "Greenville TX Pest Control"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/dallas/pest-control/greenville-tx-pest-control",
+        "title": "Pest Control in Greenville, TX"
+      },
+      {
+        "url": "https://trexpestcontrol.com/greenville-pest-control/",
+        "title": "Pest Control Services in Greenville, TX"
+      },
+      {
+        "url": "https://www.jcehrlich.com/local-branches/greenville-sc",
+        "title": "Commercial Pest Control & Exterminators in Greenville, SC"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

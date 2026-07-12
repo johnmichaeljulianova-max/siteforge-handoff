@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Dallas,Texas,United States",
+  "at": 1783824024,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://pestdefense.com/dallas/",
+        "title": "Pest Control Dallas, TX"
+      },
+      {
+        "url": "https://axiompest.com/locations/texas/dallas/",
+        "title": "Pest Control in Dallas, TX"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Dallas%2C+TX",
+        "title": "THE BEST 10 PEST CONTROL IN DALLAS, TX"
+      },
+      {
+        "url": "https://moxieservices.com/locations/dallas/",
+        "title": "Dallas Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.reddit.com/r/Dallas/comments/uterwp/north_dallas_pest_control_recommendations/",
+        "title": "North Dallas pest control recommendations?"
+      },
+      {
+        "url": "https://www.bugco.org/dallas/",
+        "title": "Dallas Pest Control Services"
+      },
+      {
+        "url": "https://www.arrowexterminators.com/texas/dallas-service-center",
+        "title": "Dallas Service Center"
+      },
+      {
+        "url": "https://www.pestcontroldallastx.com/",
+        "title": "Pest Management of Texas, Inc. Dallas TX"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Dallas.TX.-12057.html",
+        "title": "Top-Rated Pest Control Services Experts in Dallas, TX"
+      },
+      {
+        "url": "https://www.terminix.com/exterminators/tx/dallas-25235/",
+        "title": "Dallas, TX Pest Control: Rodents, Termites & Other Pests"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

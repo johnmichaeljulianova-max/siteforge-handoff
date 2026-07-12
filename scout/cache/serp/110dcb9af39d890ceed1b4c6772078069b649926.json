@@ -1,0 +1,54 @@
+{
+  "key": "serp:key me locksmith:San Diego,California,United States",
+  "at": 1783823265,
+  "data": {
+    "keyword": "key me locksmith",
+    "results": [
+      {
+        "url": "https://key.me/",
+        "title": "Key Me: Locksmith & Key Copy Services"
+      },
+      {
+        "url": "https://www.facebook.com/441539059532288/",
+        "title": "KeyMe Locksmiths | San Diego CA"
+      },
+      {
+        "url": "https://www.yelp.com/biz/keyme-kiosk-vons-san-diego",
+        "title": "KEYME KIOSK VONS - CLOSED - Updated July 2026"
+      },
+      {
+        "url": "https://www.mapquest.com/us/california/keyme-locksmiths-521281350",
+        "title": "KeyMe Locksmiths, 4627 Carmel Mountain Rd, San Diego ..."
+      },
+      {
+        "url": "https://www.facebook.com/KeyMe6405ELCAJONBOULEVARD92115/",
+        "title": "KeyMe Locksmiths | San Diego CA"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vMzx3RT7hQo",
+        "title": "KeyMe Locksmiths - Copy keys for home, office, vehicle, RFID ..."
+      },
+      {
+        "url": "https://www.mapquest.com/us/california/keyme-locksmiths-419783235",
+        "title": "KeyMe Locksmiths, 12475 RANCHO BERNARDO ROAD ..."
+      },
+      {
+        "url": "https://copykeys.com/",
+        "title": "Key Copy Online | KeyMe Locksmiths"
+      },
+      {
+        "url": "https://www.instagram.com/reel/DOeVAStktid/?hl=en",
+        "title": "KeyMe Locksmiths on Instagram: \"KeyMe is your one stop ..."
+      },
+      {
+        "url": "https://www.facebook.com/KeyMeInc/videos/keyme-locksmiths-copy-keys-for-home-office-vehicle-rfid-and-more/673622772447076/",
+        "title": "KeyMe is your one stop shop for finding professional ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:summit.com",
+  "at": 1783824311,
+  "data": {
+    "domain": "summit.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.51,
+    "referringDomains": 57,
+    "asOf": "2026-06-01"
+  }
+}

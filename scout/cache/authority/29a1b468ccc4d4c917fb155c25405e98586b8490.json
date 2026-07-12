@@ -1,0 +1,12 @@
+{
+  "key": "opr:cbac.com",
+  "at": 1783828390,
+  "data": {
+    "domain": "cbac.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.37,
+    "referringDomains": 356,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:texas.gov",
+  "at": 1783822240,
+  "data": {
+    "domain": "texas.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.98,
+    "referringDomains": 25062,
+    "asOf": "2026-06-01"
+  }
+}

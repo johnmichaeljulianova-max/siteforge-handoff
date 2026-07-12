@@ -1,0 +1,12 @@
+{
+  "key": "opr:purdue.edu",
+  "at": 1783822772,
+  "data": {
+    "domain": "purdue.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.86,
+    "referringDomains": 22875,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:gaf.com",
+  "at": 1783820915,
+  "data": {
+    "domain": "gaf.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.65,
+    "referringDomains": 1211,
+    "asOf": "2026-06-01"
+  }
+}

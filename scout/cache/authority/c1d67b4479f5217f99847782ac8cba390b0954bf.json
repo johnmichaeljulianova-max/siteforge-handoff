@@ -1,0 +1,12 @@
+{
+  "key": "opr:virginia.gov",
+  "at": 1783823403,
+  "data": {
+    "domain": "virginia.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.82,
+    "referringDomains": 16052,
+    "asOf": "2026-06-01"
+  }
+}

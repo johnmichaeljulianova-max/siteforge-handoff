@@ -1,0 +1,12 @@
+{
+  "key": "opr:trane.com",
+  "at": 1783821096,
+  "data": {
+    "domain": "trane.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.46,
+    "referringDomains": 1662,
+    "asOf": "2026-06-01"
+  }
+}

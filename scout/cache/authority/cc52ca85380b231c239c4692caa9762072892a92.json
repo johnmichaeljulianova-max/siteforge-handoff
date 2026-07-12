@@ -1,0 +1,12 @@
+{
+  "key": "opr:steamatic.com",
+  "at": 1783828268,
+  "data": {
+    "domain": "steamatic.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.97,
+    "referringDomains": 28,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:termites:Phoenix,Arizona,United States",
+  "at": 1783820929,
+  "data": {
+    "keyword": "termites",
+    "results": [
+      {
+        "url": "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them",
+        "title": "Termites: How to Identify and Control Them"
+      },
+      {
+        "url": "https://entomology.mgcafe.uky.edu/ef604",
+        "title": "Termite Control: Answers for Homeowners - Entomology"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Termite",
+        "title": "Termite"
+      },
+      {
+        "url": "https://extension.msstate.edu/insects/termites/signs-termite-infestation",
+        "title": "Signs of Termite Infestation"
+      },
+      {
+        "url": "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Invertebrates/Termites",
+        "title": "Termites"
+      },
+      {
+        "url": "https://www.orkin.com/pests/termites",
+        "title": "Termite Exterminator | How To Identify & Get Rid Of Termites"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=l-OWELdTIyg",
+        "title": "Homegrown | Why Termites Belong in the Forest — Not Your ..."
+      },
+      {
+        "url": "https://www.britannica.com/animal/termite",
+        "title": "Termite | Characteristics, Infestation, & Behaviors"
+      },
+      {
+        "url": "https://www.domyown.com/termite-identification-guide-a-476.html?srsltid=AfmBOopl_xuRa5mq4yQBzDAwn2pq8N8eOduoSdL2J8539qOotEeCQvEr",
+        "title": "What Do Termites Look Like | Termite Identification Guide"
+      },
+      {
+        "url": "https://content.ces.ncsu.edu/monitoring-management-of-eastern-subterranean-termites",
+        "title": "Monitoring and Management of Eastern Subterranean Termites"
+      }
+    ],
+    "features": {
+      "mapPack": false,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

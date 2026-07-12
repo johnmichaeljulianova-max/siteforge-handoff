@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Milwaukee,Wisconsin,United States",
+  "at": 1783821009,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Milwaukee%2C+WI",
+        "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN ..."
+      },
+      {
+        "url": "https://www.actionwi.com/ac-service",
+        "title": "AC Service Milwaukee WI"
+      },
+      {
+        "url": "https://www.mrhollandsheatingandair.com/cooling/ac-repair/",
+        "title": "AC Repair in Milwaukee, WI"
+      },
+      {
+        "url": "https://www.capitalhvac.com/air-conditioners/",
+        "title": "AC Repair in Milwaukee, WI | Same Day Service"
+      },
+      {
+        "url": "https://www.burkhardtheating.com/hvac/milwaukee-wi",
+        "title": "HVAC Services in Milwaukee, WI | Milwaukee Heating & Air"
+      },
+      {
+        "url": "https://rjheatingair.com/",
+        "title": "Heating and Cooling Service | RJ Heating | Milwaukee, WI"
+      },
+      {
+        "url": "https://qualityheating.com/",
+        "title": "#1 HVAC, Plumbing & Electric Services in Milwaukee, WI with ..."
+      },
+      {
+        "url": "https://www.affordablehtg.com/",
+        "title": "Affordable Heating & Air Conditioning: AC Repair Milwaukee ..."
+      },
+      {
+        "url": "https://www.buranthtg.com/milwaukee-ac-repair/",
+        "title": "AC Repair in Milwaukee, WI"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/wi/milwaukee/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Milwaukee, WI"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

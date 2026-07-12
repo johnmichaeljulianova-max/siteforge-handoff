@@ -1,0 +1,12 @@
+{
+  "key": "opr:lacounty.gov",
+  "at": 1783822189,
+  "data": {
+    "domain": "lacounty.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.57,
+    "referringDomains": 7300,
+    "asOf": "2026-06-01"
+  }
+}

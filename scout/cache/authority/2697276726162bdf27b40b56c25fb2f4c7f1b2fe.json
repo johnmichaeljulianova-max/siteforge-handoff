@@ -1,0 +1,12 @@
+{
+  "key": "opr:buckarooservices.com",
+  "at": 1783829180,
+  "data": {
+    "domain": "buckarooservices.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.15,
+    "referringDomains": 9,
+    "asOf": "2026-06-01"
+  }
+}

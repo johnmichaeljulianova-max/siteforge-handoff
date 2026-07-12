@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Minneapolis,Minnesota,United States",
+  "at": 1783824467,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://valorpestsolutions.com/minneapolis",
+        "title": "Pest Control Minneapolis MN"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Minneapolis%2C+MN",
+        "title": "THE BEST 10 PEST CONTROL IN MINNEAPOLIS, MN"
+      },
+      {
+        "url": "https://www.spidexx.com/location/minneapolis-mn",
+        "title": "Pest Control Services & Inspections in Minneapolis | Spidexx"
+      },
+      {
+        "url": "https://adamspestcontrol.com/",
+        "title": "Pest Control in Minnesota"
+      },
+      {
+        "url": "https://www.rainbowpestexperts.com/pest-services/",
+        "title": "Residential Pest Prevention Services in Minneapolis ..."
+      },
+      {
+        "url": "https://moxieservices.com/locations/minneapolis/",
+        "title": "Minneapolis Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-minneapolis-mn/",
+        "title": "Best Pest Control Companies In Minneapolis, MN"
+      },
+      {
+        "url": "https://plunketts.net/service-area/minneapolis-st-paul-mn",
+        "title": "Pest Control St. Paul & Minneapolis MN"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/mn/minneapolis/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Minneapolis, MN"
+      },
+      {
+        "url": "https://www.epa.gov/safepestcontrol/tips-selecting-pest-control-service",
+        "title": "Tips for Selecting a Pest Control Service"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

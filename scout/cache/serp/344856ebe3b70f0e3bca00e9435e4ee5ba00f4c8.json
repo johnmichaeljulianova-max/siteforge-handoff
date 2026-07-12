@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber gilbert:Gilbert,Arizona,United States",
+  "at": 1783828085,
+  "data": {
+    "keyword": "plumber gilbert",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Gilbert%2C+AZ",
+        "title": "THE BEST 10 PLUMBING IN GILBERT, AZ"
+      },
+      {
+        "url": "https://www.rotorooter.com/gilbertaz/",
+        "title": "Plumber Gilbert, AZ | 24/7 Plumbing Services"
+      },
+      {
+        "url": "https://www.ezflowplumbingaz.com/",
+        "title": "EZ Flow Plumbing, LLC: Plumber Gilbert Arizona"
+      },
+      {
+        "url": "https://www.superstitionplumbing.com/gilbert-plumber",
+        "title": "Top-Rated Plumber in Gilbert, AZ"
+      },
+      {
+        "url": "https://www.youtube.com/shorts/dI01LTyixIo",
+        "title": "local plumber gilbert az"
+      },
+      {
+        "url": "https://www.ableplumbingsolutions.com/",
+        "title": "Able Plumbing Solutions: Plumber - Gilbert, AZ"
+      },
+      {
+        "url": "https://phendplumbing.com/",
+        "title": "Phend Plumbing | Mesa & Gilbert AZ Plumber"
+      },
+      {
+        "url": "https://www.bbb.org/us/az/gilbert/category/plumber",
+        "title": "Plumber near Gilbert, AZ"
+      },
+      {
+        "url": "https://www.parkerandsons.com/service-area/gilbert",
+        "title": "Gilbert Plumber, AC Repair, Electrician, HVAC, & More"
+      },
+      {
+        "url": "https://aridvalleyaz.com/plumber-in-gilbert-az/",
+        "title": "Plumber in Gilbert, AZ"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:tulsa-health.org",
+  "at": 1783828649,
+  "data": {
+    "domain": "tulsa-health.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.74,
+    "referringDomains": 117,
+    "asOf": "2026-06-01"
+  }
+}

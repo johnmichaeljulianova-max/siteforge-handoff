@@ -1,0 +1,12 @@
+{
+  "key": "opr:wikipedia.org",
+  "at": 1783820899,
+  "data": {
+    "domain": "wikipedia.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.64,
+    "referringDomains": 588399,
+    "asOf": "2026-06-01"
+  }
+}

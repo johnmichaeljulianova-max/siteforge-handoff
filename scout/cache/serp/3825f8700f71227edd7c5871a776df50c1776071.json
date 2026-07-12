@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control richmond:Richmond,Texas,United States",
+  "at": 1783828256,
+  "data": {
+    "keyword": "pest control richmond",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Richmond%2C+TX+77407",
+        "title": "THE BEST 10 PEST CONTROL NEAR RICHMOND, TX ..."
+      },
+      {
+        "url": "https://gillenpestcontrol.com/",
+        "title": "Gillen Pest Control: Pest Control Solutions"
+      },
+      {
+        "url": "https://www.reddit.com/r/rva/comments/1449voj/pest_control_in_rva/",
+        "title": "Pest Control in RVA"
+      },
+      {
+        "url": "https://greenbalancepest.com/",
+        "title": "Pest Control Services for Richmond Homes"
+      },
+      {
+        "url": "https://www.preventivepesthouston.com/service-areas/richmond/",
+        "title": "Richmond Pest Control | Mosquito & Rodent Exterminator"
+      },
+      {
+        "url": "https://www.abchomeandcommercial.com/houston/pest-control/richmond-tx-pest-control",
+        "title": "Pest Control in Richmond, TX - Houston"
+      },
+      {
+        "url": "https://integrated-pest.com/",
+        "title": "Home - Integrated Pest Management, Inc."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Richmond.TX.-12057.html",
+        "title": "Top-Rated Pest Control Services Experts in Richmond, TX"
+      },
+      {
+        "url": "https://faulknerpestdefense.com/",
+        "title": "Reliable Pest Control Services in Richmond, TX | 24/7 Experts"
+      },
+      {
+        "url": "https://www.cedarpestcontrol.com/",
+        "title": "Cedar Pest Control: Exterminator Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

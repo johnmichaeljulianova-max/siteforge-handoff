@@ -1,0 +1,12 @@
+{
+  "key": "opr:uti.edu",
+  "at": 1783822961,
+  "data": {
+    "domain": "uti.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.35,
+    "referringDomains": 997,
+    "asOf": "2026-06-01"
+  }
+}

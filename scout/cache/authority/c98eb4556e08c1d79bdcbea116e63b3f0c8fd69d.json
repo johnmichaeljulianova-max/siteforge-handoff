@@ -1,0 +1,12 @@
+{
+  "key": "opr:samsung.com",
+  "at": 1783823294,
+  "data": {
+    "domain": "samsung.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.96,
+    "referringDomains": 36150,
+    "asOf": "2026-06-01"
+  }
+}

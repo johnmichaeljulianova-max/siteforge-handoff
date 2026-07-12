@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control lexington:Lexington,Kentucky,United States",
+  "at": 1783828676,
+  "data": {
+    "keyword": "pest control lexington",
+    "results": [
+      {
+        "url": "https://fox-pest.com/locations/kentucky/lexington/",
+        "title": "Lexington, KY Pest Control & Extermination Services"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Lexington%2C+KY",
+        "title": "THE BEST 10 PEST CONTROL IN LEXINGTON, KY"
+      },
+      {
+        "url": "https://www.reddit.com/r/lexington/comments/1b83ipl/best_pest_control/",
+        "title": "Best Pest Control? : r/lexington"
+      },
+      {
+        "url": "https://cleardefensepest.com/service-areas/lexington-pest-control/",
+        "title": "Same-Day Pest Control Lexington, KY"
+      },
+      {
+        "url": "https://www.blackdiamondpestcontrol.com/locations/lexington-ky",
+        "title": "Pest Control in Lexington, KY"
+      },
+      {
+        "url": "https://www.myipm.com/",
+        "title": "IPM Pest and Termite: Home"
+      },
+      {
+        "url": "https://kentuckypest.com/",
+        "title": "Kentucky Pest Control: Pest Control in Kentucky | KY ..."
+      },
+      {
+        "url": "https://elitepestky.com/",
+        "title": "Best Elite Pest Control & Lawn Care LLC | Lexington ..."
+      },
+      {
+        "url": "https://www.greenixpc.com/service-areas/kentucky/lexington",
+        "title": "Pest Control Lexington"
+      },
+      {
+        "url": "https://www.pestky.com/",
+        "title": "Termite control Lexington, KY - State Standard Pest Control ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

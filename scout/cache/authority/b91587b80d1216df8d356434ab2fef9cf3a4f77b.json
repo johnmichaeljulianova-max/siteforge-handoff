@@ -1,0 +1,12 @@
+{
+  "key": "opr:garaga.com",
+  "at": 1783823898,
+  "data": {
+    "domain": "garaga.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.41,
+    "referringDomains": 113,
+    "asOf": "2026-06-01"
+  }
+}

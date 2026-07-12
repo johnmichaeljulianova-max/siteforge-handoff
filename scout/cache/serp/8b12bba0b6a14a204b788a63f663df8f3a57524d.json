@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Boston,Massachusetts,United States",
+  "at": 1783823809,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.thebostonplumber.com/",
+        "title": "The Boston Plumber"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Emergency+Plumber&find_loc=Boston%2C+MA",
+        "title": "TOP 10 BEST Emergency Plumber in Boston, MA"
+      },
+      {
+        "url": "https://www.taskrabbit.com/locations/boston/plumbing",
+        "title": "Plumbers for Hire in Boston"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.thumbtack.com/ma/boston/plumbers",
+        "title": "The Best Plumbers in Boston, MA"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/boston?hub=plumber",
+        "title": "boston plumbers"
+      },
+      {
+        "url": "https://www.south-end-plumbing.com/",
+        "title": "Boston Plumber | South End Plumbing | Call 617-669-8964"
+      },
+      {
+        "url": "https://www.zplumberz.com/greater-boston/",
+        "title": "Plumber Boston | Plumbing, Sewers & Drains Professionals"
+      },
+      {
+        "url": "https://www.bbb.org/us/ma/boston/category/plumber",
+        "title": "Plumber near Boston, MA"
+      },
+      {
+        "url": "https://www.zplumberz.com/greater-boston/",
+        "title": "Plumber Boston | Plumbing, Sewers & Drains Professionals"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

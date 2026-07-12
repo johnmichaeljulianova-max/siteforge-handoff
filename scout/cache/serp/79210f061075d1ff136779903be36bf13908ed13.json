@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber roseville:Roseville,California,United States",
+  "at": 1783828558,
+  "data": {
+    "keyword": "plumber roseville",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Roseville%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN ROSEVILLE, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/Roseville/comments/1gyyzgj/plumber_recommendation/",
+        "title": "Plumber recommendation : r/Roseville"
+      },
+      {
+        "url": "https://rosevilleplumbingservices.com/",
+        "title": "Best Plumber Roseville CA | Roseville Plumbing Solutions ..."
+      },
+      {
+        "url": "https://theplumbingpros.biz/",
+        "title": "Plumbing and Water Heater Repair/Replacement in Roseville ..."
+      },
+      {
+        "url": "https://www.benjaminfranklinplumbing.com/areas-we-service/roseville-ca/",
+        "title": "Plumber in Roseville, CA"
+      },
+      {
+        "url": "https://armouredplumbing.com/",
+        "title": "Armoured Plumbing - Tried and True"
+      },
+      {
+        "url": "https://mach1plumbingrosevilleca.com/",
+        "title": "Plumbing Roseville CA | Plumber Roseville California ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/roseville/category/plumber",
+        "title": "Plumber near Roseville, CA"
+      },
+      {
+        "url": "https://www.facebook.com/rosevilleplumbingsolutions/",
+        "title": "Roseville Plumbing Solutions (@rosevilleplumbingsolutions)"
+      },
+      {
+        "url": "https://www.reddit.com/r/Roseville/comments/1jfats2/plumbers_and_contractors/",
+        "title": "Plumbers and contractors : r/Roseville"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

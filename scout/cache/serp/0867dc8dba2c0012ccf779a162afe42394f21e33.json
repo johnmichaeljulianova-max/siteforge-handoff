@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Las Vegas,Nevada,United States",
+  "at": 1783821275,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumber&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Plumber in Las Vegas, NV - Updated 2026"
+      },
+      {
+        "url": "https://www.mcplumbingllc.com/",
+        "title": "Plumber Las Vegas | M C Plumbing in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.snwa.com/conservation/find-a-plumber/index.html",
+        "title": "Find a plumber"
+      },
+      {
+        "url": "https://www.precisionplumbinglv.com/",
+        "title": "Plumber Las Vegas - Precision Plumbing - Las Vegas Plumbing"
+      },
+      {
+        "url": "https://www.thumbtack.com/nv/las-vegas/plumbers",
+        "title": "The Best Plumbers in Las Vegas, NV"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/lasvegas?hub=plumber",
+        "title": "las vegas plumbers"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/plumbing/las-vegas-nv/",
+        "title": "Find 14 Trusted plumbers in Las Vegas"
+      },
+      {
+        "url": "https://myvegasplumber.com/",
+        "title": "Service Plus Plumbing: Home"
+      },
+      {
+        "url": "https://www.bbb.org/us/nv/las-vegas/category/plumber",
+        "title": "Plumber near Las Vegas, NV"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:garage door repair:Phoenix,Arizona,United States",
+  "at": 1783824318,
+  "data": {
+    "keyword": "garage door repair",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Garage+Door+Repair&find_loc=Phoenix%2C+AZ",
+        "title": "TOP 10 BEST Garage Door Repair in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.reddit.com/r/phoenix/comments/1lsmx58/recommendation_for_garage_door_service/",
+        "title": "Recommendation for garage door service : r/phoenix"
+      },
+      {
+        "url": "https://www.facebook.com/PhoenixGarageDoorRepairNear/",
+        "title": "Phoenix Garage Door Repair Near"
+      },
+      {
+        "url": "https://arizonagaragedoorandrepair.com/",
+        "title": "Arizona Garage Door and Repair"
+      },
+      {
+        "url": "https://www.thedoordoctoraz.com/",
+        "title": "The Door Doctor – Garage Door Repair Phoenix AZ"
+      },
+      {
+        "url": "https://www.thumbtack.com/az/phoenix/garage-door-repair",
+        "title": "Garage door repair professionals near Phoenix, AZ"
+      },
+      {
+        "url": "https://parkerdoorsaz.com/",
+        "title": "Best Garage Door Repair Phoenix, AZ | 24 Hour Service ..."
+      },
+      {
+        "url": "https://localsearchforum.com/threads/a1-garage-door-in-phoenix-increases-clicks-by-listing-prices.61202/",
+        "title": "A1 Garage Door in Phoenix Increases Clicks by Listing ..."
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/az/phoenix/garage-doors.htm",
+        "title": "Top 10 Best Garage door pros in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.bbb.org/us/az/phoenix/category/garage-door-repair",
+        "title": "Garage Door Repair near Phoenix, AZ"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

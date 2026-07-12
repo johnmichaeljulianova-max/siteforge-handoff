@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician:Phoenix,Arizona,United States",
+  "at": 1783824308,
+  "data": {
+    "keyword": "electrician",
+    "results": [
+      {
+        "url": "https://www.indeed.com/q-electrician-l-phoenix,-az-jobs.html",
+        "title": "Electrician jobs in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.parkerandsons.com/electrical",
+        "title": "Electrical - Phoenix"
+      },
+      {
+        "url": "https://www.thumbtack.com/az/phoenix/electricians",
+        "title": "The 10 Best Electricians in Phoenix, AZ (with Free Estimates)"
+      },
+      {
+        "url": "https://www.justrightphx.com/",
+        "title": "Just Right Electric PHX: Licensed Electrician in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.uei.edu/trade-school/arizona/phoenix/electrician-technician-in-phoenix/",
+        "title": "Electrician Technician Training Classes in Phoenix, AZ"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Electricians&find_loc=Phoenix%2C+AZ",
+        "title": "TOP 10 BEST Electricians in Phoenix, AZ - Updated 2026"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Electrician",
+        "title": "Electrician"
+      },
+      {
+        "url": "https://www.hobaica.com/electrician/",
+        "title": "Electrical Services near Phoenix - Best Licensed Electricians"
+      },
+      {
+        "url": "https://www.bls.gov/ooh/construction-and-extraction/electricians.htm",
+        "title": "Electricians : Occupational Outlook Handbook"
+      },
+      {
+        "url": "http://themightyelectricians.com/",
+        "title": "The Mighty Electricians: Best Electrical Contractors in Phoenix ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

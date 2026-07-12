@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith:Salt Lake City,Utah,United States",
+  "at": 1783823424,
+  "data": {
+    "keyword": "locksmith",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=Salt+Lake+City%2C+UT",
+        "title": "Top 10 Best Keys & Locksmiths Near Salt Lake City, Utah"
+      },
+      {
+        "url": "https://www.locksmith-saltlakecity.com/",
+        "title": "Locksmith Salt Lake City - (385) 503-4944 - Quick Response"
+      },
+      {
+        "url": "https://mrlocksmithutah.com/salt-lake-city-locksmith",
+        "title": "Locksmith Salt Lake City UT | Car Key Replacement"
+      },
+      {
+        "url": "https://www.thumbtack.com/ut/salt-lake-city/locksmiths",
+        "title": "Locksmiths near Salt Lake City, UT"
+      },
+      {
+        "url": "https://www.reddit.com/r/SaltLakeCity/comments/1bzv736/locksmith_recommendations/",
+        "title": "Locksmith Recommendations : r/SaltLakeCity"
+      },
+      {
+        "url": "https://glenskey.com/",
+        "title": "Glens Key, Lock & Safe: Salt Lake City Locksmith and ..."
+      },
+      {
+        "url": "https://www.extralocksmithutah.com/locksmith-salt-lake-city-ut/",
+        "title": "Locksmith Services in Salt Lake City, UT"
+      },
+      {
+        "url": "https://www.actionlocksmith.com/",
+        "title": "Action Locksmith - Salt Lake City, Utah"
+      },
+      {
+        "url": "http://allhourlocksmith.com/",
+        "title": "All Hour Locksmith Salt Lake City, UT Locksmith Services"
+      },
+      {
+        "url": "http://allhourlocksmith.com/",
+        "title": "All Hour Locksmith Salt Lake City, UT Locksmith Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

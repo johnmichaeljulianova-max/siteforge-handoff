@@ -1,0 +1,12 @@
+{
+  "key": "opr:myappliancedoctor.com",
+  "at": 1783824201,
+  "data": {
+    "domain": "myappliancedoctor.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.5,
+    "referringDomains": 3,
+    "asOf": "2026-06-01"
+  }
+}

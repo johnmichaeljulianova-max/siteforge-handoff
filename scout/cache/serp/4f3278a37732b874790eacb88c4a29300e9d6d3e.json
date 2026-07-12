@@ -1,0 +1,54 @@
+{
+  "key": "serp:heater repair near me:Los Angeles,California,United States",
+  "at": 1783822940,
+  "data": {
+    "keyword": "heater repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Heating+Repair&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Heating Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://mikediamondservices.com/furnace-repair-los-angeles-ca/",
+        "title": "Best Furnace Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.moeplumbing.com/hvac-services/heater-furnace-repair/",
+        "title": "Los Angeles Heating & Furnace Repair"
+      },
+      {
+        "url": "https://brodypennell.com/services/heating/heater-repair/",
+        "title": "Fast & Reliable Heater Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.nexgenairandplumbing.com/locations/los-angeles/",
+        "title": "Air Conditioning & Heating Services in Los Angeles - NEXGEN"
+      },
+      {
+        "url": "https://www.speedyheatingandair.com/heating/heater-repair/",
+        "title": "Heater Repair in Los Angeles"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Los_Angeles.CA.-12002.html",
+        "title": "Air Conditioning Services - Los Angeles"
+      },
+      {
+        "url": "https://www.yelp.com/biz/cooling-and-heating-repair-santa-monica-santa-monica",
+        "title": "Cooling & Heating Repair - Santa Monica"
+      },
+      {
+        "url": "https://www.westsidehvac.com/furnace-repair-santa-monica-los-angeles-brentwood-ca.php",
+        "title": "Furnace Repair in Santa Monica, Los Angeles, Brentwood ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Los_Angeles.CA.-12002.html",
+        "title": "Air Conditioning Services - Los Angeles"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

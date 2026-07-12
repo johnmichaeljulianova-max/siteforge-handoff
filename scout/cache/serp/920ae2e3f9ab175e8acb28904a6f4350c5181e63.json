@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician near me:Los Angeles,California,United States",
+  "at": 1783823049,
+  "data": {
+    "keyword": "electrician near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Los+Angeles%2C+CA",
+        "title": "THE BEST 10 Electricians in LOS ANGELES, CA"
+      },
+      {
+        "url": "https://powell-electric.com/service-area/los-angeles-county/",
+        "title": "Electrician in Los Angeles County"
+      },
+      {
+        "url": "https://mikediamondservices.com/electrician-in-los-angeles-ca/",
+        "title": "#1 Electrician in Los Angeles, CA | 24/7 Electrical Services"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/electricians",
+        "title": "Electricians near Los Angeles, CA"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/losangeles?hub=electrician",
+        "title": "los angeles electricians"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/electrician/los-angeles-ca/",
+        "title": "Top 10 Local Electricians in Los Angeles"
+      },
+      {
+        "url": "https://positivelectricians.com/",
+        "title": "Positive Electricians in Los Angeles | Electrical Services in LA"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/los-angeles/electrical.htm",
+        "title": "Top 10 Best Electricians in Los Angeles, CA"
+      },
+      {
+        "url": "https://voltaelectricinc.com/electrician-in-los-angeles/",
+        "title": "Professional Electrician in Los Angeles | Volta Electric"
+      },
+      {
+        "url": "https://www.yellowpages.com/los-angeles-ca/electricians",
+        "title": "Best 30 Electricians in Los Angeles, CA with Reviews"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

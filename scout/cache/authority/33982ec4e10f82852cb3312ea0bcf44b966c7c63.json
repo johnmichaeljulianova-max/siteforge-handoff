@@ -1,0 +1,12 @@
+{
+  "key": "opr:trustworthyelectric.net",
+  "at": 1783828952,
+  "data": {
+    "domain": "trustworthyelectric.net",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.92,
+    "referringDomains": 8,
+    "asOf": "2026-06-01"
+  }
+}

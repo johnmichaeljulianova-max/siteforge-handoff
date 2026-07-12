@@ -1,0 +1,12 @@
+{
+  "key": "opr:bucknershc.com",
+  "at": 1783825344,
+  "data": {
+    "domain": "bucknershc.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.83,
+    "referringDomains": 20,
+    "asOf": "2026-06-01"
+  }
+}

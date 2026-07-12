@@ -1,0 +1,12 @@
+{
+  "key": "opr:quora.com",
+  "at": 1783821081,
+  "data": {
+    "domain": "quora.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.92,
+    "referringDomains": 37376,
+    "asOf": "2026-06-01"
+  }
+}

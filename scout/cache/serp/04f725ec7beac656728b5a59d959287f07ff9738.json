@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith near me:San Diego,California,United States",
+  "at": 1783823252,
+  "data": {
+    "keyword": "locksmith near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=locksmiths&find_loc=San+Diego%2C+CA",
+        "title": "THE BEST 10 KEYS & LOCKSMITHS IN SAN DIEGO, CA"
+      },
+      {
+        "url": "https://hitechlockandkey.com/",
+        "title": "San Diego Locksmith — 24/7 Mobile & Shop | Hi-Tech L&K"
+      },
+      {
+        "url": "https://sandiegocheaplocksmith.com/",
+        "title": "24 hour Mobile Locksmith | Cheap Lockout Service San Diego"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/san-diego/locksmiths",
+        "title": "Locksmiths near San Diego, CA"
+      },
+      {
+        "url": "https://sandiegolocksmith.com/",
+        "title": "San Diego Locksmith | Cheap Lockout Service | 24 Hour ..."
+      },
+      {
+        "url": "https://www.mapquest.com/us/california/lock-tech-san-diego-350468049",
+        "title": "Lock Tech San Diego, 6580 El Cajon Blvd ..."
+      },
+      {
+        "url": "https://www.yelp.com/biz/el-cheapo-24-hour-mobile-locksmith-san-diego-10",
+        "title": "EL CHEAPO 24 HOUR MOBILE LOCKSMITH"
+      },
+      {
+        "url": "https://www.maxprolocksmith.com/",
+        "title": "Max Pro Locksmith: San Diego's Trusted 24/7 Mobile Locksmith"
+      },
+      {
+        "url": "https://key.me/kiosks/california/san-diego/san-diego/locksmith-copy-keys-san-diego-7-eleven-92110-california",
+        "title": "Locksmith and Key Copy Services in San Diego, California"
+      },
+      {
+        "url": "https://locksmith-sandiego.com/",
+        "title": "Pro Locksmith San Diego | Professional Locksmith Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

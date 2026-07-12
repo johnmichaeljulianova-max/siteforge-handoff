@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control services:Denver,Colorado,United States",
+  "at": 1783822760,
+  "data": {
+    "keyword": "pest control services",
+    "results": [
+      {
+        "url": "https://berretthomeservices.com/denver-colorado/pest-control/",
+        "title": "Pest Control Services in Denver"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Denver%2C+CO",
+        "title": "THE BEST 10 PEST CONTROL IN DENVER, CO"
+      },
+      {
+        "url": "https://axiompest.com/locations/colorado/denver/",
+        "title": "Pest Control in Denver, CO"
+      },
+      {
+        "url": "https://www.orkin.com/locations/colorado-co/denver-pest-control",
+        "title": "Denver, CO Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Denver.CO.-12057.html",
+        "title": "Top-Rated Pest Control Services Experts in Denver, CO"
+      },
+      {
+        "url": "https://www.coloradopestmanagement.com/",
+        "title": "Colorado Pest Management: Veteran-Founded Pest Control in ..."
+      },
+      {
+        "url": "https://moxieservices.com/locations/denver/",
+        "title": "Denver Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.enviropest.com/denver-pest-control",
+        "title": "Denver's Trusted Pest Control Experts"
+      },
+      {
+        "url": "https://www.bbb.org/us/co/denver/category/pest-control",
+        "title": "Pest Control Services near Denver, CO"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-denver-co/",
+        "title": "Best Pest Control Companies In Denver, CO"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

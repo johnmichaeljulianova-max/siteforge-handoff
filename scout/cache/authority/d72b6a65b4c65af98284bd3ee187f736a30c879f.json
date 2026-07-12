@@ -1,0 +1,12 @@
+{
+  "key": "opr:serviceheros.com",
+  "at": 1783828236,
+  "data": {
+    "domain": "serviceheros.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.23,
+    "referringDomains": 11,
+    "asOf": "2026-06-01"
+  }
+}

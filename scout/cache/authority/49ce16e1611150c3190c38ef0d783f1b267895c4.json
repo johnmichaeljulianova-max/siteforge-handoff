@@ -1,0 +1,12 @@
+{
+  "key": "opr:kowalski.com",
+  "at": 1783824251,
+  "data": {
+    "domain": "kowalski.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.28,
+    "referringDomains": 9,
+    "asOf": "2026-06-01"
+  }
+}

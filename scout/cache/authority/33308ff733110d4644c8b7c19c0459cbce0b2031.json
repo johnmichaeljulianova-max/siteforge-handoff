@@ -1,0 +1,12 @@
+{
+  "key": "opr:cabq.gov",
+  "at": 1783828307,
+  "data": {
+    "domain": "cabq.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.76,
+    "referringDomains": 1749,
+    "asOf": "2026-06-01"
+  }
+}

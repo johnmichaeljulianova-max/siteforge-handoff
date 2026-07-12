@@ -1,0 +1,54 @@
+{
+  "key": "serp:locksmith:Houston,Texas,United States",
+  "at": 1783825140,
+  "data": {
+    "keyword": "locksmith",
+    "results": [
+      {
+        "url": "https://www.popalock.com/franchise/houston-tx/",
+        "title": "Locksmith Houston TX | Fast & Reliable Locksmith"
+      },
+      {
+        "url": "https://www.tophoustonlocksmith.com/",
+        "title": "Locksmith Houston | Emergency Locksmith Services"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/houston/locksmiths",
+        "title": "The 10 Best Locksmiths in Houston, TX (with Free Estimates)"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Mobile+Locksmith&find_loc=Houston%2C+TX",
+        "title": "TOP 10 BEST Mobile Locksmith in Houston, TX"
+      },
+      {
+        "url": "https://www.houstonlocksmithonline.com/",
+        "title": "A2Z Houston Locksmith"
+      },
+      {
+        "url": "https://howardsafeandlock.com/",
+        "title": "Locksmith Houston | Best Local Houston TX Locksmith"
+      },
+      {
+        "url": "https://www.locksmithdoctors.com/",
+        "title": "Locksmith Doctor"
+      },
+      {
+        "url": "https://cjslocksmith.com/",
+        "title": "24/7 Houston Locksmith | CJS Locksmith"
+      },
+      {
+        "url": "https://expresslocksmithhouston.com/",
+        "title": "Express Locksmith: 24 Hour Locksmith in Houston TX"
+      },
+      {
+        "url": "https://www.mapquest.com/us/texas/locksmith-near-me-514732929",
+        "title": "Locksmith Near Me, Houston, TX 77002, US"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

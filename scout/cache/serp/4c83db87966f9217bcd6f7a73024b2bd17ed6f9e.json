@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber:Salt Lake City,Utah,United States",
+  "at": 1783823361,
+  "data": {
+    "keyword": "plumber",
+    "results": [
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Salt_Lake_City.UT.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Salt Lake City, UT"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Cheap+Plumber&find_loc=Salt+Lake+City%2C+UT",
+        "title": "TOP 10 BEST Cheap Plumber in Salt Lake City, UT"
+      },
+      {
+        "url": "https://justrightair.com/residential/plumbing/",
+        "title": "Salt Lake City Plumber | Installation & Repairs"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plumber",
+        "title": "Plumber"
+      },
+      {
+        "url": "https://www.mrrooter.com/south-salt-lake/",
+        "title": "Expert Plumber Salt Lake City, Utah"
+      },
+      {
+        "url": "https://www.bbb.org/us/ut/salt-lake-city/category/plumber",
+        "title": "Plumber near Salt Lake City, UT"
+      },
+      {
+        "url": "https://classifieds.ksl.com/v2/search/cat/Services/sub/Plumbers/city/Salt+Lake+City/state/UT",
+        "title": "Plumbing Services in Salt Lake City, UT - KSL Classifieds"
+      },
+      {
+        "url": "https://millcreekplumbinginc.com/",
+        "title": "Millcreek Plumbing: Plumbers in Salt Lake City, Utah"
+      },
+      {
+        "url": "https://samedayutah.com/plumbing/",
+        "title": "Top Plumbing Services in Salt Lake City for Reliable Solutions"
+      },
+      {
+        "url": "https://www.thumbtack.com/ut/salt-lake-city/plumbers",
+        "title": "The 10 Best Plumbers in Salt Lake City, UT"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

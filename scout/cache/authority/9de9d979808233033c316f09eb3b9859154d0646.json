@@ -1,0 +1,12 @@
+{
+  "key": "opr:weebly.com",
+  "at": 1783823087,
+  "data": {
+    "domain": "weebly.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.24,
+    "referringDomains": 91338,
+    "asOf": "2026-06-01"
+  }
+}

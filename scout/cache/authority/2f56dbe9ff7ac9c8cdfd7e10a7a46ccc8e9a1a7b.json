@@ -1,0 +1,12 @@
+{
+  "key": "opr:yelp.com",
+  "at": 1783816594,
+  "data": {
+    "domain": "yelp.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.09,
+    "referringDomains": 46755,
+    "asOf": "2026-06-01"
+  }
+}

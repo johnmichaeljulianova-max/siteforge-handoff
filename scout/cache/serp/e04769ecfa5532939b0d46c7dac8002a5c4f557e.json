@@ -1,0 +1,54 @@
+{
+  "key": "serp:refrigerator repair:Seattle,Washington,United States",
+  "at": 1783823600,
+  "data": {
+    "keyword": "refrigerator repair",
+    "results": [
+      {
+        "url": "https://98repair.com/",
+        "title": "98 Refrigeration Appliance Repair In Seattle Greater Area"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Refrigerator+Repair&find_loc=Seattle%2C+WA",
+        "title": "TOP 10 BEST Refrigerator Repair in Seattle, WA"
+      },
+      {
+        "url": "https://www.mrappliance.com/north-seattle/residential-services/kitchen/refrigerator-repairs/",
+        "title": "Seattle Refrigerator Repair Services"
+      },
+      {
+        "url": "https://www.mazterappliances.com/refrigerator-repair-in-seattle.html",
+        "title": "Refrigerator Repair in Seattle, WA | Same-Day Service"
+      },
+      {
+        "url": "https://seattle-refrigerator-repair.com/",
+        "title": "Refrigerator Repair Call 206-686-9966 - Seattle"
+      },
+      {
+        "url": "https://seattleappliancesrepair.com/",
+        "title": "Appliance Repair Seattle, WA | Same-Day Service | Seattle ..."
+      },
+      {
+        "url": "https://www.wa.fixproappliance.com/areas/seattle",
+        "title": "Seattle Appliance Repair Near Me| FixPro"
+      },
+      {
+        "url": "https://www.reddit.com/r/Seattle/comments/123w1n1/appliance_repair_recommendations/",
+        "title": "Appliance repair recommendations? : r/Seattle"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/seattle/appliance-repair.htm",
+        "title": "Top 10 Best Appliance repair pros in Seattle, WA"
+      },
+      {
+        "url": "https://www.ifixit.com/Device/Refrigerator",
+        "title": "Refrigerator Repair Help: Learn How to Fix It Yourself."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

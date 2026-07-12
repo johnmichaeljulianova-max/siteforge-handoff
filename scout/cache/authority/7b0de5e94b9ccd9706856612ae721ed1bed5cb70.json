@@ -1,0 +1,12 @@
+{
+  "key": "opr:trustedhome.org",
+  "at": 1783824587,
+  "data": {
+    "domain": "trustedhome.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.62,
+    "referringDomains": 2,
+    "asOf": "2026-06-01"
+  }
+}

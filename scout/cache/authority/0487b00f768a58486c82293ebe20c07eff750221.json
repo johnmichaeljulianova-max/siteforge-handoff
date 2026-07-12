@@ -1,0 +1,12 @@
+{
+  "key": "opr:boston25news.com",
+  "at": 1783823893,
+  "data": {
+    "domain": "boston25news.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.42,
+    "referringDomains": 2001,
+    "asOf": "2026-06-01"
+  }
+}

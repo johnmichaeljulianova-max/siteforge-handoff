@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Kansas City,Missouri,United States",
+  "at": 1783825382,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://abmay.com/cooling/repair/",
+        "title": "24/7 AC Repair In Kansas City | Call Now"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Kansas+City%2C+MO",
+        "title": "THE BEST 10 Heating & Air Conditioning/HVAC in ..."
+      },
+      {
+        "url": "https://bucknershc.com/air-conditioning/repair",
+        "title": "24/7 Air Conditioning Repairs in Kansas City, MO"
+      },
+      {
+        "url": "https://www.reddit.com/r/kansascity/comments/159fr7x/hvac_repair_companies_around_kcmo/",
+        "title": "HVAC Repair Companies Around KCMO : r/kansascity"
+      },
+      {
+        "url": "https://kansascityhvac.com/",
+        "title": "On the Spot Heating and Cooling: Home"
+      },
+      {
+        "url": "https://summithckc.com/ac-repair-kansas-city/",
+        "title": "AC Repair Kansas City"
+      },
+      {
+        "url": "https://www.blueheatingandcooling.com/cooling-repair/",
+        "title": "AC Repair Kansas City"
+      },
+      {
+        "url": "https://www.midwestheating.com/",
+        "title": "Heating, Cooling & Plumbing in Kansas City, MO | Midwest ..."
+      },
+      {
+        "url": "https://www.climatecontrolkc.com/air-conditioning/",
+        "title": "Air Conditioning Service In Kansas City, MO"
+      },
+      {
+        "url": "https://www.citywideheatingandcooling.com/",
+        "title": "Kansas City Furnace Repair | Install | Air Conditioner Repair ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

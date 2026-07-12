@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac close to me:Portland,Oregon,United States",
+  "at": 1783824599,
+  "data": {
+    "keyword": "hvac close to me",
+    "results": [
+      {
+        "url": "https://www.trane.com/residential/en/find-a-dealer/oregon/portland/",
+        "title": "Find an HVAC Dealer Near Me in Portland, Oregon"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Portland%2C+OR",
+        "title": "THE BEST 10 HEATING & AIR CONDITIONING/HVAC IN ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/Portland/comments/g0u0ae/hvac_companies_in_metro_portland_good_bad_and_ugly/",
+        "title": "HVAC Companies in Metro Portland (Good, Bad, and Ugly)"
+      },
+      {
+        "url": "https://www.firstcallheat.com/",
+        "title": "First Call Heating & Cooling: AC Repair & Air Conditioning ..."
+      },
+      {
+        "url": "https://www.centralairpdx.com/portland/",
+        "title": "HVAC Repair & Plumbing in Portland, OR"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/or/portland/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Portland ..."
+      },
+      {
+        "url": "https://jacobsheating.com/",
+        "title": "Jacobs Heating & Air Conditioning: HVAC Portland • Vancouver"
+      },
+      {
+        "url": "https://precisionheatingco.com/portland-heating-cooling/",
+        "title": "Portland Heating & Cooling"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Portland.OR.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Portland, OR"
+      },
+      {
+        "url": "https://hvacinportland.com/",
+        "title": "HVAC Portland, Oregon | Professional Heating & Cooling ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

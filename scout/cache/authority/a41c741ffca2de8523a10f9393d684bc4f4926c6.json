@@ -1,0 +1,12 @@
+{
+  "key": "opr:crawforddoors.net",
+  "at": 1783828753,
+  "data": {
+    "domain": "crawforddoors.net",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.51,
+    "referringDomains": 4,
+    "asOf": "2026-06-01"
+  }
+}

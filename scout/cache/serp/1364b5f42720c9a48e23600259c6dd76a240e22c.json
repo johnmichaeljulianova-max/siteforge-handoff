@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control portland:Portland,Oregon,United States",
+  "at": 1783828152,
+  "data": {
+    "keyword": "pest control portland",
+    "results": [
+      {
+        "url": "https://axiompest.com/locations/oregon/portland/",
+        "title": "Pest Control in Portland, OR"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Pest Control in Portland, OR - Updated 2026"
+      },
+      {
+        "url": "https://www.ecocarepestcontrol.com/",
+        "title": "EcoCare Pest Control - Pest Control and Exterminator Service"
+      },
+      {
+        "url": "https://www.spraguepest.com/location/portland/",
+        "title": "Effective Commercial Pest Control Portland, OR"
+      },
+      {
+        "url": "https://pointepest.com/service-area/oregon/pest-control-in-portland/",
+        "title": "Pest Control Services in Portland"
+      },
+      {
+        "url": "https://moxieservices.com/locations/portland/",
+        "title": "Portland Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/or/portland/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Portland, OR"
+      },
+      {
+        "url": "https://aspenpestservice.com/",
+        "title": "Pest Control Vancouver, WA - BEST Exterminator Near You ..."
+      },
+      {
+        "url": "https://www.pestpatrolpdx.com/",
+        "title": "Pest Patrol PDX: Pest Control Portland"
+      },
+      {
+        "url": "https://pdxpest.com/",
+        "title": "PDX Pest Control - Pest Control, Exclusion, Exterminator"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

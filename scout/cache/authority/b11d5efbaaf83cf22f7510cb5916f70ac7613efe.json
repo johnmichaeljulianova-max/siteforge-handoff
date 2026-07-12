@@ -1,0 +1,12 @@
+{
+  "key": "opr:mapquest.com",
+  "at": 1783821961,
+  "data": {
+    "domain": "mapquest.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.52,
+    "referringDomains": 7550,
+    "asOf": "2026-06-01"
+  }
+}

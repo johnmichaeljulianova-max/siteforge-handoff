@@ -1,0 +1,12 @@
+{
+  "key": "opr:puls.com",
+  "at": 1783823615,
+  "data": {
+    "domain": "puls.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 4.02,
+    "referringDomains": 120,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:appliance repair:Las Vegas,Nevada,United States",
+  "at": 1783824757,
+  "data": {
+    "keyword": "appliance repair",
+    "results": [
+      {
+        "url": "https://www.appliancerepairexperts.com/",
+        "title": "Appliance Repair Experts | Appliance Repair Las Vegas"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Small+Appliance+Repair&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Small Appliance Repair in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.mrappliance.com/las-vegas/",
+        "title": "Appliance Repair Service in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.thumbtack.com/nv/las-vegas/appliance-repair",
+        "title": "The 10 Best Appliance Repairers in Las Vegas, NV 2026"
+      },
+      {
+        "url": "https://www.yelp.com/biz/elite-appliance-repair-las-vegas",
+        "title": "ELITE APPLIANCE REPAIR - Updated July 2026"
+      },
+      {
+        "url": "https://www.hellosuper.com/local/nv/las-vegas/appliances",
+        "title": "Same-Day Appliance Repair in Las Vegas, NV"
+      },
+      {
+        "url": "https://www.apcmechanical.com/appliance",
+        "title": "Appliance Service Center Las Vegas"
+      },
+      {
+        "url": "https://911appliancerepairlasvegas.com/",
+        "title": "911 Appliance Repair Las Vegas"
+      },
+      {
+        "url": "https://absoluteapplianceservices.com/",
+        "title": "Absolute Appliance Services | Las Vegas Appliance Repair"
+      },
+      {
+        "url": "https://www.searshomeservices.com/locations/nv/las-vegas/sears-appliance-repair/7501-w-washington",
+        "title": "Appliance Repair Near Me in Las Vegas, NV 89128"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

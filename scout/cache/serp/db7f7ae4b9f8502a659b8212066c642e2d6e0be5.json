@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber auburn:Auburn,Washington,United States",
+  "at": 1783828386,
+  "data": {
+    "keyword": "plumber auburn",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Auburn%2C+WA",
+        "title": "THE BEST 10 PLUMBING IN AUBURN, WA"
+      },
+      {
+        "url": "https://haroldsplumbingnw.com/",
+        "title": "Harold's Plumbing NW – No Fancy Prices…Just an Honest Job!"
+      },
+      {
+        "url": "https://www.rotorooter.com/auburnwa/",
+        "title": "Auburn, WA Plumbing Services | Emergency Plumbers"
+      },
+      {
+        "url": "https://www.beesplumbingandheating.com/service-area/auburn-wa-plumber/",
+        "title": "Auburn Plumber | Plumbing Services"
+      },
+      {
+        "url": "https://allyplumbing.com/auburn-plumbing/",
+        "title": "Auburn Plumber | Water Heater | Drain Cleaning"
+      },
+      {
+        "url": "https://www.thumbtack.com/wa/auburn/plumbing",
+        "title": "Plumbers near Auburn, WA"
+      },
+      {
+        "url": "https://www.facebook.com/PerezPlumbingWA/",
+        "title": "Perez Plumbing | Auburn WA"
+      },
+      {
+        "url": "https://www.boblarsonplumbing.com/areas-we-serve/auburn/",
+        "title": "Reliable Plumbing Services in Auburn, WA"
+      },
+      {
+        "url": "https://hartsservices.com/plumber-auburn/",
+        "title": "Auburn Plumbing"
+      },
+      {
+        "url": "https://pinkysplumbing.com/service-areas/auburn-wa-plumbing-services/",
+        "title": "Auburn, WA Plumbing Services"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

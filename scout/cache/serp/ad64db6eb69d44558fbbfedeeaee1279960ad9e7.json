@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician franklin:Franklin,Tennessee,United States",
+  "at": 1783829094,
+  "data": {
+    "keyword": "electrician franklin",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Franklin%2C+TN",
+        "title": "THE BEST 10 Electricians in FRANKLIN, TN - Updated 2026"
+      },
+      {
+        "url": "https://www.greenwayelectric.biz/franklin",
+        "title": "Electrician in Franklin | Greenway Electric"
+      },
+      {
+        "url": "https://www.facebook.com/groups/426847822712478/posts/1044488670948387/",
+        "title": "Who are recommended residential electricians in Franklin, ..."
+      },
+      {
+        "url": "https://happyhiller.com/locations/franklin/electrical-services/",
+        "title": "Electrical Contractors | Electrician in Franklin, TN"
+      },
+      {
+        "url": "https://www.musiccityelectricians.com/electrician-franklin-tn",
+        "title": "Electrician in Franklin, TN"
+      },
+      {
+        "url": "https://discountelectricalservice.com/franklin-tn-electrician",
+        "title": "Professional Electrician & Panel Services in Franklin, TN"
+      },
+      {
+        "url": "https://www.bbb.org/us/tn/franklin/category/electrician",
+        "title": "Electrician near Franklin, TN"
+      },
+      {
+        "url": "https://www.leecompany.com/location/franklin-tn/electrical/",
+        "title": "Electrical Services & Repairs in Franklin, TN"
+      },
+      {
+        "url": "https://mrelectric.com/franklin",
+        "title": "Electrician Services in Franklin, TN"
+      },
+      {
+        "url": "https://www.leecompany.com/location/franklin-tn/electrical/",
+        "title": "Electrical Services & Repairs in Franklin, TN"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control new york:New York,New York,United States",
+  "at": 1783827907,
+  "data": {
+    "keyword": "pest control new york",
+    "results": [
+      {
+        "url": "https://www.standardpest.com/",
+        "title": "Standard Pest Management: Commercial Pest Control ..."
+      },
+      {
+        "url": "https://advancedexterminating.com/",
+        "title": "Advanced Pest Management: Same-Day Pest Control New ..."
+      },
+      {
+        "url": "https://www.nyc.gov/site/doh/health/health-topics/pests-and-pesticides.page",
+        "title": "Pest Control Information for Building Residents and Tenants"
+      },
+      {
+        "url": "https://nycgopest.com/",
+        "title": "NYC Pest Control | Brooklyn – | Staten Island | Queens | Bronx"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=New+York%2C+NY",
+        "title": "THE BEST 10 PEST CONTROL IN NEW YORK, NY"
+      },
+      {
+        "url": "https://www.westernpest.com/locations/new-york/new-york-city/",
+        "title": "Pest Control and Exterminator Services in New York City, NY"
+      },
+      {
+        "url": "https://www.curbed.com/article/best-exterminators-nyc.html",
+        "title": "The Best Exterminators in New York"
+      },
+      {
+        "url": "https://fox-pest.com/locations/new-york/",
+        "title": "New York Exterminators & Pest Control Services"
+      },
+      {
+        "url": "https://magicexterminating.com/",
+        "title": "Pest Control Exterminators in Manhattan & Queens NY"
+      },
+      {
+        "url": "https://magicexterminating.com/",
+        "title": "Pest Control Exterminators in Manhattan & Queens NY"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

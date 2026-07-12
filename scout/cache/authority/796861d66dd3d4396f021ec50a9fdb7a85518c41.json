@@ -1,0 +1,12 @@
+{
+  "key": "opr:justanswer.com",
+  "at": 1783822947,
+  "data": {
+    "domain": "justanswer.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.1,
+    "referringDomains": 1216,
+    "asOf": "2026-06-01"
+  }
+}

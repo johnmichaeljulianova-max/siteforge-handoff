@@ -1,0 +1,54 @@
+{
+  "key": "serp:ac repair near me:Los Angeles,California,United States",
+  "at": 1783822954,
+  "data": {
+    "keyword": "ac repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Air+Conditioning+Repair&find_loc=Los+Angeles%2C+CA",
+        "title": "TOP 10 BEST Air Conditioning Repair in Los Angeles, CA"
+      },
+      {
+        "url": "https://www.nexgenairandplumbing.com/locations/los-angeles/",
+        "title": "Air Conditioning & Heating Services in Los Angeles - NEXGEN"
+      },
+      {
+        "url": "https://servicegenius.com/air-conditioner/ac-repair/",
+        "title": "AC Repair in Los Angeles | Same-day Service Available"
+      },
+      {
+        "url": "https://www.moeplumbing.com/hvac-services/air-conditioning-repair/",
+        "title": "Air Conditioning Repair in Los Angeles"
+      },
+      {
+        "url": "https://www.totalhomeenvironmental.com/los-angeles-hvac-company",
+        "title": "HVAC Services Los Angeles | Licensed Air Conditioner ..."
+      },
+      {
+        "url": "https://mikediamondservices.com/air-conditioning-services-los-angeles-ca/",
+        "title": "Expert AC Services in Los Angeles, CA | Installation & Repair"
+      },
+      {
+        "url": "https://socalclimatecontrol.com/los-angeles-air-conditioner-conditioning-heater-furnace-service-tuneup-repair-installation/",
+        "title": "SoCal Climate Control & Mechanical, Inc. | Los Angeles"
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/los-angeles-ca?hub=heat-ac",
+        "title": "heating, ventilation, AC near Los Angeles, CA"
+      },
+      {
+        "url": "https://www.universalhvaclosangeles.com/",
+        "title": "Heating and Air Conditioning Repair Services Los Angeles"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/los-angeles/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Los ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:aad.org",
+  "at": 1783824739,
+  "data": {
+    "domain": "aad.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.45,
+    "referringDomains": 8267,
+    "asOf": "2026-06-01"
+  }
+}

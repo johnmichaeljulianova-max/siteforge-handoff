@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician:Los Angeles,California,United States",
+  "at": 1783823054,
+  "data": {
+    "keyword": "electrician",
+    "results": [
+      {
+        "url": "https://powell-electric.com/service-area/los-angeles-county/",
+        "title": "Electrician in Los Angeles County"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Electricians&find_loc=Los+Angeles%2C+CA",
+        "title": "Top 10 Best Electricians Near Los Angeles, California"
+      },
+      {
+        "url": "https://www.indeed.com/q-electrician-l-los-angeles,-ca-jobs.html",
+        "title": "Electrician jobs in Los Angeles, CA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Electrician",
+        "title": "Electrician"
+      },
+      {
+        "url": "https://www.apprenticeship.gov/apprenticeship-occupations/listings?occupationCode=47-2111.00",
+        "title": "Occupation Finder: Electricians | Apprenticeship.gov"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/electrician/los-angeles-ca/",
+        "title": "Top 10 Local Electricians in Los Angeles"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/los-angeles/electricians",
+        "title": "Electricians near Los Angeles, CA"
+      },
+      {
+        "url": "https://mikediamondservices.com/electrician-in-los-angeles-ca/",
+        "title": "#1 Electrician in Los Angeles, CA | 24/7 Electrical Services"
+      },
+      {
+        "url": "http://www.dir.ca.gov/dlse/ecu/electricalTrade.html",
+        "title": "Labor Commissioner's Office Electrician Certification Program"
+      },
+      {
+        "url": "https://www.sjvc.edu/guides/career-guide-electrical-technology/",
+        "title": "Electrician Career Overview and Education Pathways"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:provia.com",
+  "at": 1783823544,
+  "data": {
+    "domain": "provia.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.57,
+    "referringDomains": 228,
+    "asOf": "2026-06-01"
+  }
+}

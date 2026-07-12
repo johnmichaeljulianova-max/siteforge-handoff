@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber boston:Boston,Massachusetts,United States",
+  "at": 1783828103,
+  "data": {
+    "keyword": "plumber boston",
+    "results": [
+      {
+        "url": "https://www.rotorooter.com/boston/",
+        "title": "Plumbing and Drain Cleaning Services in Boston"
+      },
+      {
+        "url": "https://www.bostonstandardplumbing.com/contact-us/emergency-plumbing-service/",
+        "title": "Emergency Plumbing & Drain Services"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Boston%2C+MA",
+        "title": "THE BEST 10 PLUMBING IN BOSTON, MA"
+      },
+      {
+        "url": "https://www.plumbersandgasfitterslocal12.org/en",
+        "title": "Plumbers Local 12 Boston"
+      },
+      {
+        "url": "https://abostonplumber.com/",
+        "title": "Vaughan Plumbing & Heating: Home"
+      },
+      {
+        "url": "https://www.thebostonplumber.com/",
+        "title": "The Boston Plumber"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Plumbing.Boston.MA.-12058.html",
+        "title": "Top-Rated Plumbing Services Experts in Boston, MA"
+      },
+      {
+        "url": "https://www.taskrabbit.com/locations/boston/plumbing",
+        "title": "Plumbers for Hire in Boston"
+      },
+      {
+        "url": "https://www.reddit.com/r/boston/comments/1j0bphx/plumber_recommendations/",
+        "title": "Plumber recommendations? : r/boston"
+      },
+      {
+        "url": "https://bostonsplumber.com/",
+        "title": "Top Boston Plumber Since 2001 - Expert Plumbing & Repairs"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:amazon.com",
+  "at": 1783822190,
+  "data": {
+    "domain": "amazon.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.47,
+    "referringDomains": 318997,
+    "asOf": "2026-06-01"
+  }
+}

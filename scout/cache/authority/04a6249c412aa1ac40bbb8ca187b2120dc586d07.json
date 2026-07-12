@@ -1,0 +1,12 @@
+{
+  "key": "opr:hellosuper.com",
+  "at": 1783823095,
+  "data": {
+    "domain": "hellosuper.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.4,
+    "referringDomains": 61,
+    "asOf": "2026-06-01"
+  }
+}

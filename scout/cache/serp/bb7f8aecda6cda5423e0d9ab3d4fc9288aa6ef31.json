@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician santa clarita:Santa Clarita,California,United States",
+  "at": 1783829472,
+  "data": {
+    "keyword": "electrician santa clarita",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Santa+Clarita%2C+CA",
+        "title": "THE BEST 10 ELECTRICIANS IN SANTA CLARITA, CA"
+      },
+      {
+        "url": "https://www.reddit.com/r/SantaClarita/comments/1bq53z3/recommended_electricians/",
+        "title": "Recommended electricians? : r/SantaClarita"
+      },
+      {
+        "url": "https://www.dougelectric.co/",
+        "title": "Doug Electric | Santa Clarita Electrician"
+      },
+      {
+        "url": "https://www.johnmccrawelectrical.com/",
+        "title": "Santa Clarita Electrician | John K. McCraw Electrical in ..."
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/santa-clarita/electricians",
+        "title": "Electricians near Santa Clarita, CA"
+      },
+      {
+        "url": "https://davidelectricscv.com/",
+        "title": "David Electric LLC | Call Today for Fast and Reliable Service!"
+      },
+      {
+        "url": "https://nextdoor.com/topics/electrician/santa-clarita/ca",
+        "title": "Electrician in Santa Clarita, CA"
+      },
+      {
+        "url": "https://voltaelectricinc.com/electrician-in-santa-clarita/",
+        "title": "Professional Electrician Services in Santa Clarita - Volta Electric"
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/santa-clarita-ca?hub=electrician",
+        "title": "electricians near Santa Clarita, CA"
+      },
+      {
+        "url": "https://www.troutelectricusa.com/cities-we-serve/southern-california/santa-clarita/",
+        "title": "Electrician in Santa Clarita, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

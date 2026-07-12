@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumbers near me:Austin,Texas,United States",
+  "at": 1783823665,
+  "data": {
+    "keyword": "plumbers near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Plumbers+Near+Me&find_loc=Austin%2C+TX",
+        "title": "TOP 10 BEST Plumbers Near Me in Austin, TX"
+      },
+      {
+        "url": "https://www.rotorooter.com/austin/",
+        "title": "Austin, TX Plumbing Services | 24/7 Emergency Help"
+      },
+      {
+        "url": "https://reliantplumbing.com/areas-we-serve/austin/",
+        "title": "Austin Plumbers"
+      },
+      {
+        "url": "https://www.thumbtack.com/tx/austin/plumbers",
+        "title": "The Best Plumbers in Austin, TX"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/austin?hub=plumber",
+        "title": "austin plumbers"
+      },
+      {
+        "url": "https://www.austin-plumber.com/srv-plumbing-repair-austin-tx.html",
+        "title": "Plumbing Repair in Austin, Texas"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/tx/austin/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Austin, TX"
+      },
+      {
+        "url": "https://reliantplumbing.com/areas-we-serve/south-austin/",
+        "title": "South Austin Plumbers"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/plumbing/austin-tx/",
+        "title": "Find 15 Trusted plumbers in Austin"
+      },
+      {
+        "url": "https://www.airtasker.com/us/services/plumbing/austin-tx/",
+        "title": "Find 15 Trusted plumbers in Austin"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

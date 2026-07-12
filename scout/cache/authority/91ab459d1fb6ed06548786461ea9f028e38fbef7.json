@@ -1,0 +1,12 @@
+{
+  "key": "opr:houzz.com",
+  "at": 1783823059,
+  "data": {
+    "domain": "houzz.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.7,
+    "referringDomains": 11822,
+    "asOf": "2026-06-01"
+  }
+}

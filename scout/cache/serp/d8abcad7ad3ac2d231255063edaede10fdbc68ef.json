@@ -1,0 +1,54 @@
+{
+  "key": "serp:furnace repair near me:Portland,Oregon,United States",
+  "at": 1783824545,
+  "data": {
+    "keyword": "furnace repair near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Furnace+Repair&find_loc=Portland%2C+OR",
+        "title": "TOP 10 BEST Furnace Repair in Portland, OR"
+      },
+      {
+        "url": "https://www.portlandheatandac.com/",
+        "title": "Portland Heating & Air Conditioning | Portland, OR"
+      },
+      {
+        "url": "https://www.atempheating.com/heating/furnace-repair",
+        "title": "Furnace Repair Portland, OR | 24/7 Emergency"
+      },
+      {
+        "url": "https://www.aireserv.com/locations/oregon/portland/furnace-repair/",
+        "title": "Local Furnace Repair in Portland, Oregon"
+      },
+      {
+        "url": "https://www.trane.com/residential/en/find-a-dealer/oregon/portland/",
+        "title": "Find an HVAC Dealer Near Me in Portland, Oregon"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/or/portland/hvac.htm",
+        "title": "Top 10 Best Heating and air conditioning pros in Portland ..."
+      },
+      {
+        "url": "https://precisionheatingco.com/portland-heating-cooling/",
+        "title": "Portland Heating & Cooling"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Portland.OR.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Portland, OR"
+      },
+      {
+        "url": "https://www.consumeraffairs.com/homeowners/hvac-repair-portland.html",
+        "title": "10 Best HVAC Companies in Portland of 2026"
+      },
+      {
+        "url": "https://www.centralairpdx.com/emergency-hvac-repair-portland/",
+        "title": "Emergency HVAC Repair in Portland, Oregon"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

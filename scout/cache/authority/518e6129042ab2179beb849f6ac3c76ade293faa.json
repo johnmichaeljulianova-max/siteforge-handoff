@@ -1,0 +1,12 @@
+{
+  "key": "opr:delair.com",
+  "at": 1783827824,
+  "data": {
+    "domain": "delair.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.11,
+    "referringDomains": 74,
+    "asOf": "2026-06-01"
+  }
+}

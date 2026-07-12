@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber la mesa:La Mesa,California,United States",
+  "at": 1783829283,
+  "data": {
+    "keyword": "plumber la mesa",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=La+Mesa%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN LA MESA, CA"
+      },
+      {
+        "url": "https://pipepatrolplumbing.com/la-mesa/",
+        "title": "Pipe Patrol Plumbers & Drains of La Mesa"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/la-mesa/category/plumber",
+        "title": "Plumber near La Mesa, CA"
+      },
+      {
+        "url": "https://www.andersonplumbingheatingandair.com/service-areas/la-mesa/",
+        "title": "Expert Plumbers & HVAC in La Mesa | Call Anderson Today"
+      },
+      {
+        "url": "https://www.billhowe.com/resources/la-mesa-plumber/",
+        "title": "Emergency 24/7 Plumbing Services in La Mesa, CA"
+      },
+      {
+        "url": "https://homewerx.ai/locations/la-mesa",
+        "title": "Plumber in La Mesa | Homewerx Intelligent Plumbing"
+      },
+      {
+        "url": "https://www.rotorooter.com/lamesaca/",
+        "title": "La Mesa Plumbers Near You"
+      },
+      {
+        "url": "https://www.pipedreamplumbersca.com/locations/la-mesa/",
+        "title": "Plumber in La Mesa, CA | Same-Day Service"
+      },
+      {
+        "url": "https://homeguide.com/ca/la-mesa/plumbers/",
+        "title": "The 10 Best Plumbers in La Mesa, CA (with Free Quotes)"
+      },
+      {
+        "url": "https://www.craigslist.org/search/city/la-mesa-ca?hub=plumber",
+        "title": "plumbers near La Mesa, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

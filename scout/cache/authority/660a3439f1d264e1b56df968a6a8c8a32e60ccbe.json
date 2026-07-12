@@ -1,0 +1,12 @@
+{
+  "key": "opr:snwa.com",
+  "at": 1783821276,
+  "data": {
+    "domain": "snwa.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.67,
+    "referringDomains": 349,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber knoxville:Knoxville,Tennessee,United States",
+  "at": 1783827889,
+  "data": {
+    "keyword": "plumber knoxville",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Knoxville/comments/1795n0w/plumbers/",
+        "title": "Plumbers? : r/Knoxville"
+      },
+      {
+        "url": "https://www.scottsplumbing.net/",
+        "title": "Commercial and Residential Plumbing Services Knoxville, TN"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Knoxville%2C+TN",
+        "title": "THE BEST 10 PLUMBING IN KNOXVILLE, TN"
+      },
+      {
+        "url": "https://cedarbluffplumbing.com/",
+        "title": "Cedar Bluff Plumbing: Home"
+      },
+      {
+        "url": "https://www.tnstandard.com/",
+        "title": "Tennessee Standard Plumbing: Plumbers in Knoxville, TN ..."
+      },
+      {
+        "url": "https://www.facebook.com/bestplumberknox/",
+        "title": "Best Plumber | Knoxville TN"
+      },
+      {
+        "url": "https://happyhiller.com/locations/knoxville/plumbing-services/",
+        "title": "Plumbers in Knoxville, TN - Repair, Installation & Inspection"
+      },
+      {
+        "url": "https://winklesplumbing.com/",
+        "title": "Plumbing Services in Knoxville, TN | Repairs and Installation"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/tn/knoxville/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Knoxville, TN"
+      },
+      {
+        "url": "https://knoxvillecommercialplumbing.com/",
+        "title": "Northwest Plumbing - Knoxville"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

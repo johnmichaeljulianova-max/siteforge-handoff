@@ -1,0 +1,12 @@
+{
+  "key": "opr:terminix.com",
+  "at": 1783821125,
+  "data": {
+    "domain": "terminix.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 6.49,
+    "referringDomains": 777,
+    "asOf": "2026-06-01"
+  }
+}

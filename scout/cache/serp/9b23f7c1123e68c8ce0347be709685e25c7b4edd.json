@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control services:San Diego,California,United States",
+  "at": 1783823239,
+  "data": {
+    "keyword": "pest control services",
+    "results": [
+      {
+        "url": "https://www.clarkpest.com/locations/san-diego-ca",
+        "title": "Exterminator & Pest Control San Diego CA"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control+Companies&find_loc=San+Diego%2C+CA",
+        "title": "TOP 10 BEST Pest Control Companies in San Diego, CA"
+      },
+      {
+        "url": "https://thrasherpest.com/",
+        "title": "Same-Day Pest Control San Diego, CA Thrasher Pest Control"
+      },
+      {
+        "url": "https://harborpest.com/",
+        "title": "Harbor Pest Control | Local Pest Experts Since ... - San Diego"
+      },
+      {
+        "url": "https://license-to-kill.com/",
+        "title": "Pest Control San Diego | Local Family-Owned San Diego ..."
+      },
+      {
+        "url": "https://missionpestcontrol.com/",
+        "title": "Mission Pest Control: Pest Control San Diego"
+      },
+      {
+        "url": "https://www.americanpestcontrolinc.com/",
+        "title": "American Pest Control | San Diego, CA"
+      },
+      {
+        "url": "https://www.bbb.org/us/ca/san-diego/category/pest-control",
+        "title": "Pest Control Services near San Diego, CA"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-san-diego-ca/",
+        "title": "Best Pest Control Companies In San Diego, CA"
+      },
+      {
+        "url": "https://joshuaspestcontrol.com/locations/san-diego/",
+        "title": "The Pest Control Experts of San Diego"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

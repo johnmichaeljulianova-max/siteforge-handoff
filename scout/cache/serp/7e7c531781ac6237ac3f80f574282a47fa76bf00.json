@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac close to me:Kansas City,Missouri,United States",
+  "at": 1783825374,
+  "data": {
+    "keyword": "hvac close to me",
+    "results": [
+      {
+        "url": "https://www.midwestheating.com/",
+        "title": "Heating, Cooling & Plumbing in Kansas City, MO | Midwest ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=hvac&find_loc=Kansas+City%2C+MO",
+        "title": "THE BEST 10 Heating & Air Conditioning/HVAC in ..."
+      },
+      {
+        "url": "https://kansascityhvac.com/",
+        "title": "On the Spot Heating and Cooling: Home"
+      },
+      {
+        "url": "https://summithckc.com/",
+        "title": "Summit Heating, Cooling & Plumbing: HVAC & Plumbing ..."
+      },
+      {
+        "url": "https://www.reddit.com/r/kansascity/comments/159fr7x/hvac_repair_companies_around_kcmo/",
+        "title": "HVAC Repair Companies Around KCMO : r/kansascity"
+      },
+      {
+        "url": "https://bucknershc.com/",
+        "title": "HVAC & Plumbing Services in Kansas City, MO | Buckner's"
+      },
+      {
+        "url": "https://www.climatecontrolkc.com/",
+        "title": "Kansas City Heating, Cooling & Plumbing Services | Climate ..."
+      },
+      {
+        "url": "https://www.topnotchheatingandair.com/",
+        "title": "Top Notch Heating, Cooling & Plumbing of Kansas City"
+      },
+      {
+        "url": "https://www.citywideheatingandcooling.com/",
+        "title": "Kansas City Furnace Repair | Install | Air Conditioner Repair ..."
+      },
+      {
+        "url": "https://www.blueheatingandcooling.com/",
+        "title": "Blue Heating and Cooling: Kansas City HVAC Specialists"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

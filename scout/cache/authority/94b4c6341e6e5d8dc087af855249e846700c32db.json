@@ -1,0 +1,12 @@
+{
+  "key": "opr:groupon.com",
+  "at": 1783821125,
+  "data": {
+    "domain": "groupon.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.42,
+    "referringDomains": 5190,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:ny.gov",
+  "at": 1783823403,
+  "data": {
+    "domain": "ny.gov",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.04,
+    "referringDomains": 31389,
+    "asOf": "2026-06-01"
+  }
+}

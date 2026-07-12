@@ -1,0 +1,54 @@
+{
+  "key": "serp:furnace repair:Houston,Texas,United States",
+  "at": 1783825109,
+  "data": {
+    "keyword": "furnace repair",
+    "results": [
+      {
+        "url": "https://www.northwindac.com/heating-services/heater-repair-houston/",
+        "title": "Furnace Repair in West Houston & Northwest Houston, TX"
+      },
+      {
+        "url": "https://www.abacusplumbing.net/heating/",
+        "title": "Heating Company Heater Repair Houston TX 713-766-3833"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Ac+Repair&find_loc=Houston%2C+TX",
+        "title": "TOP 10 BEST Ac Repair in Houston, TX - Updated 2026"
+      },
+      {
+        "url": "https://villageplumbing.com/heating-services/",
+        "title": "Heating Services in Houston, TX"
+      },
+      {
+        "url": "https://www.homedepot.com/services/l/tx/houston/heating-air-conditioning-repair/673dcc2c8",
+        "title": "Heating and Air Conditioning Repair in Houston, TX"
+      },
+      {
+        "url": "https://www.onehourheatandair.com/houston/",
+        "title": "Fast & Reliable HVAC Services in Houston"
+      },
+      {
+        "url": "https://www.diamondcertified.org/heating-air-conditioning/tx/harris-county/",
+        "title": "Top Rated Heating & Air Conditioning Contractors for ..."
+      },
+      {
+        "url": "https://www.airhoustonmechanical.com/locations/houston/furnace-repair-houston/",
+        "title": "Furnace Repair in Houston, TX"
+      },
+      {
+        "url": "https://txcoolingandheating.com/heating-services-houston-tx/",
+        "title": "Heating Services Houston, TX | Furnace Repair Cypress, TX"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Houston.TX.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Houston, TX"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

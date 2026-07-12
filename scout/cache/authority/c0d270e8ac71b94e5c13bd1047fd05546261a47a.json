@@ -1,0 +1,12 @@
+{
+  "key": "opr:oregonstate.edu",
+  "at": 1783824539,
+  "data": {
+    "domain": "oregonstate.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.63,
+    "referringDomains": 13969,
+    "asOf": "2026-06-01"
+  }
+}

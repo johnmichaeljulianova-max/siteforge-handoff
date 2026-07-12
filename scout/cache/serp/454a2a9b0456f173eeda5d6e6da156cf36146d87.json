@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician near me:Boston,Massachusetts,United States",
+  "at": 1783823921,
+  "data": {
+    "keyword": "electrician near me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Boston%2C+MA+02132",
+        "title": "THE BEST 10 ELECTRICIANS NEAR BOSTON, MA 02132"
+      },
+      {
+        "url": "https://www.thumbtack.com/ma/boston/electricians",
+        "title": "The 10 Best Electricians in Boston, MA (with Free Estimates)"
+      },
+      {
+        "url": "https://fenwaykenmoreelectrical.com/",
+        "title": "Fenway Kenmore Electrical - Boston Electrician"
+      },
+      {
+        "url": "https://www.taskrabbit.com/locations/boston/electrical-work",
+        "title": "Professional Electrical Services in Boston | Taskrabbit"
+      },
+      {
+        "url": "https://www.bbb.org/us/ma/boston/category/electrician",
+        "title": "Electrician near Boston, MA"
+      },
+      {
+        "url": "https://www.kuhlmanelectricalservices.com/service-areas/boston-ma",
+        "title": "Electrician in Boston, MA | 1700+ 5-Star Google Reviews"
+      },
+      {
+        "url": "https://www.homelightboston.com/",
+        "title": "Homelight Boston: Electrical Service and Maintenance in Boston"
+      },
+      {
+        "url": "https://paulmacrina.com/communities-we-serve/boston/",
+        "title": "Trusted Boston Electricians | Paul Macrina ..."
+      },
+      {
+        "url": "https://bostonelectrician.org/",
+        "title": "MJ Electrical Services: Boston, Massachusetts Electrician ..."
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Electrical.Boston.MA.-12026.html",
+        "title": "Top-Rated Electrical Services Experts in Boston, MA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

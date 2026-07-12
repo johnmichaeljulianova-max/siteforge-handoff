@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Seattle,Washington,United States",
+  "at": 1783823573,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://axiompest.com/locations/washington/seattle/",
+        "title": "Pest Control in Seattle, WA"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Seattle%2C+WA",
+        "title": "THE BEST 10 PEST CONTROL IN SEATTLE, WA"
+      },
+      {
+        "url": "https://www.orkin.com/locations/washington-wa/seattle-pest-control",
+        "title": "Seattle, WA Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://greencitypestcontrol.com/pest-control-services-seattle-washington-98134/",
+        "title": "Pest Control Services Seattle Washington 98134"
+      },
+      {
+        "url": "https://www.westernexterminator.com/local-branches/washington/seattle",
+        "title": "Pest control and exterminators in Seattle, WA"
+      },
+      {
+        "url": "https://aptivepestcontrol.com/locations/washington-wa/seattle-pest-control/",
+        "title": "Seattle, WA Pest Control Services & Prevention"
+      },
+      {
+        "url": "https://www.cascadepest.com/service-area/pest-rodent-control-seattle-wa/",
+        "title": "Seattle Pest and Rodent Control Services"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/seattle/pest-control.htm",
+        "title": "Top 10 Best Pest control specialists in Seattle, WA"
+      },
+      {
+        "url": "https://parkerecopestcontrol.com/",
+        "title": "Parker Eco Pest Control - Seattle"
+      },
+      {
+        "url": "https://www.eaglepesteliminators.com/pest-control/seattle/",
+        "title": "Seattle Pest Control – Eco-Friendly Exterminators"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

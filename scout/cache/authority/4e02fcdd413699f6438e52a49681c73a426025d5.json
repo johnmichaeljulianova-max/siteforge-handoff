@@ -1,0 +1,12 @@
+{
+  "key": "opr:myregisteredsite.com",
+  "at": 1783825423,
+  "data": {
+    "domain": "myregisteredsite.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.73,
+    "referringDomains": 745,
+    "asOf": "2026-06-01"
+  }
+}

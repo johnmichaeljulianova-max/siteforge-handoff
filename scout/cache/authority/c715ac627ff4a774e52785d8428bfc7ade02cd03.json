@@ -1,0 +1,12 @@
+{
+  "key": "opr:walthamservices.com",
+  "at": 1783823866,
+  "data": {
+    "domain": "walthamservices.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.5,
+    "referringDomains": 42,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:batzner.com",
+  "at": 1783818454,
+  "data": {
+    "domain": "batzner.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.82,
+    "referringDomains": 38,
+    "asOf": "2026-06-01"
+  }
+}

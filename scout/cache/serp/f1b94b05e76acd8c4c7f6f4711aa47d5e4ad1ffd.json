@@ -1,0 +1,54 @@
+{
+  "key": "serp:bosch dishwasher repair:Atlanta,Georgia,United States",
+  "at": 1783824194,
+  "data": {
+    "keyword": "bosch dishwasher repair",
+    "results": [
+      {
+        "url": "https://www.bosch-home.com/us/owner-support/book-a-service",
+        "title": "Servicer Finder"
+      },
+      {
+        "url": "https://www.bosch-home.com/us/owner-support/repair-service",
+        "title": "Repair Service for large home appliances"
+      },
+      {
+        "url": "https://appliancecareofatlanta.com/brands/bosch-appliance/",
+        "title": "Bosch Appliance Repair in Atlanta"
+      },
+      {
+        "url": "https://dp-appliance.com/brands/bosch-repair",
+        "title": "Same-Day Bosch Repair SC | (864) 547-6666"
+      },
+      {
+        "url": "https://ultrafix.com/brand/bosch",
+        "title": "Bosch Appliance Repair Services"
+      },
+      {
+        "url": "https://www.appliancespro.net/brand/bosch",
+        "title": "Bosch Appliance Repair in Atlanta, GA | Same-Day Service"
+      },
+      {
+        "url": "https://www.bosch-home.com/us/owner-support/technicians",
+        "title": "Bosch Technicians | Owner Support"
+      },
+      {
+        "url": "https://www.alansyllc.com/jacksonville/brands/bosch",
+        "title": "Bosch appliance repair in Jacksonville, FL"
+      },
+      {
+        "url": "https://premierappliancesandiego.com/bosch-repair-san-diego",
+        "title": "Bosch Appliance Repair San Diego"
+      },
+      {
+        "url": "https://www.adamsappliancerepairokc.com/bosch-appliance-repair",
+        "title": "Bosch Appliance Repair Oklahoma City OK"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

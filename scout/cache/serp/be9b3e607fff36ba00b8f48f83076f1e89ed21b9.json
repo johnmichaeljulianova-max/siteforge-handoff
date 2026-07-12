@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Salt Lake City,Utah,United States",
+  "at": 1783823400,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Salt+Lake+City%2C+UT",
+        "title": "THE BEST 10 PEST CONTROL IN SALT LAKE CITY, UT"
+      },
+      {
+        "url": "https://moxieservices.com/locations/salt-lake-city/",
+        "title": "Salt Lake City Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.pestproutah.com/",
+        "title": "Pest Pro Pest Control: Salt Lake City Pest Control"
+      },
+      {
+        "url": "https://www.reddit.com/r/SaltLakeCity/comments/gisvvo/diy_pest_control_for_salt_lake_county/",
+        "title": "DIY Pest Control for Salt Lake County : r/SaltLakeCity"
+      },
+      {
+        "url": "https://www.greenixpc.com/service-areas/utah/salt-lake-city",
+        "title": "Pest Control Salt Lake City"
+      },
+      {
+        "url": "https://senske.com/salt-lake-city-pest-control/",
+        "title": "Pest Control Service in Salt Lake City, UT"
+      },
+      {
+        "url": "https://www.mybugbully.com/",
+        "title": "Salt Lake Pest Control"
+      },
+      {
+        "url": "https://aptivepestcontrol.com/locations/utah-ut/salt-lake-city-pest-control/",
+        "title": "Salt Lake City, UT Pest Control & Prevention"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Salt_Lake_City.UT.-12057.html",
+        "title": "Find Pest control specialists in Salt Lake City - HomeAdvisor"
+      },
+      {
+        "url": "https://www.epa.gov/safepestcontrol/tips-selecting-pest-control-service",
+        "title": "Tips for Selecting a Pest Control Service"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

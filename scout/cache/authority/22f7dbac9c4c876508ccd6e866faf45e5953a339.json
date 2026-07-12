@@ -1,0 +1,12 @@
+{
+  "key": "opr:bugzero.com",
+  "at": 1783828935,
+  "data": {
+    "domain": "bugzero.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.62,
+    "referringDomains": 19,
+    "asOf": "2026-06-01"
+  }
+}

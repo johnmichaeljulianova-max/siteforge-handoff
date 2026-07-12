@@ -1,0 +1,12 @@
+{
+  "key": "opr:timos.com",
+  "at": 1783828495,
+  "data": {
+    "domain": "timos.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.87,
+    "referringDomains": 4,
+    "asOf": "2026-06-01"
+  }
+}

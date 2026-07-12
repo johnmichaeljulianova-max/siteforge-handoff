@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber lynnwood:Lynnwood,Washington,United States",
+  "at": 1783829038,
+  "data": {
+    "keyword": "plumber lynnwood",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Lynnwood%2C+WA",
+        "title": "THE BEST 10 Plumbing in LYNNWOOD, WA"
+      },
+      {
+        "url": "https://www.reddit.com/r/LynnwoodWA/comments/1hd07h3/local_plumber_recommendations/",
+        "title": "Local plumber recommendations? : r/LynnwoodWA"
+      },
+      {
+        "url": "https://www.rotorooter.com/lynnwoodwa/",
+        "title": "Lynnwood Plumbers | Emergency Plumbing Service"
+      },
+      {
+        "url": "https://parisplumbinginc.com/",
+        "title": "Plumber Lynnwood, WA | Paris Plumbing Inc."
+      },
+      {
+        "url": "https://abvplumbing.com/plumber-in-lynnwood-wa/",
+        "title": "Plumber in Lynnwood, WA"
+      },
+      {
+        "url": "https://www.beesplumbingandheating.com/service-area/lynnwood-wa-plumber/",
+        "title": "Lynnwood Plumber | Plumbing Services"
+      },
+      {
+        "url": "https://hartsservices.com/plumber-lynnwood/",
+        "title": "Plumber Lynnwood, WA - Harts"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/wa/lynnwood/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Lynnwood, WA"
+      },
+      {
+        "url": "https://www.donerightplumber.com/",
+        "title": "Done Right Plumbing | Lynnwood Plumber & Trenchless ..."
+      },
+      {
+        "url": "https://allyplumbing.com/lynnwood-plumbing/",
+        "title": "Lynnwood Plumber | Water Heater | Drain Cleaning"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

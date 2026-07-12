@@ -1,0 +1,12 @@
+{
+  "key": "opr:lattc.edu",
+  "at": 1783822960,
+  "data": {
+    "domain": "lattc.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 5.66,
+    "referringDomains": 244,
+    "asOf": "2026-06-01"
+  }
+}

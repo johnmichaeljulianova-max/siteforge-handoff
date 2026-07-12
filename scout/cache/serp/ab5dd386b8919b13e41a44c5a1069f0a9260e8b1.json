@@ -1,0 +1,54 @@
+{
+  "key": "serp:hvac close to me:Las Vegas,Nevada,United States",
+  "at": 1783824733,
+  "data": {
+    "keyword": "hvac close to me",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?find_desc=Heating+%26+Air+Conditioning%2Fhvac&find_loc=Las+Vegas%2C+NV",
+        "title": "TOP 10 BEST Heating & Air Conditioning/Hvac in Las ..."
+      },
+      {
+        "url": "https://www.onehourheatandair.com/las-vegas/",
+        "title": "Las Vegas AC Repair & HVAC Services | One Hour®"
+      },
+      {
+        "url": "https://www.goettl.com/location/las-vegas-nevada/",
+        "title": "Goettl Las Vegas | Your Home Comfort Experts ..."
+      },
+      {
+        "url": "https://airsupplyinclv.com/",
+        "title": "HVAC Services in Las Vegas & Henderson | Air Supply Inc."
+      },
+      {
+        "url": "https://www.eliteheatingandacrepair.com/",
+        "title": "AC Repair Las Vegas - AC Service | Elite Air Conditioning"
+      },
+      {
+        "url": "https://www.sunrisehvac.com/service-areas/north-las-vegas/",
+        "title": "Pro Plumbing and HVAC Services in North Las Vegas"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Air-Conditioning.Las_Vegas.NV.-12002.html",
+        "title": "Top-Rated Air Conditioning Services Experts in Las Vegas ..."
+      },
+      {
+        "url": "https://www.mrcoolaclv.com/",
+        "title": "Mr. Cool Heating & Air Conditioning"
+      },
+      {
+        "url": "https://nrs.vegas/hvac-services",
+        "title": "Las Vegas 24/7 HVAC Services"
+      },
+      {
+        "url": "https://simplyairconditioningandheating.com/",
+        "title": "Simply Cooling, Heating & Plumbing: Las Vegas Air ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

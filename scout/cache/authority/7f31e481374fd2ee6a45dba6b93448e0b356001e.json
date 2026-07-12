@@ -1,0 +1,12 @@
+{
+  "key": "opr:geckogarage.com",
+  "at": 1783827953,
+  "data": {
+    "domain": "geckogarage.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.5,
+    "referringDomains": 9,
+    "asOf": "2026-06-01"
+  }
+}

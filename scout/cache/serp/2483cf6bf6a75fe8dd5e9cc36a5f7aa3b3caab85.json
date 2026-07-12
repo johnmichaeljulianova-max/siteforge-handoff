@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control dallas:Dallas,Texas,United States",
+  "at": 1783827900,
+  "data": {
+    "keyword": "pest control dallas",
+    "results": [
+      {
+        "url": "https://www.orkin.com/locations/texas-tx/dallas-pest-control",
+        "title": "Dallas, TX Pest Control: Bed Bug & Termite Treatment"
+      },
+      {
+        "url": "https://pestdefense.com/dallas/",
+        "title": "Pest Control Dallas, TX"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Dallas%2C+TX",
+        "title": "THE BEST 10 PEST CONTROL IN DALLAS, TX"
+      },
+      {
+        "url": "https://www.dynastypest.com/",
+        "title": "Dynasty Pest Control | DFW Pest Control | Exterminator in Dallas"
+      },
+      {
+        "url": "https://axiompest.com/locations/texas/dallas/",
+        "title": "Pest Control in Dallas, TX"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-dallas-tx/",
+        "title": "Best Pest Control Companies In Dallas, TX"
+      },
+      {
+        "url": "https://ecosafepest.com/",
+        "title": "Eco-Safe Pest Control"
+      },
+      {
+        "url": "https://www.pestcontroldallastx.com/",
+        "title": "Pest Management of Texas, Inc. Dallas TX"
+      },
+      {
+        "url": "https://berretthomeservices.com/dfw-texas/",
+        "title": "Pest Control, HVAC & Plumbing Services - Dallas, TX"
+      },
+      {
+        "url": "https://www.safehavenpest.com/",
+        "title": "SafeHaven Pest Control: Pest Control Exterminators in Dallas"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

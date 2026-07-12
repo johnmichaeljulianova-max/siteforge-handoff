@@ -1,0 +1,12 @@
+{
+  "key": "opr:bens.plumbing",
+  "at": 1783823516,
+  "data": {
+    "domain": "bens.plumbing",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.4,
+    "referringDomains": 70,
+    "asOf": "2026-06-01"
+  }
+}

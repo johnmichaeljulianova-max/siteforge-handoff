@@ -1,0 +1,12 @@
+{
+  "key": "opr:whirlpool.com",
+  "at": 1783823595,
+  "data": {
+    "domain": "whirlpool.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 7.4,
+    "referringDomains": 1628,
+    "asOf": "2026-06-01"
+  }
+}

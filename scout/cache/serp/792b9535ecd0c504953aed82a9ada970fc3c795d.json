@@ -1,0 +1,54 @@
+{
+  "key": "serp:garage door repair franklin:Franklin,Tennessee,United States",
+  "at": 1783829508,
+  "data": {
+    "keyword": "garage door repair franklin",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=garage_door_services&find_loc=Franklin%2C+TN",
+        "title": "THE BEST 10 GARAGE DOOR SERVICES IN FRANKLIN, TN"
+      },
+      {
+        "url": "https://a1garage.com/franklin-tn/",
+        "title": "Garage Door Repair Franklin TN"
+      },
+      {
+        "url": "https://garagedoorstn.com/reviews/city/franklin",
+        "title": "Garage Door Repair Reviews in Franklin, TN"
+      },
+      {
+        "url": "https://www.leecompany.com/location/franklin-tn/garage-door-services/",
+        "title": "Garage Door Repair | Franklin, TN"
+      },
+      {
+        "url": "https://franklindooranddock.com/",
+        "title": "Franklin Door & Dock: Garage Door Franklin TN | Installation ..."
+      },
+      {
+        "url": "https://www.all4seasonsgarages.com/nashville/garage-doors-franklin-tn/",
+        "title": "Garage Doors Franklin TN"
+      },
+      {
+        "url": "https://www.franklingaragedoorstn.com/",
+        "title": "Franklin Garage Doors: Professional Garage Door Repairs"
+      },
+      {
+        "url": "https://www.franklinoverheaddoorllc.com/",
+        "title": "Franklin Overhead Door LLC: Home"
+      },
+      {
+        "url": "https://watkinsgaragedoorservice.com/",
+        "title": "Watkins Garage Door Service"
+      },
+      {
+        "url": "https://watkinsgaragedoorservice.com/",
+        "title": "Watkins Garage Door Service"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

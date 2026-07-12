@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control near me:Tampa,Florida,United States",
+  "at": 1783821231,
+  "data": {
+    "keyword": "pest control near me",
+    "results": [
+      {
+        "url": "https://pestdefense.com/tampa/",
+        "title": "Pest Control Tampa, Florida"
+      },
+      {
+        "url": "https://www.tampapestcontrolexperts.com/",
+        "title": "Tampa Pest Control | $29.99 Monthly* | (813) 544-0963"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=pest_control&find_loc=Tampa%2C+FL",
+        "title": "THE BEST 10 PEST CONTROL IN TAMPA, FL"
+      },
+      {
+        "url": "https://www.orkin.com/locations/florida-fl/tampa-pest-control/branch-128",
+        "title": "Pest Control Near Me: Tampa, FL Exterminator - Branch 128"
+      },
+      {
+        "url": "https://www.turnerpest.com/pest-control/tampa/",
+        "title": "Affordable Tampa Pest Control Services"
+      },
+      {
+        "url": "https://greenworkslawnandpest.com/pest-control-tampa-fl/",
+        "title": "Trusted Pest Control in Tampa, FL"
+      },
+      {
+        "url": "https://www.hughes-exterminators.com/florida/tampa-service-center",
+        "title": "Tampa Service Center"
+      },
+      {
+        "url": "https://www.spidexx.com/location/tampa-fl",
+        "title": "Pest Control Services & Inspections in Tampa, FL"
+      },
+      {
+        "url": "https://www.forbes.com/home-improvement/pest-control/local-exterminators/pest-control-companies-tampa-bay-fl/",
+        "title": "Best Pest Control Companies In Tampa Bay, Florida"
+      },
+      {
+        "url": "https://www.bestpestmanagement.com/",
+        "title": "Pest Control | Tampa, FL | Best Termite & Pest Control, Inc."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

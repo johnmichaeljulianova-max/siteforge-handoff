@@ -1,0 +1,12 @@
+{
+  "key": "opr:lowes.com",
+  "at": 1783820997,
+  "data": {
+    "domain": "lowes.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.49,
+    "referringDomains": 8561,
+    "asOf": "2026-06-01"
+  }
+}

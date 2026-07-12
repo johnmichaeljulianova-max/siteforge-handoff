@@ -1,0 +1,12 @@
+{
+  "key": "opr:uh.edu",
+  "at": 1783825117,
+  "data": {
+    "domain": "uh.edu",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.44,
+    "referringDomains": 8203,
+    "asOf": "2026-06-01"
+  }
+}

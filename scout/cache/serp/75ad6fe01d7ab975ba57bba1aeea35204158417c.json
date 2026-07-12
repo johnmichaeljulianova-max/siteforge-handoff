@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber fullerton:Fullerton,California,United States",
+  "at": 1783829759,
+  "data": {
+    "keyword": "plumber fullerton",
+    "results": [
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Fullerton%2C+CA",
+        "title": "THE BEST 10 PLUMBING IN FULLERTON, CA"
+      },
+      {
+        "url": "https://www.barkerandsonsplumbing.com/city/fullerton-ca-plumber/",
+        "title": "Fullerton CA Emergency Plumber 👨‍"
+      },
+      {
+        "url": "https://www.rotorooter.com/fullertonca/",
+        "title": "24/7 Emergency Plumbing in Fullerton, CA"
+      },
+      {
+        "url": "https://www.thumbtack.com/ca/fullerton/plumbing",
+        "title": "Plumbers near Fullerton, CA"
+      },
+      {
+        "url": "https://innovativeplumbers.com/",
+        "title": "Fullerton Plumber Innovative Sewer & Scope Plumbing ..."
+      },
+      {
+        "url": "https://www.pennineplumbing.com/service-areas/fullerton-plumbers/",
+        "title": "Property Management Plumbing | Fullerton Plumbers"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ca/fullerton/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Fullerton, CA"
+      },
+      {
+        "url": "https://scalplumbing.com/fullerton/",
+        "title": "Plumber in Fullerton, CA | SoCal Plumbing & Rooter — 5.0 ..."
+      },
+      {
+        "url": "https://www.scottenglishplumbing.net/service-area/plumber-in-fullerton",
+        "title": "Fullerton Plumbing, Drain Cleaning & Sewer Services"
+      },
+      {
+        "url": "https://nextdoor.com/topics/plumber/fullerton/ca",
+        "title": "Plumber in Fullerton, CA"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

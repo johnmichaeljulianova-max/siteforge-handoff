@@ -1,0 +1,12 @@
+{
+  "key": "opr:beaconplumbing.net",
+  "at": 1783823518,
+  "data": {
+    "domain": "beaconplumbing.net",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.59,
+    "referringDomains": 52,
+    "asOf": "2026-06-01"
+  }
+}

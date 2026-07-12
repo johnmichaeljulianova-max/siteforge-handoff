@@ -1,0 +1,12 @@
+{
+  "key": "opr:millsair.com",
+  "at": 1783827825,
+  "data": {
+    "domain": "millsair.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.03,
+    "referringDomains": 7,
+    "asOf": "2026-06-01"
+  }
+}

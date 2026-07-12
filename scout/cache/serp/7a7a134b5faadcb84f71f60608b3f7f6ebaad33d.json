@@ -1,0 +1,54 @@
+{
+  "key": "serp:plumber syracuse:Syracuse,New York,United States",
+  "at": 1783829065,
+  "data": {
+    "keyword": "plumber syracuse",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Syracuse/comments/1hswz38/plumber_recommendations/",
+        "title": "Plumber recommendations : r/Syracuse"
+      },
+      {
+        "url": "https://potter-perrone.com/",
+        "title": "Potter Heating & Air Conditioning-Perrone Plumbing: Plumber ..."
+      },
+      {
+        "url": "https://www.dbrplumbing.com/",
+        "title": "Professional Plumbing Services | Syracuse, NY | DBR ..."
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=plumbing&find_loc=Syracuse%2C+NY",
+        "title": "THE BEST 10 Plumbing in SYRACUSE, NY - Updated 2026"
+      },
+      {
+        "url": "https://www.angi.com/companylist/us/ny/syracuse/plumbing.htm",
+        "title": "Top 10 Best Plumbers in Syracuse, NY"
+      },
+      {
+        "url": "https://onondaga.gov/wep/plumbingcontrol/plumbing-plumberlist/",
+        "title": "Master List of Plumbers - Water Environment Protection"
+      },
+      {
+        "url": "https://www.craigslist.org/search/area/syracuse?hub=plumber",
+        "title": "syracuse plumbers"
+      },
+      {
+        "url": "https://www.rotorooter.com/syracuseny/",
+        "title": "Emergency Plumbing & Drain Services in Syracuse, NY"
+      },
+      {
+        "url": "https://www.plumbersinsyracuseny.com/",
+        "title": "Peterson Plumbing and Heating: Plumbers Near Syracuse NY"
+      },
+      {
+        "url": "https://www.rudyplumbing.com/",
+        "title": "Rudy Plumbing"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

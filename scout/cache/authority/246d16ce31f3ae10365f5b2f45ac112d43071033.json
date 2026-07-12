@@ -1,0 +1,12 @@
+{
+  "key": "opr:bugco.org",
+  "at": 1783824021,
+  "data": {
+    "domain": "bugco.org",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.41,
+    "referringDomains": 24,
+    "asOf": "2026-06-01"
+  }
+}

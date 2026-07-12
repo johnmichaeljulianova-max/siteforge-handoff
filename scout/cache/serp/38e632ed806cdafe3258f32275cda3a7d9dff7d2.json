@@ -1,0 +1,54 @@
+{
+  "key": "serp:pest control:Boston,Massachusetts,United States",
+  "at": 1783823872,
+  "data": {
+    "keyword": "pest control",
+    "results": [
+      {
+        "url": "https://fox-pest.com/locations/massachusetts/boston/",
+        "title": "Boston, MA Pest Control & Extermination Services"
+      },
+      {
+        "url": "https://www.modernpest.com/exterminator/massachusetts/boston-ma/",
+        "title": "Boston MA Pest Control Services"
+      },
+      {
+        "url": "https://www.yelp.com/search?find_desc=Pest+Control&find_loc=Boston%2C+MA",
+        "title": "TOP 10 BEST Pest Control in Boston, MA - Updated 2026"
+      },
+      {
+        "url": "https://www.greenplanetpest.com/",
+        "title": "Exterminator Boston, MA | Green Planet Pest Control, Inc."
+      },
+      {
+        "url": "https://moxieservices.com/locations/boston/",
+        "title": "Boston Pest Control & Home Services"
+      },
+      {
+        "url": "https://www.catseyepest.com/locations/massachusetts/boston/",
+        "title": "Pest Control Services in Boston, MA"
+      },
+      {
+        "url": "https://www.yankeepestcontrol.com/",
+        "title": "Yankee Pest Control: Pest Management Services"
+      },
+      {
+        "url": "https://www.homeadvisor.com/c.Pest-Control.Boston.MA.-12057.html",
+        "title": "Top-Rated Pest Control Services Experts in Boston, MA"
+      },
+      {
+        "url": "https://www.westwoodpestcontrol.com/",
+        "title": "Westwood Pest Control - Full Service, Licensed and Insured ..."
+      },
+      {
+        "url": "https://ezbugremoval.com/",
+        "title": "Pest Control Boston King | Massachusetts Top Exterminator"
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}
