@@ -140,7 +140,12 @@ class DataForSEO:
             body = json.loads(r.read().decode())
         tasks = body.get("tasks") or []
         if not tasks or tasks[0].get("status_code") != 20000:
-            raise RuntimeError(f"DataForSEO error: {body.get('status_message')}")
+            # The TASK carries the real reason. The envelope almost always says "Ok."
+            # even when the task failed -- reporting the envelope hid an
+            # "Invalid Field: location_name" behind a cheerful "Ok." for three calls.
+            t = tasks[0] if tasks else {}
+            raise RuntimeError(f"DataForSEO [{t.get('status_code')}]: "
+                               f"{t.get('status_message') or body.get('status_message')}")
         return tasks[0].get("result") or []
 
     # ---- page-one organic + the SERP furniture that eats our clicks ----
