@@ -50,24 +50,73 @@ def _cache_put(kind, key, val):
     return val
 
 
+# --------------------------------------------------------------------- spend guard
+class BudgetExceeded(RuntimeError):
+    pass
+
+
+class Budget:
+    """
+    A HARD CEILING ON REAL MONEY.
+
+    The scout is DESIGNED to fan out over hundreds of markets, and every SERP is a
+    charge against a real balance. A bug in a loop is not an inconvenience here -- it is
+    an empty account. So the spend cap is not advisory: past the cap, calls RAISE.
+
+    Actual rate card pulled from the live account (2026-07-11):
+        SERP live/advanced   $0.002   per request
+        SERP task_post       $0.0006  per request  (queued; task_get is free)
+        backlinks summary    $0.024   per request  <- 1,500 domains = $36. Use OPR (free).
+        search_volume        $0.09    per request  (batched, many keywords at once)
+    """
+    def __init__(self, cap=None):
+        self.cap = float(os.environ.get("SCOUT_SPEND_CAP", cap if cap is not None else 0.50))
+        self.spent = 0.0
+        self.calls = 0
+
+    def charge(self, cost, what):
+        if self.spent + cost > self.cap:
+            raise BudgetExceeded(
+                f"SPEND CAP HIT. ${self.spent:.4f} spent, '{what}' would add ${cost:.4f}, "
+                f"cap is ${self.cap:.2f}. Nothing was charged. Raise SCOUT_SPEND_CAP "
+                f"deliberately if this is really what you want to spend.")
+        self.spent += cost
+        self.calls += 1
+        return cost
+
+
+BUDGET = Budget()
+
+
 # --------------------------------------------------------------------- DataForSEO
 class DataForSEO:
     BASE = "https://api.dataforseo.com/v3"
+    COST = {"serp_live": 0.002, "backlinks_summary": 0.024, "search_volume": 0.09}
 
-    def __init__(self):
+    def __init__(self, budget=None):
         u, p = os.environ.get("DATAFORSEO_LOGIN"), os.environ.get("DATAFORSEO_PASSWORD")
         if not u or not p:
             raise RuntimeError("DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD not set")
         self.auth = base64.b64encode(f"{u}:{p}".encode()).decode()
+        self.budget = budget or BUDGET
 
-    def _post(self, path, payload):
+    def _post(self, path, payload, cost=0.0, what=""):
+        self.budget.charge(cost, what or path)      # raises BEFORE we spend anything
         req = urllib.request.Request(
             self.BASE + path, method="POST",
             data=json.dumps([payload]).encode(),
             headers={"Authorization": "Basic " + self.auth,
                      "Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            body = json.loads(r.read().decode())
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                body = json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode()[:200]
+            if "40104" in detail or "verify your account" in detail:
+                raise RuntimeError(
+                    "DataForSEO: ACCOUNT NOT VERIFIED. Credentials and balance are fine -- "
+                    "the account just needs verifying at https://app.dataforseo.com/") from None
+            raise RuntimeError(f"DataForSEO HTTP {e.code}: {detail}") from None
         tasks = body.get("tasks") or []
         if not tasks or tasks[0].get("status_code") != 20000:
             raise RuntimeError(f"DataForSEO error: {body.get('status_message')} / "
@@ -82,7 +131,8 @@ class DataForSEO:
             return hit["data"]
         res = self._post("/serp/google/organic/live/advanced",
                          {"keyword": keyword, "location_name": location,
-                          "language_code": "en", "depth": 20, "device": "desktop"})
+                          "language_code": "en", "depth": 20, "device": "desktop"},
+                         cost=self.COST["serp_live"], what=f"serp:{keyword}")
         items = res.get("items") or []
         organic, features = [], {"mapPack": False, "aiOverview": False, "ads": 0}
         for it in items:
@@ -106,7 +156,8 @@ class DataForSEO:
             return hit["data"]
         res = self._post("/keywords_data/google_ads/search_volume/live",
                          {"keywords": keywords, "location_name": location,
-                          "language_code": "en"})
+                          "language_code": "en"},
+                         cost=self.COST["search_volume"], what=f"volume:{len(keywords)}kw")
         out = {}
         for it in (res.get("items") or []):
             out[it.get("keyword")] = {"volume": it.get("search_volume") or 0,
@@ -114,7 +165,10 @@ class DataForSEO:
                                       "competition": it.get("competition")}
         return _cache_put("volume", ck, out)["data"]
 
-    # ---- THE ONE THAT MATTERS: how strong is this competitor, really? ----
+    # ---- authority: WORKS, BUT DO NOT USE IT ----
+    # $0.024 PER REQUEST. A 500-market hunt touches ~1,500 unique domains = ~$36.
+    # OpenPageRank returns the same signal (domain rank + referring domains) for FREE,
+    # 30k domains/month. This exists for completeness; Split() routes authority to OPR.
     def authority(self, domain):
         ck = f"auth:{domain}"
         hit = _cache_get("authority", ck)
@@ -122,7 +176,8 @@ class DataForSEO:
             return hit["data"]
         res = self._post("/backlinks/summary/live",
                          {"target": domain, "internal_list_limit": 1,
-                          "include_subdomains": True})
+                          "include_subdomains": True},
+                         cost=self.COST["backlinks_summary"], what=f"backlinks:{domain}")
         a = {"domain": domain,
              "rank": res.get("rank") or 0,                       # 0-1000, DataForSEO's DR
              "referringDomains": res.get("referring_domains") or 0,
