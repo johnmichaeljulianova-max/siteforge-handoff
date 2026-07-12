@@ -188,14 +188,68 @@ def brief(slug):
     return "\n".join(out), keep
 
 
+def page_slugs(spec):
+    """Every page a site needs — the writer works through this list. The primary city is
+    the homepage (index), so it is NOT also a city page (that would cannibalize the head
+    keyword). about + contact are hand-shaped trust pages, still generated in the cage."""
+    slugs = ["index"]
+    slugs += [c["slug"] for c in spec["cities"]]
+    slugs += [s["slug"] for s in spec["services"]]
+    slugs += ["about", "contact"]
+    return slugs
+
+
+def accept(slug, jsonfile):
+    """Oracle-gate a writer subagent's output, then install it. This is the checker that
+    makes caged generation safe: the writer proposes, the ledger disposes. Every number and
+    proper noun must trace to a fact, and it may never claim to be the contractor."""
+    facts, spec = load_ledger()
+    try:
+        pg = json.load(open(jsonfile, encoding="utf-8"))
+    except Exception as e:
+        return False, f"not valid JSON: {e}"
+    for k in ("h1", "heroSub", "title", "description", "blocks"):
+        if k not in pg:
+            return False, f"missing required key: {k}"
+    pg.setdefault("slug", slug)
+
+    from ledger import check_prose
+    parts = [pg["h1"], pg["heroSub"], pg["title"], pg["description"]]
+    for b in pg["blocks"]:
+        parts.append(b.get("heading", ""))
+        for it in b.get("items", []):
+            parts.append(it.get("text") or (it.get("q", "") + "\n" + it.get("a", "")))
+    text = "\n".join(x for x in parts if x)
+
+    bad_n, bad_p = check_prose(text, facts, spec)
+    banned = re.findall(r"\bour (technicians?|techs?|crews?|teams?|trucks?|work)\b|we(?:'| a)?re licensed"
+                        r"|licensed (?:and|&) insured|we install\b|we'll fix", text, re.I)
+    if bad_n or bad_p or banned:
+        return False, (f"REJECTED — ungrounded numbers: {bad_n or 'none'}; "
+                       f"ungrounded proper nouns: {bad_p or 'none'}; "
+                       f"contractor-claims: {sorted(set(x if isinstance(x,str) else x[0] for x in banned)) or 'none'}")
+
+    dst = os.path.join(ROOT, "content", "pages", slug + ".json")
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    json.dump(pg, open(dst, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    return True, f"installed content/pages/{slug}.json ({len(text.split())} words, grounded)"
+
+
 if __name__ == "__main__":
-    if len(sys.argv) < 3 or sys.argv[1] != "brief":
-        print(__doc__); sys.exit(1)
-    slug = sys.argv[2]
-    text, keep = brief(slug)
-    path = os.path.join(ROOT, f"cage-{slug}.txt")
-    open(path, "w", encoding="utf-8").write(text)
-    print(f"CAGE for /{slug}: {len(keep)} facts allowed, everything else withheld")
-    print(f"written to {os.path.basename(path)}\n")
-    print(text[:1400])
-    print("\n... [truncated]")
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "pages":
+        _, spec = load_ledger()
+        print("\n".join(page_slugs(spec)))
+    elif cmd == "brief" and len(sys.argv) >= 3:
+        slug = sys.argv[2]
+        text, keep = brief(slug)
+        path = os.path.join(ROOT, f"cage-{slug}.txt")
+        open(path, "w", encoding="utf-8").write(text)
+        print(f"CAGE for /{slug}: {len(keep)} facts allowed. -> {os.path.basename(path)}")
+    elif cmd == "accept" and len(sys.argv) >= 4:
+        ok, msg = accept(sys.argv[2], sys.argv[3])
+        print(("  OK  " if ok else "  X   ") + msg)
+        sys.exit(0 if ok else 1)
+    else:
+        print("usage: generate.py [pages | brief <slug> | accept <slug> <json>]")
+        sys.exit(1)
