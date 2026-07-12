@@ -13,3 +13,9 @@ __pycache__/
 *.pyc
 sites/*/_review/*.png
 sites/*/_review/*.webp
+sites/*/.build/
+engine/node_modules/
+engine/src/content/
+engine/site-spec.json
+engine/public/
+engine/dist/

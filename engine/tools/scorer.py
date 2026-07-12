@@ -27,7 +27,9 @@ from collections import defaultdict
 if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# ROOT = the SITE this tool operates on. Shared from engine/tools, so it is told which
+# site via SITEFORGE_SITE; falls back to two-levels-up for the legacy copied-in layout.
+ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 SPEC = json.load(open(os.path.join(ROOT, "site-spec.json"), encoding="utf-8"))
 
@@ -77,7 +79,7 @@ if not pages:
 
 # page meta from the content pipeline (focus keywords etc.)
 meta = {}
-for f in glob.glob(os.path.join(ROOT, "src", "content", "pages", "*.json")):
+for f in glob.glob(os.path.join(ROOT, "content", "pages", "*.json")):
     d = json.load(open(f, encoding="utf-8"))
     meta[d["slug"]] = d
 
@@ -265,7 +267,7 @@ def _page_sentences(d):
     return [x for x in out if x]
 
 _src = {}
-for _fp in glob.glob(os.path.join(ROOT, "src", "content", "pages", "*.json")):
+for _fp in glob.glob(os.path.join(ROOT, "content", "pages", "*.json")):
     _d = json.load(open(_fp, encoding="utf-8"))
     _src[_d["slug"]] = _page_sentences(_d)
 GROUNDED = any(re.search(r"\[F-[A-Z0-9-]+\]", t) for ts in _src.values() for t in ts)

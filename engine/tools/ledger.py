@@ -29,7 +29,9 @@ from collections import defaultdict
 if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# ROOT = the SITE this tool operates on. Shared from engine/tools, so it is told which
+# site via SITEFORGE_SITE; falls back to two-levels-up for the legacy copied-in layout.
+ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FACTS = os.path.join(ROOT, "facts")
 
 # --- provenance classes: which may back a factual claim? (GROUNDING.md Layer 1) ---

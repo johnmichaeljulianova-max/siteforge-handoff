@@ -20,7 +20,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # NOTE: ledger already rewraps sys.stdout for UTF-8; doing it again closes the file.
 from ledger import load_ledger, USABLE_IN_CLAIMS
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# ROOT = the SITE this tool operates on. Shared from engine/tools, so it is told which
+# site via SITEFORGE_SITE; falls back to two-levels-up for the legacy copied-in layout.
+ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def _slugify(s):

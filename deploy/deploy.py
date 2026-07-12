@@ -124,19 +124,25 @@ def _wrap(s, w):
 # --------------------------------------------------------------------- build
 def build(name):
     d = site_dir(name)
-    print(f"  building {name} ...")
-    r = subprocess.run(["npx", "astro", "build"], cwd=d, capture_output=True, text=True, shell=True)
+    # Build via the SHARED engine (tools/assemble.py), not a per-site Astro project. The
+    # engine is the single source of truth; assemble lays this site's data on top of it,
+    # builds to sites/<name>/dist, and strips the data back out. A template fix lands here
+    # for every site at once instead of drifting across 100 copies.
+    print(f"  building {name} via shared engine ...")
+    assemble = os.path.join(ROOT, "tools", "assemble.py")
+    r = subprocess.run([sys.executable, assemble, name, "--build"],
+                       cwd=ROOT, capture_output=True, text=True)
+    print("\n".join("  " + l for l in (r.stdout or "").splitlines()[-6:]))
     if r.returncode != 0:
-        print(r.stdout[-2000:]); print(r.stderr[-2000:])
-        sys.exit("BUILD FAILED")
-    n = len([1 for _, _, fs in os.walk(os.path.join(d, "dist")) for f in fs if f == "index.html"])
-    print(f"  built {n} pages")
+        print((r.stderr or "")[-2000:]); sys.exit("BUILD FAILED")
 
     # THE GATE. Runs BEFORE the upload, every time. No override flag exists.
-    scorer = os.path.join(d, "tools", "scorer.py")
+    # The scorer is shared too (engine/tools/scorer.py); it is told which site via env.
+    scorer = os.path.join(ROOT, "engine", "tools", "scorer.py")
     if os.path.exists(scorer):
         print(f"  scoring ...")
-        r = subprocess.run([sys.executable, scorer], cwd=d, capture_output=True, text=True)
+        env = {**os.environ, "SITEFORGE_SITE": d}
+        r = subprocess.run([sys.executable, scorer], cwd=d, capture_output=True, text=True, env=env)
         print("\n".join("  " + l for l in r.stdout.splitlines()[-14:]))
         if r.returncode != 0:
             sys.exit("\n  SCORER BLOCKED THE SHIP. Fix the blockers above. There is no override.")

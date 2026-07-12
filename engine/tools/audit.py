@@ -12,7 +12,9 @@ import json, re, sys, os, glob, itertools
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ledger import load_ledger, check_prose      # rewraps stdout for utf-8 itself
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# ROOT = the SITE this tool operates on. Shared from engine/tools, so it is told which
+# site via SITEFORGE_SITE; falls back to two-levels-up for the legacy copied-in layout.
+ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Customer-facing claims we NEVER generate (GROUNDING.md Layer 4).
 # Deliberately narrow: "plan review" is not a customer review; "video inspection" is not a claim.
@@ -53,7 +55,7 @@ def main():
     cities = {c["slug"] for c in spec["cities"]}
 
     pages = {}
-    for fp in sorted(glob.glob(os.path.join(ROOT, "src", "content", "pages", "*.json"))):
+    for fp in sorted(glob.glob(os.path.join(ROOT, "content", "pages", "*.json"))):
         p = json.load(open(fp, encoding="utf-8"))
         pages[p["slug"]] = p
 
