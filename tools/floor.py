@@ -327,15 +327,15 @@ def page():
   </table></div>
 </main>
 <script>
-async function showlog(site){
+async function showlog(site){{
   const r = await fetch('/api/log?site='+encodeURIComponent(site));
   const d = await r.json();
   let m = document.getElementById('logm');
-  if(!m){ m=document.createElement('div'); m.id='logm';
+  if(!m){{ m=document.createElement('div'); m.id='logm';
     m.style.cssText='position:fixed;inset:5% 8%;background:#0b0d12;border:1px solid #242833;border-radius:10px;padding:16px;overflow:auto;z-index:99;box-shadow:0 20px 60px rgba(0,0,0,.6)';
-    m.onclick=e=>{if(e.target===m)m.remove()}; document.body.appendChild(m); }
+    m.onclick=e=>{{if(e.target===m)m.remove()}}; document.body.appendChild(m); }}
   m.innerHTML='<div style="color:#8b93a7;font-size:12px;margin-bottom:8px">'+site+' — last build log '+(d.running?'(running…)':'')+' · click outside to close</div><pre style="white-space:pre-wrap;font:12px ui-monospace,monospace;color:#e6e8ec;margin:0">'+d.log.replace(/</g,'&lt;')+'</pre>';
-}
+}}
 async function act(kind, site, btn){{
   btn.disabled=true; btn.textContent='working…';
   await fetch('/api/'+kind+'?site='+encodeURIComponent(site), {{method:'POST'}});
