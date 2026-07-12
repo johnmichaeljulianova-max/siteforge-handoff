@@ -411,6 +411,12 @@ _META_HYPE = re.compile(
     r"|\blicensed (?:and|&) insured\b|\bfully licensed\b", re.I)
 DESC_MIN, DESC_MAX = 110, 160
 
+_STOP_TOK = {"the", "and", "for", "you", "your", "get", "our", "with", "near", "llc", "inc"}
+def _terms(s):
+    """Significant lowercase word tokens (>=3 chars, minus stopwords). Google bolds query
+    TERMS, not exact phrases, so relevance is measured by term presence, not substring."""
+    return {t for t in re.findall(r"[a-z]+", (s or "").lower()) if len(t) >= 3 and t not in _STOP_TOK}
+
 inbound = defaultdict(set)
 for slug, p in pages.items():
     for href in re.findall(r'href="(/[^"#?]*)"', p["html"]):
@@ -437,8 +443,13 @@ for slug, p in pages.items():
         if len(title) > TITLE_MAX:
             add("SEO", WARN, slug, "title-length",
                 f"Title {len(title)} chars -- will truncate on mobile, cutting the load-bearing words.")
-        if h1s and strip_tags(h1s[0]).lower()[:20] not in title.lower() and title.lower()[:20] not in strip_tags(h1s[0]).lower():
-            add("SEO", WARN, slug, "h1-title-mismatch", "H1 and <title> diverge (Google uses H1 as a rewrite source).")
+        # H1 vs <title>: flag genuine divergence by shared significant TOKENS, not a 20-char
+        # prefix (which "Drain Cleaning in Las Vegas" vs "Drain Cleaning Las Vegas" fails on
+        # the word "in" alone). Same page -> they share the service/city tokens.
+        if h1s:
+            h1t, tt = _terms(strip_tags(h1s[0])), _terms(title)
+            if h1t and tt and len(h1t & tt) < 2:
+                add("SEO", WARN, slug, "h1-title-mismatch", "H1 and <title> share almost no terms (Google uses H1 as a rewrite source).")
         hype = _META_HYPE.search(title)
         if hype:
             add("SEO", BLOCK, slug, "title-hype",
@@ -450,9 +461,13 @@ for slug, p in pages.items():
     if not desc:
         add("SEO", BLOCK, slug, "meta-description", "No meta description.")
     else:
-        if m.get("focusKeyword") and m["focusKeyword"].lower() not in desc.lower():
-            add("SEO", WARN, slug, "desc-keyword",
-                f'Meta description lacks the focus keyword "{m["focusKeyword"]}" (Google bolds query terms in the snippet).')
+        kw = m.get("focusKeyword")
+        if kw:
+            dterms = _terms(desc)
+            missing = [t for t in re.findall(r"[a-z]+", kw.lower()) if len(t) >= 3 and t not in dterms]
+            if missing:
+                add("SEO", WARN, slug, "desc-keyword",
+                    f'Meta description is missing focus-keyword term(s) {missing} from "{kw}" (Google bolds query terms in the snippet).')
         hype = _META_HYPE.search(desc)
         if hype:
             add("SEO", BLOCK, slug, "desc-hype",
@@ -468,7 +483,7 @@ for slug, p in pages.items():
     if not re.search(r'rel="canonical"', h):
         add("SEO", BLOCK, slug, "canonical", "No canonical URL.")
 
-    if m.get("focusKeyword") and slug != "index":
+    if m.get("focusKeyword") and slug not in ("index", "about", "contact"):
         # the slug should reflect SOME distinctive token of the focus keyword
         # (city pages: "/brookfield" for "window installation brookfield wi" is correct)
         toks = [t for t in re.findall(r"[a-z]+", m["focusKeyword"].lower())
