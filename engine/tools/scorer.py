@@ -406,7 +406,7 @@ else:
 # assert ranking, guarantees, or that WE are licensed. Blocked in the two meta fields only.
 _META_HYPE = re.compile(
     r"#\s*1\b|\bnumber one\b|\btop[- ]?rated\b|\baward[- ]?winning\b|\bvoted\b"
-    r"|\b5[- ]?star\b|[★⭐]|\bbest\b|\bbest[- ]in[- ]class\b|\bunbeatable\b"
+    r"|\b5[- ]?star\b|[\u2605\u2b50]|\bbest\b|\bbest[- ]in[- ]class\b|\bunbeatable\b"
     r"|\bcheapest\b|\blowest[- ]price\b|\bguarantee(?:d|s)?\b|\b100%\b"
     r"|\blicensed (?:and|&) insured\b|\bfully licensed\b", re.I)
 DESC_MIN, DESC_MAX = 110, 160
@@ -490,6 +490,20 @@ for slug, p in pages.items():
                 if len(t) > 2 and t not in ("wi", "the", "and", "for")]
         if toks and not any(t in slug for t in toks):
             add("SEO", WARN, slug, "slug-keyword", f'Focus keyword not reflected in the URL slug "/{slug}".')
+
+    # TOWN-DUMP guard (CONTENT_RULES §3 — "the single biggest existential risk"). Google's
+    # keyword-stuffing policy bans by example "blocks of text that list cities and regions a
+    # page is trying to rank for." A LINKED service-area list is explicitly allowed, so drop
+    # anchored text first, then flag an UNLINKED run of >=3 service-area towns in the visible
+    # body. This is what catches raw client copy (Waukesha's bare "Delafield, Hartland, Sussex").
+    if ALL_TOWNS:
+        unlinked = strip_tags(re.sub(r"<a\b[^>]*>.*?</a>", " ", body, flags=re.S))
+        towns_re = "|".join(re.escape(t) for t in ALL_TOWNS)
+        dump = re.search(rf"(?:{towns_re})(?:\s*,\s*(?:and\s+)?(?:{towns_re})){{2,}}", unlinked)
+        if dump:
+            add("SEO", BLOCK, slug, "town-dump",
+                f'Unlinked town list in the body ("{dump.group(0)[:55]}...") -- Google keyword-stuffing '
+                f"example. Link each town to its page (a linked service-area list is allowed).")
 
     # JSON-LD must parse
     for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
