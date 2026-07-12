@@ -1,6 +1,4 @@
 {
-  "slug": "spring-valley",
-  "focusKeyword": "plumber spring valley",
   "h1": "Plumber in Spring Valley, NV",
   "heroSub": "Vegas Plumbing Quotes is a free referral service that connects Spring Valley homeowners to a licensed plumbing contractor. We don't do the work ourselves — the contractor who takes your call does.",
   "title": "Plumber in Spring Valley, NV | Vegas Plumbing Quotes",
@@ -19,7 +17,7 @@
       "heading": "Why Spring Valley homes need plumbers",
       "items": [
         {"type": "p", "text": "The median Spring Valley home was built in 1998 [F-SPRING-VALLE-02], which makes the typical house about 28 years old [F-SPRING-VALLE-03]. That is the age when original water heaters, angle stops, hose bibs and drain lines start reaching the end of their service life."},
-        {"type": "p", "text": "On top of age, Las Vegas water is hard — about 16 grains per gallon. Heated hard water leaves solid calcium deposits (scale) inside pipes, fixtures and water heaters, restricting flow and shortening equipment life, so heaters and fixtures here tend to fail sooner than in most of the country [F-PLUMB-06]. In a valley of homes from the late 1990s, that combination is why a plumbing call is rarely a surprise."}
+        {"type": "p", "text": "On top of age, Las Vegas water is hard. Heated hard water leaves solid calcium deposits (scale) inside pipes, fixtures and water heaters, restricting flow and shortening equipment life, so heaters and fixtures here tend to fail sooner than in most of the country [F-PLUMB-06]. Pair that with a median home age of 28 years [F-SPRING-VALLE-03] and a plumbing call is rarely a surprise."}
       ]
     },
     {
@@ -55,7 +53,7 @@
         {"q": "Are you the plumber?", "a": "No. Vegas Plumbing Quotes is a referral service. Your call routes to a licensed contractor who does the actual work — we connect people, we don't repair plumbing [F-BIZ-NAME]."},
         {"q": "When should I not call?", "a": "If you rent, call your landlord first. About half of occupied Spring Valley homes are owner-occupied, so many residents rent [F-SPRING-VALLE-05], and a plumbing failure in a rental is usually the landlord's responsibility to fix."},
         {"q": "How do I know the plumber is licensed?", "a": "Ask for their licence number. Nevada requires a Contractors Board licence for any job over $1,000 [F-PLUMB-01], and plumbing falls under classification C-1, which you can verify on the Board's public register [F-PLUMB-02]."},
-        {"q": "Why do water heaters fail so often here?", "a": "Las Vegas water is hard — around 16 grains per gallon — and heated hard water forms calcium scale that restricts flow and shortens equipment life, so heaters and fixtures fail sooner here than in most of the country [F-PLUMB-06]."}
+        {"q": "Why do water heaters fail so often here?", "a": "Las Vegas water is hard, and heated hard water forms calcium scale that restricts flow and shortens equipment life, so heaters and fixtures fail sooner here than in most of the country [F-PLUMB-06]."}
       ]
     }
   ]

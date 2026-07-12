@@ -1,0 +1,54 @@
+{
+  "h1": "Plumber in Paradise, NV",
+  "heroSub": "Need a plumber in Paradise, NV [F-CITY-03]? Vegas Plumbing Quotes [F-BIZ-NAME] is a referral service — you call, the call routes to a licensed contractor who does the work. Call (000) 000-0000 [F-BIZ-PHONE].",
+  "title": "Plumber in Paradise, NV | Drain & Water Heater Help",
+  "description": "Searching for a plumber Paradise NV homeowners trust? Learn what breaks in older homes here and how to verify a contractor's Nevada C-1 license.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "A plumber for Paradise, NV homes",
+      "items": [
+        {"type": "p", "text": "Paradise, NV [F-CITY-03] is home to about 186,178 people [F-PARADISE-01] across 95,244 housing units [F-PARADISE-06], and only about 41 percent of occupied homes are owner-occupied [F-PARADISE-05]. If you own one of them and need a plumber, this page explains what tends to break in Paradise and how to hire safely."},
+        {"type": "p", "text": "The median Paradise home was built in 1987 [F-PARADISE-02], which makes it roughly 39 years old [F-PARADISE-03]. Supply lines, drains, and water heaters at that age are well into the range where parts wear out. On a median home value of $358,400 [F-PARADISE-04], those systems are worth protecting with a properly licensed contractor."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why water heaters and fixtures fail sooner here",
+      "items": [
+        {"type": "p", "text": "Las Vegas [F-PLUMB-06] water runs about 16 grains per gallon [F-PLUMB-06], far harder than most of the country. As the U.S. Geological Survey puts it, \"When hard water is heated, such as in a home water heater, solid deposits of calcium carbonate can form\" [F-PLUMB-06]."},
+        {"type": "p", "text": "That buildup is scale [F-PLUMB-06] — mineral deposits inside pipes, fixtures, and water heaters that restrict flow and shorten equipment life, which is why water heaters and fixtures in the area tend to fail sooner [F-PLUMB-06]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Services available in Paradise",
+      "items": [
+        {"type": "bullet", "text": "Drain Cleaning [F-SVC-01] for slow or blocked drains in aging Paradise homes [F-PARADISE-03]."},
+        {"type": "bullet", "text": "Water Heater Repair [F-SVC-02] — scale [F-PLUMB-06] from hard Las Vegas water [F-PLUMB-06] is a common reason heaters fail early."},
+        {"type": "bullet", "text": "Emergency Plumber [F-SVC-03] service when a problem cannot wait."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the license before anyone touches your pipes",
+      "items": [
+        {"type": "p", "text": "Every competitor stamps \"Licensed & Insured\" on their site. We cannot claim that, because this site does not do the work. So instead, here is how to verify the contractor yourself. In Nevada, any contracting work over $1,000 [F-PLUMB-01] in combined labor and materials requires an active Nevada State Contractors Board license [F-PLUMB-01] — that is the law, not a guideline."},
+        {"type": "p", "text": "Plumbing falls under Nevada license classification C-1 [F-PLUMB-02] (plumbing itself is subclass C-1d [F-PLUMB-02]). Ask any contractor for their license number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02] before work starts."},
+        {"type": "p", "text": "It matters: civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation [F-PLUMB-03], and a first offense is a misdemeanor [F-PLUMB-03]. A minor repair under $1,000 [F-PLUMB-01] may not legally require a licensed contractor, but for anything on your water heater or main drain, hiring licensed protects you."},
+        {"type": "p", "text": "To be clear: Vegas Plumbing Quotes [F-BIZ-NAME] connects Paradise, NV [F-CITY-03] homeowners with a licensed contractor [F-PLUMB-01]. They hold the license and do the work — this website does not."}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Are you the plumber?", "a": "No. Vegas Plumbing Quotes [F-BIZ-NAME] is a referral service that connects Paradise, NV [F-CITY-03] homeowners with a licensed contractor [F-PLUMB-01] who does the actual work."},
+        {"q": "How do I know a Paradise plumber is licensed?", "a": "Ask for their license number and check it on the Nevada State Contractors Board's public register [F-PLUMB-02]. Plumbing work falls under classification C-1 [F-PLUMB-02]."},
+        {"q": "Do I really need a licensed contractor?", "a": "In Nevada, any job over $1,000 [F-PLUMB-01] in combined labor and materials legally requires an active Nevada State Contractors Board license [F-PLUMB-01], and unlicensed work carries penalties up to $10,000 per violation [F-PLUMB-03]."},
+        {"q": "Why do water heaters fail early in Paradise?", "a": "Las Vegas water is about 16 grains per gallon [F-PLUMB-06]. Heated hard water forms calcium carbonate deposits [F-PLUMB-06] — scale [F-PLUMB-06] — that restrict flow and shorten equipment life."},
+        {"q": "What areas do you cover?", "a": "Paradise, NV [F-CITY-03], plus Las Vegas, NV [F-BIZ-CITY], Henderson, NV [F-CITY-01], North Las Vegas, NV [F-CITY-02], Spring Valley, NV [F-CITY-04], Enterprise, NV [F-CITY-05], and Sunrise Manor, NV [F-CITY-06]."}
+      ]
+    }
+  ]
+}
