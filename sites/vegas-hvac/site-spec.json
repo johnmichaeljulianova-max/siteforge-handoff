@@ -211,5 +211,11 @@
     "titleTemplate": "%s | Vegas HVAC Quotes",
     "defaultDescription": "Get connected with a licensed Las Vegas HVAC contractor. Free quote, no obligation."
   },
-  "$comment_no_ac_repair_page": "There is deliberately no /ac-repair page. The HOMEPAGE targets 'ac repair las vegas' (6,600/mo, the head term). A second page on the same keyword would compete with it and manufacture the exact doorway pattern we are trying to avoid. The scorer caught this as a duplicate H1 and it was right to."
+  "$comment_no_ac_repair_page": "There is deliberately no /ac-repair page. The HOMEPAGE targets 'ac repair las vegas' (6,600/mo, the head term). A second page on the same keyword would compete with it and manufacture the exact doorway pattern we are trying to avoid. The scorer caught this as a duplicate H1 and it was right to.",
+  "heroImage": {
+    "src": "/img/condenser-hero.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "A residential air-conditioning condenser unit beside a stucco house in a Las Vegas desert yard."
+  }
 }

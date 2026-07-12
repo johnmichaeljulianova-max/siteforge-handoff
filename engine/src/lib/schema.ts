@@ -8,7 +8,18 @@ const ORG_ID = absUrl('/') + '#business';
  */
 const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
 
-/** Site-wide LocalBusiness node. Rendered once in BaseLayout. */
+/**
+ * Site-wide business node. Rendered once in BaseLayout.
+ *
+ * OMIT, NEVER NULL. Every property is added only when it has a real value. Emitting
+ * `telephone: null`, `priceRange: null`, `foundingDate: null`, an empty
+ * openingHoursSpecification, or a PostalAddress full of empty strings is a structured-data
+ * quality smell — and for a business we have DELIBERATELY said has no premises, a
+ * street-less address is a contradiction. So we assert only what is true: the name, the
+ * URL, the area we serve, and the services offered. The address block is included only
+ * when a real street exists (it never will for a service-area referral business, which is
+ * the honest state). This mirrors the existing email/geo/sameAs conditional pattern.
+ */
 export function localBusinessSchema(): Record<string, any> {
   const node: Record<string, any> = {
     '@context': 'https://schema.org',
@@ -16,25 +27,31 @@ export function localBusinessSchema(): Record<string, any> {
     '@id': ORG_ID,
     name: business.name,
     url: absUrl('/'),
-    telephone: business.phone.tel,
-    priceRange: business.priceRange,
-    foundingDate: business.founded,
     areaServed: { '@type': 'AdministrativeArea', name: niche.areaServed },
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: business.address.city,
-      addressRegion: business.address.state,
-      postalCode: business.address.zip,
-      addressCountry: business.address.country,
-    },
-    openingHoursSpecification: openingHoursSpec(),
     makesOffer: services.map((s: any) => ({
       '@type': 'Offer',
       itemOffered: { '@type': 'Service', name: s.name },
     })),
   };
+  // scalars — only when real
+  if (business.phone?.tel) node.telephone = business.phone.tel;
+  if (business.priceRange) node.priceRange = business.priceRange;
+  if (business.founded) node.foundingDate = business.founded;
   if (business.email) node.email = business.email;
-  if (business.address.street) node.address.streetAddress = business.address.street;
+  const hours = openingHoursSpec();
+  if (hours?.length) node.openingHoursSpecification = hours;
+  // address — ONLY if there is a real street. A service-area business with no premises
+  // asserts areaServed (above), not a hollow PostalAddress.
+  if (business.address?.street) {
+    node.address = {
+      '@type': 'PostalAddress',
+      streetAddress: business.address.street,
+      addressLocality: business.address.city,
+      addressRegion: business.address.state,
+      addressCountry: business.address.country,
+    };
+    if (business.address.zip) node.address.postalCode = business.address.zip;
+  }
   if (business.geo?.lat && business.geo?.lng) {
     node.geo = { '@type': 'GeoCoordinates', latitude: business.geo.lat, longitude: business.geo.lng };
   }

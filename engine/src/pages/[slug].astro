@@ -51,7 +51,7 @@ const strip = (x: string) => (x ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '');
 const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?? page.slug) : '';
 ---
 <BaseLayout title={page.title} description={page.description} path={path} jsonLd={jsonLd}>
-  <Hero h1={strip(page.h1)} sub={strip(page.heroSub)} badges={page.badges} />
+  <Hero h1={strip(page.h1)} sub={strip(page.heroSub)} badges={page.badges} urgent={/emergency/.test(page.slug)} />
 
   <div class="container">
     <nav class="crumbs" aria-label="Breadcrumb">

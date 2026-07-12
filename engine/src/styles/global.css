@@ -182,3 +182,13 @@ p { margin: 0 0 1rem; }
 .btn--outline-ink { background: transparent; color: var(--primary-dark);
   border: 2px solid var(--primary-dark); }
 .btn--outline-ink:hover { background: var(--primary-dark); color: #fff; }
+
+/* Accessibility: keyboard skip-link (visually hidden until focused). */
+.skip-link { position: absolute; left: -999px; top: 0; z-index: 999;
+  background: var(--primary-dark); color: #fff; padding: .6rem 1rem; border-radius: 0 0 6px 0; }
+.skip-link:focus { left: 0; }
+
+/* Emergency-intent hero: honest urgency (the heat), never a service promise. */
+.hero--urgent { border-top: 4px solid var(--accent); }
+.hero__urgent { display: inline-block; background: var(--accent); color: #fff;
+  font-weight: 600; font-size: .95rem; padding: .35rem .8rem; border-radius: 6px; margin-bottom: 1rem; }

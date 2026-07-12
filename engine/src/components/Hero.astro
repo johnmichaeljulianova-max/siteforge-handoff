@@ -1,31 +1,42 @@
 ---
 import { business, site, niche } from '../lib/site';
-export interface Props { h1: string; sub?: string | null; badges?: string[] }
-const { h1, sub, badges = [] } = Astro.props;
+export interface Props { h1: string; sub?: string | null; badges?: string[]; urgent?: boolean }
+const { h1, sub, badges = [], urgent = false } = Astro.props;
 // FAIL CLOSED: no verified trust claims -> render no badges at all.
 const list = (badges.length ? badges.filter((b: string) => !/call now/i.test(b)) : site.trustBadges) ?? [];
+// Hero image comes from the SPEC, not hardcoded. The engine is shared across every trade
+// and metro now — a hardcoded "Las Vegas condenser" would stamp Vegas HVAC onto a Dallas
+// roofing site. Each site supplies its own (per-trade) hero image via spec.heroImage, or none.
+const hero = (site as any).heroImage as { src: string; alt: string; width?: number; height?: number } | undefined;
+// Secondary CTA is an ON-PAGE anchor to the lead form (every money page renders one),
+// not a hop to /contact — every extra click is measurable drop-off.
 ---
-<section class="hero">
+<section class={`hero${urgent ? ' hero--urgent' : ''}`}>
   <div class="container hero__inner">
     <div>
+      {urgent && (
+        <p class="hero__urgent">No cooling in {niche.areaServed}? In this heat, that is not a repair that waits.</p>
+      )}
       <h1>{h1}</h1>
       {sub && <p class="hero__sub">{sub}</p>}
-      <div class="hero__badges">
-        {list.map((b) => (<span>✓ {b}</span>))}
-      </div>
+      {list.length > 0 && (
+        <div class="hero__badges">
+          {list.map((b) => (<span>✓ {b}</span>))}
+        </div>
+      )}
       <div class="btn-row">
         <a class="btn btn--call" href={business.phone.href}>
           📞 Call {business.phone.display}
         </a>
-        <a class="btn btn--ghost" href="/contact">{site.cta.secondaryLabel}</a>
+        <a class="btn btn--ghost" href="#lead-form">{site.cta.secondaryLabel}</a>
       </div>
     </div>
-    <div class="hero__media">
-      <img class="hero__chart" src="/img/condenser-hero.webp" width="1600" height="900"
-           alt="A residential air-conditioning condenser unit beside a stucco house in a Las Vegas desert yard."
-           fetchpriority="high" decoding="async" />
-    </div>
-  </div>
+    {hero && (
+      <div class="hero__media">
+        <img class="hero__chart" src={hero.src} width={hero.width ?? 1600} height={hero.height ?? 900}
+             alt={hero.alt} fetchpriority="high" decoding="async" />
+      </div>
+    )}
   </div>
 </section>
 
