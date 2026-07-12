@@ -75,5 +75,37 @@
     "quote": "Home services calls (HVAC, roofing, plumbing) pay $15-$75.",
     "retrieved": "2026-07-11",
     "note": "WEAKER SOURCING. The figure came from a search summary of Marketcall's affiliate material; I could NOT find it on the /affiliates page itself when I fetched it. Marked 'estimated', not 'quoted' -- corroborates the band, but is not a rate I would bet on."
+  },
+  {
+    "buyer": "Marketcall / OfferVault listings",
+    "niche": "hvac",
+    "geos": [
+      "*"
+    ],
+    "payoutPerCall": 25,
+    "payoutTypical": 55,
+    "payoutHigh": 100,
+    "provenance": "quoted",
+    "source": "https://offervault.com/pay-per-call",
+    "sourceName": "OfferVault pay-per-call offer board + Marketcall HVAC guide",
+    "quote": "HVAC payouts up to $80/call; typical campaigns $25-$55, Net 7. Marketcall: $20-$100.",
+    "retrieved": "2026-07-11",
+    "note": "GATE ON $25. THREE independent networks converge on $15-$100 for home services, centred $35-55. My bid-scaled Phoenix estimate of $81 sat at the CEILING of that band -- the eLocal error again, better disguised because this time the number came out of my own arithmetic. We are a brand-new publisher with zero call history: we get the bad day, not the Los Angeles moment."
+  },
+  {
+    "buyer": "Marketcall / OfferVault listings",
+    "niche": "air conditioning",
+    "geos": [
+      "*"
+    ],
+    "payoutPerCall": 25,
+    "payoutTypical": 55,
+    "payoutHigh": 100,
+    "provenance": "quoted",
+    "source": "https://offervault.com/pay-per-call",
+    "sourceName": "OfferVault pay-per-call offer board",
+    "quote": "HVAC payouts up to $80/call; typical $25-$55.",
+    "retrieved": "2026-07-11",
+    "note": "Same as hvac. 'ac repair near me' Phoenix is 2,400/mo MEASURED -- the biggest money keyword we have found -- so this row prices the best market on the board and it gates LOW deliberately."
   }
 ]
