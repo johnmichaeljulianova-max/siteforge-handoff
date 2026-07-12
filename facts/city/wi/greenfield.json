@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F-GREENFIELD-01",
+    "value": "37361",
+    "type": "demographic",
+    "subject": "Greenfield city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-GREENFIELD-02",
+    "value": "1973",
+    "type": "housing",
+    "subject": "Greenfield city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-GREENFIELD-03",
+    "value": "53",
+    "type": "housing",
+    "subject": "Greenfield city, WI",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-GREENFIELD-02 (median year built 1973)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-GREENFIELD-04",
+    "value": "247800",
+    "type": "housing",
+    "subject": "Greenfield city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-GREENFIELD-05",
+    "value": "57",
+    "type": "housing",
+    "subject": "Greenfield city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-GREENFIELD-06",
+    "value": "18111",
+    "type": "housing",
+    "subject": "Greenfield city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-GREENFIELD-07",
+    "value": "69016",
+    "type": "demographic",
+    "subject": "Greenfield city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median household income (USD)"
+  }
+]

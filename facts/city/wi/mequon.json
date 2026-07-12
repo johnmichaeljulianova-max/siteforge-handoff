@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F-MEQUON-01",
+    "value": "25259",
+    "type": "demographic",
+    "subject": "Mequon city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-MEQUON-02",
+    "value": "1982",
+    "type": "housing",
+    "subject": "Mequon city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-MEQUON-03",
+    "value": "44",
+    "type": "housing",
+    "subject": "Mequon city, WI",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-MEQUON-02 (median year built 1982)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-MEQUON-04",
+    "value": "485300",
+    "type": "housing",
+    "subject": "Mequon city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-MEQUON-05",
+    "value": "84",
+    "type": "housing",
+    "subject": "Mequon city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-MEQUON-06",
+    "value": "9922",
+    "type": "housing",
+    "subject": "Mequon city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-MEQUON-07",
+    "value": "147391",
+    "type": "demographic",
+    "subject": "Mequon city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median household income (USD)"
+  }
+]

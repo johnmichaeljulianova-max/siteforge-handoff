@@ -66,50 +66,6 @@
     "confidence": "medium"
   },
   {
-    "id": "F-STV-010",
-    "value": "The median year a Sturtevant housing unit was built is 1979, meaning roughly half the village's homes are more than 45 years old.",
-    "type": "housing",
-    "subject": "sturtevant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25035",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-STV-011",
-    "value": "Sturtevant has 1,914 occupied housing units: 1,568 owner-occupied and 346 renter-occupied, an owner-occupancy rate of about 82%.",
-    "type": "housing",
-    "subject": "sturtevant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
-    "sourceName": "U.S. Census ACS, table B25003",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-STV-012",
-    "value": "About 71% of Sturtevant's housing units are single-family detached homes.",
-    "type": "housing",
-    "subject": "sturtevant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
-    "sourceName": "U.S. Census ACS, table B25024",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-STV-013",
-    "value": "The median value of an owner-occupied home in Sturtevant is about $253,800.",
-    "type": "housing",
-    "subject": "sturtevant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5577925-sturtevant-wi/",
-    "sourceName": "U.S. Census ACS 5-year",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
     "id": "F-STV-024",
     "value": "Sturtevant requires a plumbing permit for new plumbing and for plumbing repairs.",
     "type": "permit",
@@ -174,5 +130,89 @@
     "sourceName": "Village of Sturtevant Building Inspection",
     "retrieved": "2026-07-11",
     "confidence": "high"
+  },
+  {
+    "id": "F-STURTEVANT-01",
+    "value": "6787",
+    "type": "demographic",
+    "subject": "Sturtevant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-STURTEVANT-02",
+    "value": "1976",
+    "type": "housing",
+    "subject": "Sturtevant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-STURTEVANT-03",
+    "value": "50",
+    "type": "housing",
+    "subject": "Sturtevant village, WI",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-STURTEVANT-02 (median year built 1976)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-STURTEVANT-04",
+    "value": "231000",
+    "type": "housing",
+    "subject": "Sturtevant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-STURTEVANT-05",
+    "value": "78",
+    "type": "housing",
+    "subject": "Sturtevant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-STURTEVANT-06",
+    "value": "1899",
+    "type": "housing",
+    "subject": "Sturtevant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-STURTEVANT-07",
+    "value": "84479",
+    "type": "demographic",
+    "subject": "Sturtevant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median household income (USD)"
   }
 ]

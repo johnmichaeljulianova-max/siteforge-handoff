@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F-LA-CROSSE-01",
+    "value": "51791",
+    "type": "demographic",
+    "subject": "La Crosse city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-LA-CROSSE-02",
+    "value": "1966",
+    "type": "housing",
+    "subject": "La Crosse city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-LA-CROSSE-03",
+    "value": "60",
+    "type": "housing",
+    "subject": "La Crosse city, WI",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-LA-CROSSE-02 (median year built 1966)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-LA-CROSSE-04",
+    "value": "196600",
+    "type": "housing",
+    "subject": "La Crosse city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-LA-CROSSE-05",
+    "value": "46",
+    "type": "housing",
+    "subject": "La Crosse city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-LA-CROSSE-06",
+    "value": "24274",
+    "type": "housing",
+    "subject": "La Crosse city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-LA-CROSSE-07",
+    "value": "53803",
+    "type": "demographic",
+    "subject": "La Crosse city, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median household income (USD)"
+  }
+]

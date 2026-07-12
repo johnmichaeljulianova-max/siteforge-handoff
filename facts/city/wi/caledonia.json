@@ -88,61 +88,6 @@
     "confidence": "high"
   },
   {
-    "id": "F-CAL-010",
-    "value": "Caledonia has about 10,499 housing units.",
-    "type": "housing",
-    "subject": "caledonia",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25001",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-CAL-011",
-    "value": "The median year a Caledonia home was built is 1978 - roughly half of the village's housing stock is more than 45 years old.",
-    "type": "housing",
-    "subject": "caledonia",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25035",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-CAL-012",
-    "value": "About 81% of occupied homes in Caledonia are owner-occupied.",
-    "type": "housing",
-    "subject": "caledonia",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25003",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-CAL-013",
-    "value": "About 79% of Caledonia's housing units are single-family detached houses.",
-    "type": "housing",
-    "subject": "caledonia",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25024",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-CAL-014",
-    "value": "The median value of an owner-occupied home in Caledonia is about $303,400.",
-    "type": "housing",
-    "subject": "caledonia",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/16000US5511950-caledonia-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-year, table B25077",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
     "id": "F-CAL-024",
     "value": "Plumbing work in Caledonia requires a permit from the Village Building Department, which staffs a Residential Plumbing Inspector; the department is at 5043 Chester Lane, Caledonia, WI 53402.",
     "type": "permit",
@@ -163,5 +108,89 @@
     "sourceName": "Village of Caledonia Building Department",
     "retrieved": "2026-07-11",
     "confidence": "medium"
+  },
+  {
+    "id": "F-CALEDONIA-01",
+    "value": "25292",
+    "type": "demographic",
+    "subject": "Caledonia village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-CALEDONIA-02",
+    "value": "1978",
+    "type": "housing",
+    "subject": "Caledonia village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-CALEDONIA-03",
+    "value": "48",
+    "type": "housing",
+    "subject": "Caledonia village, WI",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-CALEDONIA-02 (median year built 1978)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-CALEDONIA-04",
+    "value": "279400",
+    "type": "housing",
+    "subject": "Caledonia village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-CALEDONIA-05",
+    "value": "82",
+    "type": "housing",
+    "subject": "Caledonia village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-CALEDONIA-06",
+    "value": "10653",
+    "type": "housing",
+    "subject": "Caledonia village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-CALEDONIA-07",
+    "value": "91053",
+    "type": "demographic",
+    "subject": "Caledonia village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median household income (USD)"
   }
 ]

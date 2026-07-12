@@ -88,61 +88,6 @@
     "confidence": "high"
   },
   {
-    "id": "F-MTP-010",
-    "value": "The median year of construction for housing in Mount Pleasant is 1983, meaning half the village's homes are more than 40 years old.",
-    "type": "housing",
-    "subject": "mount-pleasant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25035",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-MTP-011",
-    "value": "Of Mount Pleasant's roughly 12,366 housing units, about 3,406 - more than one in four - were built in 1969 or earlier, and 626 were built in 1939 or earlier.",
-    "type": "housing",
-    "subject": "mount-pleasant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25034",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-MTP-012",
-    "value": "About 77% of occupied homes in Mount Pleasant are owner-occupied.",
-    "type": "housing",
-    "subject": "mount-pleasant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25003",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-MTP-013",
-    "value": "Mount Pleasant's housing stock is dominated by single-family homes: 7,700 of 12,366 units are single-family detached houses.",
-    "type": "housing",
-    "subject": "mount-pleasant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-Year, Table B25024",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
-    "id": "F-MTP-014",
-    "value": "The median value of an owner-occupied home in Mount Pleasant is about $292,400.",
-    "type": "housing",
-    "subject": "mount-pleasant",
-    "provenance": "researched-cited",
-    "source": "https://censusreporter.org/profiles/06000US5510154875-mount-pleasant-village-racine-county-wi/",
-    "sourceName": "U.S. Census ACS 2020-2024 5-Year",
-    "retrieved": "2026-07-11",
-    "confidence": "high"
-  },
-  {
     "id": "F-MTP-024",
     "value": "Mount Pleasant issues plumbing permits through its Building Inspection Department, and permits can be filed online through the village's BS&A Online portal.",
     "type": "permit",
@@ -174,5 +119,89 @@
     "sourceName": "Village of Mount Pleasant Code, Article III: Plumbing",
     "retrieved": "2026-07-11",
     "confidence": "medium"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-01",
+    "value": "27694",
+    "type": "demographic",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-02",
+    "value": "1981",
+    "type": "housing",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-03",
+    "value": "45",
+    "type": "housing",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-MOUNT-PLEASA-02 (median year built 1981)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-04",
+    "value": "269900",
+    "type": "housing",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-05",
+    "value": "78",
+    "type": "housing",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-06",
+    "value": "12061",
+    "type": "housing",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-MOUNT-PLEASA-07",
+    "value": "90189",
+    "type": "demographic",
+    "subject": "Mount Pleasant village, WI",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:55",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-11",
+    "confidence": "high",
+    "note": "median household income (USD)"
   }
 ]
