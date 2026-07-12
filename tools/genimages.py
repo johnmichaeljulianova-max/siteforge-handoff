@@ -46,6 +46,16 @@ These images are per-TRADE, not per-site: one HVAC set serves every HVAC site we
 import json, os, re, subprocess, sys, io, shutil, glob, hashlib
 from collections import defaultdict
 
+# Editable prompt overrides (Pipeline UI). Fail-safe: fall back to the in-code defaults.
+try:
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    import prompt_store
+except Exception:
+    prompt_store = None
+
+def _prompt(key, default):
+    return prompt_store.get(key, default) if prompt_store else default
+
 if __name__ == "__main__":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
@@ -346,14 +356,17 @@ def main():
             continue
         e = norm(entry)
         intent = e.get("intent") or e.get("slot", "photo")
-        prompt = e["prompt"]
+        # The base prompt is editable in the Pipeline UI (photo:<trade>:<id>); variation is
+        # appended AFTER so per-site styling still applies to an edited prompt.
+        prompt = _prompt(f"photo:{trade}:{name}", e["prompt"]) if not illos else e["prompt"]
         # Per-site variation so this site's photo differs from every other site's (footprint +
         # image-dedup). Skipped for illustrations (shared brand art) and with --no-variation.
         if not illos and not novar:
             prompt = f"{prompt} Lighting and framing: {variation(site, name)}."
+        guard = ILLO_GUARD if illos else _prompt("photo:guard", GUARD)
         png = os.path.join(review, name + ".png")
         print(f"  generating {name}  ({intent}) ...")
-        ok, tail = codex(prompt, png, guard=(ILLO_GUARD if illos else GUARD))
+        ok, tail = codex(prompt, png, guard=guard)
         if not ok:
             print(f"    X no image produced. codex tail: {tail}")
             continue

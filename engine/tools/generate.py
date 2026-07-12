@@ -20,6 +20,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 # NOTE: ledger already rewraps sys.stdout for UTF-8; doing it again closes the file.
 from ledger import load_ledger, USABLE_IN_CLAIMS
 
+# Editable prompt overrides (Pipeline UI). Repo root = engine/tools -> up 3. Fail-safe: if the
+# store can't be imported, prompts fall back to their in-code defaults.
+try:
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+    import prompt_store
+except Exception:
+    prompt_store = None
+
+def _prompt(key, default):
+    return prompt_store.get(key, default) if prompt_store else default
+
 # ROOT = the SITE this tool operates on. Shared from engine/tools, so it is told which
 # site via SITEFORGE_SITE; falls back to two-levels-up for the legacy copied-in layout.
 ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -164,7 +175,7 @@ def brief(slug):
             f"name and still have the page be true — that is how we stay out of Google's doorway policy. "
             f"Lean hard on the {name}-specific facts below (sewer/septic, permits, housing age)."
         )
-    out.append(CAGE_RULES)
+    out.append(_prompt("cage:rules", CAGE_RULES))
     out.append(f"=================== FACT LIST ({len(keep)} facts — THIS IS ALL YOU HAVE) ===================")
     by_subject = {}
     for f in keep:
