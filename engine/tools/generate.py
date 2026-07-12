@@ -124,8 +124,8 @@ RETURN STRICT JSON ONLY (no markdown fences):
 {
   "h1": "...",
   "heroSub": "...",
-  "title": "<= 60 chars, front-load service + city",
-  "description": "140-160 chars, contains the focus keyword",
+  "title": "<= 60 chars, front-load service + city. NO superlatives/claims (#1, best, top-rated, award-winning, guaranteed, 5-star, licensed & insured) -- the scorer BLOCKS them.",
+  "description": "110-160 chars (aim ~150). MUST contain the focus keyword phrase verbatim. NO superlatives/claims (same banned list as the title).",
   "blocks": [
     {"type":"section","heading":"...","items":[{"type":"p","text":"... [F-XXX-000]"}]},
     {"type":"section","heading":"...","items":[{"type":"bullet","text":"... [F-XXX-000]"}]},

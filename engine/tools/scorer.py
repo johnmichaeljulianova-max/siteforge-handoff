@@ -399,6 +399,18 @@ else:
                 f'e.g. "{grp[0][1][:70]}..."')
 
 # ============================================================ 3. SEO (evidence-backed only)
+# META HONESTY GUARD. The <title> and meta description are the highest-stakes, most-visible
+# copy on the page, and the accept oracle's contractor-claim ban is aimed at body prose. A
+# superlative or credential claim here is both an FTC risk (we can't own "#1"/"best"/reviews,
+# 16 CFR 465) AND a documented Google rewrite trigger. We are a referral service and cannot
+# assert ranking, guarantees, or that WE are licensed. Blocked in the two meta fields only.
+_META_HYPE = re.compile(
+    r"#\s*1\b|\bnumber one\b|\btop[- ]?rated\b|\baward[- ]?winning\b|\bvoted\b"
+    r"|\b5[- ]?star\b|[★⭐]|\bbest\b|\bbest[- ]in[- ]class\b|\bunbeatable\b"
+    r"|\bcheapest\b|\blowest[- ]price\b|\bguarantee(?:d|s)?\b|\b100%\b"
+    r"|\blicensed (?:and|&) insured\b|\bfully licensed\b", re.I)
+DESC_MIN, DESC_MAX = 110, 160
+
 inbound = defaultdict(set)
 for slug, p in pages.items():
     for href in re.findall(r'href="(/[^"#?]*)"', p["html"]):
@@ -427,14 +439,31 @@ for slug, p in pages.items():
                 f"Title {len(title)} chars -- will truncate on mobile, cutting the load-bearing words.")
         if h1s and strip_tags(h1s[0]).lower()[:20] not in title.lower() and title.lower()[:20] not in strip_tags(h1s[0]).lower():
             add("SEO", WARN, slug, "h1-title-mismatch", "H1 and <title> diverge (Google uses H1 as a rewrite source).")
+        hype = _META_HYPE.search(title)
+        if hype:
+            add("SEO", BLOCK, slug, "title-hype",
+                f'Title makes an unverifiable superlative/credential claim ("{hype.group(0)}") '
+                f"-- FTC risk + a Google rewrite trigger. We are a referral service; we can't own it.")
 
     dm = re.search(r'name="description" content="([^"]*)"', h)
     desc = html.unescape(dm.group(1)) if dm else ""
     if not desc:
         add("SEO", BLOCK, slug, "meta-description", "No meta description.")
-    elif m.get("focusKeyword") and m["focusKeyword"].lower() not in desc.lower():
-        add("SEO", WARN, slug, "desc-keyword",
-            f'Meta description lacks the focus keyword "{m["focusKeyword"]}" (Google bolds query terms in the snippet).')
+    else:
+        if m.get("focusKeyword") and m["focusKeyword"].lower() not in desc.lower():
+            add("SEO", WARN, slug, "desc-keyword",
+                f'Meta description lacks the focus keyword "{m["focusKeyword"]}" (Google bolds query terms in the snippet).')
+        hype = _META_HYPE.search(desc)
+        if hype:
+            add("SEO", BLOCK, slug, "desc-hype",
+                f'Meta description makes an unverifiable superlative/credential claim ("{hype.group(0)}") '
+                f"-- FTC risk (16 CFR 465). We are a referral service; we can't own it.")
+        if len(desc) > DESC_MAX:
+            add("SEO", WARN, slug, "desc-length",
+                f"Meta description {len(desc)} chars -- Google truncates past ~{DESC_MAX}, cutting the CTA.")
+        elif len(desc) < DESC_MIN:
+            add("SEO", WARN, slug, "desc-length",
+                f"Meta description {len(desc)} chars -- under {DESC_MIN}; a thin snippet wastes SERP real estate.")
 
     if not re.search(r'rel="canonical"', h):
         add("SEO", BLOCK, slug, "canonical", "No canonical URL.")
