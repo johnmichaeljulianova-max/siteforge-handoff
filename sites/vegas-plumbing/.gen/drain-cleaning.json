@@ -95,6 +95,19 @@
           "a": "It is a real risk. Civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "Where a clog usually starts",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/sink-drain.webp",
+          "width": 900,
+          "height": 600,
+          "alt": "A stainless kitchen sink drain and the white PVC P-trap and shutoff valves under the sink."
+        }
+      ]
     }
   ]
 }

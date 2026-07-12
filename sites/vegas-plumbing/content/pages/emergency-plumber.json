@@ -137,6 +137,19 @@
           "a": "When hard water is heated, solid deposits of calcium carbonate can form, and in a 16-grain-per-gallon supply like Las Vegas that scale builds up faster than in most of the country, shortening the life of water heaters and fixtures [F-PLUMB-06]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "Know your main shutoff",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/shutoff-valve.webp",
+          "width": 900,
+          "height": 600,
+          "alt": "A residential main water shutoff valve on a copper line beside the water meter."
+        }
+      ]
     }
   ]
 }

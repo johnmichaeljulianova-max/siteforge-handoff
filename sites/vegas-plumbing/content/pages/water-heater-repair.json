@@ -129,6 +129,19 @@
           "a": "Ask for their C-1 licence number and check it on the Nevada State Contractors Board's public register [F-PLUMB-02]. In Nevada, contracting work over $1,000 requires an active licence [F-PLUMB-01], and unlicensed work carries penalties up to $10,000 per violation [F-PLUMB-03]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "What hard water leaves behind",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/pipe-scale.webp",
+          "width": 900,
+          "height": 600,
+          "alt": "A cutaway copper pipe showing thick white calcium scale buildup on the inside wall from hard water."
+        }
+      ]
     }
   ]
 }
