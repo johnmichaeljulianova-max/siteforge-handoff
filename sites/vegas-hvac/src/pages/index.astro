@@ -2,6 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
+import ContactForm from '../components/ContactForm.astro';
 import { business, services, cities, niche, site } from '../lib/site';
 import { faqSchema, serviceSchema } from '../lib/schema';
 import page from '../content/pages/index.json';
@@ -67,6 +68,19 @@ const jsonLd = [
           <a class="btn btn--outline-ink" href="/contact">{niche.estimateLabel}</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="lead-form" class="section section--soft">
+    <div class="container form-band">
+      <div class="form-band__intro">
+        <img src="/img/mascot-phone.webp" width="1417" height="1101"
+             alt="Friendly illustrated person with a headset, ready to connect your call."
+             loading="lazy" decoding="async" />
+        <h2>Request your free quote</h2>
+        <p>Tell us what's going on. We'll connect you with a licensed Las Vegas HVAC contractor — they quote it, free, no obligation.</p>
+      </div>
+      <div class="form-band__form"><ContactForm /></div>
     </div>
   </section>
 </BaseLayout>

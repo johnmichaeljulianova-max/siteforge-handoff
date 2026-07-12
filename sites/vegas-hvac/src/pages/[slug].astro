@@ -17,11 +17,29 @@ export async function getStaticPaths() {
 const { page } = Astro.props;
 const path = `/${page.slug}`;
 
+// DERIVE page type from slug membership — never store it. The content JSON files carried
+// no `type` field, so `page.type` was undefined everywhere, which silently disabled BOTH
+// the lead form (gated on type==='contact') AND the per-page Service schema (gated on
+// type==='service'||'city') on every money page. Deriving it here means it can never
+// drift out of sync with the spec again.
+const isCity = cities.some((c: any) => c.slug === page.slug);
+const isService = services.some((s: any) => s.slug === page.slug);
+const pageType = page.type
+  ?? (page.slug === 'contact' ? 'contact'
+    : page.slug === 'about' ? 'about'
+    : isCity ? 'city'
+    : isService ? 'service'
+    : 'page');
+// Every page EXCEPT about gets an on-page lead form. High-intent traffic lands on a city
+// or service page, not /contact — sending the CTA one click away is measurable drop-off,
+// and CONVERSION_MODEL says the short form "must exist on EVERY page". about stays clean.
+const showForm = pageType !== 'about';
+
 const faqBlock = page.blocks.find((b: any) => b.type === 'faq' && b.items?.length);
 const jsonLd: any[] = [
   breadcrumbSchema([{ name: 'Home', path: '/' }, { name: page.h1 }]),
 ];
-if (page.type === 'service' || page.type === 'city') {
+if (pageType === 'service' || pageType === 'city') {
   jsonLd.push(serviceSchema(page.h1, page.description, path));
 }
 if (faqBlock) jsonLd.push(faqSchema(faqBlock.items));
@@ -29,7 +47,6 @@ if (faqBlock) jsonLd.push(faqSchema(faqBlock.items));
 // Related internal links (auto-derived — the internal-link graph)
 const otherServices = services.filter((s: any) => s.slug !== page.slug);
 const otherCities = cities.filter((c: any) => c.slug !== page.slug);
-const isCity = page.type === 'city';
 const strip = (x: string) => (x ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '');
 const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?? page.slug) : '';
 ---
@@ -44,8 +61,8 @@ const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?
 
   <Blocks blocks={page.blocks} self={page.slug} />
 
-  {page.type === 'contact' && (
-    <section class="section section--soft">
+  {showForm && (
+    <section id="lead-form" class="section section--soft">
       <div class="container form-band">
         <div class="form-band__intro">
           <img src="/img/mascot-phone.webp" width="1417" height="1101"
