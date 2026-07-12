@@ -186,17 +186,52 @@ def board(limit=25):
 
 
 # ---------------------------------------------------------------- actions
-def run_build(name):
-    """Assemble+build via the shared engine, then score. Orchestration only."""
-    JOBS[name] = "building"
+def _job_log(name):
+    d = os.path.join(SITES, name, ".floor")
+    os.makedirs(d, exist_ok=True)
+    return os.path.join(d, "job.log")
+
+
+def _run_step(name, log, title, cmd, cwd, env=None, timeout=300):
+    """Run one pipeline step, APPENDING its output to the job log. The floor used to
+    capture subprocess output and throw it away — so a failed build silently reverted the
+    row with no reason. Now every step's stdout/stderr + exit code lands in the log, and
+    the UI can tail it. Blind-to-failure was the #1 gap for an unattended bulk run."""
+    with open(log, "a", encoding="utf-8") as fh:
+        fh.write(f"\n===== {title} =====\n")
     try:
-        subprocess.run([sys.executable, os.path.join(HERE, "assemble.py"), name, "--build"],
-                       cwd=ROOT, capture_output=True, text=True, timeout=300)
+        r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True,
+                           env=env, timeout=timeout)
+        with open(log, "a", encoding="utf-8") as fh:
+            fh.write((r.stdout or "") + (r.stderr or ""))
+            fh.write(f"\n[exit {r.returncode}]\n")
+        return r.returncode
+    except subprocess.TimeoutExpired:
+        with open(log, "a", encoding="utf-8") as fh:
+            fh.write(f"\n[TIMEOUT after {timeout}s]\n")
+        return -1
+
+
+def run_build(name):
+    """Assemble+build via the shared engine, then score. Orchestration only — every step
+    is logged so the operator is never blind to a failure."""
+    JOBS[name] = "building"
+    log = _job_log(name)
+    open(log, "w", encoding="utf-8").close()          # fresh log per run
+    try:
+        rc = _run_step(name, log, "assemble + build",
+                       [sys.executable, os.path.join(HERE, "assemble.py"), name, "--build"],
+                       cwd=ROOT, timeout=300)
+        if rc != 0:
+            with open(log, "a", encoding="utf-8") as fh:
+                fh.write("\n!! BUILD FAILED — skipping score.\n")
+            return
         scorer = os.path.join(ROOT, "engine", "tools", "scorer.py")
         if os.path.exists(scorer):
             env = {**os.environ, "SITEFORGE_SITE": os.path.join(SITES, name)}
-            subprocess.run([sys.executable, scorer], cwd=os.path.join(SITES, name),
-                           capture_output=True, text=True, env=env, timeout=180)
+            _run_step(name, log, "score (5-gate)",
+                      [sys.executable, scorer], cwd=os.path.join(SITES, name),
+                      env=env, timeout=180)
     finally:
         JOBS.pop(name, None)
 
@@ -243,6 +278,7 @@ def page():
   <td>
     <button class=btn onclick="act('build','{s['name']}',this)" {'disabled' if busy else ''}>Build + Score</button>
     {'<a class="btn btn--ghost" href="/view/'+s['name']+'" target=_blank>View</a>' if s['built'] else ''}
+    <button class="btn btn--ghost" onclick="showlog('{s['name']}')">Log</button>
   </td>
 </tr>""")
 
@@ -291,6 +327,15 @@ def page():
   </table></div>
 </main>
 <script>
+async function showlog(site){
+  const r = await fetch('/api/log?site='+encodeURIComponent(site));
+  const d = await r.json();
+  let m = document.getElementById('logm');
+  if(!m){ m=document.createElement('div'); m.id='logm';
+    m.style.cssText='position:fixed;inset:5% 8%;background:#0b0d12;border:1px solid #242833;border-radius:10px;padding:16px;overflow:auto;z-index:99;box-shadow:0 20px 60px rgba(0,0,0,.6)';
+    m.onclick=e=>{if(e.target===m)m.remove()}; document.body.appendChild(m); }
+  m.innerHTML='<div style="color:#8b93a7;font-size:12px;margin-bottom:8px">'+site+' — last build log '+(d.running?'(running…)':'')+' · click outside to close</div><pre style="white-space:pre-wrap;font:12px ui-monospace,monospace;color:#e6e8ec;margin:0">'+d.log.replace(/</g,'&lt;')+'</pre>';
+}
 async function act(kind, site, btn){{
   btn.disabled=true; btn.textContent='working…';
   await fetch('/api/'+kind+'?site='+encodeURIComponent(site), {{method:'POST'}});
@@ -321,6 +366,12 @@ class H(http.server.BaseHTTPRequestHandler):
             sites = [s for s in all_sites() if s["stage"] != "empty"]
             return self._send(json.dumps({"building": sum(1 for s in sites if s["stage"] == "building"),
                                           "sites": sites}), "application/json")
+        if self.path.startswith("/api/log"):
+            args = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+            name = (args.get("site") or [""])[0]
+            log = _job_log(name)
+            txt = open(log, encoding="utf-8", errors="replace").read()[-8000:] if os.path.exists(log) else "(no log yet)"
+            return self._send(json.dumps({"log": txt, "running": name in JOBS}), "application/json")
         if self.path.startswith("/view/"):
             # Redirect to the site's OWN static server (served from root, so absolute
             # asset paths resolve). This is the fix for the bare-HTML preview.

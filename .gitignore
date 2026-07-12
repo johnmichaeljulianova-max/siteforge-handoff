@@ -19,3 +19,4 @@ engine/src/content/
 engine/site-spec.json
 engine/public/
 engine/dist/
+sites/*/.floor/
