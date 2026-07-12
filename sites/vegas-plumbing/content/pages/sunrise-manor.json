@@ -101,6 +101,20 @@
           "a": "If you rent your home, plumbing repairs are usually your landlord's responsibility, so you don't need us. About 52 percent of occupied homes here are owner-occupied, and owners are the ones who arrange and pay for this work [F-SUNRISE-MANO-05]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in Sunrise Manor?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in Sunrise Manor and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ]
 }

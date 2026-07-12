@@ -10,45 +10,104 @@
       "type": "section",
       "heading": "Plumbing help for North Las Vegas homeowners",
       "items": [
-        {"type": "p", "text": "North Las Vegas is home to roughly 270,773 people [F-NORTH-LAS-VE-01]. This page is here to connect you with a plumber in North Las Vegas the right way. Read one thing first: this is a referral service, not a plumbing company. We hold no licence and run no trucks. When you call, a licensed contractor who bought the lead does the work — not us [F-PLUMB-01]."},
-        {"type": "p", "text": "Across the city there are about 91,524 housing units [F-NORTH-LAS-VE-06], and roughly 63 percent of the occupied ones are lived in by their owners [F-NORTH-LAS-VE-05]. If you own your home, you are the one who pays for repairs and picks the plumber. If you rent, you usually do not need to call anyone here — call your landlord, because the repair is their responsibility [F-NORTH-LAS-VE-05]."}
+        {
+          "type": "p",
+          "text": "North Las Vegas is home to roughly 270,773 people [F-NORTH-LAS-VE-01]. This page is here to connect you with a plumber in North Las Vegas the right way. Read one thing first: this is a referral service, not a plumbing company. We hold no licence and run no trucks. When you call, a licensed contractor who bought the lead does the work — not us [F-PLUMB-01]."
+        },
+        {
+          "type": "p",
+          "text": "Across the city there are about 91,524 housing units [F-NORTH-LAS-VE-06], and roughly 63 percent of the occupied ones are lived in by their owners [F-NORTH-LAS-VE-05]. If you own your home, you are the one who pays for repairs and picks the plumber. If you rent, you usually do not need to call anyone here — call your landlord, because the repair is their responsibility [F-NORTH-LAS-VE-05]."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "Why plumbing breaks in North Las Vegas homes",
       "items": [
-        {"type": "p", "text": "The median North Las Vegas home was built around 2002 [F-NORTH-LAS-VE-02], which makes the typical house about 24 years old today [F-NORTH-LAS-VE-03]. That is right in the window where the original water heater, angle stops, and supply lines start to give out."},
-        {"type": "p", "text": "The bigger local factor is the water. Las Vegas runs a roughly 16-grain-per-gallon supply, and when hard water is heated the way it is inside a home water heater, solid calcium deposits form and scale up the tank, pipes, and fixtures — restricting flow and shortening equipment life faster than in most of the country [F-PLUMB-06]. On a home that is already about 24 years old, that scale is why water heaters and fixtures here tend to fail sooner [F-NORTH-LAS-VE-03] [F-PLUMB-06]."},
-        {"type": "p", "text": "With a median owner-occupied home value near $372,300 [F-NORTH-LAS-VE-04], a scaled-up water heater or a slab-side leak is worth catching before it does damage."}
+        {
+          "type": "p",
+          "text": "The median North Las Vegas home was built around 2002 [F-NORTH-LAS-VE-02], which makes the typical house about 24 years old today [F-NORTH-LAS-VE-03]. That is right in the window where the original water heater, angle stops, and supply lines start to give out."
+        },
+        {
+          "type": "p",
+          "text": "The bigger local factor is the water. Las Vegas runs a roughly 16-grain-per-gallon supply, and when hard water is heated the way it is inside a home water heater, solid calcium deposits form and scale up the tank, pipes, and fixtures — restricting flow and shortening equipment life faster than in most of the country [F-PLUMB-06]. On a home that is already about 24 years old, that scale is why water heaters and fixtures here tend to fail sooner [F-NORTH-LAS-VE-03] [F-PLUMB-06]."
+        },
+        {
+          "type": "p",
+          "text": "With a median owner-occupied home value near $372,300 [F-NORTH-LAS-VE-04], a scaled-up water heater or a slab-side leak is worth catching before it does damage."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "What a licensed contractor handles",
       "items": [
-        {"type": "bullet", "text": "Drain cleaning — clearing slow or blocked drains and sewer lines [F-SVC-01]."},
-        {"type": "bullet", "text": "Water heater repair — the fixture that hard-water scale tends to hit first in an older North Las Vegas home [F-SVC-02] [F-PLUMB-06]."},
-        {"type": "bullet", "text": "Emergency plumber — for leaks and failures that cannot wait [F-SVC-03]."}
+        {
+          "type": "bullet",
+          "text": "Drain cleaning — clearing slow or blocked drains and sewer lines [F-SVC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Water heater repair — the fixture that hard-water scale tends to hit first in an older North Las Vegas home [F-SVC-02] [F-PLUMB-06]."
+        },
+        {
+          "type": "bullet",
+          "text": "Emergency plumber — for leaks and failures that cannot wait [F-SVC-03]."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "How to hire a plumber the safe way in Nevada",
       "items": [
-        {"type": "p", "text": "We cannot stamp \"Licensed & Insured\" on this page because we are not the contractor. Instead, here is how to check the one who shows up. In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board licence — that is a statutory floor, not a guideline [F-PLUMB-01]."},
-        {"type": "p", "text": "For plumbing, the Nevada licence classification is C-1 (plumbing itself is subclass C-1d). Ask any contractor for their licence number and check it yourself against the Nevada State Contractors Board's public register before work starts [F-PLUMB-02]."},
-        {"type": "p", "text": "This matters: civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]. Demanding the number is the cheapest protection you have."}
+        {
+          "type": "p",
+          "text": "We cannot stamp \"Licensed & Insured\" on this page because we are not the contractor. Instead, here is how to check the one who shows up. In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board licence — that is a statutory floor, not a guideline [F-PLUMB-01]."
+        },
+        {
+          "type": "p",
+          "text": "For plumbing, the Nevada licence classification is C-1 (plumbing itself is subclass C-1d). Ask any contractor for their licence number and check it yourself against the Nevada State Contractors Board's public register before work starts [F-PLUMB-02]."
+        },
+        {
+          "type": "p",
+          "text": "This matters: civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation, and a first offence is a misdemeanour [F-PLUMB-03]. Demanding the number is the cheapest protection you have."
+        }
       ]
     },
     {
       "type": "faq",
       "heading": "Frequently Asked Questions",
       "items": [
-        {"q": "Are you the plumbers who come to my house?", "a": "No. This is a referral service. When you call, a licensed contractor who bought the lead does the work — we hold no licence and do no plumbing [F-PLUMB-01]."},
-        {"q": "How do I know the plumber is licensed in Nevada?", "a": "Ask for their licence number. Plumbing work falls under Nevada classification C-1 (subclass C-1d), and you can check the number against the Nevada State Contractors Board's public register [F-PLUMB-02]."},
-        {"q": "Do I ever not need to call?", "a": "If you rent, you usually do not — call your landlord, since about 63 percent of occupied North Las Vegas homes are owner-occupied and only owners pay for these repairs [F-NORTH-LAS-VE-05]. And any job under $1,000 in combined labor and materials falls below Nevada's licensing floor [F-PLUMB-01]."},
-        {"q": "Why does my water heater keep failing?", "a": "Las Vegas hard water heats and forms calcium scale inside the tank, which shortens equipment life [F-PLUMB-06]. On a median North Las Vegas home about 24 years old, that original heater is often near the end anyway [F-NORTH-LAS-VE-03]."}
+        {
+          "q": "Are you the plumbers who come to my house?",
+          "a": "No. This is a referral service. When you call, a licensed contractor who bought the lead does the work — we hold no licence and do no plumbing [F-PLUMB-01]."
+        },
+        {
+          "q": "How do I know the plumber is licensed in Nevada?",
+          "a": "Ask for their licence number. Plumbing work falls under Nevada classification C-1 (subclass C-1d), and you can check the number against the Nevada State Contractors Board's public register [F-PLUMB-02]."
+        },
+        {
+          "q": "Do I ever not need to call?",
+          "a": "If you rent, you usually do not — call your landlord, since about 63 percent of occupied North Las Vegas homes are owner-occupied and only owners pay for these repairs [F-NORTH-LAS-VE-05]. And any job under $1,000 in combined labor and materials falls below Nevada's licensing floor [F-PLUMB-01]."
+        },
+        {
+          "q": "Why does my water heater keep failing?",
+          "a": "Las Vegas hard water heats and forms calcium scale inside the tank, which shortens equipment life [F-PLUMB-06]. On a median North Las Vegas home about 24 years old, that original heater is often near the end anyway [F-NORTH-LAS-VE-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in North Las Vegas?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in North Las Vegas and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
       ]
     }
   ]

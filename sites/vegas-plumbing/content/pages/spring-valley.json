@@ -103,6 +103,20 @@
           "a": "Las Vegas water is hard, and heated hard water forms calcium scale that restricts flow and shortens equipment life, so heaters and fixtures fail sooner here than in most of the country [F-PLUMB-06]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in Spring Valley?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in Spring Valley and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ],
   "slug": "spring-valley"

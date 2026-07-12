@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 396" width="780" height="396" role="img" aria-label="Median home age by area in the Las Vegas Valley, from US Census data">
+<rect width="780" height="396" fill="#ffffff"/>
+<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#16202b">How old are the homes where you live?</text>
+<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="#5b6a78">Median year built, by area. Older homes were built with older pipe, fittings, and water heaters.</text>
+<line x1="24" y1="74" x2="756" y2="74" stroke="#e2e8f0"/>
+<text x="165" y="111" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Paradise</text>
+<rect x="175" y="99" width="360" height="17" rx="2" fill="#0b4f6c"/>
+<text x="543" y="112" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">39 yrs · built 1987</text>
+<text x="165" y="145" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Sunrise Manor</text>
+<rect x="175" y="133" width="323" height="17" rx="2" fill="#0b4f6c"/>
+<text x="506" y="146" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">35 yrs · built 1991</text>
+<text x="165" y="179" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Las Vegas</text>
+<rect x="175" y="167" width="295" height="17" rx="2" fill="#0b4f6c"/>
+<text x="478" y="180" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">32 yrs · built 1994</text>
+<text x="165" y="213" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Spring Valley</text>
+<rect x="175" y="201" width="258" height="17" rx="2" fill="#0b4f6c"/>
+<text x="441" y="214" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">28 yrs · built 1998</text>
+<text x="165" y="247" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Henderson</text>
+<rect x="175" y="235" width="240" height="17" rx="2" fill="#0b4f6c"/>
+<text x="423" y="248" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">26 yrs · built 2000</text>
+<text x="165" y="281" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">North Las Vegas</text>
+<rect x="175" y="269" width="221" height="17" rx="2" fill="#0b4f6c"/>
+<text x="404" y="282" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">24 yrs · built 2002</text>
+<text x="165" y="315" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Enterprise</text>
+<rect x="175" y="303" width="184" height="17" rx="2" fill="#0b4f6c"/>
+<text x="367" y="316" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">20 yrs · built 2006</text>
+<text x="24" y="376" font-family="system-ui,sans-serif" font-size="11" fill="#5b6a78">Source: U.S. Census Bureau, American Community Survey 2023 5-Year Estimates (table B25035).</text>
+</svg>

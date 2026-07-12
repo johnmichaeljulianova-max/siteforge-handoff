@@ -83,6 +83,20 @@
           "a": "The Nevada licence class for plumbing work is C-1. Ask the contractor for their licence number and check it against the Nevada State Contractors Board's public register before they start [F-PLUMB-02]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in Enterprise?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in Enterprise and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ]
 }

@@ -15,7 +15,7 @@ const hero = (site as any).heroImage as { src: string; alt: string; width?: numb
   <div class="container hero__inner">
     <div>
       {urgent && (
-        <p class="hero__urgent">No cooling in {niche.areaServed}? In this heat, that is not a repair that waits.</p>
+        <p class="hero__urgent">{(niche as any).urgentLine ?? `An emergency in ${niche.areaServed}? That is not a call that waits.`}</p>
       )}
       <h1>{h1}</h1>
       {sub && <p class="hero__sub">{sub}</p>}

@@ -105,6 +105,20 @@
           "a": "Local water is hard, and when hard water is heated, calcium carbonate scale forms inside the tank, restricting flow and shortening equipment life [F-PLUMB-06]. With the median Henderson home about 26 years old, many are on borrowed time [F-HENDERSON-03]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in Henderson?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in Henderson and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ]
 }

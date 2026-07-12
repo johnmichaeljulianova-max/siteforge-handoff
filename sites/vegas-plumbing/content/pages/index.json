@@ -115,6 +115,32 @@
           "a": "Las Vegas [F-BIZ-CITY] plus Henderson [F-CITY-01], North Las Vegas [F-CITY-02], Paradise [F-CITY-03], Spring Valley [F-CITY-04], Enterprise [F-CITY-05] and Sunrise Manor [F-CITY-06]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "Why plumbing wears out faster in Las Vegas",
+      "items": [
+        {
+          "type": "p",
+          "text": "Las Vegas has the hardest major municipal water supply in the country, about 16 grains per gallon [F-PLUMB-04]. Hard water leaves scale inside pipes, fixtures and water heaters [F-PLUMB-06], which is why plumbing here tends to fail sooner than it would elsewhere."
+        },
+        {
+          "type": "figure",
+          "src": "/img/water-hardness.svg",
+          "width": 720,
+          "height": 250,
+          "alt": "Las Vegas tap water is about 16 grains per gallon, the hardest major municipal supply in the United States.",
+          "caption": "Las Vegas tap water runs about 16 grains per gallon [F-PLUMB-04] — the hardest major municipal supply in the country."
+        },
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in the Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ]
 }

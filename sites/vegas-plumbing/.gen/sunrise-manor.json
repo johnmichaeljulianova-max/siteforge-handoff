@@ -10,51 +10,110 @@
       "type": "section",
       "heading": "A plumber for Sunrise Manor homes",
       "items": [
-        {"type": "p", "text": "Sunrise Manor is a big community of about 199,099 people with roughly 71,430 housing units, so plumbing trouble here is a daily reality for someone [F-SUNRISE-MANO-01][F-SUNRISE-MANO-06]. Vegas Plumbing Quotes is not a plumbing company. We are a referral service: you call, and the call routes to a licensed contractor who handles the work [F-BIZ-NAME]. We own no trucks and employ no technicians."},
-        {"type": "p", "text": "The three problems we route most often in Sunrise Manor are drain cleaning, water heater repair, and emergency plumbing [F-SVC-01][F-SVC-02][F-SVC-03]."}
+        {
+          "type": "p",
+          "text": "Sunrise Manor is a big community of about 199,099 people with roughly 71,430 housing units, so plumbing trouble here is a daily reality for someone [F-SUNRISE-MANO-01][F-SUNRISE-MANO-06]. Vegas Plumbing Quotes is not a plumbing company. We are a referral service: you call, and the call routes to a licensed contractor who handles the work [F-BIZ-NAME]. We own no trucks and employ no technicians."
+        },
+        {
+          "type": "p",
+          "text": "The three problems we route most often in Sunrise Manor are drain cleaning, water heater repair, and emergency plumbing [F-SVC-01][F-SVC-02][F-SVC-03]."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "Older homes, tighter budgets: get it in writing",
       "items": [
-        {"type": "p", "text": "The median Sunrise Manor home was built in 1991, which makes it about 35 years old [F-SUNRISE-MANO-02][F-SUNRISE-MANO-03]. At that age, water heaters, supply lines, and fixtures are reaching the end of their service life, so the honest question is often repair versus replace."},
-        {"type": "p", "text": "Sunrise Manor also has the tightest budgets in the valley, with a median household income near $55,034 and a median home value around $290,900 [F-SUNRISE-MANO-07][F-SUNRISE-MANO-04]. A big call like replacing a scaled water heater deserves a written estimate from the contractor before any work starts, so you can compare repair against replacement on paper instead of on the spot."},
-        {"type": "p", "text": "About 52 percent of occupied homes here are owner-occupied, and owners are the ones who pay for and decide on this work [F-SUNRISE-MANO-05]. If you rent, you usually don't need to call us at all: repairs are your landlord's responsibility."}
+        {
+          "type": "p",
+          "text": "The median Sunrise Manor home was built in 1991, which makes it about 35 years old [F-SUNRISE-MANO-02][F-SUNRISE-MANO-03]. At that age, water heaters, supply lines, and fixtures are reaching the end of their service life, so the honest question is often repair versus replace."
+        },
+        {
+          "type": "p",
+          "text": "Sunrise Manor also has the tightest budgets in the valley, with a median household income near $55,034 and a median home value around $290,900 [F-SUNRISE-MANO-07][F-SUNRISE-MANO-04]. A big call like replacing a scaled water heater deserves a written estimate from the contractor before any work starts, so you can compare repair against replacement on paper instead of on the spot."
+        },
+        {
+          "type": "p",
+          "text": "About 52 percent of occupied homes here are owner-occupied, and owners are the ones who pay for and decide on this work [F-SUNRISE-MANO-05]. If you rent, you usually don't need to call us at all: repairs are your landlord's responsibility."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "Why water heaters fail early in Las Vegas",
       "items": [
-        {"type": "p", "text": "Las Vegas water is hard, around 16 grains per gallon. When hard water is heated in a home water heater, solid calcium deposits form and scale builds up inside pipes, fixtures, and the tank, restricting flow and shortening equipment life far faster than in most of the country [F-PLUMB-06]. That is why water heaters here tend to fail sooner, and why a 35-year-old Sunrise Manor home may be on its second or third one [F-SUNRISE-MANO-03][F-PLUMB-06]."}
+        {
+          "type": "p",
+          "text": "Las Vegas water is hard, around 16 grains per gallon. When hard water is heated in a home water heater, solid calcium deposits form and scale builds up inside pipes, fixtures, and the tank, restricting flow and shortening equipment life far faster than in most of the country [F-PLUMB-06]. That is why water heaters here tend to fail sooner, and why a 35-year-old Sunrise Manor home may be on its second or third one [F-SUNRISE-MANO-03][F-PLUMB-06]."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "Check the licence before anyone starts",
       "items": [
-        {"type": "p", "text": "We can't stamp a badge on this page, because we aren't the contractor. What we can do is teach you to demand the badge yourself, which no fake header can beat."},
-        {"type": "bullet", "text": "In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. That is the law, not a guideline [F-PLUMB-01]."},
-        {"type": "bullet", "text": "The licence class for plumbing and heating work is C-1, with plumbing itself as subclass C-1d. Ask your contractor for their licence number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02]."},
-        {"type": "bullet", "text": "Hiring unlicensed carries real risk: civil penalties for unlicensed contracting run up to $10,000 per violation, and a first offense is a misdemeanor [F-PLUMB-03]."}
+        {
+          "type": "p",
+          "text": "We can't stamp a badge on this page, because we aren't the contractor. What we can do is teach you to demand the badge yourself, which no fake header can beat."
+        },
+        {
+          "type": "bullet",
+          "text": "In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. That is the law, not a guideline [F-PLUMB-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "The licence class for plumbing and heating work is C-1, with plumbing itself as subclass C-1d. Ask your contractor for their licence number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02]."
+        },
+        {
+          "type": "bullet",
+          "text": "Hiring unlicensed carries real risk: civil penalties for unlicensed contracting run up to $10,000 per violation, and a first offense is a misdemeanor [F-PLUMB-03]."
+        }
       ]
     },
     {
       "type": "section",
       "heading": "Nearby areas we connect",
       "items": [
-        {"type": "p", "text": "We also route calls to licensed contractors across the valley, including Henderson, North Las Vegas, Paradise, Spring Valley, and Enterprise [F-CITY-01][F-CITY-02][F-CITY-03][F-CITY-04][F-CITY-05]."}
+        {
+          "type": "p",
+          "text": "We also route calls to licensed contractors across the valley, including Henderson, North Las Vegas, Paradise, Spring Valley, and Enterprise [F-CITY-01][F-CITY-02][F-CITY-03][F-CITY-04][F-CITY-05]."
+        }
       ]
     },
     {
       "type": "faq",
       "heading": "Frequently Asked Questions",
       "items": [
-        {"q": "Are you the plumber who comes to my house in Sunrise Manor?", "a": "No. Vegas Plumbing Quotes is a referral service that connects you to a licensed Nevada contractor, and they do the work [F-BIZ-NAME]. We own no trucks and employ no technicians."},
-        {"q": "How do I make sure the plumber is licensed?", "a": "In Nevada, plumbing work over $1,000 in combined labor and materials requires an active state contractor license [F-PLUMB-01]. Ask for the contractor's C-1 licence number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02]."},
-        {"q": "Why does my Sunrise Manor water heater keep failing?", "a": "Las Vegas water is hard, and when it is heated in a water heater, calcium deposits scale up inside the tank and restrict flow, shortening its life [F-PLUMB-06]. With the median local home about 35 years old, many are already on a later water heater [F-SUNRISE-MANO-03]."},
-        {"q": "When do I NOT need to call?", "a": "If you rent your home, plumbing repairs are usually your landlord's responsibility, so you don't need us. About 52 percent of occupied homes here are owner-occupied, and owners are the ones who arrange and pay for this work [F-SUNRISE-MANO-05]."}
+        {
+          "q": "Are you the plumber who comes to my house in Sunrise Manor?",
+          "a": "No. Vegas Plumbing Quotes is a referral service that connects you to a licensed Nevada contractor, and they do the work [F-BIZ-NAME]. We own no trucks and employ no technicians."
+        },
+        {
+          "q": "How do I make sure the plumber is licensed?",
+          "a": "In Nevada, plumbing work over $1,000 in combined labor and materials requires an active state contractor license [F-PLUMB-01]. Ask for the contractor's C-1 licence number and check it against the Nevada State Contractors Board's public register [F-PLUMB-02]."
+        },
+        {
+          "q": "Why does my Sunrise Manor water heater keep failing?",
+          "a": "Las Vegas water is hard, and when it is heated in a water heater, calcium deposits scale up inside the tank and restrict flow, shortening its life [F-PLUMB-06]. With the median local home about 35 years old, many are already on a later water heater [F-SUNRISE-MANO-03]."
+        },
+        {
+          "q": "When do I NOT need to call?",
+          "a": "If you rent your home, plumbing repairs are usually your landlord's responsibility, so you don't need us. About 52 percent of occupied homes here are owner-occupied, and owners are the ones who arrange and pay for this work [F-SUNRISE-MANO-05]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in Sunrise Manor?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in Sunrise Manor and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
       ]
     }
   ]

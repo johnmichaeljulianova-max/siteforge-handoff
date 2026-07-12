@@ -97,6 +97,20 @@
           "a": "Paradise, NV [F-CITY-03], plus Las Vegas, NV [F-BIZ-CITY], Henderson, NV [F-CITY-01], North Las Vegas, NV [F-CITY-02], Spring Valley, NV [F-CITY-04], Enterprise, NV [F-CITY-05], and Sunrise Manor, NV [F-CITY-06]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in Paradise?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in Paradise and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ],
   "slug": "paradise"

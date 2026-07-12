@@ -46,8 +46,13 @@ sys.path.insert(0, HERE)
 from ledger import load_ledger
 from generate import _slugify
 
-ROOT = os.path.dirname(HERE)
-OUT = os.path.join(ROOT, "public", "img")
+# Write into the SITE this tool operates on. The engine is shared from engine/tools, so it
+# is told which site via SITEFORGE_SITE (same as ledger.py / generate.py). Writing to
+# engine/public/ instead -- as this once did -- put the charts in a transient that assemble
+# wipes on every build, so they never reached the site. Charts are per-site DATA (each city's
+# Census numbers differ), so they belong in sites/<name>/public/img.
+SITE = os.environ.get("SITEFORGE_SITE") or os.path.dirname(HERE)
+OUT = os.path.join(SITE, "public", "img")
 
 C = {"ink": "#16202b", "muted": "#5b6a78", "line": "#e2e8f0",
      "bar": "#0b4f6c", "hot": "#e07a3f", "bg": "#ffffff"}
@@ -77,10 +82,21 @@ def housing_age_chart(spec, facts):
         return None
     rows.sort(key=lambda r: -r[2])
 
-    W, rowh, top = 720, 34, 96
+    # W widened + barw trimmed so the longest bar's "NN yrs · built YYYY" label never runs off
+    # the right edge (it did at W=720/barw=420 -- Paradise's "built 1987" was clipped).
+    W, rowh, top = 780, 34, 96
     H = top + rowh * len(rows) + 62
     maxage = max(r[2] for r in rows)
-    x0, barw = 190, 420
+    x0, barw = 175, 360
+
+    # The chart is shared across trades. The 10-year ENERGY STAR replacement line is an
+    # HVAC fact -- it is meaningless on a plumbing (or roofing) site, so it renders ONLY for
+    # HVAC. Every other trade gets neutral framing (older home -> older systems), with NO
+    # invented threshold number.
+    is_hvac = (spec.get("niche", {}).get("category") or "").strip().upper() == "HVAC"
+    subtitle = ("Median year built, by area. An air conditioner is worth replacing past 10 years (ENERGY STAR)."
+                if is_hvac else
+                "Median year built, by area. Older homes were built with older pipe, fittings, and water heaters.")
 
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
          f'role="img" aria-label="Median home age by area in the Las Vegas Valley, from US Census data">',
@@ -88,15 +104,16 @@ def housing_age_chart(spec, facts):
          f'<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" '
          f'fill="{C["ink"]}">How old are the homes where you live?</text>',
          f'<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="{C["muted"]}">'
-         f'Median year built, by area. An air conditioner is worth replacing past 10 years (ENERGY STAR).</text>',
+         f'{subtitle}</text>',
          f'<line x1="24" y1="74" x2="{W-24}" y2="74" stroke="{C["line"]}"/>']
 
-    # ENERGY STAR's 10-year line -- the whole point of the chart
-    x10 = x0 + int(barw * (10 / maxage))
-    s.append(f'<line x1="{x10}" y1="{top-12}" x2="{x10}" y2="{top + rowh*len(rows) - 8}" '
-             f'stroke="{C["hot"]}" stroke-width="1.5" stroke-dasharray="4 3"/>')
-    s.append(f'<text x="{x10+6}" y="{top-16}" font-family="system-ui,sans-serif" font-size="11" '
-             f'fill="{C["hot"]}" font-weight="600">10 yrs — consider replacing</text>')
+    if is_hvac:
+        # ENERGY STAR's 10-year line -- the whole point of the chart, for HVAC only.
+        x10 = x0 + int(barw * (10 / maxage))
+        s.append(f'<line x1="{x10}" y1="{top-12}" x2="{x10}" y2="{top + rowh*len(rows) - 8}" '
+                 f'stroke="{C["hot"]}" stroke-width="1.5" stroke-dasharray="4 3"/>')
+        s.append(f'<text x="{x10+6}" y="{top-16}" font-family="system-ui,sans-serif" font-size="11" '
+                 f'fill="{C["hot"]}" font-weight="600">10 yrs — consider replacing</text>')
 
     for i, (name, yr, age) in enumerate(rows):
         y = top + i * rowh
@@ -145,12 +162,61 @@ def cooling_load_chart(facts):
     return "\n".join(s)
 
 
+def water_hardness_chart(facts):
+    """
+    The plumbing analog of the cooling-load chart: the ONE fact that explains why pipes,
+    fixtures and water heaters fail early in this valley -- drawn. Las Vegas tap water is
+    ~16 grains/gallon (F-PLUMB-04), the hardest major municipal supply in the US. Every
+    number here is that one cited figure; the U.S.-average bar carries NO number (the fact
+    says only "more than twice the national average"), so it is drawn shorter and labelled
+    qualitatively rather than inventing a national value. Fail closed if the fact is absent.
+    """
+    gr = next((f for f in facts if f["id"] == "F-PLUMB-04"), None)      # 16 grains/gallon
+    if not gr:
+        return None
+    n = int(gr["value"])
+    W, H = 720, 250
+    x0, barw = 210, 430
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
+         f'role="img" aria-label="Las Vegas tap water is about {n} grains per gallon, the hardest '
+         f'major municipal water supply in the United States">',
+         f'<rect width="{W}" height="{H}" fill="{C["bg"]}"/>',
+         f'<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" '
+         f'fill="{C["ink"]}">Why plumbing wears out fast here</text>',
+         f'<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="{C["muted"]}">'
+         f'Water hardness, grains per gallon. Las Vegas has the '
+         f'<tspan font-weight="600" fill="{C["hot"]}">hardest major supply in the U.S.</tspan></text>',
+         f'<line x1="24" y1="74" x2="{W-24}" y2="74" stroke="{C["line"]}"/>']
+    # Las Vegas bar -- the one cited number, drawn full-width and labelled.
+    y1 = 104
+    s.append(f'<text x="{x0-10}" y="{y1+19}" text-anchor="end" font-family="system-ui,sans-serif" '
+             f'font-size="13" fill="{C["ink"]}">Las Vegas</text>')
+    s.append(f'<rect x="{x0}" y="{y1}" width="{barw}" height="28" rx="3" fill="{C["hot"]}"/>')
+    s.append(f'<text x="{x0+barw-10}" y="{y1+20}" text-anchor="end" font-family="system-ui,sans-serif" '
+             f'font-size="14" font-weight="700" fill="#fff">{n} grains / gallon</text>')
+    # U.S. average -- NO number (fact only says "more than twice"), so <half width, qualitative.
+    y2 = 150
+    s.append(f'<text x="{x0-10}" y="{y2+18}" text-anchor="end" font-family="system-ui,sans-serif" '
+             f'font-size="13" fill="{C["ink"]}">U.S. average</text>')
+    s.append(f'<rect x="{x0}" y="{y2}" width="{int(barw*0.42)}" height="26" rx="3" fill="{C["bar"]}"/>')
+    s.append(f'<text x="{x0+int(barw*0.42)+10}" y="{y2+18}" font-family="system-ui,sans-serif" '
+             f'font-size="12" fill="{C["muted"]}">less than half as hard</text>')
+    s.append(f'<text x="24" y="{H-16}" font-family="system-ui,sans-serif" font-size="11" '
+             f'fill="{C["muted"]}">Source: Las Vegas Valley Water District — Water Quality Facts.</text>')
+    s.append("</svg>")
+    return "\n".join(s)
+
+
 def main():
     facts, spec = load_ledger()
     os.makedirs(OUT, exist_ok=True)
     made = []
+    # Each chart FAILS CLOSED if its facts are absent -- so the set is trade-aware: an HVAC
+    # site draws cooling-load, a plumbing site draws water-hardness, and both draw housing-age
+    # (Census), with no chart ever forced onto a trade whose ledger cannot back it.
     for name, svg in (("housing-age.svg", housing_age_chart(spec, facts)),
-                      ("cooling-load.svg", cooling_load_chart(facts))):
+                      ("cooling-load.svg", cooling_load_chart(facts)),
+                      ("water-hardness.svg", water_hardness_chart(facts))):
         if not svg:
             print(f"  X {name}: not enough facts — FAIL CLOSED, no image rather than a made-up one")
             continue

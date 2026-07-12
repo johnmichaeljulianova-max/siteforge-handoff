@@ -95,10 +95,20 @@ def build_site(site):
         # spec (src/lib/site.ts imports ../../site-spec.json)
         shutil.copyfile(os.path.join(sdir, "site-spec.json"),
                         os.path.join(ENGINE, "site-spec.json"))
-        # per-site public assets
+        # public assets = shared brand (mascots, favicon) laid down for EVERY site, with the
+        # site's own public overlaid on top so a site can override any brand file. The engine
+        # hardcodes /img/mascot-*.webp and /favicon.svg on every page; keeping those as ONE
+        # shared copy (engine/brand/) instead of duplicating them into all 100 sites is the
+        # same single-source-of-truth reason the engine itself is shared.
+        pub_dst = os.path.join(ENGINE, "public")
+        brand = os.path.join(ENGINE, "brand")
         pub_src = os.path.join(sdir, "public")
-        if os.path.isdir(pub_src):
-            _mirror(pub_src, os.path.join(ENGINE, "public"))
+        if os.path.isdir(brand):
+            _mirror(brand, pub_dst)                                    # shared brand first
+            if os.path.isdir(pub_src):
+                shutil.copytree(pub_src, pub_dst, dirs_exist_ok=True)  # site overrides on top
+        elif os.path.isdir(pub_src):
+            _mirror(pub_src, pub_dst)
 
         print(f"  assembled {site}: shared engine + {n} pages")
         if "--build" not in sys.argv and "--build-only" not in sys.argv:

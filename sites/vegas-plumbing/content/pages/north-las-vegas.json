@@ -95,6 +95,20 @@
           "a": "Las Vegas hard water heats and forms calcium scale inside the tank, which shortens equipment life [F-PLUMB-06]. On a median North Las Vegas home about 24 years old, that original heater is often near the end anyway [F-NORTH-LAS-VE-03]."
         }
       ]
+    },
+    {
+      "type": "section",
+      "heading": "How old are the homes in North Las Vegas?",
+      "items": [
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 780,
+          "height": 396,
+          "alt": "Median home age by area in North Las Vegas and the wider Las Vegas Valley, from U.S. Census data.",
+          "caption": "Median year homes were built, by area — U.S. Census Bureau, American Community Survey 2023."
+        }
+      ]
     }
   ]
 }

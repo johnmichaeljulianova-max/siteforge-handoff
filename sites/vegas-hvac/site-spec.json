@@ -75,7 +75,8 @@
       "soon": 0.15,
       "comparing": 0.05
     },
-    "$comment_urgency": "A dead AC in a 105F July is the most urgent call in home services. 78 days a year at 100F+ (NOAA). The page must be a phone number, fast."
+    "$comment_urgency": "A dead AC in a 105F July is the most urgent call in home services. 78 days a year at 100F+ (NOAA). The page must be a phone number, fast.",
+    "urgentLine": "No cooling in the Las Vegas Valley? In this heat, that is not a repair that waits."
   },
   "trustBadges": [],
   "$comment_trustBadges": "EMPTY, DELIBERATELY. 'Licensed & Insured' is the badge every competitor stamps on. We cannot: WE are not licensed. The contractor is. Saying it would be exactly the impersonation Service Direct's ToS forbids.",

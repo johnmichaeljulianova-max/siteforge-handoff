@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="Las Vegas tap water is about 16 grains per gallon, the hardest major municipal water supply in the United States">
+<rect width="720" height="250" fill="#ffffff"/>
+<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" fill="#16202b">Why plumbing wears out fast here</text>
+<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="#5b6a78">Water hardness, grains per gallon. Las Vegas has the <tspan font-weight="600" fill="#e07a3f">hardest major supply in the U.S.</tspan></text>
+<line x1="24" y1="74" x2="696" y2="74" stroke="#e2e8f0"/>
+<text x="200" y="123" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">Las Vegas</text>
+<rect x="210" y="104" width="430" height="28" rx="3" fill="#e07a3f"/>
+<text x="630" y="124" text-anchor="end" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#fff">16 grains / gallon</text>
+<text x="200" y="168" text-anchor="end" font-family="system-ui,sans-serif" font-size="13" fill="#16202b">U.S. average</text>
+<rect x="210" y="150" width="180" height="26" rx="3" fill="#0b4f6c"/>
+<text x="400" y="168" font-family="system-ui,sans-serif" font-size="12" fill="#5b6a78">less than half as hard</text>
+<text x="24" y="234" font-family="system-ui,sans-serif" font-size="11" fill="#5b6a78">Source: Las Vegas Valley Water District — Water Quality Facts.</text>
+</svg>
