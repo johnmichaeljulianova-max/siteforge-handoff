@@ -127,6 +127,22 @@ class DataForSEO:
                                f"{tasks[0].get('status_message') if tasks else '-'}")
         return (tasks[0].get("result") or [{}])[0]
 
+    def _post_all(self, path, payload, cost=0.0, what=""):
+        """Same call, but returns the WHOLE result list. Some endpoints (search_volume)
+        put their records directly in `result` with no `items` wrapper."""
+        self.budget.charge(cost, what or path)
+        req = urllib.request.Request(
+            self.BASE + path, method="POST",
+            data=json.dumps([payload]).encode(),
+            headers={"Authorization": "Basic " + self.auth,
+                     "Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            body = json.loads(r.read().decode())
+        tasks = body.get("tasks") or []
+        if not tasks or tasks[0].get("status_code") != 20000:
+            raise RuntimeError(f"DataForSEO error: {body.get('status_message')}")
+        return tasks[0].get("result") or []
+
     # ---- page-one organic + the SERP furniture that eats our clicks ----
     def serp(self, keyword, location):
         ck = f"serp:{keyword}:{location}"
@@ -158,15 +174,30 @@ class DataForSEO:
         hit = _cache_get("volume", ck)
         if hit:
             return hit["data"]
-        res = self._post("/keywords_data/google_ads/search_volume/live",
-                         {"keywords": keywords, "location_name": location,
-                          "language_code": "en"},
-                         cost=self.COST["search_volume"], what=f"volume:{len(keywords)}kw")
+        # search_volume returns the keyword records DIRECTLY in `result` -- there is no
+        # `items` wrapper (unlike SERP). Reading result[0]["items"] silently produced
+        # ZERO for every keyword, which reads exactly like "this market has no demand"
+        # rather than like a parsing bug. A silent zero is the most dangerous possible
+        # failure here: it does not crash, it just quietly kills real markets.
+        res = self._post_all("/keywords_data/google_ads/search_volume/live",
+                             {"keywords": keywords, "location_name": location,
+                              "language_code": "en"},
+                             cost=self.COST["search_volume"], what=f"volume:{len(keywords)}kw")
         out = {}
-        for it in (res.get("items") or []):
-            out[it.get("keyword")] = {"volume": it.get("search_volume") or 0,
-                                      "cpc": it.get("cpc") or 0.0,
-                                      "competition": it.get("competition")}
+        for it in res:
+            if not isinstance(it, dict) or not it.get("keyword"):
+                continue
+            out[it["keyword"]] = {
+                "volume": it.get("search_volume") or 0,
+                "cpc": it.get("cpc") or 0.0,
+                "lowBid": it.get("low_top_of_page_bid"),
+                "highBid": it.get("high_top_of_page_bid"),
+                "competition": it.get("competition"),
+                "monthly": it.get("monthly_searches") or [],
+            }
+        if not out:
+            raise RuntimeError("search_volume returned no keyword records -- refusing to "
+                               "cache an empty result that would read as zero demand.")
         return _cache_put("volume", ck, out)["data"]
 
     # ---- authority: WORKS, BUT DO NOT USE IT ----

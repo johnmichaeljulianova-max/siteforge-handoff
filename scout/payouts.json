@@ -1,86 +1,79 @@
 [
   {
     "buyer": "Service Direct",
+    "niche": "plumbing",
+    "geos": [
+      "*"
+    ],
+    "payoutPerCall": 35,
+    "payoutHigh": 100,
+    "billableRate": 0.6,
+    "provenance": "quoted",
+    "source": "https://servicedirect.com/pay-per-lead-affiliate-program/",
+    "sourceName": "Service Direct affiliate program page",
+    "quote": "We may be able to payout $100+ for a Plumbing Phone Call in Los Angeles in one moment, but a call in that same zip code the following day may only be sold for $35.",
+    "retrieved": "2026-07-11",
+    "note": "GATE ON THE LOW END ($35). Their pricing is DYNAMIC -- an auction at call time, not a rate card. $100 is a good-day Los Angeles number; $35 is the same zip the next day. Racine is not Los Angeles."
+  },
+  {
+    "buyer": "Service Direct",
     "niche": "drain cleaning",
     "geos": [
-      "Sturtevant, WI"
+      "*"
+    ],
+    "payoutPerCall": 35,
+    "payoutHigh": 100,
+    "billableRate": 0.6,
+    "provenance": "quoted",
+    "source": "https://servicedirect.com/pay-per-lead-affiliate-program/",
+    "sourceName": "Service Direct affiliate program page",
+    "quote": "We may be able to payout $100+ for a Plumbing Phone Call in Los Angeles ... may only be sold for $35.",
+    "retrieved": "2026-07-11",
+    "note": "INHERITED from Plumbing. Service Direct lists 'Plumbing' as the vertical; drain cleaning is a sub-service of it. This is the one inference in this file and it is a small one -- but it IS an inference, not their word."
+  },
+  {
+    "buyer": "Service Direct",
+    "niche": "_home services average",
+    "geos": [
+      "*"
     ],
     "payoutPerCall": 40,
     "billableRate": 0.6,
-    "provenance": "assumed",
-    "source": "",
-    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "provenance": "quoted",
+    "source": "https://servicedirect.com/pay-per-lead-affiliate-program/",
+    "sourceName": "Service Direct affiliate program page",
+    "quote": "Our average payout for home service calls is around $40.",
     "retrieved": "2026-07-11",
-    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+    "note": "THE ANCHOR. Publisher-side, from the network, in writing. Confirms the $20-80/~$40 band we corrected to after the eLocal error -- and refutes BOTH the eLocal ceiling ($390, an ADVERTISER bid) and the naive Reddit median ($50, contaminated with HVAC technician on-call overtime pay). Not tied to a niche, so it does not gate a specific market; it is the sanity check every other row must survive."
   },
   {
-    "buyer": "Service Direct",
-    "niche": "water damage",
+    "buyer": "Marketcall",
+    "niche": "hvac",
     "geos": [
-      "Racine, WI"
+      "*"
     ],
-    "payoutPerCall": 90,
-    "billableRate": 0.6,
-    "provenance": "assumed",
-    "source": "",
-    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "payoutPerCall": 20,
+    "payoutHigh": 100,
+    "provenance": "quoted",
+    "source": "https://www.marketcall.com/blog/hvac-guide-and-a-winning-pay-per-call-google-ads-campaign",
+    "sourceName": "Marketcall HVAC pay-per-call guide",
+    "quote": "payouts ranging from $20 to $100 per call, depending on the location and the duration of the call",
     "retrieved": "2026-07-11",
-    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+    "note": "A SECOND BUYER. Payout is (niche x geo x BUYER) -- with our own call layer we route each call to whoever bids highest. Qualifying call length 90-120s. Weekly payouts."
   },
   {
-    "buyer": "Service Direct",
-    "niche": "mold remediation",
-    "geos": [
-      "Racine, WI"
-    ],
-    "payoutPerCall": 80,
-    "billableRate": 0.6,
-    "provenance": "assumed",
-    "source": "",
-    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
-    "retrieved": "2026-07-11",
-    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
-  },
-  {
-    "buyer": "Service Direct",
-    "niche": "garage door repair",
-    "geos": [
-      "Racine, WI"
-    ],
-    "payoutPerCall": 25,
-    "billableRate": 0.6,
-    "provenance": "assumed",
-    "source": "",
-    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
-    "retrieved": "2026-07-11",
-    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
-  },
-  {
-    "buyer": "Service Direct",
-    "niche": "window replacement",
-    "geos": [
-      "Waukesha, WI"
-    ],
-    "payoutPerCall": 70,
-    "billableRate": 0.6,
-    "provenance": "assumed",
-    "source": "",
-    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
-    "retrieved": "2026-07-11",
-    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
-  },
-  {
-    "buyer": "Service Direct",
+    "buyer": "Marketcall",
     "niche": "roofing",
     "geos": [
-      "Waukesha, WI"
+      "*"
     ],
-    "payoutPerCall": 85,
-    "billableRate": 0.6,
-    "provenance": "assumed",
-    "source": "",
-    "sourceName": "NONE \u2014 invented by Claude while building the scout fixtures",
+    "payoutPerCall": 15,
+    "payoutHigh": 75,
+    "provenance": "estimated",
+    "source": "https://www.marketcall.com/affiliates",
+    "sourceName": "Marketcall affiliate material (via search summary)",
+    "quote": "Home services calls (HVAC, roofing, plumbing) pay $15-$75.",
     "retrieved": "2026-07-11",
-    "note": "PLACEHOLDER. Not a real quote from any network. Replace with a rep quote or a settled call."
+    "note": "WEAKER SOURCING. The figure came from a search summary of Marketcall's affiliate material; I could NOT find it on the /affiliates page itself when I fetched it. Marked 'estimated', not 'quoted' -- corroborates the band, but is not a rate I would bet on."
   }
 ]
