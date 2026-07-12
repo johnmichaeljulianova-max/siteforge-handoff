@@ -30,6 +30,8 @@ you can't argue with it.
 """
 import http.server, json, os, socketserver, subprocess, sys, io, glob, threading, urllib.parse
 
+import functools
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 SITES = os.path.join(ROOT, "sites")
@@ -39,6 +41,31 @@ if __name__ == "__main__":
 
 # jobs currently running (site -> status string), so the UI can show "building..."
 JOBS = {}
+
+# Per-site preview servers. A built site links its assets by ABSOLUTE path (/img/...,
+# /_astro/x.css) — so it MUST be served from a root, not a /preview/<name>/ subpath, or
+# every stylesheet and image 404s and the page renders bare. So each site's dist/ gets its
+# own tiny static server on its own port (exactly what `astro preview` does), started on
+# demand and reused. site -> port.
+PREVIEWS = {}
+_PREVIEW_BASE = 8020
+
+
+def ensure_preview(name):
+    """Start (or reuse) a static server rooted at sites/<name>/dist. Returns the port."""
+    if name in PREVIEWS:
+        return PREVIEWS[name]
+    dist = os.path.join(SITES, name, "dist")
+    if not os.path.isdir(dist):
+        return None
+    port = _PREVIEW_BASE + (len(PREVIEWS) % 200)
+    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=dist)
+    handler.log_message = lambda *a, **k: None
+    srv = socketserver.ThreadingTCPServer(("127.0.0.1", port), handler)
+    srv.allow_reuse_address = True
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    PREVIEWS[name] = port
+    return port
 
 CSS = """
 :root{--bg:#0f1115;--card:#171a21;--line:#242833;--tx:#e6e8ec;--dim:#8b93a7;
@@ -215,7 +242,7 @@ def page():
   <td style="color:var(--dim)">{s['domain'] or '—'}</td>
   <td>
     <button class=btn onclick="act('build','{s['name']}',this)" {'disabled' if busy else ''}>Build + Score</button>
-    {'<a class="btn btn--ghost" href="/preview/'+s['name']+'/" target=_blank>View</a>' if s['built'] else ''}
+    {'<a class="btn btn--ghost" href="/view/'+s['name']+'" target=_blank>View</a>' if s['built'] else ''}
   </td>
 </tr>""")
 
@@ -294,23 +321,17 @@ class H(http.server.BaseHTTPRequestHandler):
             sites = [s for s in all_sites() if s["stage"] != "empty"]
             return self._send(json.dumps({"building": sum(1 for s in sites if s["stage"] == "building"),
                                           "sites": sites}), "application/json")
-        if self.path.startswith("/preview/"):
-            # serve built files straight from sites/<name>/dist
-            rel = urllib.parse.unquote(self.path[len("/preview/"):])
-            parts = rel.split("/", 1)
-            name = parts[0]
-            sub = parts[1] if len(parts) > 1 else ""
-            if not sub or sub.endswith("/"):
-                sub += "index.html"
-            fp = os.path.join(SITES, name, "dist", *sub.split("/"))
-            if os.path.isfile(fp):
-                ct = ("text/html; charset=utf-8" if fp.endswith(".html")
-                      else "image/webp" if fp.endswith(".webp")
-                      else "image/svg+xml" if fp.endswith(".svg")
-                      else "text/css" if fp.endswith(".css")
-                      else "application/octet-stream")
-                return self._send(open(fp, "rb").read(), ct)
-            return self._send("not found", code=404)
+        if self.path.startswith("/view/"):
+            # Redirect to the site's OWN static server (served from root, so absolute
+            # asset paths resolve). This is the fix for the bare-HTML preview.
+            name = urllib.parse.unquote(self.path[len("/view/"):]).strip("/")
+            port = ensure_preview(name)
+            if not port:
+                return self._send("not built", code=404)
+            self.send_response(302)
+            self.send_header("location", f"http://localhost:{port}/")
+            self.end_headers()
+            return
         html = (f"<!doctype html><html><head><meta charset=utf-8>"
                 f"<meta name=viewport content='width=device-width,initial-scale=1'>"
                 f"<title>Factory Floor</title><style>{CSS}</style></head><body>{page()}</body></html>")
