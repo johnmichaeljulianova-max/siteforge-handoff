@@ -1,0 +1,149 @@
+---
+import { business, cities, site, niche } from '../lib/site';
+
+export interface Props { blocks: any[]; self?: string }
+const { blocks, self } = Astro.props;
+
+/**
+ * Strip fact-provenance tags before rendering.
+ * The generator tags every factual sentence with the fact it came from — e.g.
+ * "...roots cause more than 50% of sewer blockages [F-PLUMB-015]." Those tags are
+ * the audit trail (they drive the oracles and the human review panel); the homeowner
+ * must never see them. They stay in the content JSON, they never reach the page.
+ */
+const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
+
+/**
+ * AUTO-LINK service-area towns.
+ * Google bans "blocks of text that list cities and regions a page is trying to rank for."
+ * The generated copy names the towns we serve as plain text — which is that banned
+ * pattern, AND it wastes the single strongest on-site lever we have (internal links).
+ * So every mention of a town we own a page for becomes a real <a href>.
+ * A linked service-area list is explicitly allowed; a bare town dump is not.
+ */
+// Returns DATA, not markup — Astro frontmatter is TS, so the <a> is rendered in the
+// template below. Each part is {t} (plain text) or {t, href} (a link to a city page).
+const cityNames = cities.map((c: any) => c.name).join('|');
+function parts(raw: string, self?: string) {
+  const text = cite(raw);
+  const re = new RegExp(`\\b(${cityNames})\\b`, 'g');
+  const out: { t: string; href?: string }[] = [];
+  let last = 0, m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    const city = cities.find((c: any) => c.name === m![1]);
+    if (!city || city.slug === self) continue;          // never self-link
+    if (m.index > last) out.push({ t: text.slice(last, m.index) });
+    out.push({ t: m[1], href: `/${city.slug}` });
+    last = m.index + m[1].length;
+  }
+  if (last < text.length) out.push({ t: text.slice(last) });
+  return out.length ? out : [{ t: text }];
+}
+
+/*
+ * SPAM FIX (CONTENT_RULES §3): Google's keyword-stuffing policy bans by example
+ * "blocks of text that list cities and regions that a web page is trying to rank for."
+ * The source copy dumps bare comma-lists of towns on most pages. Linking only the towns
+ * we own pages for still leaves an unlinked dump of the rest (Delafield, Hartland,
+ * Sussex, ...) — i.e. still the banned pattern. So the dump is DISCARDED entirely and
+ * replaced with a natural sentence plus a real service-area link list (explicitly allowed).
+ */
+---
+{blocks.map((block: any) => {
+  /* ---------- FAQ ---------- */
+  if (block.type === 'faq' && block.items?.length) {
+    return (
+      <section class="section section--soft">
+        <div class="container narrow">
+          <h2>{block.heading}</h2>
+          <div class="faq">
+            {block.items.map((it: any) => (
+              <details>
+                <summary>{cite(it.q)}</summary>
+                <div class="faq__a">{parts(it.a, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</div>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
+  /* ---------- standalone CTA banner ---------- */
+  if (block.type === 'cta') {
+    return (
+      <section class="section section--ink" style="padding:2rem 0">
+        <div class="container" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between">
+          <h2 style="margin:0;font-size:1.35rem">{block.text}</h2>
+          <a class="btn btn--call" href={business.phone.href}>Call {business.phone.display}</a>
+        </div>
+      </section>
+    );
+  }
+
+  /* ---------- generic content section ---------- */
+  if (block.type === 'section' || block.type === 'serviceAreas' || block.type === 'image') {
+    const items = block.items ?? [block];
+    const bullets = items.filter((i: any) => i.type === 'bullet');
+    const steps = items.filter((i: any) => i.type === 'step');
+    const areas = items.filter((i: any) => i.type === 'serviceAreas');
+    const paras = items.filter((i: any) => i.type === 'p');
+    const ctas = items.filter((i: any) => i.type === 'cta');
+
+    return (
+      <section class="section">
+        <div class="container narrow prose">
+          {block.heading && <h2>{block.heading}</h2>}
+
+          {paras.map((p: any) => <p>{parts(p.text, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</p>)}
+
+          {bullets.length > 0 && (
+            <ul>{bullets.map((b: any) => <li>{parts(b.text, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</li>)}</ul>
+          )}
+
+          {steps.length > 0 && (
+            <div class="steps">
+              {steps.map((s: any) => (
+                <div class="step">
+                  <div class="step__num"></div>
+                  <div>{cite(s.text)}</div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/*
+            Service-area block. The source copy dumped a bare comma-list of towns —
+            Google bans exactly that ("blocks of text that list cities and regions a
+            page is trying to rank for"), and a bare town list has no user value anyway.
+            So we DISCARD the dump and render a natural sentence + a real link list.
+          */}
+          {areas.map(() => (
+            <div>
+              <p>
+                We serve homeowners throughout {site.serviceAreaLabel}. Choose your city
+                below to see our {niche.plural} services there.
+              </p>
+              <div class="chips" style="margin-top:1rem">
+                {cities.map((c: any) => (
+                  <a class="chip" href={`/${c.slug}`}>{niche.category} services in {c.name}, {c.state}</a>
+                ))}
+              </div>
+              <p style="margin-top:1rem">
+                Don't see your town? We regularly work across {niche.region} —
+                <a href={business.phone.href}> call {business.phone.display}</a> and we'll tell you
+                straight away whether we cover you.
+              </p>
+            </div>
+          ))}
+
+          {ctas.map((c: any) => (
+            <p><a class="btn btn--call" href={business.phone.href}>Call {business.phone.display}</a></p>
+          ))}
+        </div>
+      </section>
+    );
+  }
+
+  return null;
+})}

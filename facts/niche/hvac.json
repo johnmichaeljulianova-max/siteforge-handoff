@@ -1,0 +1,111 @@
+[
+  {
+    "id": "F-HVAC-01",
+    "value": "1000",
+    "type": "law",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://www.leg.state.nv.us/nrs/nrs-624.html",
+    "sourceName": "Nevada Revised Statutes Chapter 624 (Contractors), NRS 624.020",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Nevada: any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. A statutory floor, not a guideline. THIS IS THE LAW ABOUT CONTRACTORS -- it is NOT a statement that this website holds a licence."
+  },
+  {
+    "id": "F-HVAC-02",
+    "value": "C-21",
+    "type": "law",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://www.nvcontractorsboard.com/licensing/license-requirements/",
+    "sourceName": "Nevada State Contractors Board — license classifications",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "The Nevada licence classification for air conditioning and refrigeration work is C-21. A homeowner can ask a contractor for their licence number and check it against the Board's public register."
+  },
+  {
+    "id": "F-HVAC-03",
+    "value": "10000",
+    "type": "law",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://www.leg.state.nv.us/nrs/nrs-624.html",
+    "sourceName": "Nevada Revised Statutes, NRS 624.300",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation. A first offence is a misdemeanour."
+  },
+  {
+    "id": "F-HVAC-04",
+    "value": "2020",
+    "type": "regulation",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://www.epa.gov/ods-phaseout/phaseout-class-ii-ozone-depleting-substances",
+    "sourceName": "U.S. EPA — Phaseout of Class II Ozone-Depleting Substances",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "R-22 (HCFC-22) refrigerant: no production or import in the United States from 2020. Existing systems may still be SERVICED, but only from reclaimed or previously-produced stock -- which is why R-22 recharges are expensive and get more so. Any system old enough to use R-22 is a replacement candidate on cost grounds alone."
+  },
+  {
+    "id": "F-HVAC-05",
+    "value": "14.3",
+    "type": "regulation",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://seer2.com/region-southwest.html",
+    "sourceName": "U.S. Department of Energy SEER2 standards, Southwest region",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Nevada sits in the DOE SOUTHWEST region. Since 1 January 2023, a new residential central AC under 45,000 Btu must meet SEER2 14.3 (and EER2 11.7). Systems that do not meet it cannot be installed. The Southwest has a HIGHER bar than most of the country -- a unit legal in Ohio may not be legal here."
+  },
+  {
+    "id": "F-HVAC-06",
+    "value": "13.8",
+    "type": "regulation",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://seer2.com/region-southwest.html",
+    "sourceName": "U.S. Department of Energy SEER2 standards, Southwest region",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Residential central AC of 45,000 Btu and above in the Southwest region must meet SEER2 13.8 (EER2 11.2) as of 1 January 2023."
+  },
+  {
+    "id": "F-HVAC-07",
+    "value": "105",
+    "type": "climate",
+    "subject": "las vegas",
+    "provenance": "researched-cited",
+    "source": "https://www.weather.gov/vef/1991-2020Normals",
+    "sourceName": "NOAA / National Weather Service Las Vegas — 1991-2020 Climate Normals",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "Average daily high in Las Vegas in July, degrees Fahrenheit. This is the load the equipment is sized against."
+  },
+  {
+    "id": "F-HVAC-08",
+    "value": "78",
+    "type": "climate",
+    "subject": "las vegas",
+    "provenance": "researched-cited",
+    "source": "https://www.currentresults.com/Weather/Nevada/Places/las-vegas-weather-averages.php",
+    "sourceName": "NOAA NCEI 1991-2020 normals, via Current Results",
+    "retrieved": "2026-07-12",
+    "confidence": "medium",
+    "note": "Las Vegas averages 78 days a year at or above 100F. An air conditioner here does not have a season, it has a siege -- which is why Vegas equipment wears out faster than the same unit installed in a mild climate."
+  },
+  {
+    "id": "F-HVAC-09",
+    "value": "10",
+    "type": "equipment",
+    "subject": "hvac",
+    "provenance": "researched-cited",
+    "source": "https://www.energystar.gov/saveathome/heating-cooling/replace",
+    "sourceName": "ENERGY STAR — When is it time to replace?",
+    "retrieved": "2026-07-12",
+    "confidence": "high",
+    "note": "ENERGY STAR's stated threshold for considering replacement: an AC over 10 years old. VERIFIED by fetching the page. (An earlier draft of this fact cited a DOE lifespan of '15-20 years' at an energy.gov URL that I INVENTED -- the page 404s. The number may well be right; the citation was fabricated, and a fabricated citation is worse than no fact.)",
+    "quote": "Your heat pump or air conditioner is more than 10 years old."
+  }
+]

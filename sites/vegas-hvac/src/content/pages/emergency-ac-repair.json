@@ -1,0 +1,60 @@
+{
+  "slug": "emergency-ac-repair",
+  "focusKeyword": "emergency ac repair las vegas",
+  "h1": "Emergency AC Repair in Las Vegas",
+  "heroSub": "Air conditioner dead? Tell us what happened and we will connect you with a licensed Las Vegas HVAC contractor.",
+  "title": "Emergency AC Repair Las Vegas | Licensed Contractor",
+  "description": "Emergency AC repair in Las Vegas. A dead air conditioner in a 105°F July is not a maintenance issue. Get connected with a licensed contractor now.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "In this valley, a dead AC is a safety problem",
+      "items": [
+        {
+          "type": "p",
+          "text": "The average July high in Las Vegas is 105°F [F-HVAC-07], and the valley spends 78 days a year at or above 100°F [F-HVAC-08]. An indoor space without working cooling does not stay comfortable-but-warm here; it climbs. Treat a failure in high summer as urgent, particularly if anyone in the house is elderly, very young, or unwell."
+        },
+        {
+          "type": "p",
+          "text": "Two checks worth thirty seconds before you call: has the breaker tripped, and is the filter completely blocked? Both are common, both look like total failure, and neither needs a contractor."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "Urgency is exactly when people skip this, and it is exactly when it matters. Ask for the licence number even at 9pm."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Can someone come out tonight?",
+          "a": "That depends on the contractor's availability, and we will not promise you a response time we do not control. We are a referral service — we pass the job to a licensed Las Vegas HVAC contractor, and they tell you when they can be there."
+        },
+        {
+          "q": "What should I do while I wait?",
+          "a": "Check the breaker and the filter — both are common causes that look like total failure. Beyond that, in a valley that runs 78 days a year at or above 100°F [F-HVAC-08], get out of the heat if the house is climbing."
+        }
+      ]
+    }
+  ]
+}

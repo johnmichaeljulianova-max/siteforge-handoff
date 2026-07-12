@@ -1,0 +1,82 @@
+{
+  "slug": "spring-valley",
+  "focusKeyword": "ac repair spring valley",
+  "h1": "AC Repair in Spring Valley, NV",
+  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Spring Valley. Free quote, no obligation. This is a referral service — the contractor does the work.",
+  "title": "AC Repair Spring Valley NV | Free Quote, Licensed Contractor",
+  "description": "AC repair in Spring Valley, NV. Half the homes here are rented — so the first question is whose bill this is.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "First: is this your repair to pay for?",
+      "items": [
+        {
+          "type": "p",
+          "text": "Spring Valley is split almost exactly down the middle. 50% of occupied homes here are owner-occupied [F-SPRING-VALL-05], which means half the people on this page are tenants, and a broken air conditioner is the owner's problem rather than theirs."
+        },
+        {
+          "type": "p",
+          "text": "If you rent, contact the landlord or property manager in writing before you call anyone out, and keep the message. With an average July high of 105°F [F-HVAC-07] and 78 days a year at or above 100°F [F-HVAC-08], a dead AC is not a repair that can wait for the next inspection."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "If you own, here is where Spring Valley sits",
+      "items": [
+        {
+          "type": "p",
+          "text": "The median Spring Valley home was built in 1998 [F-SPRING-VALL-02] — 28 years ago [F-SPRING-VALL-03]. That is the middle of the valley's range, and it puts the typical system at the decision point rather than obviously past it: ENERGY STAR suggests considering replacement once an air conditioner is more than 10 years old [F-HVAC-09]."
+        },
+        {
+          "type": "p",
+          "text": "At that age the honest answer is usually that it depends on the repair. A cheap fix is worth doing. A large one, on a system that has been fighting this climate for a decade or more, may not be. Ask the contractor to quote both — and to tell you which refrigerant it uses. If it is R-22, that has not been produced or imported in the United States since 2020 [F-HVAC-04], and every future recharge gets more expensive."
+        },
+        {
+          "type": "p",
+          "text": "Spring Valley has 94,377 housing units [F-SPRING-VALL-06] and a median home value of $407,900 [F-SPRING-VALL-04]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "I rent in Spring Valley. Who pays for AC repair?",
+          "a": "Generally the owner. Half the homes here are rented — owner-occupancy is 50% [F-SPRING-VALL-05] — so this comes up constantly. Contact the landlord in writing first, and keep a record."
+        },
+        {
+          "q": "Repair or replace in Spring Valley?",
+          "a": "The median home dates from 1998 [F-SPRING-VALL-02], which is 28 years [F-SPRING-VALL-03] — the decision point rather than a foregone conclusion. ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09]. Get both quoted."
+        },
+        {
+          "q": "Do you carry a Nevada contractor's licence?",
+          "a": "No. This site is a referral service. The contractor we connect you with carries the licence — class C-21 for air conditioning work [F-HVAC-02] — and you should ask them for the number."
+        }
+      ]
+    }
+  ]
+}

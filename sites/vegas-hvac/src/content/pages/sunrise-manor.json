@@ -1,0 +1,86 @@
+{
+  "slug": "sunrise-manor",
+  "focusKeyword": "ac repair sunrise manor",
+  "h1": "AC Repair in Sunrise Manor, NV",
+  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Sunrise Manor. Free quote, no obligation. This is a referral service — the contractor does the work.",
+  "title": "AC Repair Sunrise Manor NV | Free Quote, Licensed Contractor",
+  "description": "AC repair in Sunrise Manor, NV. Older homes, tighter budgets. How to judge a replacement pitch before you agree to it.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "The repair-or-replace question is sharper here",
+      "items": [
+        {
+          "type": "p",
+          "text": "Sunrise Manor has the lowest median household income in this part of the valley at $55,034 [F-SUNRISE-MAN-07], and the lowest median home value at $290,900 [F-SUNRISE-MAN-04]. It also has old housing: the median home was built in 1991 [F-SUNRISE-MAN-02], which is 35 years ago [F-SUNRISE-MAN-03]."
+        },
+        {
+          "type": "p",
+          "text": "That combination matters. A contractor who walks in and immediately recommends a full replacement is asking for a large share of what many households here earn in a month. That is not automatically wrong — but it is a recommendation that has earned a second look, and a written quote for the repair alongside it."
+        },
+        {
+          "type": "p",
+          "text": "ENERGY STAR's guidance is to consider replacement once an air conditioner passes 10 years [F-HVAC-09]. Consider is the word. On a 1991-era home [F-SUNRISE-MAN-02] a well-chosen repair can still buy several summers, and in a place that runs 78 days a year at or above 100°F [F-HVAC-08], several summers is real money."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What to ask for, specifically",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "A written quote for the repair, and a separate written quote for the replacement. Compare them across three summers, not one call-out."
+        },
+        {
+          "type": "bullet",
+          "text": "If they say it needs refrigerant every year, ask which refrigerant. R-22 has not been produced or imported in the United States since 2020 [F-HVAC-04], so on an older unit those recharges get worse every year — and that genuinely does change the maths."
+        },
+        {
+          "type": "bullet",
+          "text": "If they quote a replacement, ask what SEER2 rating it meets. Nevada sits in the Department of Energy Southwest region: new residential central AC under 45,000 Btu must meet SEER2 14.3 [F-HVAC-05], and 45,000 Btu and above must meet SEER2 13.8 [F-HVAC-06]. A suspiciously cheap unit may not be legal to install here at all."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Should I repair or replace my Sunrise Manor AC?",
+          "a": "Get both quoted in writing before deciding. The median home here was built in 1991 [F-SUNRISE-MAN-02], so many systems are past ENERGY STAR's 10-year consider-replacement mark [F-HVAC-09] — but consider is not must. A good repair on an older unit can be the right answer, especially against a median home value of $290,900 [F-SUNRISE-MAN-04]."
+        },
+        {
+          "q": "How do I know a replacement quote is fair?",
+          "a": "Ask what SEER2 rating the unit meets. In Nevada, new central AC under 45,000 Btu must hit SEER2 14.3 [F-HVAC-05]. A quote well below every other one may be for equipment that cannot legally be installed here."
+        },
+        {
+          "q": "Is the contractor licensed?",
+          "a": "Ask, and check. Nevada requires a licence for work over $1,000 [F-HVAC-01], air conditioning is class C-21 [F-HVAC-02], and unlicensed contracting carries penalties of up to $10,000 per violation [F-HVAC-03]. This site is not the contractor — we connect you with one."
+        }
+      ]
+    }
+  ]
+}

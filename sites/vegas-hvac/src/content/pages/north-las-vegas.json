@@ -1,0 +1,82 @@
+{
+  "slug": "north-las-vegas",
+  "focusKeyword": "ac repair north las vegas",
+  "h1": "AC Repair in North Las Vegas, NV",
+  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering North Las Vegas. Free quote, no obligation. This is a referral service — the contractor does the work.",
+  "title": "AC Repair North Las Vegas NV | Free Quote, Licensed Contractor",
+  "description": "AC repair in North Las Vegas, NV. Newer homes running first-generation systems. What that means for the quote you get.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "A lot of North Las Vegas is still on its first system",
+      "items": [
+        {
+          "type": "p",
+          "text": "The median North Las Vegas home was built in 2002 [F-NORTH-LAS-V-02] — 24 years ago [F-NORTH-LAS-V-03]. That is young for this valley, and it has a practical consequence: a great many homes here are running an air conditioner that is either original to the house or its first replacement."
+        },
+        {
+          "type": "p",
+          "text": "ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09], so a 2002-era system [F-NORTH-LAS-V-02] is well into that window — but it is not automatically finished. The right question is what failed, not how old the house is."
+        },
+        {
+          "type": "p",
+          "text": "North Las Vegas has 91,524 housing units [F-NORTH-LAS-V-06] and 63% owner-occupancy [F-NORTH-LAS-V-05], so for most people here this is their own decision and their own bill."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "If a replacement is on the table",
+      "items": [
+        {
+          "type": "p",
+          "text": "Ask what SEER2 rating the unit meets. Nevada sits in the Department of Energy Southwest region: new residential central AC under 45,000 Btu must meet SEER2 14.3 [F-HVAC-05], and 45,000 Btu and above must meet SEER2 13.8 [F-HVAC-06]. A unit below that floor cannot legally be installed here, so a quote that undercuts every other one by a wide margin deserves a second question."
+        },
+        {
+          "type": "p",
+          "text": "Against a median home value of $372,300 [F-NORTH-LAS-V-04] and an average July high of 105°F [F-HVAC-07], the efficiency of what goes in now is most of what you will pay to run it later."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "How old is a typical North Las Vegas AC?",
+          "a": "The median home dates from 2002 [F-NORTH-LAS-V-02], making it 24 years old [F-NORTH-LAS-V-03]. Many systems are original or a first replacement — past ENERGY STAR's 10-year consider-replacement threshold [F-HVAC-09], but not necessarily at the end of their life."
+        },
+        {
+          "q": "What SEER2 does a new unit need here?",
+          "a": "Under 45,000 Btu: SEER2 14.3 [F-HVAC-05]. 45,000 Btu and above: SEER2 13.8 [F-HVAC-06]. Nevada is in the Department of Energy Southwest region, which sets a higher floor than most of the country."
+        },
+        {
+          "q": "Are you the contractor?",
+          "a": "No. This is a referral service. We connect you with a licensed HVAC contractor who performs the work."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "contact",
+  "focusKeyword": "contact vegas hvac quotes",
+  "h1": "Contact Vegas HVAC Quotes",
+  "heroSub": "Tell us what the system is doing. We will pass it to a licensed contractor covering the Las Vegas Valley.",
+  "title": "Contact | Vegas HVAC Quotes",
+  "description": "Tell us what your air conditioner is doing and we will connect you with a licensed Las Vegas HVAC contractor. Free quote, no obligation.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "What happens when you send this",
+      "items": [
+        {
+          "type": "p",
+          "text": "Your details go to a licensed HVAC contractor working in the Las Vegas Valley. They contact you, look at the problem, and quote it. The quote is free and there is no obligation to accept it."
+        },
+        {
+          "type": "p",
+          "text": "We are a referral service, not the contractor. We will not be the ones turning up."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Ask them for the licence number",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    }
+  ]
+}

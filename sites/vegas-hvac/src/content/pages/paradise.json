@@ -1,0 +1,86 @@
+{
+  "slug": "paradise",
+  "focusKeyword": "ac repair paradise",
+  "h1": "AC Repair in Paradise, NV",
+  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Paradise. Free quote, no obligation. This is a referral service — the contractor does the work.",
+  "title": "AC Repair Paradise NV | Free Quote, Licensed Contractor",
+  "description": "AC repair in Paradise, NV. Most of Paradise rents — so start by working out whose bill this actually is.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Before anything else: do you rent?",
+      "items": [
+        {
+          "type": "p",
+          "text": "Paradise is unusual in this valley. Only 41% of occupied homes here are owner-occupied [F-PARADISE-05], which means most people reading this page are tenants — and a broken air conditioner is not their bill to pay."
+        },
+        {
+          "type": "p",
+          "text": "If you rent, contact your landlord or property manager first, in writing, and keep the message. An air conditioner is not a luxury here: the average July high is 105°F [F-HVAC-07] and the valley spends 78 days a year at or above 100°F [F-HVAC-08]. Do not pay a contractor out of pocket and hope to be reimbursed. Get the owner to authorise the work."
+        },
+        {
+          "type": "p",
+          "text": "If you own the place — or you are the landlord — read on."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Paradise has the oldest housing stock around",
+      "items": [
+        {
+          "type": "p",
+          "text": "The median Paradise home was built in 1987 [F-PARADISE-02] — 39 years ago [F-PARADISE-03]. Nowhere else in this part of the valley is close. ENERGY STAR's threshold for considering replacement rather than another repair is 10 years [F-HVAC-09], so a typical Paradise system is on its third machine, or overdue for it."
+        },
+        {
+          "type": "p",
+          "text": "That age brings one specific problem: refrigerant. If the system still runs R-22, a recharge is punishing. R-22 has not been produced or imported in the United States since 2020 [F-HVAC-04]. Servicing an existing system is still legal, but the supply is reclaimed stock only, and the price moves in one direction. Two or three summers of recharges on a 1987-era system [F-PARADISE-02] can cost more than putting that money toward a replacement."
+        },
+        {
+          "type": "p",
+          "text": "Against a median home value of $358,400 [F-PARADISE-04], that decision is not academic. Ask the contractor to quote the repair AND the replacement, and compare them across three summers, not one."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "I rent in Paradise. Do I have to pay for AC repair?",
+          "a": "Almost certainly not — that is between you and the owner, and most of Paradise rents: owner-occupancy is 41% [F-PARADISE-05]. Contact the landlord in writing and keep a record. Given 78 days a year at or above 100°F [F-HVAC-08], a dead air conditioner is not a minor request."
+        },
+        {
+          "q": "Why is refrigerant so expensive on my Paradise unit?",
+          "a": "Because the housing here is old. The median home dates from 1987 [F-PARADISE-02], and a system from that era may still run R-22, which has not been produced or imported in the United States since 2020 [F-HVAC-04]. Existing systems can still be serviced, but only from reclaimed stock."
+        },
+        {
+          "q": "Is it worth repairing a system this old?",
+          "a": "Sometimes. At a median housing age of 39 years [F-PARADISE-03] it depends entirely on the repair. ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09]. Have a licensed contractor price both, then decide."
+        }
+      ]
+    }
+  ]
+}

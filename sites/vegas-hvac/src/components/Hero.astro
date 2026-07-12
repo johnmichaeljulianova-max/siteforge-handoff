@@ -1,0 +1,38 @@
+---
+import { business, site, niche } from '../lib/site';
+export interface Props { h1: string; sub?: string | null; badges?: string[] }
+const { h1, sub, badges = [] } = Astro.props;
+// FAIL CLOSED: no verified trust claims -> render no badges at all.
+const list = (badges.length ? badges.filter((b: string) => !/call now/i.test(b)) : site.trustBadges) ?? [];
+---
+<section class="hero">
+  <div class="container hero__inner">
+    <div>
+      <h1>{h1}</h1>
+      {sub && <p class="hero__sub">{sub}</p>}
+      <div class="hero__badges">
+        {list.map((b) => (<span>✓ {b}</span>))}
+      </div>
+      <div class="btn-row">
+        <a class="btn btn--call" href={business.phone.href}>
+          📞 Call {business.phone.display}
+        </a>
+        <a class="btn btn--ghost" href="/contact">{site.cta.secondaryLabel}</a>
+      </div>
+    </div>
+    <div class="hero__media">
+      <div class="placeholder">
+        [ Image slot ]<br />
+        <small>No client photo supplied — real project photo goes here.<br />Never a stock or scraped "our work" image.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+{site.trustBadges.length > 0 && (
+<div class="trustbar">
+  <div class="container trustbar__inner">
+    {site.trustBadges.map((b: string) => (<span class="trustbar__item">★ {b}</span>))}
+  </div>
+</div>
+)}

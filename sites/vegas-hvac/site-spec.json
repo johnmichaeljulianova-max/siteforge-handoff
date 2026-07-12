@@ -1,0 +1,213 @@
+{
+  "$comment": "SiteForge site spec — Las Vegas HVAC. Single source of truth for the build.",
+  "$comment_WHAT_WE_ARE": [
+    "READ THIS BEFORE WRITING ANY COPY.",
+    "",
+    "We are NOT an HVAC contractor. We hold no Nevada licence, own no trucks, and have",
+    "never repaired an air conditioner. We are a REFERRAL SERVICE: the visitor calls, the",
+    "call routes to a licensed Nevada contractor who bought the lead, and they do the work.",
+    "",
+    "Service Direct's own ToS makes this contractual, not just ethical:",
+    "  'cannot impersonate any person or entity or falsely state or otherwise misrepresent",
+    "   your affiliation' -> no implying we ARE the contractor if we aren't.",
+    "  'Inaccurate info is a breach.'",
+    "And FTC 16 CFR Part 465 puts fake credentials/testimonials at up to $53,088 per",
+    "violation, with liability reaching the SITE BUILDER.",
+    "",
+    "SO THE TRUST LAYER IS BUILT, NOT CLAIMED. We cannot say 'licensed & insured'. What we",
+    "CAN do is know real things about Las Vegas air conditioning and tell the homeowner how",
+    "to verify the contractor themselves. Competence shown, not asserted -- which is more",
+    "persuasive than a badge anyone can fake."
+  ],
+  "business": {
+    "name": "Vegas HVAC Quotes",
+    "domain": "vegashvacquotes.com",
+    "legalType": "Service",
+    "$comment_legalType": "NOT HomeAndConstructionBusiness. We do not perform construction. Schema.org LocalBusiness would be a false claim in structured data — which Google reads literally.",
+    "isReferralService": true,
+    "disclosure": "Vegas HVAC Quotes is a referral service. We are not an HVAC contractor. Your call connects you with a licensed Nevada HVAC contractor who performs the work.",
+    "phone": {
+      "display": "(000) 000-0000",
+      "tel": null,
+      "href": "#lead-form",
+      "trackingNumber": null,
+      "$comment": "PLACEHOLDER — NOT A REAL NUMBER. trackingNumber is still null and deploy.py HARD-BLOCKS on that. The site cannot ship until Ringba/Service Direct issues the tracked line, because a call to any other number is invisible and unpaid."
+    },
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "Las Vegas",
+      "state": "NV",
+      "zip": "",
+      "country": "US",
+      "note": "NO STOREFRONT. We have no physical presence in Las Vegas and will not invent one. This is also why we are GBP-ineligible and locked out of the map pack — a decision already priced into every forecast."
+    },
+    "geo": {
+      "lat": null,
+      "lng": null
+    },
+    "founded": null,
+    "yearsExperience": null,
+    "priceRange": null,
+    "hours": [],
+    "emergency": "",
+    "sameAs": [],
+    "$comment_EMPTY_ON_PURPOSE": [
+      "founded, yearsExperience, priceRange, hours, licence, insurance: ALL NULL.",
+      "The racine-plumbing fixture invented 'founded 2011' and '10+ years'. That was a test",
+      "fixture. This site is going live, and every one of those would be a fabricated claim.",
+      "EMPTY IS SAFE. PLAUSIBLE IS A LIABILITY."
+    ]
+  },
+  "niche": {
+    "noun": "AC repair",
+    "category": "HVAC",
+    "plural": "HVAC",
+    "tagline": "Get connected with a licensed Las Vegas HVAC contractor",
+    "trustLine": "",
+    "$comment_trustLine": "EMPTY. 'Serving Las Vegas Since 20XX' would be a lie. We have served nobody.",
+    "areaServed": "Las Vegas Valley, Nevada",
+    "region": "Clark County",
+    "estimateLabel": "Get a Free AC Quote",
+    "icon": "❄",
+    "urgencyProfile": {
+      "now": 0.8,
+      "soon": 0.15,
+      "comparing": 0.05
+    },
+    "$comment_urgency": "A dead AC in a 105F July is the most urgent call in home services. 78 days a year at 100F+ (NOAA). The page must be a phone number, fast."
+  },
+  "trustBadges": [],
+  "$comment_trustBadges": "EMPTY, DELIBERATELY. 'Licensed & Insured' is the badge every competitor stamps on. We cannot: WE are not licensed. The contractor is. Saying it would be exactly the impersonation Service Direct's ToS forbids.",
+  "ctaSubline": "Free quote · No obligation",
+  "strapline": "",
+  "brand": {
+    "tone": "plain, useful, no-hype — earn trust by being right about Las Vegas air conditioning, not by claiming credentials",
+    "colors": {
+      "primary": "#0b4f6c",
+      "primaryDark": "#083b52",
+      "accent": "#e07a3f",
+      "accentDark": "#c2632a",
+      "ink": "#16202b",
+      "muted": "#5b6a78",
+      "line": "#e2e8f0",
+      "bg": "#ffffff",
+      "bgSoft": "#f4f8fa"
+    },
+    "logo": ""
+  },
+  "usps": [
+    "Connects you with a licensed Nevada C-21 contractor",
+    "Free quote, no obligation",
+    "Serving the Las Vegas Valley"
+  ],
+  "$comment_usps": "Each of these is TRUE and checkable. Nothing about our tenure, our trucks, our reviews, or our credentials — because we have none.",
+  "services": [
+    {
+      "name": "AC Installation",
+      "slug": "ac-installation",
+      "keyword": "ac installation las vegas",
+      "volume": 480
+    },
+    {
+      "name": "Heating Repair",
+      "slug": "heating-repair",
+      "keyword": "furnace repair las vegas",
+      "volume": 320
+    },
+    {
+      "name": "Emergency AC Repair",
+      "slug": "emergency-ac-repair",
+      "keyword": "emergency ac repair las vegas",
+      "volume": 210
+    }
+  ],
+  "cities": [
+    {
+      "name": "Henderson",
+      "slug": "henderson",
+      "state": "NV"
+    },
+    {
+      "name": "North Las Vegas",
+      "slug": "north-las-vegas",
+      "state": "NV"
+    },
+    {
+      "name": "Paradise",
+      "slug": "paradise",
+      "state": "NV"
+    },
+    {
+      "name": "Spring Valley",
+      "slug": "spring-valley",
+      "state": "NV"
+    },
+    {
+      "name": "Enterprise",
+      "slug": "enterprise",
+      "state": "NV"
+    },
+    {
+      "name": "Sunrise Manor",
+      "slug": "sunrise-manor",
+      "state": "NV"
+    }
+  ],
+  "$comment_cities": "Las Vegas itself is NOT in this list — the HOMEPAGE is the Las Vegas page. Two pages owning 'ac repair las vegas' would compete with each other. Each city here has its OWN Census facts (Paradise 1987 vs Enterprise 2006 — a 19-year gap in housing age, which is a different AC replacement cycle). Non-overlapping truth is what makes these pages non-duplicate at the source.",
+  "serviceArea": [
+    "Las Vegas",
+    "Henderson",
+    "North Las Vegas",
+    "Paradise",
+    "Spring Valley",
+    "Enterprise",
+    "Sunrise Manor",
+    "Summerlin",
+    "Clark County"
+  ],
+  "serviceAreaLabel": "Las Vegas Valley & Clark County",
+  "nav": {
+    "primary": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "AC Installation",
+        "href": "/ac-installation"
+      },
+      {
+        "label": "Heating",
+        "href": "/heating-repair"
+      },
+      {
+        "label": "Emergency",
+        "href": "/emergency-ac-repair"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ]
+  },
+  "cta": {
+    "primary": "Call for a Free Quote",
+    "secondary": "Request a Quote",
+    "formTitle": "Get a free AC quote"
+  },
+  "integrations": {
+    "leadEndpoint": "/api/lead",
+    "brevoListId": null,
+    "turnstile": false
+  },
+  "meta": {
+    "titleTemplate": "%s | Vegas HVAC Quotes",
+    "defaultDescription": "Get connected with a licensed Las Vegas HVAC contractor. Free quote, no obligation."
+  },
+  "$comment_no_ac_repair_page": "There is deliberately no /ac-repair page. The HOMEPAGE targets 'ac repair las vegas' (6,600/mo, the head term). A second page on the same keyword would compete with it and manufacture the exact doorway pattern we are trying to avoid. The scorer caught this as a duplicate H1 and it was right to."
+}

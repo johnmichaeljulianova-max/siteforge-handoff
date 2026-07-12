@@ -1,0 +1,56 @@
+{
+  "slug": "heating-repair",
+  "focusKeyword": "furnace repair las vegas",
+  "h1": "Heating & Furnace Repair in Las Vegas",
+  "heroSub": "Get connected with a licensed Las Vegas HVAC contractor for a free heating quote. No obligation.",
+  "title": "Furnace Repair Las Vegas | Free Quote, Licensed Contractor",
+  "description": "Heating and furnace repair in Las Vegas. Get connected with a licensed Nevada contractor for a free quote — and check the licence before work starts.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Heating in a cooling town",
+      "items": [
+        {
+          "type": "p",
+          "text": "Las Vegas is a cooling market first — the valley runs 78 days a year at or above 100°F [F-HVAC-08] — and heating equipment here often gets far less attention than the air conditioning it shares ductwork with. That is exactly why a heating fault tends to show up as a surprise on the first genuinely cold night."
+        },
+        {
+          "type": "p",
+          "text": "If the system is a heat pump rather than a furnace, the same unit does both jobs, and the same age logic applies: ENERGY STAR suggests considering replacement once a heat pump or air conditioner is more than 10 years old [F-HVAC-09]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Do you repair furnaces?",
+          "a": "We do not — we are a referral service. We connect you with a licensed Nevada HVAC contractor who does the work and gives you the quote."
+        },
+        {
+          "q": "Does my heating contractor need a licence?",
+          "a": "In Nevada, any contracting work over $1,000 in combined labour and materials requires an active state licence [F-HVAC-01]. Air conditioning and refrigeration work is class C-21 [F-HVAC-02]. Unlicensed contracting carries penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    }
+  ]
+}

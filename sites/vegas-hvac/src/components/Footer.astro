@@ -1,0 +1,47 @@
+---
+import { business, services, cities, hoursLines, site, niche } from '../lib/site';
+const year = 2026;
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>{business.name}</h4>
+        <p>
+          {niche.tagline} throughout {site.serviceAreaLabel}.
+        </p>
+        <p>
+          <strong><a href={business.phone.href}>{business.phone.display}</a></strong><br />
+          {business.address.city}, {business.address.state} {business.address.zip}
+        </p>
+        <p>
+          {hoursLines().map((l) => (<span>{l}<br /></span>))}
+          <em>{business.emergency}</em>
+        </p>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          {services.map((s) => (<li><a href={`/${s.slug}`}>{s.name}</a></li>))}
+        </ul>
+        <h4 style="margin-top:1.2rem">Company</h4>
+        <ul>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Service Areas</h4>
+        <ul>
+          {cities.map((c) => (<li><a href={`/${c.slug}`}>{niche.category} {niche.plural} in {c.name}, {c.state}</a></li>))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {year} {business.name}. All rights reserved. {niche.noun} serving {site.serviceAreaLabel}.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,45 @@
+import spec from '../../site-spec.json';
+
+export const site = spec;
+export const business = spec.business;
+export const brand = spec.brand;
+export const services = spec.services;
+export const cities = spec.cities;
+/** Trade vocabulary. The engine must never hardcode a niche word — read it from here. */
+export const niche = spec.niche;
+
+/** Absolute URL for canonical / OG tags. */
+export function absUrl(path: string): string {
+  const base = `https://${business.domain}`;
+  if (!path || path === '/') return base + '/';
+  return base + (path.startsWith('/') ? path : '/' + path);
+}
+
+/** Human-readable opening hours for display. */
+export function hoursLines(): string[] {
+  return business.hours.map((h: any) => {
+    const label =
+      h.days.length > 1 ? `${h.days[0]}–${h.days[h.days.length - 1]}` : h.days[0];
+    return h.closed ? `${label}: Closed` : `${label}: ${to12(h.open)} – ${to12(h.close)}`;
+  });
+}
+
+/** schema.org openingHoursSpecification objects. */
+export function openingHoursSpec() {
+  return business.hours
+    .filter((h: any) => !h.closed)
+    .map((h: any) => ({
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: h.days,
+      opens: h.open,
+      closes: h.close,
+    }));
+}
+
+function to12(t: string): string {
+  const [hStr, m] = t.split(':');
+  let h = parseInt(hStr, 10);
+  const ap = h >= 12 ? 'PM' : 'AM';
+  h = h % 12 || 12;
+  return m === '00' ? `${h} ${ap}` : `${h}:${m} ${ap}`;
+}

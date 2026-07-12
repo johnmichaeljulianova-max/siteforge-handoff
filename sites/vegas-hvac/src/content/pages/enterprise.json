@@ -1,0 +1,82 @@
+{
+  "slug": "enterprise",
+  "focusKeyword": "ac repair enterprise",
+  "h1": "AC Repair in Enterprise, NV",
+  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Enterprise. Free quote, no obligation. This is a referral service — the contractor does the work.",
+  "title": "AC Repair Enterprise NV | Free Quote, Licensed Contractor",
+  "description": "AC repair in Enterprise, NV. The newest housing in the valley — so it is usually a failed part, not a dead machine. Do not get sold a replacement.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Enterprise has the newest homes in the valley",
+      "items": [
+        {
+          "type": "p",
+          "text": "The median Enterprise home was built in 2006 [F-ENTERPRISE-02] — 20 years ago [F-ENTERPRISE-03], the youngest housing stock in this part of the valley. That one fact should shape how you read any quote you are handed."
+        },
+        {
+          "type": "p",
+          "text": "ENERGY STAR suggests considering replacement once an air conditioner is more than 10 years old [F-HVAC-09]. Plenty of Enterprise systems are only now crossing that line, and many are on their first or second unit rather than their third. At that age, a failure is more often a component — a capacitor, a contactor, a fan motor — than a machine at the end of its life."
+        },
+        {
+          "type": "p",
+          "text": "So if the first thing you hear is that you need an entirely new system, ask exactly what failed and what the repair would cost. Get it in writing. On 2006-era housing [F-ENTERPRISE-02] that answer should be specific."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Newer does not mean untroubled",
+      "items": [
+        {
+          "type": "p",
+          "text": "Enterprise has 88,750 housing units [F-ENTERPRISE-06] and the highest median household income in this part of the valley at $93,980 [F-ENTERPRISE-07] — which, unfortunately, also makes it a good neighbourhood in which to be oversold."
+        },
+        {
+          "type": "p",
+          "text": "And the climate does not care how new the house is. The average July high is 105°F [F-HVAC-07], and the valley runs 78 days a year at or above 100°F [F-HVAC-08]. A 2006 system here has done far more work than a 2006 system somewhere mild. It can absolutely fail. It just usually fails in a way that can be repaired."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "My Enterprise AC stopped. Do I need a new system?",
+          "a": "Probably not, and it is fair to make them prove it. The median home here was built in 2006 [F-ENTERPRISE-02] — 20 years old [F-ENTERPRISE-03] — so many systems are only just past ENERGY STAR's 10-year consider-replacement mark [F-HVAC-09]. Ask what component failed and what the repair costs, in writing."
+        },
+        {
+          "q": "Is a 2006-era system too old for Las Vegas?",
+          "a": "Not automatically. It has worked harder than the same unit would elsewhere — 78 days a year at or above 100°F [F-HVAC-08] — but age alone is not the answer. The specific failure is."
+        },
+        {
+          "q": "Do you do the repair yourselves?",
+          "a": "No. This is a referral service. We connect you with a licensed HVAC contractor, and they do the work and quote it."
+        }
+      ]
+    }
+  ]
+}

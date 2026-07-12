@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Blocks from '../components/Blocks.astro';
+import { business, services, cities, niche, site } from '../lib/site';
+import { faqSchema, serviceSchema } from '../lib/schema';
+import page from '../content/pages/index.json';
+
+const faqBlock = page.blocks.find((b: any) => b.type === 'faq' && b.items?.length);
+const jsonLd = [
+  serviceSchema(niche.noun, page.description, '/'),
+  ...(faqBlock ? [faqSchema((faqBlock as any).items)] : []),
+];
+---
+<BaseLayout title={page.title} description={page.description} path="/" jsonLd={jsonLd}>
+  <Hero h1={page.h1} sub={page.heroSub} badges={page.badges} />
+
+  <!-- Services grid: auto-derived from facts, not authored prose -->
+  <section class="section section--soft">
+    <div class="container">
+      <p class="eyebrow">What We Do</p>
+      <h2>Our {niche.category} Services in {business.address.city}</h2>
+      <div class="grid grid-3" style="margin-top:1.5rem">
+        {services.map((s: any) => (
+          <div class="card">
+            <div class="card__icon">{niche.icon}</div>
+            <h3><a href={`/${s.slug}`}>{s.name}</a></h3>
+            <p>{s.short}</p>
+            <a href={`/${s.slug}`}>Learn about {s.name.toLowerCase()} →</a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Blocks blocks={page.blocks} />
+
+  <!-- City grid: real internal links (never a keyword dump) -->
+  <section class="section section--soft">
+    <div class="container">
+      <p class="eyebrow">Service Areas</p>
+      <h2>{niche.category} Services Throughout {niche.region}</h2>
+      <p class="lead">Click your city to see our {niche.plural} services there.</p>
+      <div class="grid grid-3" style="margin-top:1.5rem">
+        {cities.map((c: any) => (
+          <div class="card">
+            <h3><a href={`/${c.slug}`}>{niche.category} Services in {c.name}, {c.state}</a></h3>
+            <p>{niche.tagline} for {c.name} homeowners.</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--ink">
+    <div class="container narrow" style="text-align:center">
+      <h2>Ready for Professional {niche.category} Work?</h2>
+      <p class="lead">{site.ctaSubline}</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn--call" href={business.phone.href}>📞 Call {business.phone.display}</a>
+        <a class="btn btn--ghost" href="/contact">Get a {niche.estimateLabel}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

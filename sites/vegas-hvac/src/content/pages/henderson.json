@@ -1,0 +1,82 @@
+{
+  "slug": "henderson",
+  "focusKeyword": "ac repair henderson",
+  "h1": "AC Repair in Henderson, NV",
+  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Henderson. Free quote, no obligation. This is a referral service — the contractor does the work.",
+  "title": "AC Repair Henderson NV | Free Quote, Licensed Contractor",
+  "description": "AC repair in Henderson, NV. Two-thirds of Henderson owns, and the systems are hitting the replacement window. How to judge the quote.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Henderson is an owner's market, and that changes the decision",
+      "items": [
+        {
+          "type": "p",
+          "text": "Henderson has the highest owner-occupancy in this part of the valley — 66% of occupied homes [F-HENDERSON-05] — and the highest median home value at $465,000 [F-HENDERSON-04]. If the AC dies here, it is your call and your bill, and it is attached to an asset worth protecting."
+        },
+        {
+          "type": "p",
+          "text": "The median Henderson home was built in 2000 [F-HENDERSON-02], making it 26 years old [F-HENDERSON-03]. That puts the typical system squarely past ENERGY STAR's 10-year threshold for considering replacement [F-HVAC-09] — often on a second unit that is itself middle-aged."
+        },
+        {
+          "type": "p",
+          "text": "With 136,901 housing units [F-HENDERSON-06] all cooling against an average July high of 105°F [F-HVAC-07], Henderson contractors are stretched in summer. Book earlier in the day if you can."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "If you are being quoted a replacement",
+      "items": [
+        {
+          "type": "p",
+          "text": "Nevada sits in the Department of Energy Southwest region, which sets a higher efficiency floor than most of the country. Since January 2023, a new residential central AC under 45,000 Btu must meet SEER2 14.3 [F-HVAC-05]; 45,000 Btu and above must meet SEER2 13.8 [F-HVAC-06]. Ask which rating the proposed unit carries. A system that does not meet the floor cannot legally be installed here."
+        },
+        {
+          "type": "p",
+          "text": "On a $465,000 home [F-HENDERSON-04] running against 78 days a year of 100°F-plus heat [F-HVAC-08], the efficiency of the replacement is not a detail. It is most of what you will pay to run it for the next decade."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check the licence before work starts",
+      "items": [
+        {
+          "type": "p",
+          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+        },
+        {
+          "type": "bullet",
+          "text": "Nevada requires an active state contractor's licence for any work over $1,000 in combined labour and materials [F-HVAC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Air conditioning work is licence class C-21 [F-HVAC-02]. Ask for the number — the Nevada State Contractors Board register is public."
+        },
+        {
+          "type": "bullet",
+          "text": "Unlicensed contracting carries civil penalties of up to $10,000 per violation [F-HVAC-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Is my Henderson AC due for replacement?",
+          "a": "The median home here dates from 2000 [F-HENDERSON-02] — 26 years old [F-HENDERSON-03] — so many systems are well past ENERGY STAR's 10-year consider-replacement mark [F-HVAC-09]. Yours may differ. Have a licensed contractor quote the repair and the replacement so you can compare."
+        },
+        {
+          "q": "What efficiency must a new unit meet in Henderson?",
+          "a": "Nevada is in the Department of Energy Southwest region. New residential central AC under 45,000 Btu must meet SEER2 14.3 [F-HVAC-05]; 45,000 Btu and above must meet SEER2 13.8 [F-HVAC-06]."
+        },
+        {
+          "q": "Do you service Henderson?",
+          "a": "We connect Henderson homeowners with licensed HVAC contractors covering the valley. We are not the contractor — we pass the job to one, and they quote it."
+        }
+      ]
+    }
+  ]
+}
