@@ -159,11 +159,19 @@ schema. Titles are already unique and keyword-front-loaded. **We are not startin
 ---
 
 ## Suggested order
-- **Phase 1 (fixes the live bug):** per-page hero + ogImage resolver; generate the 3 service
-  heroes; wire; rebuild. *Highest value — directly fixes drain-cleaning.*
-- **Phase 2:** title/description formula module + honesty guard on meta; image sitemap.
-- **Phase 3:** internal-link/anchor pass (kill town-dumps); schema completeness audit.
-- **Phase 4:** promote per-trade photo set to a shared location for the next same-trade site.
+- **Phase 1 — DONE:** per-page hero + ogImage resolver (`heroFor(slug)`); generated 3 service
+  heroes (home/drain/emergency), review-gated + wired. Drain-cleaning now shows a drain.
+- **Phase 2 — DONE:** meta honesty guard (BLOCK superlatives/credentials in title+desc),
+  desc-length gate, image sitemap (per-page raster images), cage aligned to the gate.
+- **Phase 2.5 — DONE (cleanup):** made desc-keyword (token-based) and h1-title-mismatch
+  (token-overlap) accurate; trimmed 3 long descriptions. SEO gate now 0 blocks / 0 warns.
+- **Phase 3 — DONE:** verified internal links (descriptive anchors, no town-dumps) + schema
+  completeness (Org/Service/FAQ/Breadcrumb). Added a TOWN-DUMP scorer guard (BLOCK on an
+  unlinked >=3-town run in the visible body).
+- **Phase 4 — TODO:** promote per-trade photo set to a shared location for the next same-trade
+  site (like `engine/brand/`), so a 2nd plumbing city reuses photos instead of regenerating.
+- **Open, if wanted:** a deep-research run on 2026 image-SEO weight (treated conservatively
+  as a secondary channel here).
 
 Open question worth a deep-research run if we want certainty: **2026 image-SEO weight** (how
 much Google Images / unique imagery actually moves local-organic traffic) — everything above
