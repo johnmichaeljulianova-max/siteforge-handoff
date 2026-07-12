@@ -12,7 +12,7 @@
       "items": [
         {
           "type": "p",
-          "text": "Sunrise Manor has the lowest median household income in this part of the valley at $55,034 [F-SUNRISE-MAN-07], and the lowest median home value at $290,900 [F-SUNRISE-MAN-04]. It also has old housing: the median home was built in 1991 [F-SUNRISE-MAN-02], which is 35 years ago [F-SUNRISE-MAN-03]."
+          "text": "Sunrise Manor has the lowest median household income in this part of the valley at $55,034 [F-SUNRISE-MANO-07], and the lowest median home value at $290,900 [F-SUNRISE-MANO-04]. It also has old housing: the median home was built in 1991 [F-SUNRISE-MANO-02], which is 35 years ago [F-SUNRISE-MANO-03]."
         },
         {
           "type": "p",
@@ -20,7 +20,7 @@
         },
         {
           "type": "p",
-          "text": "ENERGY STAR's guidance is to consider replacement once an air conditioner passes 10 years [F-HVAC-09]. Consider is the word. On a 1991-era home [F-SUNRISE-MAN-02] a well-chosen repair can still buy several summers, and in a place that runs 78 days a year at or above 100°F [F-HVAC-08], several summers is real money."
+          "text": "ENERGY STAR's guidance is to consider replacement once an air conditioner passes 10 years [F-HVAC-09]. Consider is the word. On a 1991-era home [F-SUNRISE-MANO-02] a well-chosen repair can still buy several summers, and in a place that runs 78 days a year at or above 100°F [F-HVAC-08], several summers is real money."
         },
         {
           "type": "figure",
@@ -78,7 +78,7 @@
       "items": [
         {
           "q": "Should I repair or replace my Sunrise Manor AC?",
-          "a": "Get both quoted in writing before deciding. The median home here was built in 1991 [F-SUNRISE-MAN-02], so many systems are past ENERGY STAR's 10-year consider-replacement mark [F-HVAC-09] — but consider is not must. A good repair on an older unit can be the right answer, especially against a median home value of $290,900 [F-SUNRISE-MAN-04]."
+          "a": "Get both quoted in writing before deciding. The median home here was built in 1991 [F-SUNRISE-MANO-02], so many systems are past ENERGY STAR's 10-year consider-replacement mark [F-HVAC-09] — but consider is not must. A good repair on an older unit can be the right answer, especially against a median home value of $290,900 [F-SUNRISE-MANO-04]."
         },
         {
           "q": "How do I know a replacement quote is fair?",

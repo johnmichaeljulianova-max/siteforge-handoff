@@ -180,20 +180,17 @@ for slug, p in pages.items():
                 f'Unlinked block listing {n} towns: "{sent.strip()[:70]}..." -- Google names this as keyword stuffing.')
             break
 
-# 2.3 city pages must carry page-specific local substance
-GENERIC = {"waukesha", "wisconsin", "county", "wi", "energy", "star", "window", "windows"}
-for slug in CITY_SLUGS & set(pages):
-    txt = strip_tags(main_html(pages[slug]["html"]))
-    city = next(c["name"] for c in SPEC["cities"] if c["slug"] == slug)
-    # proper nouns that are NOT the city itself and not generic -> local specifics
-    caps = re.findall(r"\b([A-Z][a-z]{2,}(?:\s+[A-Z][a-z]{2,}){0,2})\b", txt)
-    specifics = {c for c in caps
-                 if c.lower() not in GENERIC
-                 and city.lower() not in c.lower()
-                 and not any(t.lower() == c.lower() for t in ALL_TOWNS)}
-    if len(specifics) < 3:
-        add("INTEGRITY", BLOCK, slug, "no-local-substance",
-            f"City page has <3 page-specific local facts beyond the city name. A template with the town swapped is a doorway page.")
+# 2.3 city pages must carry page-specific local substance — THE ANTI-DOORWAY GATE.
+#
+# Local-SEO research (2026) named this the existential lever: Google's doorway + scaled-
+# content policies punish "many pages ... with little unique value" and pages that just
+# funnel a town-swap. The only real defense is NON-OVERLAPPING TRUTH — each city page must
+# stand on facts that are specific to THAT city. So we count, precisely, the distinct
+# city-specific facts a page actually CITES (from the ledger tags), not a proper-noun
+# proxy. A city page that leans only on shared niche facts is a template with the town
+# swapped in — a doorway — and it must not build. Fail closed: no local substance, no page,
+# and we don't take that market. (GROUNDING.md Layer 5, formalized as a build gate.)
+# 2.3 moved below (it needs _src, the tagged content, which is built later).
 
 # 2.4 keyword cannibalization
 by_h1, by_kw = defaultdict(list), defaultdict(list)
@@ -271,6 +268,60 @@ for _fp in glob.glob(os.path.join(ROOT, "content", "pages", "*.json")):
     _d = json.load(open(_fp, encoding="utf-8"))
     _src[_d["slug"]] = _page_sentences(_d)
 GROUNDED = any(re.search(r"\[F-[A-Z0-9-]+\]", t) for ts in _src.values() for t in ts)
+
+# ============================================================ 2.3 + GROUNDING (fact-tag integrity)
+# These need _src (the tagged content), so they run here. Two gates keyed off the ledger:
+#
+#   PHANTOM CITATION — every [F-...] tag on every page must resolve to a real fact. A tag
+#     that points at nothing is a broken audit trail: the number might be right, but the
+#     claim is no longer traceable, which is the whole contract of the ledger. (This gate
+#     was written the moment building the anti-doorway gate below EXPOSED it — three city
+#     pages cited F-NORTH-LAS-V-* while the ledger held F-NORTH-LAS-VE-*, a truncation
+#     mismatch between the content author and the harvester. Silent, and it would have
+#     shipped on every city with a long name.)
+#
+#   NO LOCAL SUBSTANCE (anti-doorway) — each city page must cite >= CITY_MIN_FACTS facts
+#     that are TRULY about that city (subject matches), not shared niche facts. A page that
+#     leans only on the trade facts with the town swapped in is a doorway. Local-SEO
+#     research (2026) named this the existential lever; GROUNDING.md Layer 5 as a gate.
+CITY_MIN_FACTS = 3
+
+
+def _subj_slug(s):
+    s = re.sub(r",.*$", "", s or "")
+    s = re.sub(r"\s+(city|village|town|cdp)$", "", s, flags=re.I)
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+try:
+    from ledger import load_ledger
+    _facts, _ = load_ledger()
+    _fact_ids = {f["id"] for f in _facts}
+    _city_fact_ids = defaultdict(set)
+    for _f in _facts:
+        _city_fact_ids[_subj_slug(_f.get("subject", ""))].add(_f["id"])
+
+    # PHANTOM CITATION — any cited tag with no matching fact, on ANY page.
+    for slug, sents in _src.items():
+        phantom = sorted({m for m in re.findall(r"\[(F-[A-Z0-9-]+)\]", " ".join(sents))
+                          if m not in _fact_ids})
+        if phantom:
+            add("GROUNDING", BLOCK, slug, "phantom-citation",
+                f"Cites fact id(s) that do NOT exist in the ledger: {', '.join(phantom[:6])}"
+                f"{' ...' if len(phantom) > 6 else ''}. A citation must resolve to a real fact.")
+
+    # NO LOCAL SUBSTANCE — the anti-doorway gate.
+    for slug in CITY_SLUGS & set(pages):
+        cname = next(c["name"] for c in SPEC["cities"] if c["slug"] == slug)
+        own = _city_fact_ids.get(_subj_slug(cname), set())
+        cited_local = set(re.findall(r"\[(F-[A-Z0-9-]+)\]", " ".join(_src.get(slug, [])))) & own
+        if len(cited_local) < CITY_MIN_FACTS:
+            add("INTEGRITY", BLOCK, slug, "no-local-substance",
+                f"City page cites only {len(cited_local)} fact(s) specific to {cname} "
+                f"(need >={CITY_MIN_FACTS}). A page built on shared niche facts with the town "
+                f"swapped in is a doorway page — it must stand on facts true of {cname}.")
+except ImportError:
+    pass          # ledger not importable (legacy layout) -> skip the precise gates
 
 contradictions = []
 

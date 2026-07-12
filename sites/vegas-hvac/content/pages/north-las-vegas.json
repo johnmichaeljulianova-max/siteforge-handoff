@@ -12,15 +12,15 @@
       "items": [
         {
           "type": "p",
-          "text": "The median North Las Vegas home was built in 2002 [F-NORTH-LAS-V-02] — 24 years ago [F-NORTH-LAS-V-03]. That is young for this valley, and it has a practical consequence: a great many homes here are running an air conditioner that is either original to the house or its first replacement."
+          "text": "The median North Las Vegas home was built in 2002 [F-NORTH-LAS-VE-02] — 24 years ago [F-NORTH-LAS-VE-03]. That is young for this valley, and it has a practical consequence: a great many homes here are running an air conditioner that is either original to the house or its first replacement."
         },
         {
           "type": "p",
-          "text": "ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09], so a 2002-era system [F-NORTH-LAS-V-02] is well into that window — but it is not automatically finished. The right question is what failed, not how old the house is."
+          "text": "ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09], so a 2002-era system [F-NORTH-LAS-VE-02] is well into that window — but it is not automatically finished. The right question is what failed, not how old the house is."
         },
         {
           "type": "p",
-          "text": "North Las Vegas has 91,524 housing units [F-NORTH-LAS-V-06] and 63% owner-occupancy [F-NORTH-LAS-V-05], so for most people here this is their own decision and their own bill."
+          "text": "North Las Vegas has 91,524 housing units [F-NORTH-LAS-VE-06] and 63% owner-occupancy [F-NORTH-LAS-VE-05], so for most people here this is their own decision and their own bill."
         },
         {
           "type": "figure",
@@ -42,7 +42,7 @@
         },
         {
           "type": "p",
-          "text": "Against a median home value of $372,300 [F-NORTH-LAS-V-04] and an average July high of 105°F [F-HVAC-07], the efficiency of what goes in now is most of what you will pay to run it later."
+          "text": "Against a median home value of $372,300 [F-NORTH-LAS-VE-04] and an average July high of 105°F [F-HVAC-07], the efficiency of what goes in now is most of what you will pay to run it later."
         }
       ]
     },
@@ -74,7 +74,7 @@
       "items": [
         {
           "q": "How old is a typical North Las Vegas AC?",
-          "a": "The median home dates from 2002 [F-NORTH-LAS-V-02], making it 24 years old [F-NORTH-LAS-V-03]. Many systems are original or a first replacement — past ENERGY STAR's 10-year consider-replacement threshold [F-HVAC-09], but not necessarily at the end of their life."
+          "a": "The median home dates from 2002 [F-NORTH-LAS-VE-02], making it 24 years old [F-NORTH-LAS-VE-03]. Many systems are original or a first replacement — past ENERGY STAR's 10-year consider-replacement threshold [F-HVAC-09], but not necessarily at the end of their life."
         },
         {
           "q": "What SEER2 does a new unit need here?",

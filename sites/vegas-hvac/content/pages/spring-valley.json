@@ -12,7 +12,7 @@
       "items": [
         {
           "type": "p",
-          "text": "Spring Valley is split almost exactly down the middle. 50% of occupied homes here are owner-occupied [F-SPRING-VALL-05], which means half the people on this page are tenants, and a broken air conditioner is the owner's problem rather than theirs."
+          "text": "Spring Valley is split almost exactly down the middle. 50% of occupied homes here are owner-occupied [F-SPRING-VALLE-05], which means half the people on this page are tenants, and a broken air conditioner is the owner's problem rather than theirs."
         },
         {
           "type": "p",
@@ -26,7 +26,7 @@
       "items": [
         {
           "type": "p",
-          "text": "The median Spring Valley home was built in 1998 [F-SPRING-VALL-02] — 28 years ago [F-SPRING-VALL-03]. That is the middle of the valley's range, and it puts the typical system at the decision point rather than obviously past it: ENERGY STAR suggests considering replacement once an air conditioner is more than 10 years old [F-HVAC-09]."
+          "text": "The median Spring Valley home was built in 1998 [F-SPRING-VALLE-02] — 28 years ago [F-SPRING-VALLE-03]. That is the middle of the valley's range, and it puts the typical system at the decision point rather than obviously past it: ENERGY STAR suggests considering replacement once an air conditioner is more than 10 years old [F-HVAC-09]."
         },
         {
           "type": "p",
@@ -34,7 +34,7 @@
         },
         {
           "type": "p",
-          "text": "Spring Valley has 94,377 housing units [F-SPRING-VALL-06] and a median home value of $407,900 [F-SPRING-VALL-04]."
+          "text": "Spring Valley has 94,377 housing units [F-SPRING-VALLE-06] and a median home value of $407,900 [F-SPRING-VALLE-04]."
         },
         {
           "type": "figure",
@@ -74,11 +74,11 @@
       "items": [
         {
           "q": "I rent in Spring Valley. Who pays for AC repair?",
-          "a": "Generally the owner. Half the homes here are rented — owner-occupancy is 50% [F-SPRING-VALL-05] — so this comes up constantly. Contact the landlord in writing first, and keep a record."
+          "a": "Generally the owner. Half the homes here are rented — owner-occupancy is 50% [F-SPRING-VALLE-05] — so this comes up constantly. Contact the landlord in writing first, and keep a record."
         },
         {
           "q": "Repair or replace in Spring Valley?",
-          "a": "The median home dates from 1998 [F-SPRING-VALL-02], which is 28 years [F-SPRING-VALL-03] — the decision point rather than a foregone conclusion. ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09]. Get both quoted."
+          "a": "The median home dates from 1998 [F-SPRING-VALLE-02], which is 28 years [F-SPRING-VALLE-03] — the decision point rather than a foregone conclusion. ENERGY STAR suggests considering replacement past 10 years [F-HVAC-09]. Get both quoted."
         },
         {
           "q": "Do you carry a Nevada contractor's licence?",

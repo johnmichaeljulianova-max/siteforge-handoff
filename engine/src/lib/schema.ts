@@ -9,52 +9,46 @@ const ORG_ID = absUrl('/') + '#business';
 const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
 
 /**
- * Site-wide business node. Rendered once in BaseLayout.
+ * Site-wide entity node. Rendered once in BaseLayout.
  *
- * OMIT, NEVER NULL. Every property is added only when it has a real value. Emitting
- * `telephone: null`, `priceRange: null`, `foundingDate: null`, an empty
- * openingHoursSpecification, or a PostalAddress full of empty strings is a structured-data
- * quality smell — and for a business we have DELIBERATELY said has no premises, a
- * street-less address is a contradiction. So we assert only what is true: the name, the
- * URL, the area we serve, and the services offered. The address block is included only
- * when a real street exists (it never will for a service-area referral business, which is
- * the honest state). This mirrors the existing email/geo/sameAs conditional pattern.
+ * WHY Organization AND NOT LocalBusiness (local-SEO research, 2026):
+ *   - LocalBusiness REQUIRES a PostalAddress. We have no premises — emitting one would be
+ *     a false claim, and Google reads JSON-LD literally. It would also make us ineligible
+ *     for the rich result anyway (no address).
+ *   - The map pack / business panel comes from a Google Business Profile, NOT from this
+ *     markup. "LocalBusiness schema to rank locally" is folklore — we're GBP-ineligible by
+ *     design, so there is nothing to claim here.
+ *   - Organization has NO required properties (address optional), is the honest type for a
+ *     referral service, and DOES feed a real feature: the logo/entity in the knowledge
+ *     panel, with sameAs disambiguating us. Structured data is ELIGIBILITY, not a boost.
+ *
+ * OMIT, NEVER NULL: every property is added only when it has a real value. The `description`
+ * conveys the referral model up front — Google's "who/how/why" self-assessment rewards
+ * making clear who is responsible and why the site exists, so honest disclosure is an
+ * E-E-A-T asset, not just legal cover.
  */
-export function localBusinessSchema(): Record<string, any> {
+export function organizationSchema(): Record<string, any> {
   const node: Record<string, any> = {
     '@context': 'https://schema.org',
-    '@type': business.legalType || 'LocalBusiness',
+    '@type': 'Organization',
     '@id': ORG_ID,
     name: business.name,
     url: absUrl('/'),
     areaServed: { '@type': 'AdministrativeArea', name: niche.areaServed },
-    makesOffer: services.map((s: any) => ({
-      '@type': 'Offer',
-      itemOffered: { '@type': 'Service', name: s.name },
-    })),
   };
-  // scalars — only when real
-  if (business.phone?.tel) node.telephone = business.phone.tel;
-  if (business.priceRange) node.priceRange = business.priceRange;
-  if (business.founded) node.foundingDate = business.founded;
-  if (business.email) node.email = business.email;
-  const hours = openingHoursSpec();
-  if (hours?.length) node.openingHoursSpecification = hours;
-  // address — ONLY if there is a real street. A service-area business with no premises
-  // asserts areaServed (above), not a hollow PostalAddress.
-  if (business.address?.street) {
-    node.address = {
-      '@type': 'PostalAddress',
-      streetAddress: business.address.street,
-      addressLocality: business.address.city,
-      addressRegion: business.address.state,
-      addressCountry: business.address.country,
+  if (business.disclosure) node.description = business.disclosure;
+  if (business.logo) node.logo = absUrl(business.logo);
+  // contactPoint carries the phone (the tracking number) — the honest place for it, and
+  // only when it exists. No hollow address, no empty hours, no priceRange.
+  if (business.phone?.tel) {
+    node.contactPoint = {
+      '@type': 'ContactPoint',
+      telephone: business.phone.tel,
+      contactType: 'customer service',
+      areaServed: niche.areaServed,
     };
-    if (business.address.zip) node.address.postalCode = business.address.zip;
   }
-  if (business.geo?.lat && business.geo?.lng) {
-    node.geo = { '@type': 'GeoCoordinates', latitude: business.geo.lat, longitude: business.geo.lng };
-  }
+  if (business.email) node.email = business.email;
   if (business.sameAs?.length) node.sameAs = business.sameAs;
   return node;
 }
