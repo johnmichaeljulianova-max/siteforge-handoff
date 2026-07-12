@@ -168,10 +168,18 @@ schema. Titles are already unique and keyword-front-loaded. **We are not startin
 - **Phase 3 — DONE:** verified internal links (descriptive anchors, no town-dumps) + schema
   completeness (Org/Service/FAQ/Breadcrumb). Added a TOWN-DUMP scorer guard (BLOCK on an
   unlinked >=3-town run in the visible body).
-- **Phase 4 — TODO:** promote per-trade photo set to a shared location for the next same-trade
-  site (like `engine/brand/`), so a 2nd plumbing city reuses photos instead of regenerating.
+- **Phase 4 — DECIDED & BUILT (reversed the original plan):** do NOT share/reuse photos across
+  sites. Identical photos across our own domains are a network footprint, and Google Images
+  dedupes identical files to one canonical (reuse earns ~0 image-search value per site).
+  Generation is cheap (Codex / the user's ChatGPT), so **every site regenerates its OWN photos**
+  with **deterministic per-site variation** (`genimages.variation()` — light/angle/lens keyed by
+  site+image; stable across reruns). The pipeline is now: `genimages.py <site>` (generate w/
+  variation → `_review`) → review/delete duds → `genimages.py <site> --wire` (move to
+  public/img, set `spec.heroImages`, inject figures, re-accept) → `assemble.py --build`.
+  Caveats: the dominant footprint is the shared TEMPLATE, not images (per-site layout variation
+  would matter more); the cartoon **mascots stay shared** (generic art, low risk).
 - **Open, if wanted:** a deep-research run on 2026 image-SEO weight (treated conservatively
-  as a secondary channel here).
+  as a secondary channel here); per-site *structural* variation if footprint becomes a concern.
 
 Open question worth a deep-research run if we want certainty: **2026 image-SEO weight** (how
 much Google Images / unique imagery actually moves local-organic traffic) — everything above

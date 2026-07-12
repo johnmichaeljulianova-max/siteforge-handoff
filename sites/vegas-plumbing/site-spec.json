@@ -223,17 +223,17 @@
       "height": 900,
       "alt": "A drain auger being fed into a kitchen sink drain."
     },
-    "water-heater-repair": {
-      "src": "/img/water-heater-hero.webp",
-      "width": 1600,
-      "height": 900,
-      "alt": "A residential water heater with copper and PEX supply lines in a home garage."
-    },
     "emergency-plumber": {
       "src": "/img/hero-emergency.webp",
       "width": 1600,
       "height": 900,
       "alt": "A leaking copper water pipe dripping onto a wet floor in a home."
+    },
+    "water-heater-repair": {
+      "src": "/img/water-heater-hero.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "A residential water heater with copper and PEX supply lines in a home garage."
     },
     "_default": {
       "src": "/img/hero-home.webp",

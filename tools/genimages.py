@@ -4,6 +4,14 @@ IMAGE PIPELINE — photorealistic, generated via Codex (ChatGPT image_generation
 
     python tools/genimages.py <site>            # generate the whole manifest for a site
     python tools/genimages.py <site> --one hero # just one
+    python tools/genimages.py <site> --wire     # place REVIEWED _review photos (hero + figures)
+    python tools/genimages.py <site> --no-variation   # generate without per-site styling
+
+PER-SITE, NOT PER-TRADE OUTPUT. The manifest (prompts) is shared per trade, but every site
+regenerates its OWN photos with deterministic per-site variation (see variation()). Identical
+photos across our domains are a network footprint and Google Images dedupes them to one
+canonical file -- so reuse earns ~0 image-search value per site. Generation is cheap (Codex /
+the user's ChatGPT), so each site gets a visually distinct set.
 
 WHY CODEX IS OK HERE (and scripting the web UI was not)
 ------------------------------------------------------
@@ -35,7 +43,8 @@ until a human (or this agent) has actually looked at it and moved it to public/i
 
 These images are per-TRADE, not per-site: one HVAC set serves every HVAC site we build.
 """
-import json, os, re, subprocess, sys, io, shutil, glob
+import json, os, re, subprocess, sys, io, shutil, glob, hashlib
+from collections import defaultdict
 
 if __name__ == "__main__":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
@@ -86,38 +95,74 @@ MANIFESTS = {
             "outdoor AC unit, showing the fine vertical metal fins in sharp detail, "
             "sunlight raking across them. A realistic, slightly weathered unit."),
     },
+    # Rich entries: {aspect, slot, page, alt, prompt, heading?}. `slot` + `page` let --wire
+    # place each image automatically (hero -> spec.heroImages[page]; content -> a figure on
+    # that page). Legacy (aspect,intent,prompt) tuples still work for generation (hvac above).
     "plumbing": {
-        "hero-home": ("16:9", "homepage hero (general plumbing)",
-            "A modern kitchen faucet with clear water running into a clean stainless-steel "
-            "sink, in a bright airy contemporary kitchen, natural window light, shallow "
-            "depth of field, crisp detail."),
-        "hero-drain": ("16:9", "drain-cleaning service hero",
-            "A drain-cleaning auger cable (rooter) being fed into an open stainless-steel "
-            "kitchen sink drain, close-up in a clean ordinary home kitchen, natural light, "
-            "shallow depth of field."),
-        "hero-emergency": ("16:9", "emergency-plumber service hero",
-            "A leaking residential copper water pipe joint dripping and spraying water onto "
-            "a wet tiled floor in a home, dramatic raking side light, urgent mood, shallow "
-            "depth of field, sharp detail."),
-        "water-heater-hero": ("16:9", "water-heater service hero",
-            "A modern residential tank water heater installed in a clean home garage utility "
-            "corner, with neatly run copper and PEX water lines, a temperature-and-pressure "
-            "relief valve and a shutoff valve, in a hot Southwest desert home (Las Vegas). "
-            "Tidy, correctly installed, an ordinary residential setting."),
-        "pipe-scale": ("4:3", "the 'why plumbing wears out here' / water-heater section",
-            "Macro close-up of a cutaway section of copper water pipe, revealing thick chalky "
-            "white calcium-scale mineral buildup coating the inside wall from very hard water. "
-            "Clean neutral background, sharp product-style detail."),
-        "sink-drain": ("4:3", "the drain-cleaning section",
-            "Close-up of a stainless-steel kitchen sink drain basket and, in the cabinet below "
-            "the sink, the white PVC P-trap and angle shutoff valves. A clean ordinary home, "
-            "soft even indoor light."),
-        "shutoff-valve": ("4:3", "the emergency / 'shut off the water first' section",
-            "Close-up of a residential main water shutoff ball valve on a copper pipe mounted "
-            "on an interior wall beside the water meter. Warm indoor light, shallow depth of "
-            "field, sharp detail."),
+        "hero-home": {"aspect": "16:9", "slot": "hero", "page": "index",
+            "alt": "A modern kitchen faucet running clear water into a stainless-steel sink.",
+            "prompt": "A modern kitchen faucet with clear water running into a clean stainless-steel "
+            "sink, in a bright airy contemporary kitchen, natural window light, shallow depth of field, crisp detail."},
+        "hero-drain": {"aspect": "16:9", "slot": "hero", "page": "drain-cleaning",
+            "alt": "A drain auger being fed into a kitchen sink drain.",
+            "prompt": "A drain-cleaning auger cable (rooter) being fed into an open stainless-steel "
+            "kitchen sink drain, close-up in a clean ordinary home kitchen, natural light, shallow depth of field."},
+        "hero-emergency": {"aspect": "16:9", "slot": "hero", "page": "emergency-plumber",
+            "alt": "A leaking copper water pipe dripping onto a wet floor in a home.",
+            "prompt": "A leaking residential copper water pipe joint dripping and spraying water onto "
+            "a wet tiled floor in a home, dramatic raking side light, urgent mood, shallow depth of field, sharp detail."},
+        "water-heater-hero": {"aspect": "16:9", "slot": "hero", "page": "water-heater-repair",
+            "alt": "A residential water heater with copper and PEX supply lines in a home garage.",
+            "prompt": "A modern residential tank water heater installed in a clean home garage utility "
+            "corner, with neatly run copper and PEX water lines, a temperature-and-pressure relief valve "
+            "and a shutoff valve, in a hot Southwest desert home (Las Vegas). Tidy, correctly installed, an ordinary residential setting."},
+        "pipe-scale": {"aspect": "4:3", "slot": "content", "page": "water-heater-repair",
+            "heading": "What hard water leaves behind",
+            "alt": "A cutaway copper pipe showing thick white calcium scale buildup on the inside wall from hard water.",
+            "prompt": "Macro close-up of a cutaway section of copper water pipe, revealing thick chalky "
+            "white calcium-scale mineral buildup coating the inside wall from very hard water. Clean neutral background, sharp product-style detail."},
+        "sink-drain": {"aspect": "4:3", "slot": "content", "page": "drain-cleaning",
+            "heading": "Where a clog usually starts",
+            "alt": "A stainless kitchen sink drain and the white PVC P-trap and shutoff valves under the sink.",
+            "prompt": "Close-up of a stainless-steel kitchen sink drain basket and, in the cabinet below "
+            "the sink, the white PVC P-trap and angle shutoff valves. A clean ordinary home, soft even indoor light."},
+        "shutoff-valve": {"aspect": "4:3", "slot": "content", "page": "emergency-plumber",
+            "heading": "Know your main shutoff",
+            "alt": "A residential main water shutoff valve on a copper line beside the water meter.",
+            "prompt": "Close-up of a residential main water shutoff ball valve on a copper pipe mounted "
+            "on an interior wall beside the water meter. Warm indoor light, shallow depth of field, sharp detail."},
     },
 }
+
+
+def norm(entry):
+    """A manifest entry is either a rich dict or a legacy (aspect, intent, prompt) tuple."""
+    if isinstance(entry, dict):
+        return entry
+    return {"aspect": entry[0], "intent": entry[1], "prompt": entry[2]}
+
+
+def dims(aspect):
+    return {"16:9": (1600, 900), "4:3": (900, 600), "1:1": (1080, 1080)}.get(aspect, (1200, 800))
+
+
+# PER-SITE VARIATION. The same manifest prompt must render a VISUALLY DISTINCT image on every
+# site -- byte/visual-identical photos across our own domains are a network footprint (and
+# Google Images dedupes identical files to one canonical, so reuse earns ~0 image-search value
+# per site). Deterministic (hash of site+image), so reruns are stable; no randomness.
+_VAR_LIGHT = ["warm morning light", "bright midday light", "soft golden-hour light",
+              "cool overcast light", "neutral even indoor light"]
+_VAR_ANGLE = ["at eye level", "from a slightly low angle", "from a three-quarter angle",
+              "from a natural standing viewpoint", "from a slightly elevated angle"]
+_VAR_LENS = ["shot on a 35mm lens", "shot on a 50mm lens", "shot on an 85mm lens",
+             "with a shallow depth of field", "with deep, crisp focus"]
+
+
+def variation(site, name):
+    def pick(lst, salt):
+        h = int(hashlib.sha256(f"{site}|{name}|{salt}".encode()).hexdigest(), 16)
+        return lst[h % len(lst)]
+    return f"{pick(_VAR_LIGHT, 'l')}, {pick(_VAR_ANGLE, 'a')}, {pick(_VAR_LENS, 'n')}"
 
 # Honesty lint: the whole risk is a person / branded vehicle / job slipping into a prompt and
 # the model rendering it despite GUARD. Refuse to generate if a manifest prompt names one, so
@@ -186,18 +231,93 @@ def to_webp(png, webp, quality=82):
     return os.path.getsize(webp)
 
 
+def wire(site, spec, manifest):
+    """Place REVIEWED photos automatically: move _review webp -> public/img, rebuild
+    spec.heroImages from the hero entries, and inject each content photo as a figure on its
+    page (re-running the accept oracle so the figure's alt is still validated). Idempotent:
+    a figure already present is skipped, so re-wiring is safe. Only images actually sitting in
+    _review are wired -- a dud you deleted during review simply isn't placed."""
+    site_dir = os.path.join(ROOT, "sites", site)
+    review = os.path.join(site_dir, "_review")
+    pub = os.path.join(site_dir, "public", "img")
+    os.makedirs(pub, exist_ok=True)
+    heroes, figures, moved, missing = {}, defaultdict(list), [], []
+
+    for name, entry in manifest.items():
+        e = norm(entry)
+        if not e.get("slot"):
+            continue                                    # generation-only (legacy) entry
+        src = os.path.join(review, name + ".webp")
+        if not os.path.exists(src):
+            missing.append(name); continue
+        shutil.copyfile(src, os.path.join(pub, name + ".webp"))
+        moved.append(name)
+        w, h = dims(e["aspect"])
+        img = {"src": f"/img/{name}.webp", "width": w, "height": h, "alt": e["alt"]}
+        if e["slot"] == "hero":
+            heroes[e["page"]] = img
+        else:
+            figures[e["page"]].append((e.get("heading", ""), img))
+
+    if heroes:
+        hm = dict(heroes)
+        hm["_default"] = heroes.get("index") or next(iter(heroes.values()))
+        spec["heroImages"] = hm
+        spec.pop("heroImage", None)                      # replace the legacy single field
+        json.dump(spec, open(os.path.join(site_dir, "site-spec.json"), "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=2)
+
+    for slug, figs in figures.items():
+        cpath = os.path.join(site_dir, "content", "pages", slug + ".json")
+        if not os.path.exists(cpath):
+            continue
+        pg = json.load(open(cpath, encoding="utf-8"))
+        added = 0
+        for heading, img in figs:
+            if any(img["src"] in json.dumps(b) for b in pg["blocks"]):
+                continue                                 # idempotent
+            pg["blocks"].append({"type": "section", "heading": heading,
+                "items": [{"type": "figure", "src": img["src"], "width": img["width"],
+                           "height": img["height"], "alt": img["alt"]}]})
+            added += 1
+        if not added:
+            continue
+        json.dump(pg, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        # re-run the accept oracle so the injected figure's alt is validated + installed cleanly
+        env = dict(os.environ, SITEFORGE_SITE=site_dir)
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "engine", "tools", "generate.py"),
+                            "accept", slug, cpath], capture_output=True, text=True, env=env)
+        line = (r.stdout or r.stderr).strip().splitlines()[-1:] or [f"accept {slug}"]
+        print(f"    figure -> {slug}: {line[0].strip()}")
+
+    print(f"  WIRED: {len(moved)} photos -> public/img")
+    print(f"  heroImages set for pages: {sorted(heroes)}")
+    print(f"  content figures on pages: {sorted(figures)}")
+    if missing:
+        print(f"  NOT in _review (generate + review them first): {missing}")
+    print("  Rebuild to see them: python tools/assemble.py {} --build".format(site))
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__); sys.exit(1)
     site = sys.argv[1]
     one = sys.argv[sys.argv.index("--one") + 1] if "--one" in sys.argv else None
     illos = "--illos" in sys.argv
+    wire_only = "--wire" in sys.argv
+    novar = "--no-variation" in sys.argv
 
     spec = json.load(open(os.path.join(ROOT, "sites", site, "site-spec.json"), encoding="utf-8"))
     trade = spec["niche"]["plural"].split()[0].lower()
     manifest = MANIFESTS.get(trade)
     if not manifest:
         sys.exit(f"no image manifest for trade '{trade}' -- add one to MANIFESTS")
+
+    # --wire: place reviewed photos (move to public/img, set heroImages, inject figures). This
+    # is the second half of the pipeline -- run it AFTER looking at _review and deleting duds.
+    if wire_only:
+        wire(site, spec, manifest)
+        return
 
     review = os.path.join(ROOT, "sites", site, "_review")
     os.makedirs(review, exist_ok=True)
@@ -214,17 +334,23 @@ def main():
     # HONESTY GATE — lint every PHOTO prompt before spending a generation. (Illustrations use
     # ILLO_GUARD, where a cartoon person is allowed, so they are exempt.)
     if not illos:
-        problems = [p for name, (_, _, pr) in work for p in [lint_prompt(name, pr)] if p]
+        problems = [p for name, entry in work for p in [lint_prompt(name, norm(entry)["prompt"])] if p]
         if problems:
             print("  PHOTO MANIFEST REJECTED — equipment/scenes only, no people/jobs/branding:")
             for p in problems:
                 print(f"    X {p}")
             sys.exit(1)
 
-    for name, tup in work:
+    for name, entry in work:
         if one and name != one:
             continue
-        aspect, intent, prompt = tup
+        e = norm(entry)
+        intent = e.get("intent") or e.get("slot", "photo")
+        prompt = e["prompt"]
+        # Per-site variation so this site's photo differs from every other site's (footprint +
+        # image-dedup). Skipped for illustrations (shared brand art) and with --no-variation.
+        if not illos and not novar:
+            prompt = f"{prompt} Lighting and framing: {variation(site, name)}."
         png = os.path.join(review, name + ".png")
         print(f"  generating {name}  ({intent}) ...")
         ok, tail = codex(prompt, png, guard=(ILLO_GUARD if illos else GUARD))
