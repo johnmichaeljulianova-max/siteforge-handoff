@@ -53,21 +53,29 @@ def classify_shape(url, title, niche):
     STRONG one. apply_authority() below is what turns the guess into a measurement."""
     d, path = domain(url), urlparse(url).path.lower()
 
+    # MATCH ON THE REGISTRABLE DOMAIN, NOT THE HOSTNAME.
+    # Caught on live data: "milwaukee.pauldavis.com/service-area/racine" never matched
+    # the brand list (which holds "pauldavis.com"), so it FELL THROUGH to the
+    # programmatic-city-subdomain rule and came back BEATABLE -- a national restoration
+    # franchise scored as a free win. Two bugs compounding in the same direction.
+    # A brand on a city subdomain is still that brand.
+    root = root_domain(d)
+
     if any(d.endswith(s) for s in DB["informational"]["suffixes"]) or \
        any(d == x or d.endswith("." + x) for x in DB["informational"]["domains"]):
         return NEUTRAL, "informational (not a rival for the lead)"
 
-    if d in DB["aggregators"]:
+    if d in DB["aggregators"] or root in DB["aggregators"]:
         return BLOCKED, f"aggregator ({d})"
-    if d in DB["directories"]:
+    if d in DB["directories"] or root in DB["directories"]:
         return BLOCKED, f"directory ({d})"
-    if d in DB["bigbox"]:
+    if d in DB["bigbox"] or root in DB["bigbox"]:
         return BLOCKED, f"big box ({d})"
 
     for n, brands in DB["nationalBrands"].items():
         if n.startswith("$"):
             continue
-        if d in brands:
+        if d in brands or root in brands:
             return BLOCKED, f"national brand ({d})"
 
     # ---- PROGRAMMATIC CITY SUBDOMAIN: "sturtevant-wi.somedomain.com" ----

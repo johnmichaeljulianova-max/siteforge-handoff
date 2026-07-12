@@ -42,12 +42,16 @@ def _cache_get(kind, key):
 
 
 def _cache_put(kind, key, val):
+    """Returns the WRAPPER, matching _cache_get, so callers can uniformly do ["data"].
+    (It used to return the bare value while every caller indexed ["data"] -- so a fresh
+    fetch raised KeyError AFTER the API had already been billed. We paid for two SERPs
+    and threw them on the floor. The file was written, at least, so the retry is free.)"""
     d = os.path.join(CACHE, kind)
     os.makedirs(d, exist_ok=True)
     p = os.path.join(d, hashlib.sha1(key.encode()).hexdigest() + ".json")
-    json.dump({"key": key, "at": int(time.time()), "data": val},
-              open(p, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
-    return val
+    rec = {"key": key, "at": int(time.time()), "data": val}
+    json.dump(rec, open(p, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    return rec
 
 
 # --------------------------------------------------------------------- spend guard
