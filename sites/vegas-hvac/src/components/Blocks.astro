@@ -88,6 +88,7 @@ function parts(raw: string, self?: string) {
     const steps = items.filter((i: any) => i.type === 'step');
     const areas = items.filter((i: any) => i.type === 'serviceAreas');
     const paras = items.filter((i: any) => i.type === 'p');
+    const figures = items.filter((i: any) => i.type === 'figure');
     const ctas = items.filter((i: any) => i.type === 'cta');
 
     return (
@@ -96,6 +97,21 @@ function parts(raw: string, self?: string) {
           {block.heading && <h2>{block.heading}</h2>}
 
           {paras.map((p: any) => <p>{parts(p.text, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</p>)}
+
+          {/*
+            FIGURES. Generated from the FACT LEDGER (tools/images.py) — never scraped,
+            never a stock photo of a technician we do not employ. A licence makes a photo
+            legal; it does not make the CLAIM it implies ("our team", "our work") true.
+            These SVGs are drawn from Census + NOAA data, so they are true, cited, unique
+            to this city, and weigh a few KB — which also helps Core Web Vitals, a
+            ranking factor we are actually trying to win.
+          */}
+          {figures.map((f: any) => (
+            <figure class="figure">
+              <img src={f.src} alt={f.alt} width={f.width ?? 720} height={f.height ?? 400} loading="lazy" decoding="async" />
+              {f.caption && <figcaption>{cite(f.caption)}</figcaption>}
+            </figure>
+          ))}
 
           {bullets.length > 0 && (
             <ul>{bullets.map((b: any) => <li>{parts(b.text, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</li>)}</ul>
@@ -118,21 +134,29 @@ function parts(raw: string, self?: string) {
             page is trying to rank for"), and a bare town list has no user value anyway.
             So we DISCARD the dump and render a natural sentence + a real link list.
           */}
+          {/*
+            THE TEMPLATE MUST NOT LIE EITHER.
+            This block used to read "WE SERVE homeowners throughout... to see OUR services...
+            WE REGULARLY WORK ACROSS Clark County". Every one of those is a claim that we
+            are the contractor. We are not — we are a referral service, and the prose
+            oracle cannot see inside an .astro component, so a false claim here would have
+            shipped past every check we built. Grounding has to cover the TEMPLATE, not
+            just the AI's prose.
+          */}
           {areas.map(() => (
             <div>
               <p>
-                We serve homeowners throughout {site.serviceAreaLabel}. Choose your city
-                below to see our {niche.plural} services there.
+                This site connects homeowners across {site.serviceAreaLabel} with licensed
+                {' '}{niche.category} contractors. Pick your area:
               </p>
               <div class="chips" style="margin-top:1rem">
                 {cities.map((c: any) => (
-                  <a class="chip" href={`/${c.slug}`}>{niche.category} services in {c.name}, {c.state}</a>
+                  <a class="chip" href={`/${c.slug}`}>{niche.category} in {c.name}, {c.state}</a>
                 ))}
               </div>
               <p style="margin-top:1rem">
-                Don't see your town? We regularly work across {niche.region} —
-                <a href={business.phone.href}> call {business.phone.display}</a> and we'll tell you
-                straight away whether we cover you.
+                Somewhere else in {niche.region}? Send the form anyway — we'll pass it to a
+                licensed contractor and they'll tell you whether they cover you.
               </p>
             </div>
           ))}

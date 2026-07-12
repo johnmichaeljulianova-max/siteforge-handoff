@@ -58,7 +58,7 @@ const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?
     <div class="container">
       <div class="grid grid-2">
         <div>
-          <h2>Our {niche.category} Services</h2>
+          <h2>Get a quote for</h2>
           <ul style="list-style:none;padding:0">
             {otherServices.map((s: any) => (
               <li style="margin-bottom:.5rem">
@@ -68,7 +68,7 @@ const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?
           </ul>
         </div>
         <div>
-          <h2>{isCity ? 'Nearby Communities We Serve' : 'Areas We Serve'}</h2>
+          <h2>{isCity ? 'Other areas in the valley' : 'Areas covered'}</h2>
           <div class="chips">
             {otherCities.map((c: any) => (
               <a class="chip" href={`/${c.slug}`}>{c.name}, {c.state}</a>

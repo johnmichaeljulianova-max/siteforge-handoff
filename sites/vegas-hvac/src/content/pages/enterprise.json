@@ -21,6 +21,14 @@
         {
           "type": "p",
           "text": "So if the first thing you hear is that you need an entirely new system, ask exactly what failed and what the repair would cost. Get it in writing. On 2006-era housing [F-ENTERPRISE-02] that answer should be specific."
+        },
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 720,
+          "height": 400,
+          "alt": "Median home age by area in the Las Vegas Valley, from US Census data. Paradise 39 years, Enterprise 20 years.",
+          "caption": "Median year built by area [F-LAS-VEGAS-02]. Source: U.S. Census Bureau, ACS 2023 5-Year Estimates."
         }
       ]
     },

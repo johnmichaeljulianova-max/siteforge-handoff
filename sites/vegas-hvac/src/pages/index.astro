@@ -19,7 +19,7 @@ const jsonLd = [
   <section class="section section--soft">
     <div class="container">
       <p class="eyebrow">What We Do</p>
-      <h2>Our {niche.category} Services in {business.address.city}</h2>
+      <h2>What we can get you a quote for in {business.address.city}</h2>
       <div class="grid grid-3" style="margin-top:1.5rem">
         {services.map((s: any) => (
           <div class="card">
@@ -39,12 +39,12 @@ const jsonLd = [
   <section class="section section--soft">
     <div class="container">
       <p class="eyebrow">Service Areas</p>
-      <h2>{niche.category} Services Throughout {niche.region}</h2>
-      <p class="lead">Click your city to see our {niche.plural} services there.</p>
+      <h2>{niche.category} contractors across {niche.region}</h2>
+      <p class="lead">Pick your area — each page covers what actually fails in that part of the valley.</p>
       <div class="grid grid-3" style="margin-top:1.5rem">
         {cities.map((c: any) => (
           <div class="card">
-            <h3><a href={`/${c.slug}`}>{niche.category} Services in {c.name}, {c.state}</a></h3>
+            <h3><a href={`/${c.slug}`}>{niche.category} in {c.name}, {c.state}</a></h3>
             <p>{niche.tagline} for {c.name} homeowners.</p>
           </div>
         ))}

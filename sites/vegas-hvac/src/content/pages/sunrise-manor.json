@@ -21,6 +21,14 @@
         {
           "type": "p",
           "text": "ENERGY STAR's guidance is to consider replacement once an air conditioner passes 10 years [F-HVAC-09]. Consider is the word. On a 1991-era home [F-SUNRISE-MAN-02] a well-chosen repair can still buy several summers, and in a place that runs 78 days a year at or above 100°F [F-HVAC-08], several summers is real money."
+        },
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 720,
+          "height": 400,
+          "alt": "Median home age by area in the Las Vegas Valley, from US Census data. Paradise 39 years, Enterprise 20 years.",
+          "caption": "Median year built by area [F-LAS-VEGAS-02]. Source: U.S. Census Bureau, ACS 2023 5-Year Estimates."
         }
       ]
     },

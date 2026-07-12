@@ -15,8 +15,24 @@
           "text": "An air conditioner in Las Vegas doesn't have a season. It has a siege. The average July day hits 105°F [F-HVAC-07], and the valley spends 78 days a year at or above 100°F [F-HVAC-08]. A unit that would idle through a mild summer somewhere else runs here at full load, for months, every year."
         },
         {
+          "type": "figure",
+          "src": "/img/cooling-load.svg",
+          "width": 720,
+          "height": 250,
+          "alt": "Las Vegas averages 78 days a year at or above 100 degrees Fahrenheit. Average July high 105 degrees.",
+          "caption": "Every square is one day at or above 100°F [F-HVAC-08]. Source: NOAA 1991–2020 Climate Normals."
+        },
+        {
           "type": "p",
           "text": "That matters because of how old the housing stock is. The median Las Vegas home was built in 1994 [F-LAS-VEGAS-02] — 32 years ago [F-LAS-VEGAS-03]. ENERGY STAR says it's time to consider replacing an air conditioner once it's more than 10 years old [F-HVAC-09]. The typical house here is on its second unit, and a lot of them are working on their third."
+        },
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 720,
+          "height": 400,
+          "alt": "Median home age by area in the Las Vegas Valley, from US Census data. Paradise 39 years, Enterprise 20 years.",
+          "caption": "Median year built by area [F-LAS-VEGAS-02]. Source: U.S. Census Bureau, ACS 2023 5-Year Estimates."
         }
       ]
     },

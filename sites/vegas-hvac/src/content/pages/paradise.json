@@ -39,6 +39,14 @@
         {
           "type": "p",
           "text": "Against a median home value of $358,400 [F-PARADISE-04], that decision is not academic. Ask the contractor to quote the repair AND the replacement, and compare them across three summers, not one."
+        },
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 720,
+          "height": 400,
+          "alt": "Median home age by area in the Las Vegas Valley, from US Census data. Paradise 39 years, Enterprise 20 years.",
+          "caption": "Median year built by area [F-LAS-VEGAS-02]. Source: U.S. Census Bureau, ACS 2023 5-Year Estimates."
         }
       ]
     },

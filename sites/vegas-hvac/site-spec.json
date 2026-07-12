@@ -196,9 +196,11 @@
     ]
   },
   "cta": {
+    "primaryLabel": "Call for a Free Quote",
+    "secondaryLabel": "Request a Quote",
+    "formTitle": "Get a free AC quote",
     "primary": "Call for a Free Quote",
-    "secondary": "Request a Quote",
-    "formTitle": "Get a free AC quote"
+    "secondary": "Request a Quote"
   },
   "integrations": {
     "leadEndpoint": "/api/lead",

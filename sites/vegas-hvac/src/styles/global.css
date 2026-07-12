@@ -86,8 +86,11 @@ p { margin: 0 0 1rem; }
 
 /* Hero */
 .hero { background: linear-gradient(160deg, var(--primary) 0%, var(--primary-dark) 100%); color: #fff; }
+/* padding-BLOCK, not padding. The shorthand `padding: <v> 0` zeroed the horizontal
+   padding that .container sets, so the H1 -- the most important element on the site --
+   was flush against the edge of the viewport. */
 .hero__inner { display: grid; grid-template-columns: 1.15fr .85fr; gap: 2.5rem; align-items: center;
-  padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+  padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 .hero h1 { color: #fff; }
 .hero__sub { font-size: 1.2rem; color: #cfe0f0; margin-bottom: 1.5rem; }
 .hero__badges { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; margin-bottom: 1.5rem; font-weight: 600; color: #eaf1f8; }
@@ -151,3 +154,13 @@ p { margin: 0 0 1rem; }
   body { padding-bottom: 56px; }
   .header-cta .btn { padding: .6rem 1rem; font-size: .95rem; }
 }
+
+/* Ledger-generated figures. SVG, a few KB, crisp at any size. */
+.figure { margin: 1.75rem 0; }
+.figure img { width: 100%; height: auto; display: block;
+  border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.figure figcaption { margin-top: .55rem; font-size: .85rem; color: var(--muted); }
+
+/* Hero chart. Honest imagery: NOAA data, not a stock photo of a technician we don't employ. */
+.hero__chart { width: 100%; height: auto; display: block; border-radius: 12px;
+  background: #fff; border: 1px solid rgba(255,255,255,.18); }

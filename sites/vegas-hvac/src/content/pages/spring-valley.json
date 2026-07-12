@@ -35,6 +35,14 @@
         {
           "type": "p",
           "text": "Spring Valley has 94,377 housing units [F-SPRING-VALL-06] and a median home value of $407,900 [F-SPRING-VALL-04]."
+        },
+        {
+          "type": "figure",
+          "src": "/img/housing-age.svg",
+          "width": 720,
+          "height": 400,
+          "alt": "Median home age by area in the Las Vegas Valley, from US Census data. Paradise 39 years, Enterprise 20 years.",
+          "caption": "Median year built by area [F-LAS-VEGAS-02]. Source: U.S. Census Bureau, ACS 2023 5-Year Estimates."
         }
       ]
     },

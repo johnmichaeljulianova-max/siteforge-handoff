@@ -15,6 +15,14 @@
           "text": "The average July high in Las Vegas is 105°F [F-HVAC-07], and the valley spends 78 days a year at or above 100°F [F-HVAC-08]. An indoor space without working cooling does not stay comfortable-but-warm here; it climbs. Treat a failure in high summer as urgent, particularly if anyone in the house is elderly, very young, or unwell."
         },
         {
+          "type": "figure",
+          "src": "/img/cooling-load.svg",
+          "width": 720,
+          "height": 250,
+          "alt": "Las Vegas averages 78 days a year at or above 100 degrees Fahrenheit. Average July high 105 degrees.",
+          "caption": "Every square is one day at or above 100°F [F-HVAC-08]. Source: NOAA 1991–2020 Climate Normals."
+        },
+        {
           "type": "p",
           "text": "Two checks worth thirty seconds before you call: has the breaker tripped, and is the filter completely blocked? Both are common, both look like total failure, and neither needs a contractor."
         }
