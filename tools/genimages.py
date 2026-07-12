@@ -145,11 +145,136 @@ MANIFESTS = {
 }
 
 
+# The IMAGE DIRECTOR meta-prompt: a prompt that WRITES the image manifest for a niche, so a
+# new trade doesn't need a hand-authored MANIFESTS entry. Editable in the Pipeline UI
+# (imageplan:rules). The dynamic business/services context is appended by planbrief(); the
+# generated manifest is honesty-gated by accept_manifest() -- planner proposes, gate disposes.
+IMAGEPLAN_RULES = """
+=================== IMAGE DIRECTOR — DESIGN THE PHOTO SET ===================
+You are the image director for a local-service LEAD-GENERATION website. Design the set of
+photographs the site needs and WRITE THE PROMPTS an image model will use. You do not generate
+images; you output a JSON manifest.
+
+THE BUSINESS is a REFERRAL service (described below). It is NOT the contractor -- it owns no
+trucks, employs no one, has done no jobs. Photos illustrate the TRADE and the customer's
+PROBLEM, never "our work" or "our people".
+
+ABSOLUTE HONESTY RULES (an automated gate REJECTS the whole manifest on any violation):
+- EQUIPMENT AND SCENES ONLY. Never a person, worker, technician, crew, customer, or hands.
+  Never a branded truck/van, uniform, logo, signage, or readable text. Never a "before/after"
+  or anything framed as a completed job of ours.
+- Every "prompt" MUST contain the literal phrase "no people".
+- Photorealistic, ordinary residential settings, natural light. Describe REAL, correct
+  equipment -- a wrong part is the first thing the contractor buying the lead will notice.
+
+WHAT TO PRODUCE, keyed to the SERVICES listed below:
+- ONE homepage hero: id "hero-home", aspect "16:9", slot "hero", page "index" -- a broad,
+  inviting scene representing the whole trade.
+- ONE hero PER SERVICE: id "hero-<service-slug>", aspect "16:9", slot "hero", page the
+  service slug -- a scene that UNMISTAKABLY shows that service (swap the service and it must
+  be wrong).
+- ONE supporting detail per service: slot "content", aspect "4:3", page the service slug, a
+  short "heading" -- a close-up of that service's key equipment or problem.
+- Do NOT invent city-specific photos; city pages reuse the trade heroes.
+
+OUTPUT: STRICT JSON only (no prose, no code fences) -- a list of objects:
+[{"id":"hero-home","aspect":"16:9","slot":"hero","page":"index",
+  "alt":"honest accessibility description","prompt":"photorealistic ... no people, no logos, no text."},
+ {"id":"...","aspect":"4:3","slot":"content","page":"<service-slug>","heading":"Short title",
+  "alt":"...","prompt":"... no people ..."}]
+============================================================================
+"""
+
+
 def norm(entry):
     """A manifest entry is either a rich dict or a legacy (aspect, intent, prompt) tuple."""
     if isinstance(entry, dict):
         return entry
     return {"aspect": entry[0], "intent": entry[1], "prompt": entry[2]}
+
+
+def _site_spec(site):
+    return json.load(open(os.path.join(ROOT, "sites", site, "site-spec.json"), encoding="utf-8"))
+
+
+def trade_of(spec):
+    return spec["niche"]["plural"].split()[0].lower()
+
+
+def manifest_path(trade):
+    return os.path.join(ROOT, "prompts", "manifests", trade + ".json")
+
+
+def load_manifest(trade):
+    """A GENERATED per-trade manifest (prompts/manifests/<trade>.json) wins over the hand-authored
+    MANIFESTS fallback. This is what lets a brand-new niche get photos with no code change."""
+    p = manifest_path(trade)
+    if os.path.exists(p):
+        try:
+            return json.load(open(p, encoding="utf-8"))
+        except Exception as e:
+            print(f"  (bad {p}: {e} -- using in-code fallback)")
+    return MANIFESTS.get(trade)
+
+
+def planbrief(site):
+    """Build the image-director cage for this site: the editable rules + the business/services
+    context. Hand this to a planner subagent; it returns the manifest JSON."""
+    spec = _site_spec(site)
+    trade = trade_of(spec)
+    rules = _prompt("imageplan:rules", IMAGEPLAN_RULES)
+    b, n = spec["business"], spec["niche"]
+    lines = [rules, "",
+             f"BUSINESS: {b['name']} — a referral service for {n['noun']} in {n['areaServed']}.",
+             f"TRADE (manifest key): {trade}", "",
+             "SERVICES on this site (use these EXACT page slugs for per-service images):"]
+    for s in spec["services"]:
+        lines.append(f"  - {s['name']}   slug: {s['slug']}")
+    lines += ["", 'Also produce "hero-home" (page "index"). Return STRICT JSON list only.']
+    out = "\n".join(lines)
+    path = os.path.join(ROOT, "sites", site, f"imageplan-{trade}.txt")
+    open(path, "w", encoding="utf-8").write(out)
+    print(f"  IMAGE-PLAN cage for {site} (trade: {trade}) -> {os.path.relpath(path)}")
+    print(f"  Hand it to a planner subagent; accept its JSON with:")
+    print(f"    python tools/genimages.py accept-manifest {trade} <planner-output.json>")
+    return path
+
+
+def accept_manifest(trade, jsonfile):
+    """Gate a planner's manifest and install it to prompts/manifests/<trade>.json. Mirrors the
+    content accept(): structural + honesty checks; a violation blocks the whole manifest."""
+    try:
+        items = json.load(open(jsonfile, encoding="utf-8"))
+    except Exception as e:
+        sys.exit(f"  X not valid JSON: {e}")
+    if not isinstance(items, list) or not items:
+        sys.exit("  X manifest must be a non-empty JSON list")
+    errs, out = [], {}
+    for i, it in enumerate(items):
+        tag = it.get("id", f"#{i}")
+        for k in ("id", "aspect", "slot", "page", "alt", "prompt"):
+            if not it.get(k):
+                errs.append(f"{tag}: missing '{k}'")
+        if it.get("slot") not in ("hero", "content"):
+            errs.append(f"{tag}: slot must be hero|content")
+        if it.get("prompt") and "no people" not in it["prompt"].lower():
+            errs.append(f"{tag}: prompt must contain 'no people'")
+        for fld in ("prompt", "alt"):
+            hit = _PERSON_BRAND.findall(_scrub_negations(it.get(fld, "")))
+            if hit:
+                errs.append(f"{tag}: {fld} names a person/branding term {sorted(set(x.lower() for x in hit))}")
+        if it.get("id"):
+            out[it["id"]] = {k: it[k] for k in ("aspect", "slot", "page", "alt", "prompt") if it.get(k)}
+            if it.get("heading"):
+                out[it["id"]]["heading"] = it["heading"]
+    if errs:
+        print("  MANIFEST REJECTED — image-director honesty/structure gate:")
+        for e in errs:
+            print(f"    X {e}")
+        sys.exit(1)
+    os.makedirs(os.path.dirname(manifest_path(trade)), exist_ok=True)
+    json.dump(out, open(manifest_path(trade), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    print(f"  OK  installed prompts/manifests/{trade}.json ({len(out)} images, honest)")
 
 
 def dims(aspect):
@@ -183,8 +308,16 @@ _PERSON_BRAND = re.compile(
     r"truck|trucks|van|vans|logo|logos|branded|signage|before and after)\b", re.I)
 
 
+def _scrub_negations(text):
+    """Strip "no people, no logos, ..." negation clauses before the person/branding scan --
+    a prompt SAYING "no people" is exactly what we want, not a violation. (Same class of fix
+    the scorer needed for "licensed & insured" in a debunk.) Match "no ..." to the next
+    comma/period so multi-word negations ("no branded vans") are removed whole."""
+    return re.sub(r"\bno\s+[\w\s/&-]+?(?=[,.]|$)", " ", text or "", flags=re.I)
+
+
 def lint_prompt(name, prompt):
-    hits = sorted(set(x.lower() for x in _PERSON_BRAND.findall(prompt)))
+    hits = sorted(set(x.lower() for x in _PERSON_BRAND.findall(_scrub_negations(prompt))))
     return f"{name}: prompt names a person/branding term (banned): {hits}" if hits else None
 
 
@@ -311,6 +444,11 @@ def wire(site, spec, manifest):
 def main():
     if len(sys.argv) < 2:
         print(__doc__); sys.exit(1)
+    # subcommands for the image-director (manifest generation) step
+    if sys.argv[1] == "plan":
+        planbrief(sys.argv[2]); return
+    if sys.argv[1] == "accept-manifest":
+        accept_manifest(sys.argv[2], sys.argv[3]); return
     site = sys.argv[1]
     one = sys.argv[sys.argv.index("--one") + 1] if "--one" in sys.argv else None
     illos = "--illos" in sys.argv
@@ -318,10 +456,10 @@ def main():
     novar = "--no-variation" in sys.argv
 
     spec = json.load(open(os.path.join(ROOT, "sites", site, "site-spec.json"), encoding="utf-8"))
-    trade = spec["niche"]["plural"].split()[0].lower()
-    manifest = MANIFESTS.get(trade)
+    trade = trade_of(spec)
+    manifest = load_manifest(trade)             # generated manifest wins; MANIFESTS is fallback
     if not manifest:
-        sys.exit(f"no image manifest for trade '{trade}' -- add one to MANIFESTS")
+        sys.exit(f"no manifest for '{trade}'. Generate one: python tools/genimages.py plan {site}")
 
     # --wire: place reviewed photos (move to public/img, set heroImages, inject figures). This
     # is the second half of the pipeline -- run it AFTER looking at _review and deleting duds.

@@ -31,8 +31,10 @@ try:
     GUARD_DEFAULT = gi.GUARD
     MANIFESTS = gi.MANIFESTS
     norm = gi.norm
+    IMAGEPLAN_DEFAULT = gi.IMAGEPLAN_RULES
 except Exception as e:
     GUARD_DEFAULT, MANIFESTS, norm = f"(could not load genimages: {e})", {}, lambda x: x
+    IMAGEPLAN_DEFAULT = f"(could not load genimages: {e})"
 try:
     import generate as gen
     CAGE_DEFAULT = gen.CAGE_RULES
@@ -88,6 +90,10 @@ def pipeline_data():
             {"id": "charts", "label": "Ledger charts", "when": "once",
              "cmd": "engine/tools/images.py",
              "desc": "Honest SVG charts drawn from the ledger (housing-age, water-hardness, cooling-load). Trade-aware, fail-closed. No prompt — deterministic from facts."},
+            {"id": "planimages", "label": "Plan images (image director)", "when": "per-trade",
+             "cmd": "tools/genimages.py plan <site>  →  planner subagent  →  accept-manifest",
+             "desc": "The meta-step: instead of hand-writing image prompts per niche, a planner subagent reads THIS prompt + the site's services and WRITES the image manifest (one hero per service + supporting shots + the generation prompt for each). Honesty-gated, saved to prompts/manifests/<trade>.json, then the Photo node generates from it. Edit THIS to change how every niche's photo set is designed.",
+             "prompts": [_prompt_entry("imageplan:rules", "Image-director rules (the prompt that WRITES the per-niche image prompts)", IMAGEPLAN_DEFAULT)]},
             {"id": "photos", "label": "Photo generation", "when": "per-image",
              "cmd": "tools/genimages.py <site>",
              "desc": "Photorealistic equipment/scene photos via Codex, with per-site variation. Equipment ONLY — never a person as staff or a job as ours (16 CFR 465). Lands in _review/.",
@@ -159,6 +165,7 @@ let DATA=null, SEL=null;
 async function load(){ DATA=await (await fetch('/api/pipeline')).json(); renderMap(); }
 function badge(w){ if(w==='per-page')return '<span class="badge pp">per page</span>';
   if(w==='per-image')return '<span class="badge pi">per image</span>';
+  if(w==='per-trade')return '<span class="badge pp">per trade</span>';
   if(w==='manual')return '<span class="badge">manual</span>'; return '<span class="badge">once</span>'; }
 function renderMap(){
   const host=document.getElementById('phases'); host.innerHTML='';

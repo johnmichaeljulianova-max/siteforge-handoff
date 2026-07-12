@@ -1,0 +1,54 @@
+{
+  "hero-home": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "index",
+    "alt": "Sunlit exterior of a suburban home showing a wall of double-hung and picture windows with clean white frames",
+    "prompt": "photorealistic wide exterior view of an ordinary two-story residential home in soft natural daylight, a wall of new double-hung and fixed picture windows with clean white vinyl frames and clear glass, tidy siding and shrubs, calm inviting neighborhood setting, no people, no logos, no text, no vehicles, no branded signage"
+  },
+  "hero-window-installation": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "window-installation",
+    "alt": "New construction window unit set into a framed rough opening with visible nailing fin and level, ready for fastening",
+    "prompt": "photorealistic wide scene of a brand-new vinyl window unit seated into a bare framed wood rough opening in a house under construction, visible integral nailing fin flange around the frame, exposed 2x4 studs and house wrap, shims and a spirit level resting on the sill, bright natural light, no people, no hands, no logos, no text, no vehicles"
+  },
+  "hero-window-replacement": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "window-replacement",
+    "alt": "An old single window removed from an interior wall leaving an empty opening beside a new insert unit staged for install",
+    "prompt": "photorealistic interior scene of a residential room where one old window has been removed leaving an empty finished opening with intact interior trim, a new replacement insert window unit standing upright nearby ready to slide in, drop cloth on the floor, ordinary living room, natural window light, no people, no hands, no logos, no text"
+  },
+  "hero-window-repair": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "window-repair",
+    "alt": "Close view of an aging double-hung window with a cracked pane and worn weatherstripping on an interior wall",
+    "prompt": "photorealistic scene of an older residential double-hung window with a visibly cracked glass pane, peeling paint on the wood sash, worn weatherstripping and a broken sash lock, warm interior wall setting, natural daylight through the glass, no people, no hands, no logos, no text, no before and after"
+  },
+  "content-window-installation": {
+    "aspect": "4:3",
+    "slot": "content",
+    "page": "window-installation",
+    "alt": "Close-up of a window nailing fin, shims, and a level checking plumb inside a rough opening",
+    "prompt": "photorealistic close-up detail of a new window frame corner inside a framed rough opening, integral nailing fin against the sheathing, tapered wood shims wedged at the jamb, a spirit level held against the frame, house wrap edges taped, crisp natural light, no people, no hands, no logos, no text",
+    "heading": "Precise Fit"
+  },
+  "content-window-replacement": {
+    "aspect": "4:3",
+    "slot": "content",
+    "page": "window-replacement",
+    "alt": "Close-up of a new insert replacement window unit and low-E glass edge staged against an existing frame",
+    "prompt": "photorealistic close-up detail of a new insert replacement window unit, double-pane insulated glass with a visible low-E edge spacer, clean white frame and factory weatherstripping, standing against an existing wood window frame indoors, soft natural light, no people, no hands, no logos, no text",
+    "heading": "Insert Windows"
+  },
+  "content-window-repair": {
+    "aspect": "4:3",
+    "slot": "content",
+    "page": "window-repair",
+    "alt": "Close-up of a fogged failed double-pane glass unit with a broken sash lock and cracked glazing",
+    "prompt": "photorealistic close-up detail of a failed residential window showing a fogged and hazy double-pane glass unit from a broken seal, a cracked corner of the glazing, a bent broken sash lock and crumbling weatherstripping, ordinary interior wall, natural daylight, no people, no hands, no logos, no text",
+    "heading": "Common Failures"
+  }
+}

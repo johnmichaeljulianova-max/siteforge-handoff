@@ -20,3 +20,6 @@ engine/site-spec.json
 engine/public/
 engine/dist/
 sites/*/.floor/
+
+# image-director cages (regenerable, like cage-*.txt)
+sites/*/imageplan-*.txt
