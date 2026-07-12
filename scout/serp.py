@@ -130,8 +130,15 @@ def apply_authority(cls, why, d, auth):
         # evidence of weakness.
         return cls, why
 
-    rank, rd = auth.get("rank") or 0, auth.get("referringDomains") or 0
-    sig = f"DR {rank}, {rd} ref domains"
+    # Report the metric the tier was ACTUALLY decided on. This printed "DR 0" for every
+    # OpenPageRank record (it was reading DataForSEO's `rank` field), which made a
+    # correctly-tiered STRONG domain look like a zero. A wrong number in a log becomes a
+    # wrong number in a decision.
+    rd = auth.get("referringDomains") or 0
+    if auth.get("provider") == "openpagerank":
+        sig = f"OPR {auth.get('opr')}, {rd} ref domains"
+    else:
+        sig = f"DR {auth.get('rank') or 0}, {rd} ref domains"
 
     if tier == "STRONG":
         return BLOCKED, (f"{why.split(' (')[0]} BUT STRONG DOMAIN ({d}: {sig}) -- "

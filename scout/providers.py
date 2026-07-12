@@ -218,7 +218,7 @@ class OpenPageRank:
     So: found=false -> UNKNOWN, never WEAK. Absence of evidence is not evidence of
     absence. An unmeasured slot stays unmeasured and gets priced as one.
     """
-    URL = "https://openpagerank.com/v1/domains/bulk"
+    URL = "https://openpagerank.keywordseverywhere.com/v1/domains/bulk"
 
     def __init__(self):
         self.key = os.environ.get("OPENPAGERANK_KEY")
