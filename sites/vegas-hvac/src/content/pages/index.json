@@ -83,6 +83,14 @@
         {
           "type": "p",
           "text": "If you've checked those and it's still not cooling — or it's cooling but the bill has quietly doubled — that's when a licensed contractor is worth the call."
+        },
+        {
+          "type": "figure",
+          "src": "/img/air-filter.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Two pleated HVAC air filters side by side: one clean and white, one clogged grey with dust.",
+          "caption": "A clean filter (left) and one choked after a Las Vegas summer (right). A blocked filter can look exactly like a dead system."
         }
       ]
     },

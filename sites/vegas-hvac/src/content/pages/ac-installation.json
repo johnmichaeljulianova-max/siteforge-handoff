@@ -25,6 +25,14 @@
         {
           "type": "p",
           "text": "Both took effect in January 2023 [F-HVAC-05]. A system that does not meet the floor cannot legally be installed here — so if one quote is dramatically cheaper than the others, the first question is which unit it is for."
+        },
+        {
+          "type": "figure",
+          "src": "/img/condenser-coil.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "Close-up of the aluminium condenser fin coil on a residential outdoor air-conditioning unit.",
+          "caption": "The condenser fin coil. Bent or dirty fins choke airflow — worth a look before you accept any quote."
         }
       ]
     },

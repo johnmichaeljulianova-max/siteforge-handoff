@@ -25,6 +25,14 @@
         {
           "type": "p",
           "text": "Two checks worth thirty seconds before you call: has the breaker tripped, and is the filter completely blocked? Both are common, both look like total failure, and neither needs a contractor."
+        },
+        {
+          "type": "figure",
+          "src": "/img/thermostat.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "A digital wall thermostat set to cool mode showing 72 degrees.",
+          "caption": "Confirm the thermostat is set to cool and calling for it before you assume the worst."
         }
       ]
     },

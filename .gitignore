@@ -11,3 +11,5 @@ _scratch_*
 scout/out/*.log
 __pycache__/
 *.pyc
+sites/*/_review/*.png
+sites/*/_review/*.webp
