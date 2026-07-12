@@ -12,8 +12,9 @@ export interface Props {
   path: string;
   jsonLd?: Record<string, any>[];
   noindex?: boolean;
+  ogImage?: string;
 }
-const { title, description, path, jsonLd = [], noindex = false } = Astro.props;
+const { title, description, path, jsonLd = [], noindex = false, ogImage } = Astro.props;
 const c = brand.colors;
 const lb = organizationSchema();
 ---
@@ -22,7 +23,7 @@ const lb = organizationSchema();
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <Seo title={title} description={description} path={path} jsonLd={jsonLd} noindex={noindex} />
+  <Seo title={title} description={description} path={path} jsonLd={jsonLd} noindex={noindex} ogImage={ogImage} />
   <!-- Site-wide LocalBusiness -->
   <script type="application/ld+json" set:html={JSON.stringify(lb)} />
   <style define:vars={{

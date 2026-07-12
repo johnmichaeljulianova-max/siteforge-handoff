@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
 import ContactForm from '../components/ContactForm.astro';
-import { business, services, cities, niche, site } from '../lib/site';
+import { business, services, cities, niche, site, heroFor } from '../lib/site';
 import { faqSchema, serviceSchema } from '../lib/schema';
 import page from '../content/pages/index.json';
 
@@ -12,9 +12,10 @@ const jsonLd = [
   serviceSchema(niche.noun, page.description, '/'),
   ...(faqBlock ? [faqSchema((faqBlock as any).items)] : []),
 ];
+const hero = heroFor('index');
 ---
-<BaseLayout title={page.title} description={page.description} path="/" jsonLd={jsonLd}>
-  <Hero h1={page.h1} sub={page.heroSub} badges={page.badges} />
+<BaseLayout title={page.title} description={page.description} path="/" jsonLd={jsonLd} ogImage={hero?.src}>
+  <Hero h1={page.h1} sub={page.heroSub} badges={page.badges} heroImage={hero} />
 
   <!-- Services grid: auto-derived from facts, not authored prose -->
   <section class="section section--soft">

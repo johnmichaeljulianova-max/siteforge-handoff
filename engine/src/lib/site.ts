@@ -8,6 +8,19 @@ export const cities = spec.cities;
 /** Trade vocabulary. The engine must never hardcode a niche word — read it from here. */
 export const niche = spec.niche;
 
+/**
+ * Per-page hero resolution. `spec.heroImages` maps a page slug (or "_default") to its image;
+ * a page with no entry falls back to "_default", then to the legacy single `spec.heroImage`.
+ * This is why Drain Cleaning shows a drain and Water Heater a water heater instead of one
+ * site-wide picture — and the resolved image also becomes that page's og:image. Sites with
+ * only the old single `heroImage` (e.g. hvac) keep their current behavior unchanged.
+ */
+export function heroFor(slug: string): any {
+  const map = (spec as any).heroImages;
+  if (map) return map[slug] ?? map._default ?? (spec as any).heroImage ?? null;
+  return (spec as any).heroImage ?? null;
+}
+
 /** Absolute URL for canonical / OG tags. */
 export function absUrl(path: string): string {
   const base = `https://${business.domain}`;

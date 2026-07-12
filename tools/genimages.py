@@ -87,7 +87,19 @@ MANIFESTS = {
             "sunlight raking across them. A realistic, slightly weathered unit."),
     },
     "plumbing": {
-        "water-heater-hero": ("16:9", "homepage / service hero",
+        "hero-home": ("16:9", "homepage hero (general plumbing)",
+            "A modern kitchen faucet with clear water running into a clean stainless-steel "
+            "sink, in a bright airy contemporary kitchen, natural window light, shallow "
+            "depth of field, crisp detail."),
+        "hero-drain": ("16:9", "drain-cleaning service hero",
+            "A drain-cleaning auger cable (rooter) being fed into an open stainless-steel "
+            "kitchen sink drain, close-up in a clean ordinary home kitchen, natural light, "
+            "shallow depth of field."),
+        "hero-emergency": ("16:9", "emergency-plumber service hero",
+            "A leaking residential copper water pipe joint dripping and spraying water onto "
+            "a wet tiled floor in a home, dramatic raking side light, urgent mood, shallow "
+            "depth of field, sharp detail."),
+        "water-heater-hero": ("16:9", "water-heater service hero",
             "A modern residential tank water heater installed in a clean home garage utility "
             "corner, with neatly run copper and PEX water lines, a temperature-and-pressure "
             "relief valve and a shutoff valve, in a hot Southwest desert home (Las Vegas). "

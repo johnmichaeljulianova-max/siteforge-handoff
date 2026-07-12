@@ -1,13 +1,15 @@
 ---
 import { business, site, niche } from '../lib/site';
-export interface Props { h1: string; sub?: string | null; badges?: string[]; urgent?: boolean }
-const { h1, sub, badges = [], urgent = false } = Astro.props;
+export interface Props { h1: string; sub?: string | null; badges?: string[]; urgent?: boolean; heroImage?: any }
+const { h1, sub, badges = [], urgent = false, heroImage } = Astro.props;
 // FAIL CLOSED: no verified trust claims -> render no badges at all.
 const list = (badges.length ? badges.filter((b: string) => !/call now/i.test(b)) : site.trustBadges) ?? [];
 // Hero image comes from the SPEC, not hardcoded. The engine is shared across every trade
 // and metro now — a hardcoded "Las Vegas condenser" would stamp Vegas HVAC onto a Dallas
 // roofing site. Each site supplies its own (per-trade) hero image via spec.heroImage, or none.
-const hero = (site as any).heroImage as { src: string; alt: string; width?: number; height?: number } | undefined;
+// The page resolves the per-page hero (heroFor(slug)) and passes it in; fall back to the
+// legacy site-wide field for single-hero sites that don't pass one.
+const hero = (heroImage ?? (site as any).heroImage) as { src: string; alt: string; width?: number; height?: number } | undefined;
 // Secondary CTA is an ON-PAGE anchor to the lead form (every money page renders one),
 // not a hop to /contact — every extra click is measurable drop-off.
 ---

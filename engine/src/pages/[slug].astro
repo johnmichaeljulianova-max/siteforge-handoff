@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
 import ContactForm from '../components/ContactForm.astro';
-import { business, services, cities, niche, site } from '../lib/site';
+import { business, services, cities, niche, site, heroFor } from '../lib/site';
 import { faqSchema, serviceSchema, breadcrumbSchema } from '../lib/schema';
 
 export async function getStaticPaths() {
@@ -49,9 +49,10 @@ const otherServices = services.filter((s: any) => s.slug !== page.slug);
 const otherCities = cities.filter((c: any) => c.slug !== page.slug);
 const strip = (x: string) => (x ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '');
 const cityName = isCity ? (cities.find((c: any) => c.slug === page.slug)?.name ?? page.slug) : '';
+const hero = heroFor(page.slug);
 ---
-<BaseLayout title={page.title} description={page.description} path={path} jsonLd={jsonLd}>
-  <Hero h1={strip(page.h1)} sub={strip(page.heroSub)} badges={page.badges} urgent={/emergency/.test(page.slug)} />
+<BaseLayout title={page.title} description={page.description} path={path} jsonLd={jsonLd} ogImage={hero?.src}>
+  <Hero h1={strip(page.h1)} sub={strip(page.heroSub)} badges={page.badges} urgent={/emergency/.test(page.slug)} heroImage={hero} />
 
   <div class="container">
     <nav class="crumbs" aria-label="Breadcrumb">
