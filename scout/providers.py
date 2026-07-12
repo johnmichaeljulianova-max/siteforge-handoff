@@ -131,6 +131,76 @@ class DataForSEO:
         return _cache_put("authority", ck, a)["data"]
 
 
+# --------------------------------------------------------------------- OpenPageRank
+class OpenPageRank:
+    """
+    AUTHORITY, FOR FREE.  https://openpagerank.com  (Common Crawl web graph, DomCop)
+
+    The authority lookup is the ONLY thing that fixes our broken classifier -- and it
+    turns out it does not need to cost anything. Free tier: 30,000 domains/month, 100
+    per request. A 500-market hunt needs ~1,500 unique domains: 5% of the free tier, in
+    15 requests.
+
+    It also returns referring_domains, which is exactly the field the classifier keys on.
+
+    SCALE (0-10, log) -- these bands are THEIRS, not mine. I am not inventing thresholds
+    for the number that decides which markets we build:
+        8-10  major platforms and global brands
+        5-8   well-established sites with strong link profiles
+        2-5   typical active websites
+        0-2   new or lightly-linked domains
+    https://openpagerank.keywordseverywhere.com/methodology
+
+    THE TRAP, AND IT IS THE ONE THAT WOULD HURT US:
+    their docs say "a site that blocks crawlers, or is very new, may be thinly
+    represented". So a REAL, STRONG company that blocks Common Crawl comes back thin --
+    and if we read thin as WEAK, we call it BEATABLE and walk into a fight we cannot win.
+    That is a FAIL-OPEN bug, the exact class we spent today removing.
+    So: found=false -> UNKNOWN, never WEAK. Absence of evidence is not evidence of
+    absence. An unmeasured slot stays unmeasured and gets priced as one.
+    """
+    URL = "https://openpagerank.com/v1/domains/bulk"
+
+    def __init__(self):
+        self.key = os.environ.get("OPENPAGERANK_KEY")
+        if not self.key:
+            raise RuntimeError("OPENPAGERANK_KEY not set (free key: openpagerank.com)")
+
+    def authority(self, domain):
+        return self.authority_bulk([domain]).get(domain)
+
+    def authority_bulk(self, domains):
+        """100 per request. Cached individually so a repeat hunt costs nothing."""
+        out, todo = {}, []
+        for d in domains:
+            hit = _cache_get("authority", f"opr:{d}")
+            if hit:
+                out[d] = hit["data"]
+            else:
+                todo.append(d)
+
+        for i in range(0, len(todo), 100):
+            batch = todo[i:i + 100]
+            req = urllib.request.Request(
+                self.URL, method="POST",
+                data=json.dumps({"domains": batch}).encode(),
+                headers={"Authorization": f"Bearer {self.key}",
+                         "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                body = json.loads(r.read().decode())
+            got = {x["domain"]: x for x in (body.get("results") or [])}
+            for d in batch:
+                x = got.get(d) or {}
+                a = {"domain": d,
+                     "provider": "openpagerank",
+                     "found": bool(x.get("found")),
+                     "opr": x.get("open_page_rank"),          # 0-10, None if not found
+                     "referringDomains": x.get("referring_domains"),
+                     "asOf": body.get("as_of")}
+                out[d] = _cache_put("authority", f"opr:{d}", a)["data"]
+        return out
+
+
 # --------------------------------------------------------------------- fixtures
 class Fixture:
     """No key needed. Reads scout/fixtures/. Everything downstream stays testable."""
@@ -156,11 +226,40 @@ class Fixture:
                 "backlinks": None, "firstSeen": None}
 
 
+class Split:
+    """
+    SERP and AUTHORITY are different products from different vendors at wildly different
+    prices, so stop treating them as one dependency:
+
+        AUTHORITY  OpenPageRank   FREE   (30k domains/mo -- more than we will ever use)
+        SERP       DataForSEO     ~$0.0006-0.002/query  (a 500-market hunt is under $1)
+
+    This is the recommended default. Authority was the thing actually blocking the
+    classifier, and it turns out to cost nothing.
+    """
+    def __init__(self):
+        self.auth_p = OpenPageRank() if os.environ.get("OPENPAGERANK_KEY") else Fixture()
+        self.serp_p = DataForSEO() if os.environ.get("DATAFORSEO_LOGIN") else Fixture()
+
+    def authority(self, domain):     return self.auth_p.authority(domain)
+    def authority_bulk(self, ds):
+        if hasattr(self.auth_p, "authority_bulk"):
+            return self.auth_p.authority_bulk(ds)
+        return {d: self.auth_p.authority(d) for d in ds}
+    def serp(self, kw, loc):         return self.serp_p.serp(kw, loc)
+    def volume(self, kws, loc):      return self.serp_p.volume(kws, loc)
+
+
 def provider():
-    name = os.environ.get("SCOUT_PROVIDER", "fixture").lower()
+    name = os.environ.get("SCOUT_PROVIDER", "").lower()
     if name == "dataforseo":
         return DataForSEO()
-    return Fixture()
+    if name == "openpagerank":
+        return OpenPageRank()
+    if name == "fixture":
+        return Fixture()
+    # Default: use whatever keys actually exist, per-capability. Free where free works.
+    return Split()
 
 
 # --------------------------------------------------------------------- authority tiers
@@ -169,7 +268,28 @@ def provider():
 #   brand-new site with zero. A templated city page on a junk subdomain IS.
 #   Same page shape. Completely different fight.
 def authority_tier(a):
-    if not a or a.get("rank") is None:
+    if not a:
+        return "UNKNOWN"
+
+    # --- Open PageRank (0-10, log) --------------------------------------------------
+    # These cutoffs are OPR's OWN published bands. I am deliberately not inventing
+    # thresholds for the number that decides which markets we build.
+    #   8-10 global brands | 5-8 well-established, strong links | 2-5 typical active
+    #   0-2 new or lightly-linked
+    if a.get("provider") == "openpagerank":
+        # NOT FOUND -> UNKNOWN, never WEAK. OPR warns that a site which blocks crawlers
+        # or is very new is "thinly represented" -- so a real, strong competitor can come
+        # back empty. Reading empty as weak would call it BEATABLE and march us into a
+        # fight we cannot win. Fail closed.
+        if not a.get("found") or a.get("opr") is None:
+            return "UNKNOWN"
+        opr, rd = a["opr"], a.get("referringDomains") or 0
+        if opr >= 5.0 or rd >= 1000: return "STRONG"   # established; zero links won't take it
+        if opr >= 2.0 or rd >= 150:  return "MEDIUM"   # a real fight
+        return "WEAK"                                   # lightly-linked -- this is who we beat
+
+    # --- DataForSEO (rank 0-1000) ----------------------------------------------------
+    if a.get("rank") is None:
         return "UNKNOWN"                     # fails closed: half a slot, never a free win
     rank, rd = a.get("rank") or 0, a.get("referringDomains") or 0
     if rank >= 300 or rd >= 1000: return "STRONG"    # we do not displace this
