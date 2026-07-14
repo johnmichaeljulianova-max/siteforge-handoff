@@ -42,8 +42,15 @@ const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent("Hi, I'd l
     </div>
     {hero && (
       <div class="hero__media">
-        <img class="hero__chart" src={hero.src} width={hero.width ?? 1600} height={hero.height ?? 900}
-             alt={hero.alt} fetchpriority="high" decoding="async" />
+        {/* The hero is display:none on mobile (<=720px), but an <img src> still downloads.
+            A <picture> with an empty mobile source skips that ~60KB fetch on phones (where
+            most local traffic + LCP measurement is) while desktop keeps the real image. */}
+        <picture>
+          <source media="(max-width: 720px)"
+                  srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" />
+          <img class="hero__chart" src={hero.src} width={hero.width ?? 1600} height={hero.height ?? 900}
+               alt={hero.alt} fetchpriority="high" decoding="async" />
+        </picture>
       </div>
     )}
   </div>
