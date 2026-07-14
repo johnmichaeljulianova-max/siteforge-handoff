@@ -1,0 +1,107 @@
+---
+/*
+  TrustBar — a slim, honest trust strip under the header.
+
+  GROUNDING (SCORER.md compliance gate + CLAUDE.md claim boundary):
+  Everything here is a GENERIC, TRUE statement about a licensed local operator, read
+  from the spec — never invented. The owner's portfolio declaration supports a generic
+  "licensed {trade} contractor" line (factory_policy.license_declared_for_site()).
+  We deliberately DO NOT render: a licence number, "insured"/bonded, years in business,
+  ratings, reviews, or any "#1 / best / award-winning / guaranteed" superlative. Any
+  optional point is gated on a real spec signal, so the shared engine stays honest for
+  other sites and omits anything it can't ground.
+
+  BaseLayout only mounts this on owned/operated sites (not referral services).
+*/
+import { business, niche } from '../lib/site';
+
+// Trade word, read from the niche vocabulary (never hardcoded): "plumbing".
+const trade = (niche.plural || niche.category || niche.noun || '').toString().trim();
+
+// State abbreviation -> full name, for a natural "operating in {state}" fallback.
+const STATE_NAMES: Record<string, string> = {
+  AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',
+  CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',
+  IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',
+  ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',
+  MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',
+  NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',
+  OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',
+  TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',
+  WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',DC:'District of Columbia',
+};
+const rawState = (business.address?.state || '').toString().trim();
+const stateName = STATE_NAMES[rawState.toUpperCase()] || rawState;
+const city = (business.address?.city || '').toString().trim();
+
+// Where the licence line points: the printed service area, else "{city}, {state}", else the state.
+const areaServed =
+  (niche.areaServed || '').toString().trim() ||
+  [city, stateName].filter(Boolean).join(', ') ||
+  stateName;
+
+// Primary line: generic licensed-status claim (portfolio-declared). Only render if we can
+// ground both the trade word and a place — otherwise omit rather than half-state it.
+const licenseLine = trade && areaServed
+  ? `Licensed ${trade} contractor serving ${areaServed}`
+  : '';
+
+// Optional honest points, each gated on a real spec signal.
+const localPoint = city ? `Local ${city}` : (stateName ? `Operating in ${stateName}` : '');
+
+// "Free quotes" only if the spec's own CTA copy already offers one — not asserted blind.
+const ctaText = [
+  (niche as any).estimateLabel,
+  (business as any).ctaSubline,
+  ((business as any).cta || {}).formTitle,
+].filter(Boolean).join(' ').toLowerCase();
+const freeQuote = /free\s+(quote|estimate)/.test(ctaText);
+---
+{licenseLine && (
+  <div class="trustbar tb" role="note" aria-label="Business credentials">
+    <div class="container trustbar__inner">
+      <span class="trustbar__item tb__primary">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2 4 5v6c0 5 3.4 8.3 8 11 4.6-2.7 8-6 8-11V5l-8-3Z"/>
+          <path d="m9 12 2 2 4-4"/>
+        </svg>
+        <span>{licenseLine}</span>
+      </span>
+
+      {localPoint && (
+        <span class="trustbar__item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.6"/>
+          </svg>
+          <span>{localPoint}</span>
+        </span>
+      )}
+
+      {freeQuote && (
+        <span class="trustbar__item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m5 12 5 5 9-11"/>
+          </svg>
+          <span>Free quotes</span>
+        </span>
+      )}
+    </div>
+  </div>
+)}
+
+<style>
+  /* Reuses the on-brand .trustbar tokens from global.css; this only tunes the strip. */
+  .tb { border-bottom: 1px solid rgba(255, 255, 255, .12); }
+  .tb .trustbar__inner { padding-top: .55rem; padding-bottom: .55rem; }
+  .tb__primary { font-weight: 700; }
+  .tb__primary svg { color: var(--accent); }
+  /* Separators between points on wider screens; hidden when items wrap on mobile. */
+  @media (min-width: 640px) {
+    .tb .trustbar__item + .trustbar__item { position: relative; }
+    .tb .trustbar__item + .trustbar__item::before {
+      content: ""; position: absolute; left: -.78rem; top: 50%; transform: translateY(-50%);
+      width: 1px; height: 1.05em; background: rgba(255, 255, 255, .22);
+    }
+  }
+</style>

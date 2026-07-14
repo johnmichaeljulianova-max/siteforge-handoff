@@ -13,6 +13,11 @@ const list = ((badges.length ? badges.filter((b: string) => !/call now/i.test(b)
 const hero = (heroImage ?? (site as any).heroImage) as { src: string; alt: string; width?: number; height?: number } | undefined;
 // Secondary CTA is an ON-PAGE anchor to the lead form (every money page renders one),
 // not a hop to /contact — every extra click is measurable drop-off.
+// Text-us CTA: captures prospects who won't place a call (at work, prefer texting).
+// Target is derived from the spec's phone.tel so the shared engine stays correct for
+// every site/number; the pre-filled body is trade-agnostic (no hardcoded niche).
+// `?&body=` is the cross-platform form that fills on both iOS and Android.
+const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent("Hi, I'd like a quote")}`;
 ---
 <section class={`hero${urgent ? ' hero--urgent' : ''}`}>
   <div class="container hero__inner">
@@ -31,6 +36,7 @@ const hero = (heroImage ?? (site as any).heroImage) as { src: string; alt: strin
         <a class="btn btn--call" href={business.phone.href}>
           📞 Call {business.phone.display}
         </a>
+        <a class="btn btn--ghost" href={smsHref}>💬 Text us</a>
         <a class="btn btn--ghost" href="#lead-form">{site.cta.secondaryLabel}</a>
       </div>
     </div>

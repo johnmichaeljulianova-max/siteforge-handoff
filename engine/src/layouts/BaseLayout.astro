@@ -2,8 +2,9 @@
 import '../styles/global.css';
 import Seo from '../components/Seo.astro';
 import Header from '../components/Header.astro';
+import TrustBar from '../components/TrustBar.astro';
 import Footer from '../components/Footer.astro';
-import { business, brand } from '../lib/site';
+import { business, brand, isReferralService } from '../lib/site';
 import { businessSchema } from '../lib/schema';
 
 export interface Props {
@@ -42,6 +43,8 @@ const lb = businessSchema();
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <Header />
+  {/* Honest trust strip — owned/operator sites only; referral sites must not claim licensed status. */}
+  {!isReferralService && <TrustBar />}
   <main id="main">
     <slot />
   </main>
