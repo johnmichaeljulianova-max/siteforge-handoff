@@ -14,11 +14,11 @@
     "isReferralService": false,
     "disclosure": "Vegas Plumbing Co is a licensed plumbing service business serving the Las Vegas Valley.",
     "phone": {
-      "display": "(000) 000-0000",
-      "tel": null,
-      "href": "#lead-form",
+      "display": "(702) 577-0365",
+      "tel": "+17025770365",
+      "href": "tel:+17025770365",
       "trackingNumber": null,
-      "$comment": "PLACEHOLDER ? NOT A REAL NUMBER. An owned-operator site cannot ship until a real direct tel route is supplied. A tracking number is optional unless monetization changes to lead_sale or hybrid."
+      "$comment": "Real Google Voice number (Las Vegas 702), forwards to the owner. Swap for a Ringba tracked number if/when monetization moves to lead_sale."
     },
     "email": "",
     "address": {
