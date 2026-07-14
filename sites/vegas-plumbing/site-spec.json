@@ -233,5 +233,11 @@
   },
   "monetization": {
     "model": "owned_operator"
-  }
+  },
+  "guides": [
+    {
+      "slug": "hard-water-las-vegas",
+      "title": "Las Vegas Hard Water Guide"
+    }
+  ]
 }

@@ -30,6 +30,14 @@ const year = 2026;
           <li><a href="/about">About Us</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
+        {(site as any).guides?.length > 0 && (
+          <>
+            <h4 style="margin-top:1.2rem">Guides</h4>
+            <ul>
+              {(site as any).guides.map((g: any) => (<li><a href={`/${g.slug}`}>{g.title}</a></li>))}
+            </ul>
+          </>
+        )}
       </div>
 
       <div>
