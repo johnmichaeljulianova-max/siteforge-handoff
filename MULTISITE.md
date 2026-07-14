@@ -137,9 +137,9 @@ opportunity → build → launch → RAMP (months — SEO is slow) → measure �
 
 ---
 
-## 7. The scaling gate — earn it, don't assume it
+## 7. The scaling policy - parallel, measured cohorts
 
-**Do NOT build site #2 until site #1 proves the thesis.**
+**The funded portfolio may build multiple pre-authorized experiments in parallel.** Group launches into measurable cohorts, preserve per-site attribution, and apply stop-loss rules from observed results. Shared-engine assembly remains serialized; research and generation may fan out.
 
 1. **Site #1 (Waukesha windows)** — reference implementation. Content is client-provided; we build the engine around it. *Proves: can we build it, does it rank, does it convert?*
 2. **Site #2** — the first *true* procedural test: Niche Hunter picks it, AI generates the content, per-page human review. *Proves: does the machine work without hand-holding?*

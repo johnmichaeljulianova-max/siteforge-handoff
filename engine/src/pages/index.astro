@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
 import ContactForm from '../components/ContactForm.astro';
-import { business, services, cities, niche, site, heroFor } from '../lib/site';
+import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
 import { faqSchema, serviceSchema } from '../lib/schema';
 import page from '../content/pages/index.json';
 
@@ -21,7 +21,7 @@ const hero = heroFor('index');
   <section class="section section--soft">
     <div class="container">
       <p class="eyebrow">What We Do</p>
-      <h2>What we can get you a quote for in {business.address.city}</h2>
+      <h2>{isReferralService ? 'What we can get you a quote for' : 'Our services'} in {business.address.city}</h2>
       <div class="grid grid-3" style="margin-top:1.5rem">
         {services.map((s: any) => (
           <div class="card">
@@ -41,8 +41,8 @@ const hero = heroFor('index');
   <section class="section section--soft">
     <div class="container">
       <p class="eyebrow">Service Areas</p>
-      <h2>{niche.category} contractors across {niche.region}</h2>
-      <p class="lead">Pick your area — each page covers what actually fails in that part of the valley.</p>
+      <h2>{niche.category} service across {niche.region}</h2>
+      <p class="lead">Pick your area - each page covers the local conditions that matter there.</p>
       <div class="grid grid-3" style="margin-top:1.5rem">
         {cities.map((c: any) => (
           <div class="card">
@@ -59,11 +59,13 @@ const hero = heroFor('index');
       <img class="cta-band__mascot" src="/img/mascot-wrench.webp" width="1024" height="1536"
            alt="Friendly illustrated repair character holding a wrench." loading="lazy" decoding="async" />
       <div class="cta-band__body">
-        {/* Honest heading: we do not do the work. "Ready for professional HVAC work?"
-            implied we were the contractor -- another template claim the prose oracle
-            can't see. We connect people; the contractor does the work. */}
         <h2>Ready to get a free quote?</h2>
-        <p class="lead">{site.ctaSubline} We'll connect you with a licensed Las Vegas {niche.category} contractor.</p>
+        <p class="lead">
+          {site.ctaSubline}
+          {isReferralService
+            ? " We'll connect you with a " + business.address.city + " " + niche.category + " service provider."
+            : " Call our licensed " + niche.category + " business for service in " + site.serviceAreaLabel + "."}
+        </p>
         <div class="btn-row">
           <a class="btn btn--call" href={business.phone.href}>📞 Call {business.phone.display}</a>
           <a class="btn btn--outline-ink" href="/contact">{niche.estimateLabel}</a>
@@ -76,10 +78,14 @@ const hero = heroFor('index');
     <div class="container form-band">
       <div class="form-band__intro">
         <img src="/img/mascot-phone.webp" width="1417" height="1101"
-             alt="Friendly illustrated person with a headset, ready to connect your call."
+             alt="Friendly illustrated person with a headset, ready to help with a service request."
              loading="lazy" decoding="async" />
         <h2>Request your free quote</h2>
-        <p>Tell us what's going on. We'll connect you with a licensed Las Vegas HVAC contractor — they quote it, free, no obligation.</p>
+        <p>
+          {isReferralService
+            ? "Tell us what's going on. We'll connect you with a " + business.address.city + " " + niche.category + " service provider."
+            : "Tell us what's going on and our licensed " + niche.category + " business will follow up about your service request."}
+        </p>
       </div>
       <div class="form-band__form"><ContactForm /></div>
     </div>

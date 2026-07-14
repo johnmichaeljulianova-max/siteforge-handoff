@@ -1,0 +1,293 @@
+import copy
+import importlib.util
+import json
+import os
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "engine", "tools"))
+sys.path.insert(0, os.path.join(ROOT, "scout"))
+
+import factory_policy
+import generate
+import ledger
+import hunt
+from gates import gate_buyer
+from deploy import deploy as deploy_tool
+
+spec_obj = importlib.util.spec_from_file_location("scout_site_under_test", os.path.join(ROOT, "scout", "site.py"))
+scout_site = importlib.util.module_from_spec(spec_obj)
+spec_obj.loader.exec_module(scout_site)
+
+
+def operator_spec():
+    return {
+        "business": {
+            "name": "National Service Co",
+            "legalName": "National Service Co",
+            "operatingModel": "licensed_operator",
+            "phone": {"display": "(262) 555-0100", "tel": "+12625550100", "href": "tel:+12625550100"},
+            "address": {"city": "Racine", "state": "WI"},
+            "credentials": [],
+        },
+        "monetization": {"model": "owned_operator"},
+        "niche": {"noun": "plumber", "plural": "plumbing", "category": "Plumbing",
+                  "areaServed": "Racine County", "region": "Racine County"},
+        "services": [{"name": "Drain Cleaning", "slug": "drain-cleaning"}],
+        "cities": [{"name": "Mount Pleasant", "slug": "mount-pleasant", "state": "WI"}],
+        "serviceArea": ["Racine", "Mount Pleasant"],
+    }
+
+
+def page(text):
+    return {
+        "h1": text,
+        "heroSub": "Help for homeowners",
+        "title": "Plumbing in Racine",
+        "description": "Plumbing in Racine with clear service information for local homeowners who need help today.",
+        "blocks": [],
+    }
+
+
+class FactoryPolicyTests(unittest.TestCase):
+    def test_owner_declaration_covers_operator_site(self):
+        self.assertTrue(factory_policy.license_declared_for_site(operator_spec()))
+
+    def test_referral_does_not_inherit_operator_license_declaration(self):
+        spec = operator_spec()
+        spec["business"]["operatingModel"] = "referral_service"
+        spec["business"]["isReferralService"] = True
+        self.assertFalse(factory_policy.license_declared_for_site(spec))
+
+    def test_wildcard_coverage_still_requires_complete_site_dimensions(self):
+        spec = operator_spec()
+        spec["business"]["address"]["state"] = ""
+        for city in spec["cities"]:
+            city["state"] = ""
+        self.assertFalse(factory_policy.license_declared_for_site(spec))
+        spec = operator_spec()
+        spec["niche"] = {}
+        self.assertFalse(factory_policy.license_declared_for_site(spec))
+        spec = operator_spec()
+        spec["business"]["address"]["city"] = ""
+        spec["cities"] = []
+        spec["serviceArea"] = []
+        self.assertFalse(factory_policy.license_declared_for_site(spec))
+
+    def test_malformed_policy_returns_validation_errors(self):
+        policy = factory_policy.load_policy()
+        policy["licenseCoverage"]["states"] = "all"
+        policy["capitalization"]["scoutSpendCapUsd"] = "many"
+        errors = factory_policy.validate_policy(policy)
+        self.assertTrue(any("states" in error for error in errors))
+        self.assertTrue(any("scoutSpendCapUsd" in error for error in errors))
+
+    def test_repo_env_loads_missing_values_without_overriding_process(self):
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(
+                os.environ, {"SITEFORGE_TEST_KEEP": "process"}, clear=False):
+            os.environ.pop("SITEFORGE_TEST_FROM_FILE", None)
+            path = os.path.join(tmp, ".env")
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write("SITEFORGE_TEST_FROM_FILE='file value'\n")
+                fh.write("SITEFORGE_TEST_KEEP=file value\n")
+            loaded = factory_policy.load_repo_env(path)
+            self.assertEqual(os.environ["SITEFORGE_TEST_FROM_FILE"], "file value")
+            self.assertEqual(os.environ["SITEFORGE_TEST_KEEP"], "process")
+            self.assertEqual(loaded, ["SITEFORGE_TEST_FROM_FILE"])
+
+    def test_invalid_policy_file_fails_loudly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "factory-policy.json")
+            with open(path, "w", encoding="utf-8") as fh:
+                fh.write("{not-json")
+            with self.assertRaisesRegex(ValueError, "invalid JSON"):
+                factory_policy.load_policy(path)
+
+    def test_credential_state_must_cover_every_site_state(self):
+        spec = operator_spec()
+        spec["cities"].append({"name": "Chicago", "slug": "chicago", "state": "IL"})
+        credential = {
+            "type": "license", "holderLegalName": "National Service Co",
+            "number": "WI-123", "status": "verified",
+            "evidenceUrl": "https://example.gov/license/WI-123",
+            "expiresAt": "2099-12-31", "jurisdiction": {"state": "WI"},
+        }
+        self.assertFalse(factory_policy.credential_matches_site(credential, spec))
+        credential["jurisdiction"]["state"] = "nationwide"
+        self.assertTrue(factory_policy.credential_matches_site(credential, spec))
+
+    def test_verified_credential_must_cover_entire_site(self):
+        spec = operator_spec()
+        credential = {
+            "type": "license", "holderLegalName": "National Service Co",
+            "number": "WI-123", "status": "verified",
+            "evidenceUrl": "https://example.gov/license/WI-123",
+            "expiresAt": "2099-12-31",
+            "jurisdiction": {"state": "WI", "localities": ["Racine"]},
+        }
+        self.assertFalse(factory_policy.credential_matches_site(credential, spec))
+        credential["jurisdiction"]["localities"].append("Mount Pleasant")
+        self.assertTrue(factory_policy.credential_matches_site(credential, spec))
+
+    def test_wrong_holder_and_expired_credentials_fail(self):
+        spec = operator_spec()
+        credential = {
+            "type": "license", "holderLegalName": "Someone Else",
+            "number": "WI-123", "status": "verified",
+            "evidenceUrl": "https://example.gov/license/WI-123",
+            "expiresAt": "2099-12-31", "jurisdiction": {"state": "WI"},
+        }
+        self.assertFalse(factory_policy.credential_matches_site(credential, spec))
+        credential["holderLegalName"] = "National Service Co"
+        credential["expiresAt"] = "2000-01-01"
+        self.assertFalse(factory_policy.credential_matches_site(credential, spec))
+
+
+class GeneratorTests(unittest.TestCase):
+    def _accept(self, spec, claim):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "page.json")
+            with open(source, "w", encoding="utf-8") as fh:
+                json.dump(page(claim), fh)
+            with mock.patch.object(generate, "load_ledger", return_value=([], spec)), \
+                 mock.patch.object(ledger, "check_prose", return_value=([], [])), \
+                 mock.patch.object(generate, "ROOT", tmp):
+                return generate.accept("index", source)
+
+    def test_operator_can_describe_fact_listed_work(self):
+        ok, message = self._accept(operator_spec(), "We install and repair plumbing systems.")
+        self.assertTrue(ok, message)
+
+    def test_referral_cannot_claim_to_do_work(self):
+        spec = operator_spec()
+        spec["business"]["operatingModel"] = "referral_service"
+        spec["business"]["isReferralService"] = True
+        spec["monetization"]["model"] = "lead_sale"
+        ok, _ = self._accept(spec, "We install and repair plumbing systems.")
+        self.assertFalse(ok)
+
+    def test_declared_license_allows_generic_license_but_not_insurance(self):
+        ok, message = self._accept(operator_spec(), "We're licensed for plumbing service.")
+        self.assertTrue(ok, message)
+        ok, _ = self._accept(operator_spec(), "We're insured for plumbing service.")
+        self.assertFalse(ok)
+
+    def test_editable_style_cannot_remove_invariants(self):
+        spec = operator_spec()
+        with mock.patch.object(generate, "load_ledger", return_value=([], spec)), \
+             mock.patch.object(generate, "_prompt", return_value="CUSTOM STYLE"):
+            brief, _ = generate.brief("index")
+        self.assertIn("CUSTOM STYLE", brief)
+        self.assertIn("IMMUTABLE FACT + CLAIM RULES", brief)
+        self.assertIn("OPERATING MODEL: LICENSED OPERATOR", brief)
+
+
+class HuntTests(unittest.TestCase):
+    def candidate(self):
+        return {
+            "niche": "plumbing", "city": "Racine, WI", "volume": 100,
+            "monetization": {"model": "owned_operator"},
+            "economics": {"valuePerLead": 200},
+            "serp": {"features": {}, "results": []}, "factProbe": {},
+        }
+
+    def test_owned_candidate_ranks_without_buyer(self):
+        assessed = {"pass": True, "grade": "EASY",
+                    "counts": {"beatable": 3, "contested": 0, "blocked": 0},
+                    "bestPosition": 1, "rows": [], "authorityCoverage": 1.0, "why": "ok"}
+        score = {"roi": 2.0, "pRank": 0.8, "monthsToRank": 4, "evMonthly": 300}
+        with mock.patch.object(hunt, "gate_truthful", return_value={"pass": True, "truthScore": 8, "why": "ok"}),              mock.patch.object(hunt, "assess", return_value=assessed),              mock.patch.object(hunt, "score", return_value=score):
+            ranked, killed, pending = hunt.hunt([self.candidate()])
+        self.assertEqual(1, len(ranked))
+        self.assertFalse(killed)
+        self.assertFalse(pending)
+        self.assertEqual("owned_operator", ranked[0]["monetizationModel"])
+
+    def test_owned_candidate_missing_value_is_pending(self):
+        candidate = self.candidate()
+        candidate["economics"] = {}
+        assessed = {"pass": True, "grade": "EASY",
+                    "counts": {"beatable": 3, "contested": 0, "blocked": 0},
+                    "bestPosition": 1, "rows": [], "authorityCoverage": 1.0, "why": "ok"}
+        with mock.patch.object(hunt, "gate_truthful", return_value={"pass": True, "truthScore": 8, "why": "ok"}),              mock.patch.object(hunt, "assess", return_value=assessed):
+            ranked, killed, pending = hunt.hunt([candidate])
+        self.assertFalse(ranked)
+        self.assertFalse(killed)
+        self.assertEqual(1, len(pending))
+
+
+class DeployTests(unittest.TestCase):
+    def test_owned_dry_run_never_copies_functions_or_indexes_tracking(self):
+        spec = {"business": {
+                    "domain": "example.com", "operatingModel": "licensed_operator",
+                    "phone": {"tel": "+12625550100", "href": "tel:+12625550100"}},
+                "monetization": {"model": "owned_operator"}}
+        with mock.patch.object(deploy_tool, "preflight", return_value=([], [])),              mock.patch.object(deploy_tool, "build", return_value=ROOT),              mock.patch.object(deploy_tool, "spec_of", return_value=spec),              mock.patch.object(deploy_tool.shutil, "copytree") as copytree,              mock.patch("builtins.print"):
+            deploy_tool.ship("operator-test", dry=True)
+        copytree.assert_not_called()
+
+
+class ScoutTests(unittest.TestCase):
+    def base_input(self):
+        return {
+            "niche": "plumbing", "metro": "Racine, WI",
+            "monetization": {"model": "owned_operator"},
+            "economics": {"valuePerLead": 1},
+            "targets": [{
+                "city": "Racine, WI", "volume": 10,
+                "serp": {"keyword": "plumber racine", "features": {}},
+                "factProbe": {},
+            }],
+        }
+
+    def run_with_hard_gates(self, inp, truthful=True):
+        winner = {"pass": True, "bestPosition": 1, "beatableSlots": 3}
+        truth = {"pass": truthful, "truthScore": 8,
+                 "why": "enough local truth" if truthful else "no local truth"}
+        with mock.patch.object(scout_site, "gate_winnable", return_value=winner), \
+             mock.patch.object(scout_site, "gate_truthful", return_value=truth):
+            return scout_site.run_site(inp)
+
+    def test_advisory_economics_authorizes_experiment(self):
+        value = self.run_with_hard_gates(self.base_input())
+        self.assertEqual("GO-EXPERIMENT", value["verdict"])
+        self.assertEqual("BELOW_TARGET", value["economicsStatus"])
+        self.assertTrue(value["buildAuthorized"])
+
+    def test_missing_owned_value_is_resumable(self):
+        inp = self.base_input()
+        inp["economics"] = {}
+        value = self.run_with_hard_gates(inp)
+        self.assertEqual("NEEDS_DATA", value["verdict"])
+        self.assertFalse(value["buildAuthorized"])
+
+    def test_required_economics_can_reject(self):
+        inp = self.base_input()
+        inp["economics"]["mode"] = "required"
+        value = self.run_with_hard_gates(inp)
+        self.assertEqual("NO-GO", value["verdict"])
+
+    def test_truth_failure_remains_hard_stop(self):
+        value = self.run_with_hard_gates(self.base_input(), truthful=False)
+        self.assertEqual("NO-GO", value["verdict"])
+
+    def test_unsourced_lead_sale_payout_is_needs_data(self):
+        inp = self.base_input()
+        inp["monetization"]["model"] = "lead_sale"
+        with mock.patch.object(scout_site, "gate_buyer", return_value={
+                "pass": True, "priced": False, "payout": 0, "why": "unsourced"}):
+            value = self.run_with_hard_gates(inp)
+        self.assertEqual("NEEDS_DATA", value["verdict"])
+
+    def test_owned_operator_never_requires_buyer(self):
+        gate = gate_buyer("plumbing", "Racine, WI", monetization_model="owned_operator")
+        self.assertTrue(gate["pass"])
+        self.assertTrue(gate["notApplicable"])
+
+
+if __name__ == "__main__":
+    unittest.main()

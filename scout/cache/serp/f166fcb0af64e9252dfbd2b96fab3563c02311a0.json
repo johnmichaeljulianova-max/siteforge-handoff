@@ -1,0 +1,54 @@
+{
+  "key": "serp:electrician birmingham:Birmingham,Alabama,United States",
+  "at": 1783993066,
+  "data": {
+    "keyword": "electrician birmingham",
+    "results": [
+      {
+        "url": "https://www.reddit.com/r/Birmingham/comments/1cxz7eg/electricians/",
+        "title": "Electricians : r/Birmingham"
+      },
+      {
+        "url": "https://www.yelp.com/search?cflt=electricians&find_loc=Birmingham%2C+AL",
+        "title": "THE BEST 10 ELECTRICIANS IN BIRMINGHAM, AL"
+      },
+      {
+        "url": "https://cjelectricalservice.com/electrician-services-in-birmingham-al-usa-2/",
+        "title": "Electrician Services In Birmingham, AL, USA!"
+      },
+      {
+        "url": "https://poweruplightingandelectricalllc.com/",
+        "title": "Electrician, Chandelier Installation and LED Lighting in ..."
+      },
+      {
+        "url": "https://www.mistersparky.com/birmingham/?srsltid=AfmBOoqIGq83IChbJ9Xd4929o88d3vlNtgu6RlTjXynHO-Z0xQqkTa_Z",
+        "title": "Electricians in Birmingham"
+      },
+      {
+        "url": "https://www.johnselectricservice.com/",
+        "title": "Residential Electrician - Birmingham, AL - John's Electric ..."
+      },
+      {
+        "url": "https://www.bbb.org/us/al/birmingham/category/electrician",
+        "title": "Electrician near Birmingham, AL"
+      },
+      {
+        "url": "https://www.doctorelectricnow.com/",
+        "title": "Dr. Electric: Your Local Birmingham Electrician"
+      },
+      {
+        "url": "https://mrelectric.com/birmingham",
+        "title": "Electrician Services in Birmingham, AL"
+      },
+      {
+        "url": "https://nextdoor.com/topics/electrician/birmingham/al",
+        "title": "Best Electrician in Birmingham, AL with verified reviewers ..."
+      }
+    ],
+    "features": {
+      "mapPack": true,
+      "aiOverview": false,
+      "ads": 0
+    }
+  }
+}

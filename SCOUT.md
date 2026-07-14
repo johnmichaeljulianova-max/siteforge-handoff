@@ -12,9 +12,9 @@
 
 2. **DECISIONS, NOT SCORES.** `difficulty: 0.42` is mush. It hid Home Depot behind a plausible-looking average. Output a **verdict with a reason a human can verify.**
 
-3. **GATES, NOT WEIGHTS.** A composite score lets a fatal flaw be averaged away by good numbers elsewhere. **Four hard gates. All must pass. Any failure is fatal and named.**
+3. **HARD FAILURES ARE SEPARATE FROM ADVISORY ECONOMICS.** Routing, winnability, and local truth cannot be averaged away. Economics are always measured, but a funded experiment below target returns `GO-EXPERIMENT` when policy mode is advisory.
 
-4. **FAIL CLOSED.** Unknown → NO-GO. (Same rule as the content engine: an empty slot is safe, a plausible one is a liability.)
+4. **FAIL CLOSED WITHOUT DESTROYING RESUMABILITY.** Unknown means NEEDS_DATA, never an invented value and never a permanent market rejection. A verified hard failure means NO-GO.
 
 5. **EXPLAIN EVERY VERDICT.** *"3 national brands + 2 aggregators on page 1"* beats *"difficulty 0.42"* — because a human can check the first one and can't check the second.
 
@@ -26,11 +26,11 @@
 
 ## 2. The four gates
 
-Every opportunity must clear **all four**. Any failure = NO-GO, with the reason named.
+Every opportunity must clear the three hard conditions: routing, winnability, and local truth. Missing inputs return `NEEDS_DATA`. Value is measured, but below-target economics are advisory unless policy is switched to `required`.
 
-### 🚪 GATE 1 — BUYER  *(is there anyone to sell the call to?)*
-Service Direct must have a **buyer for this service in this geo**.
-**No buyer → the call earns $0 no matter how well we rank.** Cheapest gate; run it first.
+### GATE 1 - ROUTING  (can the call reach the business model's destination?)
+For lead_sale, a real buyer must cover the service and geography. For owned_operator, the business's direct phone/form route replaces the buyer gate. Hybrid sites may use both.
+**No buyer is fatal only to lead-sale monetization.**
 
 ### 🚪 GATE 2 — WINNABLE  *(can a brand-new, zero-link site take an organic slot?)*
 **THE GATE COLIN'S TOOL DIDN'T HAVE.** Not a difficulty score — a **binary**:
@@ -51,15 +51,15 @@ Also measure **how much organic real estate even exists**: map pack? AI Overview
 **Output:** `beatableSlots` — how many of page one we could realistically take.
 **GATE: `beatableSlots >= 2`.** Fewer than that and we're fighting for scraps.
 
-### 🚪 GATE 3 — VALUABLE  *(does the money work?)*
-**Not raw volume.** Expected value:
+### GATE 3 - VALUABLE  *(what does the experiment need to prove?)*
+**Not raw volume.** Expected value is model-specific:
 ```
-EV = volume × CTR(achievable rank, SERP layout) × visitor→call × billable-rate × payout
+lead_sale:      EV = volume x CTR x visitor-to-call x billable-rate x sourced payout
+owned_operator: EV = volume x CTR x visitor-to-lead x realization-rate x sourced value-per-lead
 ```
-- **CPC is the value proxy** — advertisers measure lead value the volume tool can't see. An $87 CPC says more than a volume number.
-- **Volume is an estimate with a wide error bar. Treat it as such.** "Zero volume" in a tool ≠ zero searches; long-tail is exactly what gets rounded to zero.
-- Known: payout (~$40/call), billable rate (~60%). Benchmark: 10–15% visitor→call (Service Direct's own).
-- **GATE: EV clears the cost of a page that carries genuine value.**
+- **Never invent a $/call or $/lead constant.** Lead-sale work needs a sourced buyer payout; owned-operator work needs `valuePerLead` or `grossProfitPerLead`.
+- Missing unit economics return `NEEDS_DATA`.
+- Above target returns `GO`; below target returns `GO-EXPERIMENT` in advisory mode or `NO-GO` in required mode.
 
 ### 🚪 GATE 4 — TRUTHFUL  *(can we make a page worth reading?)* ← **nobody else has this**
 Before building, ask: **is there enough local truth here to say anything real?**
@@ -105,8 +105,8 @@ And when it's a NO-GO, it says **why** — checkably:
 
 ```
   SERP fetch  ──▶  classify competitors  ──▶  GATE 2 (winnable)
-  SD buyers   ──────────────────────────────▶  GATE 1 (buyer)
-  volume+CPC  ──▶  expected value        ──▶  GATE 3 (valuable)
+  direct route or buyer ------------------->  GATE 1 (routing)
+  volume + sourced unit economics --------->  GATE 3 (valuable)
   fact probe  ──▶  local-truth count     ──▶  GATE 4 (truthful)
                                                   │
                                                   ▼
@@ -134,7 +134,12 @@ And when it's a NO-GO, it says **why** — checkably:
 
 ---
 
+## Specialized lead-sale tools
+`cityhunt.py`, `demand_sd.py`, and `final.py` analyze Service Direct inventory and remain lead-sale-specific. They do not gate `owned_operator` builds. The model-aware entrypoints are `scout.py`, `site.py`, and `hunt.py`.
+
+---
+
 ## TL;DR
 Colin's scout scored markets. **Ours decides them, and shows its work.**
-Four gates — **Buyer, Winnable, Valuable, Truthful.** All must pass. Any failure names itself in a sentence you can verify by looking at the SERP.
-And Gate 4 is one nobody else can build, because it needs a Fact Ledger — which is exactly what we spent today building.
+Routing, winnability, and truth are hard gates. Value is measured without invented constants and is advisory for funded experiments under `factory-policy.json`.
+Gate 4 remains the moat because it requires a Fact Ledger before a page is built.

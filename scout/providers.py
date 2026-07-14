@@ -74,7 +74,14 @@ class Budget:
         search_volume        $0.09    per request  (batched, many keywords at once)
     """
     def __init__(self, cap=None):
-        self.cap = float(os.environ.get("SCOUT_SPEND_CAP", cap if cap is not None else 0.50))
+        policy_cap = 0.50
+        try:
+            sys.path.insert(0, os.path.dirname(HERE))
+            import factory_policy
+            policy_cap = factory_policy.load_policy()["capitalization"]["scoutSpendCapUsd"]
+        except Exception:
+            pass
+        self.cap = float(os.environ.get("SCOUT_SPEND_CAP", cap if cap is not None else policy_cap))
         self.spent = 0.0
         self.calls = 0
 

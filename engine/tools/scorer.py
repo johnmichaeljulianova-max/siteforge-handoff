@@ -32,6 +32,12 @@ if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
 ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
 SPEC = json.load(open(os.path.join(ROOT, "site-spec.json"), encoding="utf-8"))
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, REPO_ROOT)
+import factory_policy
+OPERATING_MODEL = factory_policy.operating_model(SPEC)
+MONETIZATION_MODEL = factory_policy.monetization_model(SPEC)
+LICENSE_DECLARED = factory_policy.license_declared_for_site(SPEC)
 
 # ---------- thresholds ----------
 DUP_BLOCK = 0.60      # >=60% similar prose = doorway pages
@@ -106,9 +112,12 @@ REVIEW_WORDS = re.compile(r"\b(testimonial|what our customers say|customer revie
 SD_TRADEMARK = re.compile(r"\bservice\s*direct\b", re.I)
 BANNED_SOURCE = re.compile(r"\b(facebook marketplace|craigslist)\b", re.I)
 
-if not TRACKING:
-    add("COMPLIANCE", BLOCK, "(site)", "sd-tracking-number",
-        "No Service Direct tracking number in site-spec. Calls cannot be attributed -> the site earns $0.")
+if MONETIZATION_MODEL == "lead_sale" and not TRACKING:
+    add("COMPLIANCE", BLOCK, "(site)", "tracking-number",
+        "Lead-sale monetization requires a tracking number for attribution and routing.")
+elif MONETIZATION_MODEL == "hybrid" and not TRACKING:
+    add("COMPLIANCE", WARN, "(site)", "tracking-number",
+        "Hybrid site has direct routing but no referral tracking number.")
 
 for slug, p in pages.items():
     txt = strip_tags(main_html(p["html"]))
@@ -135,7 +144,9 @@ for slug, p in pages.items():
     # phone consistency: every tel: on the page must be the one configured number
     for tel in set(re.findall(r'href="tel:([^"]+)"', h)):
         digits = re.sub(r"\D", "", tel)
-        want = re.sub(r"\D", "", TRACKING or SPEC["business"]["phone"]["href"])
+        configured = TRACKING if MONETIZATION_MODEL == "lead_sale" else (
+            SPEC["business"]["phone"].get("tel") or SPEC["business"]["phone"].get("href", ""))
+        want = re.sub(r"\D", "", configured)
         if digits != want:
             add("COMPLIANCE", BLOCK, slug, "phone-mismatch",
                 f"tel: link {tel} does not match the configured number. Calls would be misattributed.")
@@ -400,15 +411,23 @@ else:
 
 # ============================================================ 3. SEO (evidence-backed only)
 # META HONESTY GUARD. The <title> and meta description are the highest-stakes, most-visible
-# copy on the page, and the accept oracle's contractor-claim ban is aimed at body prose. A
-# superlative or credential claim here is both an FTC risk (we can't own "#1"/"best"/reviews,
-# 16 CFR 465) AND a documented Google rewrite trigger. We are a referral service and cannot
-# assert ranking, guarantees, or that WE are licensed. Blocked in the two meta fields only.
+# copy on the page. Unsupported superlatives/guarantees always block; credential language
+# is evaluated against the declared portfolio coverage and exact credential registry.
 _META_HYPE = re.compile(
     r"#\s*1\b|\bnumber one\b|\btop[- ]?rated\b|\baward[- ]?winning\b|\bvoted\b"
     r"|\b5[- ]?star\b|[\u2605\u2b50]|\bbest\b|\bbest[- ]in[- ]class\b|\bunbeatable\b"
-    r"|\bcheapest\b|\blowest[- ]price\b|\bguarantee(?:d|s)?\b|\b100%\b"
-    r"|\blicensed (?:and|&) insured\b|\bfully licensed\b", re.I)
+    r"|\bcheapest\b|\blowest[- ]price\b|\bguarantee(?:d|s)?\b|\b100%\b", re.I)
+_META_CREDENTIAL = re.compile(r"\b(licensed|insured|bonded|certified)\b", re.I)
+
+def _credential_supported(word, text=""):
+    word = word.lower()
+    if word == "licensed":
+        if OPERATING_MODEL == "referral_service":
+            return bool(re.search(r"\b(?:connect\w*.*licensed|licensed\s+(?:local\s+)?(?:contractor|provider))\b", text, re.I))
+        return LICENSE_DECLARED or bool(factory_policy.verified_credentials(SPEC, "license"))
+    kind = {"insured": "insurance", "bonded": "bond", "certified": "certification"}[word]
+    return bool(factory_policy.verified_credentials(SPEC, kind))
+
 DESC_MIN, DESC_MAX = 110, 160
 
 _STOP_TOK = {"the", "and", "for", "you", "your", "get", "our", "with", "near", "llc", "inc"}
@@ -453,8 +472,11 @@ for slug, p in pages.items():
         hype = _META_HYPE.search(title)
         if hype:
             add("SEO", BLOCK, slug, "title-hype",
-                f'Title makes an unverifiable superlative/credential claim ("{hype.group(0)}") '
-                f"-- FTC risk + a Google rewrite trigger. We are a referral service; we can't own it.")
+                f'Title makes an unsupported superlative or guarantee ("{hype.group(0)}").')
+        credential = _META_CREDENTIAL.search(title)
+        if credential and not _credential_supported(credential.group(1), title):
+            add("GROUNDING", BLOCK, slug, "title-credential",
+                f'Title credential claim is not covered by policy/registry: "{credential.group(0)}".')
 
     dm = re.search(r'name="description" content="([^"]*)"', h)
     desc = html.unescape(dm.group(1)) if dm else ""
@@ -471,8 +493,11 @@ for slug, p in pages.items():
         hype = _META_HYPE.search(desc)
         if hype:
             add("SEO", BLOCK, slug, "desc-hype",
-                f'Meta description makes an unverifiable superlative/credential claim ("{hype.group(0)}") '
-                f"-- FTC risk (16 CFR 465). We are a referral service; we can't own it.")
+                f'Meta description makes an unsupported superlative or guarantee ("{hype.group(0)}").')
+        credential = _META_CREDENTIAL.search(desc)
+        if credential and not _credential_supported(credential.group(1), desc):
+            add("GROUNDING", BLOCK, slug, "desc-credential",
+                f'Meta credential claim is not covered by policy/registry: "{credential.group(0)}".')
         if len(desc) > DESC_MAX:
             add("SEO", WARN, slug, "desc-length",
                 f"Meta description {len(desc)} chars -- Google truncates past ~{DESC_MAX}, cutting the CTA.")

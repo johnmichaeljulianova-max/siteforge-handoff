@@ -2,7 +2,7 @@
   "slug": "index",
   "focusKeyword": "plumber las vegas",
   "h1": "Find a Licensed Plumber in Las Vegas",
-  "heroSub": "Vegas Plumbing Quotes is not a plumbing company [F-BIZ-NAME] — we connect you with a licensed Nevada contractor who does the work. Las Vegas tap water is about 16 grains per gallon, the hardest major municipal supply in the country [F-PLUMB-04], so pipes and water heaters here fail sooner. Call (000) 000-0000 [F-BIZ-PHONE].",
+  "heroSub": "Vegas Plumbing Co is not a plumbing company [F-BIZ-NAME] — we connect you with a licensed Nevada contractor who does the work. Las Vegas tap water is about 16 grains per gallon, the hardest major municipal supply in the country [F-PLUMB-04], so pipes and water heaters here fail sooner. Call (000) 000-0000 [F-BIZ-PHONE].",
   "title": "Plumber in Las Vegas | Get Quotes from a Licensed Pro",
   "description": "Looking for a plumber Las Vegas homeowners trust? We connect you to a licensed contractor for drain cleaning, water heater repair and emergency plumbing.",
   "blocks": [
@@ -12,7 +12,7 @@
       "items": [
         {
           "type": "p",
-          "text": "Vegas Plumbing Quotes is a referral service, not a plumber. [F-BIZ-NAME] We hold no licence and own no trucks. You call, the call routes to a licensed contractor, and they do the work — in Las Vegas, NV [F-BIZ-CITY] and the surrounding valley."
+          "text": "Vegas Plumbing Co is a referral service, not a plumber. [F-BIZ-NAME] We hold no licence and own no trucks. You call, the call routes to a licensed contractor, and they do the work — in Las Vegas, NV [F-BIZ-CITY] and the surrounding valley."
         },
         {
           "type": "p",
@@ -96,7 +96,7 @@
       "items": [
         {
           "q": "Are you the plumber?",
-          "a": "No. Vegas Plumbing Quotes is a referral service, not a plumbing company. [F-BIZ-NAME] When you call (000) 000-0000 [F-BIZ-PHONE], the call routes to a licensed contractor who does the work."
+          "a": "No. Vegas Plumbing Co is a referral service, not a plumbing company. [F-BIZ-NAME] When you call (000) 000-0000 [F-BIZ-PHONE], the call routes to a licensed contractor who does the work."
         },
         {
           "q": "Why does Las Vegas water wear out water heaters faster?",

@@ -2,9 +2,9 @@
   "slug": "north-las-vegas",
   "focusKeyword": "plumber north las vegas",
   "h1": "Plumber in North Las Vegas, NV",
-  "heroSub": "We connect North Las Vegas homeowners to a licensed Nevada contractor for drain cleaning, water heater repair, and emergency plumbing. We are a referral service, not the plumber.",
+  "heroSub": "Our licensed plumbing business serves North Las Vegas [F-BIZ-LICENSE] with drain cleaning, water-heater repair, and emergency plumbing.",
   "title": "Plumber North Las Vegas NV | Drain & Water Heater",
-  "description": "Need a plumber in North Las Vegas? We connect you to a licensed Nevada C-1 contractor for drain cleaning, water heater repair, and emergency plumbing help.",
+  "description": "Need a plumber in North Las Vegas? Our licensed plumbing business provides drain cleaning, water-heater repair, and emergency plumbing [F-BIZ-LICENSE].",
   "blocks": [
     {
       "type": "section",
@@ -12,7 +12,7 @@
       "items": [
         {
           "type": "p",
-          "text": "North Las Vegas is home to roughly 270,773 people [F-NORTH-LAS-VE-01]. This page is here to connect you with a plumber in North Las Vegas the right way. Read one thing first: this is a referral service, not a plumbing company. We hold no licence and run no trucks. When you call, a licensed contractor who bought the lead does the work — not us [F-PLUMB-01]."
+          "text": "North Las Vegas is home to roughly 270,773 people [F-NORTH-LAS-VE-01]. Vegas Plumbing Co is a licensed plumbing operator serving the city [F-BIZ-LICENSE] [F-CITY-02]."
         },
         {
           "type": "p",
@@ -40,7 +40,7 @@
     },
     {
       "type": "section",
-      "heading": "What a licensed contractor handles",
+      "heading": "What our licensed plumbing business handles",
       "items": [
         {
           "type": "bullet",
@@ -62,7 +62,7 @@
       "items": [
         {
           "type": "p",
-          "text": "We cannot stamp \"Licensed & Insured\" on this page because we are not the contractor. Instead, here is how to check the one who shows up. In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board licence — that is a statutory floor, not a guideline [F-PLUMB-01]."
+          "text": "Vegas Plumbing Co is licensed for the plumbing services listed here [F-BIZ-LICENSE]. Nevada requires an active Nevada State Contractors Board licence for contracting work over $1,000 in combined labor and materials [F-PLUMB-01]. Ask us for the specific licence details that apply and verify them before work starts."
         },
         {
           "type": "p",
@@ -79,8 +79,8 @@
       "heading": "Frequently Asked Questions",
       "items": [
         {
-          "q": "Are you the plumbers who come to my house?",
-          "a": "No. This is a referral service. When you call, a licensed contractor who bought the lead does the work — we hold no licence and do no plumbing [F-PLUMB-01]."
+          "q": "Are you the plumbers serving North Las Vegas?",
+          "a": "Yes. Vegas Plumbing Co is a licensed plumbing business serving North Las Vegas [F-BIZ-LICENSE] [F-CITY-02]."
         },
         {
           "q": "How do I know the plumber is licensed in Nevada?",

@@ -2,8 +2,8 @@
   "slug": "sunrise-manor",
   "focusKeyword": "ac repair sunrise manor",
   "h1": "AC Repair in Sunrise Manor, NV",
-  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Sunrise Manor. Free quote, no obligation. This is a referral service — the contractor does the work.",
-  "title": "AC Repair Sunrise Manor NV | Free Quote, Licensed Contractor",
+  "heroSub": "Describe the problem and request a free quote from our licensed HVAC business serving Sunrise Manor [F-BIZ-LICENSE].",
+  "title": "AC Repair Sunrise Manor NV | Licensed HVAC Service",
   "description": "AC repair in Sunrise Manor, NV. Older homes, tighter budgets. How to judge a replacement pitch before you agree to it.",
   "blocks": [
     {
@@ -56,7 +56,7 @@
       "items": [
         {
           "type": "p",
-          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+          "text": "Vegas HVAC Quotes is a licensed HVAC operator [F-BIZ-LICENSE]. Ask us for the licence details that apply to your work."
         },
         {
           "type": "bullet",
@@ -85,8 +85,8 @@
           "a": "Ask what SEER2 rating the unit meets. In Nevada, new central AC under 45,000 Btu must hit SEER2 14.3 [F-HVAC-05]. A quote well below every other one may be for equipment that cannot legally be installed here."
         },
         {
-          "q": "Is the contractor licensed?",
-          "a": "Ask, and check. Nevada requires a licence for work over $1,000 [F-HVAC-01], air conditioning is class C-21 [F-HVAC-02], and unlicensed contracting carries penalties of up to $10,000 per violation [F-HVAC-03]. This site is not the contractor — we connect you with one."
+          "q": "Are you a licensed HVAC operator?",
+          "a": "Yes. Vegas HVAC Quotes is a licensed HVAC operator serving Sunrise Manor [F-BIZ-LICENSE] [F-CITY-06]. Nevada requires a licence for work over $1,000 [F-HVAC-01], air conditioning is class C-21 [F-HVAC-02], and unlicensed contracting carries penalties of up to $10,000 per violation [F-HVAC-03]."
         }
       ]
     }

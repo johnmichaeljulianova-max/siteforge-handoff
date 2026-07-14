@@ -33,6 +33,12 @@ if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
 # site via SITEFORGE_SITE; falls back to two-levels-up for the legacy copied-in layout.
 ROOT = os.environ.get("SITEFORGE_SITE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FACTS = os.path.join(ROOT, "facts")
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, REPO_ROOT)
+try:
+    import factory_policy
+except Exception:
+    factory_policy = None
 
 # --- provenance classes: which may back a factual claim? (GROUNDING.md Layer 1) ---
 USABLE_IN_CLAIMS = {"client-provided", "researched-cited", "derived"}
@@ -58,7 +64,29 @@ def business_facts(spec):
     f("F-BIZ-NAME", b["name"], "identity")
     f("F-BIZ-PHONE", b["phone"]["display"], "contact")
     f("F-BIZ-CITY", f'{b["address"]["city"]}, {b["address"]["state"]}', "geo")
-    f("F-BIZ-FOUNDED", b["founded"], "tenure")
+    if b.get("founded"):
+        f("F-BIZ-FOUNDED", b["founded"], "tenure")
+    if factory_policy and factory_policy.license_declared_for_site(spec):
+        state = b.get("address", {}).get("state", "")
+        trade = spec.get("niche", {}).get("category") or spec.get("niche", {}).get("noun", "")
+        f("F-BIZ-LICENSE", f"{b['name']} is licensed for {trade} services in {state} and the listed service areas", "credential")
+    for i, credential in enumerate(factory_policy.credentials(spec) if factory_policy else [], 1):
+        matched = factory_policy.credential_matches_site(credential, spec)
+        jurisdiction = credential.get("jurisdiction") or {}
+        scope = jurisdiction.get("state", "")
+        if jurisdiction.get("localities"):
+            scope += ": " + ", ".join(jurisdiction["localities"])
+        out.append({
+            "id": f"F-CRED-{i:02d}",
+            "value": (f"{credential.get('type', 'credential')} {credential.get('number', '')} "
+                      f"held by {credential.get('holderLegalName', '')} for {scope}").strip(),
+            "type": "credential", "subject": "business",
+            "provenance": "researched-cited" if matched and str(credential.get("evidenceUrl", "")).startswith("http") else ("client-provided" if matched else "unverified"),
+            "source": credential.get("evidenceUrl") or credential.get("source") or credential.get("evidencePath", ""),
+            "sourceName": credential.get("issuer") or "Credential registry",
+            "retrieved": credential.get("verifiedAt") or "",
+            "confidence": "high" if matched else "low",
+        })
     for i, s in enumerate(spec["services"], 1):
         f(f"F-SVC-{i:02d}", s["name"], "service")
     for i, c in enumerate(spec["cities"], 1):

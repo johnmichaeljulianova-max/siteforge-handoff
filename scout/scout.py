@@ -1,111 +1,76 @@
 #!/usr/bin/env python
-"""
-THE SCOUT — runs all four gates and emits a VERDICT, not a score.
-
-    python scout/scout.py <opportunity-input.json>
-
-Four gates. ALL must pass. Any failure is fatal and names itself in a sentence
-you can go and verify with your own eyes:
-
-    GATE 1  BUYER     someone to sell the call to?            -> else it earns $0
-    GATE 2  WINNABLE  can a zero-link site take a top slot?   -> the gate NH didn't have
-    GATE 3  VALUABLE  does the money work?                    -> EV range, gated on the low end
-    GATE 4  TRUTHFUL  can we say anything true about it?      -> else it IS a doorway page
-
-Output: opportunity.json -> straight into SiteForge's page-plan stage.
-"""
+"""THE SCOUT: hard truth/routing gates plus advisory or required economics."""
 import json, os, sys, io
-
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, HERE)
-from serp import assess as gate_winnable          # noqa: E402
-from gates import gate_buyer, gate_valuable, gate_truthful   # noqa: E402
-
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE); sys.path.insert(0, ROOT)
+from serp import assess as gate_winnable
+from gates import gate_buyer, gate_valuable, gate_truthful
+import factory_policy
 BAR = "=" * 84
 
 
 def run(inp):
-    niche, city = inp["niche"], inp["city"]
-    buyers = inp.get("buyers", [])
-    serp = inp["serp"]
-    features = serp.get("features", {})
-
-    # --- GATE 1: BUYER (cheapest first -- without it nothing else matters) ---
-    g1 = gate_buyer(niche, city, buyers)
-
-    # --- GATE 2: WINNABLE ---
+    policy = factory_policy.load_policy()
+    model = factory_policy.infer_scout_monetization(inp, policy)
+    economics = factory_policy.scout_economics(inp, policy)
+    niche, city, serp = inp["niche"], inp["city"], inp["serp"]
+    g1 = gate_buyer(niche, city, inp.get("buyers", []), monetization_model=model)
     g2 = gate_winnable(serp, niche)
-
-    # --- GATE 3: VALUABLE (uses the position Gate 2 says we can actually reach) ---
-    pos = g2.get("bestPosition") or 10
-    g3 = gate_valuable(inp["volume"], inp.get("cpc"), pos, features,
-                       g1["payout"] or inp.get("payoutPerCall", 40))
-
-    # --- GATE 4: TRUTHFUL ---
     g4 = gate_truthful(city, inp.get("factProbe", {}))
-
-    gates = {"buyer": g1, "winnable": g2, "valuable": g3, "truthful": g4}
-    failed = [k for k, v in gates.items() if not v["pass"]]
-    verdict = "GO" if not failed else "NO-GO"
-
-    return {
-        "niche": niche, "city": city, "keyword": serp.get("keyword"),
-        "verdict": verdict, "failedGates": failed,
-        "gates": {k: {kk: vv for kk, vv in v.items() if kk != "rows"} for k, v in gates.items()},
-        # what SiteForge needs if this is a GO
-        "build": None if failed else {
-            "payoutPerCall": g1["payout"],
-            "expectedMonthly": [g3["evLow"], g3["evHigh"]],
-            "targetPosition": pos,
-            "keywords": inp.get("keywords", [serp.get("keyword")]),
-        },
-    }
-
-
-def report(v):
-    icon = {True: "PASS", False: "FAIL"}
-    print(BAR)
-    print(f"  SCOUT — {v['niche']} / {v['city']}    \"{v['keyword']}\"")
-    print(BAR)
-    for name, key in [("1  BUYER    ", "buyer"), ("2  WINNABLE ", "winnable"),
-                      ("3  VALUABLE ", "valuable"), ("4  TRUTHFUL ", "truthful")]:
-        g = v["gates"][key]
-        print(f"  GATE {name} {icon[g['pass']]}")
-        for line in _wrap(g["why"], 76):
-            print(f"        {line}")
-        print()
-    print(BAR)
-    if v["verdict"] == "GO":
-        b = v["build"]
-        print(f"  VERDICT: GO")
-        print(f"  Expected ${b['expectedMonthly'][0]}-${b['expectedMonthly'][1]}/mo at position "
-              f"#{b['targetPosition']}, ${b['payoutPerCall']}/call.")
+    hard_failed = [key for key, gate in {"buyer": g1, "winnable": g2, "truthful": g4}.items()
+                   if not gate["pass"]]
+    unit = g1.get("payout") if model == "lead_sale" and g1.get("priced") else None
+    if model != "lead_sale":
+        unit = economics.get("valuePerLead", economics.get("grossProfitPerLead"))
+    if hard_failed:
+        g3 = {"pass": False, "status": "NOT_EVALUATED", "why": "Hard gate failed first."}
+        verdict = "NO-GO"
+    elif unit is None:
+        g3 = {"pass": False, "status": "NEEDS_DATA",
+              "why": "Missing sourced payout or owned-operator valuePerLead; no value was invented."}
+        verdict = "NEEDS_DATA"
     else:
-        print(f"  VERDICT: NO-GO   (failed: {', '.join(v['failedGates'])})")
-        print(f"  Do not build. The reason above is checkable -- go look at the SERP.")
+        position = g2.get("bestPosition") or 10
+        band = economics.get("visitorToLead", [0.10, 0.15])
+        g3 = gate_valuable(inp["volume"], inp.get("cpc"), position, serp.get("features", {}),
+                           float(unit), build_cost_monthly=economics["siteCostMonthly"],
+                           visitor_to_action=(float(band[0]), float(band[1])),
+                           realization_rate=0.60 if model == "lead_sale" else float(economics.get("realizationRate", 1.0)),
+                           map_pack_multiplier=0.55 if model == "lead_sale" else 1.0)
+        g3["status"] = "ABOVE_TARGET" if g3["pass"] else "BELOW_TARGET"
+        verdict = "GO" if g3["pass"] else ("GO-EXPERIMENT" if economics["mode"] == "advisory" else "NO-GO")
+    gates = {"buyer": g1, "winnable": g2, "valuable": g3, "truthful": g4}
+    buildable = verdict in ("GO", "GO-EXPERIMENT")
+    return {"niche": niche, "city": city, "keyword": serp.get("keyword"),
+            "monetization": {"model": model}, "verdict": verdict,
+            "failedGates": hard_failed, "buildAuthorized": buildable,
+            "gates": {key: {k: val for k, val in gate.items() if k != "rows"} for key, gate in gates.items()},
+            "build": ({"unitValue": unit,
+                       "expectedMonthly": [g3.get("evLow", 0), g3.get("evHigh", 0)],
+                       "targetPosition": g2.get("bestPosition") or 10,
+                       "keywords": inp.get("keywords", [serp.get("keyword")])}
+                      if buildable and unit is not None else None)}
+
+
+def report(value):
     print(BAR)
-
-
-def _wrap(s, w):
-    out, line = [], ""
-    for word in s.split():
-        if len(line) + len(word) + 1 > w:
-            out.append(line); line = word
-        else:
-            line = (line + " " + word).strip()
-    if line:
-        out.append(line)
-    return out
+    print(f"  SCOUT: {value['niche']} / {value['city']} / {value['monetization']['model']}")
+    print(BAR)
+    for key in ("buyer", "winnable", "valuable", "truthful"):
+        gate = value["gates"][key]
+        print(f"  {key.upper():10s} {'PASS' if gate.get('pass') else gate.get('status', 'FAIL')}")
+        print(f"    {gate['why']}")
+    print(BAR); print(f"  VERDICT: {value['verdict']}"); print(BAR)
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print(__doc__); sys.exit(1)
     inp = json.load(open(sys.argv[1], encoding="utf-8"))
-    v = run(inp)
-    report(v)
+    value = run(inp); report(value)
     out = os.path.join(HERE, "out", f"{inp['city'].split(',')[0].lower().replace(' ', '-')}-{inp['niche'].replace(' ', '-')}.json")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    json.dump(v, open(out, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    json.dump(value, open(out, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     print(f"\n  -> {os.path.relpath(out, os.path.dirname(HERE))}")
-    sys.exit(0 if v["verdict"] == "GO" else 1)
+    sys.exit(0 if value["buildAuthorized"] else 1)

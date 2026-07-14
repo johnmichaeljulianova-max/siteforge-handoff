@@ -23,3 +23,4 @@ sites/*/.floor/
 
 # image-director cages (regenerable, like cage-*.txt)
 sites/*/imageplan-*.txt
+.siteforge-assemble.lock

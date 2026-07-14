@@ -26,30 +26,41 @@ The two things this prices that a difficulty score never could:
 import json, os, sys, io
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+sys.path.insert(0, ROOT)
 from serp import assess, authority_map
 from gates import gate_buyer, gate_truthful
 from rank import score
+import factory_policy
 
 
 CTR, CALL, BILL = 0.15, 0.10, 0.60      # the pessimistic chain (gates.py)
 LAYOUT = {"mapPack": 0.55, "aiOverview": 0.42, "adsHeavy": 0.80}
 
 
-def ev_monthly(volume, payout, features):
+def ev_monthly(volume, unit_value, features, model="lead_sale", economics=None):
+    economics = economics or {}
     mult = 1.0
-    if features.get("mapPack"):    mult *= LAYOUT["mapPack"]
-    if features.get("aiOverview"): mult *= LAYOUT["aiOverview"]
-    if features.get("ads", 0) >= 3: mult *= LAYOUT["adsHeavy"]
-    return volume * CTR * mult * CALL * BILL * payout
+    if features.get("mapPack") and model == "lead_sale":
+        mult *= LAYOUT["mapPack"]
+    if features.get("aiOverview"):
+        mult *= LAYOUT["aiOverview"]
+    if features.get("ads", 0) >= 3:
+        mult *= LAYOUT["adsHeavy"]
+    action = float((economics.get("visitorToLead") or [CALL, CALL])[0])
+    realization = BILL if model == "lead_sale" else float(economics.get("realizationRate", 1.0))
+    return volume * CTR * mult * action * realization * unit_value
 
 
 def hunt(cands, with_authority=False):
     ranked, killed, unpriced = [], [], []
     for c in cands:
         niche, city = c["niche"], c["city"]
+        model = factory_policy.infer_scout_monetization(c)
+        economics = factory_policy.scout_economics(c)
 
-        g1 = gate_buyer(niche, city, c.get("buyers", []))
+        g1 = gate_buyer(niche, city, c.get("buyers", []), monetization_model=model)
         if not g1["pass"]:
             killed.append((c, "BUYER", g1["why"])); continue
 
@@ -65,23 +76,28 @@ def hunt(cands, with_authority=False):
         if not g2["pass"]:
             killed.append((c, "WALL", g2["why"])); continue
 
-        # PRICE LAST. The HARD GATES run first and they are all free: a market with no
-        # buyer, nothing true to say, or Home Depot on page 1 is dead at ANY payout, so
-        # we do not need its price to reject it -- and we must not let a missing price
-        # disguise a market that was dead on its own terms.
-        # What survives to here is genuinely winnable and genuinely sellable. If we still
-        # cannot price it, that is not a rejection. It is a QUESTION, and it has an owner.
-        if not g1["priced"]:
-            unpriced.append((c, g1, g2)); continue
+        # VALUE LAST. Missing unit economics is resumable, never invented.
+        if model == "lead_sale":
+            if not g1.get("priced"):
+                unpriced.append((c, g1, g2)); continue
+            unit_value = g1["payout"]
+        else:
+            unit_value = economics.get("valuePerLead", economics.get("grossProfitPerLead"))
+            if unit_value is None:
+                unknown = {"provenance": "missing",
+                           "why": "owned operator needs economics.valuePerLead or grossProfitPerLead"}
+                unpriced.append((c, unknown, g2)); continue
+            unit_value = float(unit_value)
 
         feats = c["serp"].get("features", {})
-        ev = ev_monthly(c["volume"], g1["payout"], feats)
+        ev = ev_monthly(c["volume"], unit_value, feats, model, economics)
         k = g2["counts"]
         # rows = the POSITIONAL classification. Without it, score() falls back to the
         # count-bucket model that cannot tell a brand at #1 from one at #9.
         s = score(ev, k["beatable"], k["contested"], k["blocked"], g2["bestPosition"],
                   rows=g2["rows"])
-        ranked.append({**c, "grade": g2["grade"], "payout": g1["payout"],
+        ranked.append({**c, "grade": g2["grade"], "payout": unit_value,
+                       "unitValue": unit_value, "monetizationModel": model,
                        "truthScore": g4["truthScore"],
                        "authorityCoverage": g2["authorityCoverage"], **s})
 
@@ -125,7 +141,7 @@ def main():
     print(bar)
     print("  THE HUNT — every market on the board, ranked by money per difficulty")
     print(bar)
-    print(f"  {'#':>2s} {'NICHE / CITY':32s} {'$/CALL':>6s} {'VOL':>5s} {'GRADE':11s} "
+    print(f"  {'#':>2s} {'NICHE / CITY':32s} {'UNIT $':>6s} {'VOL':>5s} {'GRADE':11s} "
           f"{'P(RANK)':>7s} {'WAIT':>5s} {'EV/MO':>7s} {'24mo ROI':>9s}")
     print("  " + "-" * 100)
     for i, r in enumerate(ranked[:topn], 1):
@@ -141,17 +157,15 @@ def main():
             print(f"    X {gate:9s} {c['niche'] + ' / ' + c['city'].split(',')[0]:30s} {why[:52]}")
     if unpriced:
         print()
-        print("  CANNOT BE PRICED — a buyer exists, but nobody has told us what they pay:")
-        print("  (these already PASSED buyer, truthful and winnable — they are live prospects)")
+        print("  NEEDS UNIT ECONOMICS - no value was invented:")
+        print("  (these already passed routing, truthful, and winnable gates)")
         for c, g, g2 in sorted(unpriced, key=lambda x: -x[0]["volume"]):
             print(f"    ? {c['niche'] + ' / ' + c['city'].split(',')[0]:30s} "
                   f"vol {c['volume']:>4d}/mo  {g2['grade']:11s} P(rank) {g2['pRank']:.0%}"
-                  f"   payout: {g['provenance'].upper()}")
+                  f"   value source: {g.get('provenance', 'missing').upper()}")
         print()
-        print("  These are NOT rejected — they are UNKNOWN, and they are the shortlist.")
-        print("  Payout multiplies EV linearly, so pricing them from a guess would not")
-        print("  nudge this board, it would SET it. The fix is a rep quote or one settled")
-        print("  call. Not a better estimate.")
+        print("  These are not rejected. Add a sourced payout for lead_sale or")
+        print("  valuePerLead/grossProfitPerLead for an owned operator, then resume.")
 
     print()
     print(f"  {len(ranked)} viable   {len(unpriced)} unpriced   {len(killed)} killed")
@@ -165,16 +179,12 @@ def main():
 
     if not ranked:
         print()
-        print("  NOTHING IS RANKABLE. Not because these markets are bad — several look")
-        print("  strong — but because we do not know what a single call is worth. The two")
-        print("  halves of this tool are:")
-        print("     CAN WE RANK?      needs link data      -> DataForSEO key")
-        print("     WHAT DOES IT PAY? needs a real buyer   -> a network rep, or one settled call")
-        print("  We are currently guessing at both. Guesses do not get to rank a board.")
+        print("  NOTHING IS RANKABLE YET. Surviving markets need measured authority")
+        print("  and model-appropriate unit economics; missing inputs remain resumable.")
     if ranked:
         b = ranked[0]
-        print(f"  BEST BET: {b['niche']} / {b['city']} — {b['grade']}, "
-              f"${b['payout']}/call, {b['roi']:.1f}x over 24 months")
+        print(f"  BEST BET: {b['niche']} / {b['city']} - {b['grade']}, "
+              f"unit value {b['unitValue']}, {b['roi']:.1f}x over 24 months")
 
         # Is that pick real, or is it my own constant talking?
         w = sensitivity(cands, "--authority" in sys.argv)

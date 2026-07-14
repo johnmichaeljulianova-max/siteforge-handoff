@@ -37,7 +37,7 @@ except Exception as e:
     IMAGEPLAN_DEFAULT = f"(could not load genimages: {e})"
 try:
     import generate as gen
-    CAGE_DEFAULT = gen.CAGE_RULES
+    CAGE_DEFAULT = gen.CAGE_STYLE
 except Exception as e:
     CAGE_DEFAULT = f"(could not load generate: {e})"
 
@@ -69,7 +69,7 @@ def pipeline_data():
         {"name": "Setup", "nodes": [
             {"id": "scaffold", "label": "Scaffold site", "when": "once",
              "cmd": "site-spec.json  (from The Scout / manual)",
-             "desc": "The site contract: business, niche vocabulary, services, cities, phone. Everything downstream reads from this."},
+             "desc": "The site contract: licensed-operator identity, monetization model, legal entity, services, cities, direct phone, and optional exact credential records. Portfolio license coverage and capital authorization come from factory-policy.json."},
             {"id": "facts", "label": "Fact ledger", "when": "once",
              "cmd": "engine/tools/ledger.py validate",
              "desc": "Per-trade niche facts + per-city Census facts, each cited. The ONLY things a writer is allowed to state. Amortized across sites in the same city."},
@@ -77,14 +77,14 @@ def pipeline_data():
         {"name": "Content  (per page)", "nodes": [
             {"id": "cage", "label": "Build the cage", "when": "per-page",
              "cmd": "engine/tools/generate.py brief <slug>",
-             "desc": "Assembles the ONLY material the writer may see for this page: the allowed facts + the hard rules. The cage is the product; the prose is cheap.",
-             "prompts": [_prompt_entry("cage:rules", "Writer cage rules (the instructions every page writer obeys)", CAGE_DEFAULT)]},
+             "desc": "Assembles allowed facts, the structured operating model, editable writer style, and immutable fact/claim rules. Style cannot remove the invariants.",
+             "prompts": [_prompt_entry("cage:style", "Writer style (immutable grounding and license rules are appended in code)", CAGE_DEFAULT)]},
             {"id": "write", "label": "Writer (subagent)", "when": "per-page",
              "cmd": "Claude subagent reads the cage → writes page JSON",
              "desc": "A Claude subagent writes the page inside the cage. Its prompt IS the cage above (facts + rules). It fails closed: no fact → write less."},
             {"id": "accept", "label": "Oracle gate", "when": "per-page",
              "cmd": "engine/tools/generate.py accept <slug> <json>",
-             "desc": "The checker that makes caged generation safe. BLOCKS install unless: every number/proper-noun traces to a fact, no contractor-claims, no superlatives. The writer proposes; the ledger disposes."},
+             "desc": "BLOCKS install unless every number/proper noun traces to a fact and claims match the site operating model. Licensed operators may describe fact-listed work; referral sites may not."},
         ]},
         {"name": "Media", "nodes": [
             {"id": "charts", "label": "Ledger charts", "when": "once",
@@ -97,7 +97,7 @@ def pipeline_data():
             {"id": "photos", "label": "Photo generation", "when": "per-image",
              "cmd": "tools/genimages.py <site>",
              "desc": "Photorealistic equipment/scene photos via Codex, with per-site variation. Equipment ONLY — never a person as staff or a job as ours (16 CFR 465). Lands in _review/.",
-             "prompts": [_prompt_entry("photo:guard", "Photo GUARD (appended to every photo prompt — the honesty rule)", GUARD_DEFAULT)],
+             "prompts": [_prompt_entry("photo:style", "Optional photo art direction; immutable honesty guard is always appended", "")],
              "photoTrades": photo_prompts()},
             {"id": "review", "label": "Review gate", "when": "manual",
              "cmd": "look at sites/<site>/_review/",

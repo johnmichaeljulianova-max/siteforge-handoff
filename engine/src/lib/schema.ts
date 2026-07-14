@@ -9,39 +9,47 @@ const ORG_ID = absUrl('/') + '#business';
 const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
 
 /**
- * Site-wide entity node. Rendered once in BaseLayout.
+ * Site-wide entity node.
  *
- * WHY Organization AND NOT LocalBusiness (local-SEO research, 2026):
- *   - LocalBusiness REQUIRES a PostalAddress. We have no premises — emitting one would be
- *     a false claim, and Google reads JSON-LD literally. It would also make us ineligible
- *     for the rich result anyway (no address).
- *   - The map pack / business panel comes from a Google Business Profile, NOT from this
- *     markup. "LocalBusiness schema to rank locally" is folklore — we're GBP-ineligible by
- *     design, so there is nothing to claim here.
- *   - Organization has NO required properties (address optional), is the honest type for a
- *     referral service, and DOES feed a real feature: the logo/entity in the knowledge
- *     panel, with sameAs disambiguating us. Structured data is ELIGIBILITY, not a boost.
- *
- * OMIT, NEVER NULL: every property is added only when it has a real value. The `description`
- * conveys the referral model up front — Google's "who/how/why" self-assessment rewards
- * making clear who is responsible and why the site exists, so honest disclosure is an
- * E-E-A-T asset, not just legal cover.
+ * A truthful public, customer-facing location may emit the most specific LocalBusiness
+ * subtype. Referral brands and service-area operators without a public street address emit
+ * Organization instead; the engine never invents or exposes an address to chase a rich result.
+ * Google Business Profile eligibility remains a separate real-world-location decision.
  */
-export function organizationSchema(): Record<string, any> {
+export function businessSchema(): Record<string, any> {
+  const model = (business as any).operatingModel ??
+    ((business as any).isReferralService ? 'referral_service' : 'licensed_operator');
+  const address = (business as any).address ?? {};
+  const publicLocation = model !== 'referral_service' && Boolean(address.street) &&
+    (business as any).addressVisibility === 'public' &&
+    (business as any).receivesCustomers === true;
   const node: Record<string, any> = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': publicLocation
+      ? ((business as any).schemaType || (business as any).legalType || 'LocalBusiness')
+      : 'Organization',
     '@id': ORG_ID,
     name: business.name,
     url: absUrl('/'),
     areaServed: { '@type': 'AdministrativeArea', name: niche.areaServed },
   };
-  if (business.disclosure) node.description = business.disclosure;
-  if (business.logo) node.logo = absUrl(business.logo);
-  // contactPoint carries the phone (the tracking number) — the honest place for it, and
-  // only when it exists. No hollow address, no empty hours, no priceRange.
+  if ((business as any).disclosure) node.description = (business as any).disclosure;
+  if ((business as any).logo) node.logo = absUrl((business as any).logo);
+  if (publicLocation) {
+    node.address = {
+      '@type': 'PostalAddress',
+      streetAddress: address.street,
+      addressLocality: address.city,
+      addressRegion: address.state,
+      postalCode: address.zip,
+      addressCountry: address.country || 'US',
+    };
+    const hours = openingHoursSpec();
+    if (hours.length) node.openingHoursSpecification = hours;
+  }
   if (business.phone?.tel) {
-    node.contactPoint = {
+    if (publicLocation) node.telephone = business.phone.tel;
+    else node.contactPoint = {
       '@type': 'ContactPoint',
       telephone: business.phone.tel,
       contactType: 'customer service',
@@ -52,6 +60,8 @@ export function organizationSchema(): Record<string, any> {
   if (business.sameAs?.length) node.sameAs = business.sameAs;
   return node;
 }
+
+export const organizationSchema = businessSchema;
 
 /** Service node for a service or city page. */
 export function serviceSchema(name: string, description: string, path: string): Record<string, any> {

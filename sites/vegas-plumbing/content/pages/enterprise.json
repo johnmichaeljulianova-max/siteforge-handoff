@@ -2,9 +2,9 @@
   "slug": "enterprise",
   "focusKeyword": "plumber enterprise",
   "h1": "Plumber in Enterprise, NV",
-  "heroSub": "Find a licensed plumber in Enterprise for drain cleaning, water heater repair, and emergencies. We are a referral service that connects you to a licensed contractor.",
+  "heroSub": "Find a licensed plumber in Enterprise for drain cleaning, water heater repair, and emergencies. We are a licensed plumbing operator [F-BIZ-LICENSE].",
   "title": "Plumber Enterprise NV | Drains & Water Heaters",
-  "description": "Looking for a plumber in Enterprise, NV? We connect you to a licensed contractor for drain cleaning, water heater repair, and emergency plumbing.",
+  "description": "Looking for a plumber in Enterprise, NV? Our licensed plumbing business serves you [F-BIZ-LICENSE] for drain cleaning, water heater repair, and emergency plumbing.",
   "blocks": [
     {
       "type": "section",
@@ -12,11 +12,11 @@
       "items": [
         {
           "type": "p",
-          "text": "This site is a referral service, not a plumbing company. We hold no licence and own no trucks. When you call, the call routes to a licensed contractor who does the work, and they answer to you [F-PLUMB-02]."
+          "text": "Vegas Plumbing Co is a licensed plumbing operator serving Enterprise [F-BIZ-LICENSE] [F-CITY-05]. We quote and provide the plumbing services described on this page."
         },
         {
           "type": "p",
-          "text": "So we cannot stamp a badge on this page. Instead, here is what actually protects you in Enterprise: in Nevada, any contracting job over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license [F-PLUMB-01]. Ask the plumber for their licence number and check it against the board's public register before work starts."
+          "text": "Our generic licensed status is supported [F-BIZ-LICENSE], and the specific licence details for a job should still be verified. Nevada requires an active Nevada State Contractors Board licence for contracting work over $1,000 in combined labor and materials [F-PLUMB-01]."
         }
       ]
     },
@@ -40,7 +40,7 @@
     },
     {
       "type": "section",
-      "heading": "What a contractor can help with",
+      "heading": "What our plumbing business handles",
       "items": [
         {
           "type": "bullet",
@@ -72,7 +72,7 @@
       "items": [
         {
           "q": "Are you the plumber?",
-          "a": "No. We are a referral service that connects Enterprise homeowners to a licensed contractor. We hold no licence and do no plumbing work ourselves; the contractor who takes the call does the work [F-PLUMB-02]."
+          "a": "Yes. Vegas Plumbing Co is a licensed plumbing operator serving Enterprise [F-BIZ-LICENSE] [F-CITY-05]."
         },
         {
           "q": "My house is fairly new, do I still get plumbing problems?",

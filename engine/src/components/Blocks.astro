@@ -1,5 +1,5 @@
 ---
-import { business, cities, site, niche } from '../lib/site';
+import { business, cities, site, niche, isReferralService } from '../lib/site';
 
 export interface Props { blocks: any[]; self?: string }
 const { blocks, self } = Astro.props;
@@ -134,20 +134,12 @@ function parts(raw: string, self?: string) {
             page is trying to rank for"), and a bare town list has no user value anyway.
             So we DISCARD the dump and render a natural sentence + a real link list.
           */}
-          {/*
-            THE TEMPLATE MUST NOT LIE EITHER.
-            This block used to read "WE SERVE homeowners throughout... to see OUR services...
-            WE REGULARLY WORK ACROSS Clark County". Every one of those is a claim that we
-            are the contractor. We are not — we are a referral service, and the prose
-            oracle cannot see inside an .astro component, so a false claim here would have
-            shipped past every check we built. Grounding has to cover the TEMPLATE, not
-            just the AI's prose.
-          */}
           {areas.map(() => (
             <div>
               <p>
-                This site connects homeowners across {site.serviceAreaLabel} with licensed
-                {' '}{niche.category} contractors. Pick your area:
+                {isReferralService
+                  ? "This site connects homeowners across " + site.serviceAreaLabel + " with " + niche.category + " service providers. Pick your area:"
+                  : "Our licensed " + niche.category + " business serves " + site.serviceAreaLabel + ". Pick your area:"}
               </p>
               <div class="chips" style="margin-top:1rem">
                 {cities.map((c: any) => (
@@ -155,8 +147,9 @@ function parts(raw: string, self?: string) {
                 ))}
               </div>
               <p style="margin-top:1rem">
-                Somewhere else in {niche.region}? Send the form anyway — we'll pass it to a
-                licensed contractor and they'll tell you whether they cover you.
+                {isReferralService
+                  ? "Somewhere else in " + niche.region + "? Send the form and a service provider can confirm coverage."
+                  : "Somewhere else in " + niche.region + "? Send the form and our team can confirm whether we serve your address."}
               </p>
             </div>
           ))}

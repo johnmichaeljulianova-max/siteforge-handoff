@@ -4,7 +4,7 @@ import Seo from '../components/Seo.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { business, brand } from '../lib/site';
-import { organizationSchema } from '../lib/schema';
+import { businessSchema } from '../lib/schema';
 
 export interface Props {
   title: string;
@@ -16,7 +16,7 @@ export interface Props {
 }
 const { title, description, path, jsonLd = [], noindex = false, ogImage } = Astro.props;
 const c = brand.colors;
-const lb = organizationSchema();
+const lb = businessSchema();
 ---
 <html lang="en">
 <head>
@@ -24,7 +24,7 @@ const lb = organizationSchema();
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <Seo title={title} description={description} path={path} jsonLd={jsonLd} noindex={noindex} ogImage={ogImage} />
-  <!-- Site-wide LocalBusiness -->
+  <!-- Site-wide business entity: LocalBusiness only for a truthful public location -->
   <script type="application/ld+json" set:html={JSON.stringify(lb)} />
   <style define:vars={{
     primary: c.primary, 'primary-dark': c.primaryDark, accent: c.accent,

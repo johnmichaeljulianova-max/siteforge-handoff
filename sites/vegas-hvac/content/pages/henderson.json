@@ -2,8 +2,8 @@
   "slug": "henderson",
   "focusKeyword": "ac repair henderson",
   "h1": "AC Repair in Henderson, NV",
-  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Henderson. Free quote, no obligation. This is a referral service — the contractor does the work.",
-  "title": "AC Repair Henderson NV | Free Quote, Licensed Contractor",
+  "heroSub": "Describe the problem and request a free quote from our licensed HVAC business serving Henderson [F-BIZ-LICENSE].",
+  "title": "AC Repair Henderson NV | Licensed HVAC Service",
   "description": "AC repair in Henderson, NV. Two-thirds of Henderson owns, and the systems are hitting the replacement window. How to judge the quote.",
   "blocks": [
     {
@@ -20,7 +20,7 @@
         },
         {
           "type": "p",
-          "text": "With 136,901 housing units [F-HENDERSON-06] all cooling against an average July high of 105°F [F-HVAC-07], Henderson contractors are stretched in summer. Book earlier in the day if you can."
+          "text": "Henderson has 136,901 housing units [F-HENDERSON-06], all cooling against an average July high of 105?F [F-HVAC-07]. That is substantial local cooling demand."
         },
         {
           "type": "figure",
@@ -52,7 +52,7 @@
       "items": [
         {
           "type": "p",
-          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+          "text": "Vegas HVAC Quotes is a licensed HVAC operator [F-BIZ-LICENSE]. Ask us for the licence details that apply to your work."
         },
         {
           "type": "bullet",
@@ -82,7 +82,7 @@
         },
         {
           "q": "Do you service Henderson?",
-          "a": "We connect Henderson homeowners with licensed HVAC contractors covering the valley. We are not the contractor — we pass the job to one, and they quote it."
+          "a": "Yes. Vegas HVAC Quotes is a licensed HVAC operator serving Henderson and the Las Vegas Valley [F-BIZ-LICENSE] [F-CITY-01]."
         }
       ]
     }

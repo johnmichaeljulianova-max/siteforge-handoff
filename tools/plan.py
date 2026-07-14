@@ -26,6 +26,10 @@ Rules (CONTENT_RULES.md §1, PIPELINE.md §1) -- all enforced here, not by good 
 import json, os, re, sys, io
 from collections import defaultdict
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import factory_policy
+
 if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
 
@@ -125,7 +129,7 @@ def build(scout, biz):
         pages.append({"slug": slug, "type": typ, "focusKeyword": kw, "why": why,
                       "factSubjects": ["business", "region", biz["niche"]["plural"]]})
 
-    spec = dict(biz["spec"])
+    spec = factory_policy.normalize_spec(biz["spec"])
     spec["niche"] = biz["niche"]
     spec["services"] = services
     spec["cities"] = [{"name": c.split(",")[0], "slug": slugify(c.split(",")[0]),
@@ -177,7 +181,7 @@ def main():
         json.dump(spec, open(out, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
         print(f"\n  -> {out}")
     # A NO-GO scout must not silently produce a buildable spec.
-    sys.exit(0 if scout["verdict"] == "GO" else 1)
+    sys.exit(0 if scout["verdict"] in ("GO", "GO-EXPERIMENT") else 1)
 
 
 if __name__ == "__main__":

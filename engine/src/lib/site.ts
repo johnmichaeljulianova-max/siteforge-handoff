@@ -7,6 +7,10 @@ export const services = spec.services;
 export const cities = spec.cities;
 /** Trade vocabulary. The engine must never hardcode a niche word — read it from here. */
 export const niche = spec.niche;
+export const operatingModel =
+  (business as any).operatingModel ??
+  ((business as any).isReferralService ? 'referral_service' : 'licensed_operator');
+export const isReferralService = operatingModel === 'referral_service';
 
 /**
  * Per-page hero resolution. `spec.heroImages` maps a page slug (or "_default") to its image;

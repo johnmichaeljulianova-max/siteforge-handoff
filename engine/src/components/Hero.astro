@@ -2,8 +2,9 @@
 import { business, site, niche } from '../lib/site';
 export interface Props { h1: string; sub?: string | null; badges?: string[]; urgent?: boolean; heroImage?: any }
 const { h1, sub, badges = [], urgent = false, heroImage } = Astro.props;
+const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
 // FAIL CLOSED: no verified trust claims -> render no badges at all.
-const list = (badges.length ? badges.filter((b: string) => !/call now/i.test(b)) : site.trustBadges) ?? [];
+const list = ((badges.length ? badges.filter((b: string) => !/call now/i.test(b)) : site.trustBadges) ?? []).map(cite);
 // Hero image comes from the SPEC, not hardcoded. The engine is shared across every trade
 // and metro now — a hardcoded "Las Vegas condenser" would stamp Vegas HVAC onto a Dallas
 // roofing site. Each site supplies its own (per-trade) hero image via spec.heroImage, or none.
@@ -17,10 +18,10 @@ const hero = (heroImage ?? (site as any).heroImage) as { src: string; alt: strin
   <div class="container hero__inner">
     <div>
       {urgent && (
-        <p class="hero__urgent">{(niche as any).urgentLine ?? `An emergency in ${niche.areaServed}? That is not a call that waits.`}</p>
+        <p class="hero__urgent">{cite((niche as any).urgentLine ?? `An emergency in ${niche.areaServed}? That is not a call that waits.`)}</p>
       )}
-      <h1>{h1}</h1>
-      {sub && <p class="hero__sub">{sub}</p>}
+      <h1>{cite(h1)}</h1>
+      {sub && <p class="hero__sub">{cite(sub)}</p>}
       {list.length > 0 && (
         <div class="hero__badges">
           {list.map((b) => (<span>✓ {b}</span>))}

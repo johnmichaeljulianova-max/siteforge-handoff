@@ -2,9 +2,9 @@
   "slug": "index",
   "focusKeyword": "ac repair las vegas",
   "h1": "AC Repair in Las Vegas",
-  "heroSub": "Tell us what your air conditioner is doing. We'll connect you with a licensed Las Vegas HVAC contractor for a free quote. We're a referral service — we don't do the work, they do.",
-  "title": "AC Repair Las Vegas | Free Quote from a Licensed Contractor",
-  "description": "AC repair in Las Vegas. Get connected with a licensed Nevada HVAC contractor for a free, no-obligation quote. Here's what actually breaks, and why.",
+  "heroSub": "Tell us what your air conditioner is doing and request a free quote from our licensed Las Vegas HVAC business [F-BIZ-LICENSE].",
+  "title": "AC Repair Las Vegas | Licensed HVAC Service",
+  "description": "AC repair from our licensed Las Vegas HVAC business [F-BIZ-LICENSE]. Request a free quote and learn what the desert climate does to cooling systems.",
   "blocks": [
     {
       "type": "section",
@@ -52,11 +52,11 @@
     },
     {
       "type": "section",
-      "heading": "How to check the contractor before they start",
+      "heading": "How to verify the licence before work starts",
       "items": [
         {
           "type": "p",
-          "text": "This site holds no contractor's license. We are a referral service — the contractor does the work, and they are the one you should be checking. It takes about a minute, and it is worth doing."
+          "text": "Vegas HVAC Quotes is a licensed Nevada HVAC operator [F-BIZ-LICENSE]. Ask us for the licence details that apply to your work and verify them before service begins."
         },
         {
           "type": "bullet",
@@ -78,11 +78,11 @@
       "items": [
         {
           "type": "p",
-          "text": "The strongest thing we can tell you is when to keep your money. Before you book anyone, check the obvious: is the thermostat actually calling for cool, is the breaker tripped, and is the filter clogged solid? A filter that hasn't been changed through a Vegas summer can choke airflow badly enough to look like a dead system. None of that needs a contractor, and none of it needs us."
+          "text": "Before booking service, check the obvious: is the thermostat calling for cool, is the breaker tripped, and is the filter clogged solid? A filter that has not been changed through a Vegas summer can choke airflow badly enough to look like a dead system. Those checks may avoid an unnecessary service visit."
         },
         {
           "type": "p",
-          "text": "If you've checked those and it's still not cooling — or it's cooling but the bill has quietly doubled — that's when a licensed contractor is worth the call."
+          "text": "If those checks do not restore cooling ? or the system cools while the bill climbs ? contact our licensed HVAC business for a service quote [F-BIZ-LICENSE]."
         },
         {
           "type": "figure",
@@ -100,7 +100,7 @@
       "items": [
         {
           "q": "Are you an HVAC contractor?",
-          "a": "No. Vegas HVAC Quotes is a referral service. We don't hold a Nevada license, we don't employ technicians, and we've never repaired an air conditioner. When you call or submit the form, you're connected with a licensed HVAC contractor in the valley who does the work and gives you the quote."
+          "a": "Yes. Vegas HVAC Quotes is a licensed Nevada HVAC operator [F-BIZ-LICENSE]. When you call or submit the form, our business reviews the problem and provides the service quote."
         },
         {
           "q": "How old does an AC have to be before replacing it makes more sense than repairing it?",
@@ -120,7 +120,7 @@
         },
         {
           "q": "What does the quote cost?",
-          "a": "Nothing, and there's no obligation. You describe the problem, we pass it to a licensed contractor in the Las Vegas Valley, and they quote the work. If you don't like the number, you don't book it."
+          "a": "Nothing, and there's no obligation. Describe the problem and our licensed HVAC business will quote the work [F-BIZ-LICENSE]. If you don't like the number, you don't book it."
         }
       ]
     }

@@ -64,7 +64,9 @@ TRADES = {
 }
 
 MIN_ZIPS = 3        # a single stray zip is not a market
-MIN_VOL  = 300      # below this a one-city site cannot pay for itself at any payout
+# Volume floor. Lower it to reach the LONG TAIL: smaller markets have weaker page-1
+# incumbents, which is exactly where "winnable" lives (env-tunable for a wider hunt).
+MIN_VOL  = int(os.environ.get("CITYHUNT_MINVOL", "300"))
 MIN_PAY  = 15       # a $9 locksmith call is not worth a website
 
 
@@ -137,6 +139,13 @@ def main():
             # provisional EV, before we know if we can rank. Ranks the SERP spend.
             c["prov"] = c["vol"] * CTR * MAP * CALL * BILLABLE * c["pay"]
             live.append(c)
+    # Optional TRADE FILTER: spend the (expensive) winnability scan only on the trades where
+    # winnable actually lives -- fragmented local trades (locksmith, garage door, pest) beat
+    # franchise-owned ones (water damage, hvac). Comma-separated trade slugs.
+    frag = os.environ.get("CITYHUNT_TRADES")
+    if frag:
+        keep = {t.strip().lower() for t in frag.split(",")}
+        live = [c for c in live if c["trade"].lower() in keep]
     live.sort(key=lambda c: -c["prov"])
     print(f"  GATE 2 VOLUME (${BUDGET.spent:.2f}) : {len(live):,} survive >={MIN_VOL}/mo",
           file=sys.stderr)
@@ -168,7 +177,8 @@ def main():
 
     board.sort(key=lambda r: -r["mo"])
     os.makedirs(os.path.join(HERE, "out"), exist_ok=True)
-    json.dump(board, open(os.path.join(HERE, "out", "cityhunt.json"), "w"), indent=1)
+    out_path = os.environ.get("CITYHUNT_OUT") or os.path.join(HERE, "out", "cityhunt.json")
+    json.dump(board, open(out_path, "w"), indent=1)
     print(f"\n  {len(board):,} scored  |  spent ${BUDGET.spent:.2f}  -> scout/out/cityhunt.json",
           file=sys.stderr)
 

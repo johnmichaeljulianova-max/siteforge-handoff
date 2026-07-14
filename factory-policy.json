@@ -1,0 +1,34 @@
+{
+  "$comment": "Portfolio authorization is declared once here. It does not make public claims true; credentials remain evidence-gated per entity and jurisdiction.",
+  "capitalization": {
+    "funded": true,
+    "economicsMode": "advisory",
+    "maxConcurrentBuilds": 1,
+    "maxActiveSites": null,
+    "scoutSpendCapUsd": 0.5,
+    "$comment": "Economics are advisory. The shared-engine assembly/build phase is serialized at 1 to prevent cross-site mixing; generation and research may fan out. The API spend cap remains explicit until deliberately changed.",
+    "maxConcurrentGeneration": null,
+    "maxConcurrentResearch": null
+  },
+  "defaults": {
+    "operatingModel": "licensed_operator",
+    "monetizationModel": "owned_operator",
+    "siteCostMonthly": 60,
+    "minMargin": 2.0
+  },
+  "licenseCoverage": {
+    "status": "declared_by_owner",
+    "states": [
+      "*"
+    ],
+    "niches": [
+      "*"
+    ],
+    "localities": [
+      "*"
+    ],
+    "allowsGenericPublicClaim": true,
+    "declaredAt": "2026-07-12",
+    "$comment": "Owner declares active license coverage for every niche in all 50 states and cities. Exact license numbers can be added per entity when a page needs to publish the number."
+  }
+}

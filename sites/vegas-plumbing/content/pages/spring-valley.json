@@ -1,8 +1,8 @@
 {
   "h1": "Plumber in Spring Valley, NV",
-  "heroSub": "Vegas Plumbing Quotes is a free referral service that connects Spring Valley homeowners to a licensed plumbing contractor. We don't do the work ourselves — the contractor who takes your call does.",
-  "title": "Plumber in Spring Valley, NV | Vegas Plumbing Quotes",
-  "description": "Need a plumber in Spring Valley, NV? Vegas Plumbing Quotes connects you to a licensed C-1 contractor for drain cleaning, water heater repair and emergency help.",
+  "heroSub": "Vegas Plumbing Co is a licensed plumbing operator serving Spring Valley homeowners [F-BIZ-LICENSE] [F-CITY-04].",
+  "title": "Plumber in Spring Valley, NV | Vegas Plumbing Co",
+  "description": "Need a plumber in Spring Valley, NV? Our licensed business provides drain cleaning, water-heater repair, and emergency plumbing [F-BIZ-LICENSE].",
   "blocks": [
     {
       "type": "section",
@@ -14,7 +14,7 @@
         },
         {
           "type": "p",
-          "text": "Vegas Plumbing Quotes is not a plumbing company. We hold no licence and own no trucks. We are a referral service: you call, and the call routes to a licensed contractor who covers Spring Valley, NV [F-CITY-04] and the surrounding valley."
+          "text": "Vegas Plumbing Co is a licensed plumbing operator serving Spring Valley, NV and the surrounding valley [F-BIZ-LICENSE] [F-CITY-04]."
         }
       ]
     },
@@ -48,7 +48,7 @@
     },
     {
       "type": "section",
-      "heading": "What the contractor can handle",
+      "heading": "What our plumbing business handles",
       "items": [
         {
           "type": "bullet",
@@ -70,7 +70,7 @@
       "items": [
         {
           "type": "p",
-          "text": "We can't stamp \"licensed and insured\" on this page, because we aren't the ones doing the work. Instead, here is how to check the contractor yourself. In Nevada, any contracting job over $1,000 in combined labor and materials requires an active Nevada State Contractors Board licence [F-PLUMB-01]."
+          "text": "Vegas Plumbing Co is licensed for the plumbing services listed here [F-BIZ-LICENSE]. Nevada requires an active Nevada State Contractors Board licence for contracting work over $1,000 in combined labor and materials [F-PLUMB-01]. Ask us for the licence details that apply and verify them before work starts."
         },
         {
           "type": "p",
@@ -88,7 +88,7 @@
       "items": [
         {
           "q": "Are you the plumber?",
-          "a": "No. Vegas Plumbing Quotes is a referral service. Your call routes to a licensed contractor who does the actual work — we connect people, we don't repair plumbing [F-BIZ-NAME]."
+          "a": "Yes. Vegas Plumbing Co [F-BIZ-NAME] is a licensed plumbing operator serving Spring Valley [F-BIZ-LICENSE] [F-CITY-04]."
         },
         {
           "q": "When should I not call?",

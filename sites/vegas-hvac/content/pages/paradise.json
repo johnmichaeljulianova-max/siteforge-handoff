@@ -2,9 +2,9 @@
   "slug": "paradise",
   "focusKeyword": "ac repair paradise",
   "h1": "AC Repair in Paradise, NV",
-  "heroSub": "Vegas HVAC Quotes is a website that connects Paradise homeowners with a licensed contractor. It does not do the repair itself. [F-BIZ-NAME]",
+  "heroSub": "Vegas HVAC Quotes [F-BIZ-NAME] is a licensed HVAC operator serving Paradise homeowners [F-BIZ-LICENSE]. Request a service quote.",
   "title": "AC Repair in Paradise, NV | Vegas HVAC Quotes",
-  "description": "Need ac repair in Paradise, NV? Most homes here are rentals, so a broken AC may be your landlord's bill. Learn when to call and how to vet a contractor.",
+  "description": "Need AC repair in Paradise, NV? Our licensed HVAC business serves local homeowners [F-BIZ-LICENSE] and explains the cited Nevada licence rules.",
   "blocks": [
     {
       "type": "section",
@@ -40,15 +40,15 @@
     },
     {
       "type": "section",
-      "heading": "How to check the contractor before they touch your system",
+      "heading": "How to verify the licence before work starts",
       "items": [
         {
           "type": "p",
-          "text": "This site connects you to a contractor; it does not vet your specific job for you. So do this yourself. In Nevada, any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. [F-HVAC-01] Air conditioning and refrigeration work falls under the C-21 license class. [F-HVAC-02]"
+          "text": "Vegas HVAC Quotes is a licensed HVAC operator [F-BIZ-LICENSE]. Nevada requires an active Nevada State Contractors Board licence for contracting work over $1,000 in combined labor and materials [F-HVAC-01], and air conditioning and refrigeration work falls under class C-21 [F-HVAC-02]."
         },
         {
           "type": "p",
-          "text": "Ask the contractor for their C-21 license number and check it against the Board's public register before work starts. [F-HVAC-02] It is worth doing: civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation, and an unlicensed job leaves you with no protection. [F-HVAC-03]"
+          "text": "Ask us for the licence number that applies to your work and check it against the Board's public register before service starts [F-HVAC-02]. Civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation [F-HVAC-03]."
         }
       ]
     },
@@ -62,7 +62,7 @@
         },
         {
           "q": "Does Vegas HVAC Quotes do the repair?",
-          "a": "No. Vegas HVAC Quotes is a website based in Las Vegas, NV that connects you to a licensed contractor. The contractor does the work. [F-BIZ-NAME] [F-BIZ-CITY]"
+          "a": "Yes. Vegas HVAC Quotes is a licensed HVAC operator based in Las Vegas, NV [F-BIZ-LICENSE]. [F-BIZ-NAME] [F-BIZ-CITY]"
         },
         {
           "q": "My system is old. When is it worth replacing?",

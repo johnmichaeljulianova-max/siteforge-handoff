@@ -42,7 +42,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORTFOLIO = os.path.join(ROOT, "portfolio.json")
 FACTS = os.path.join(ROOT, "facts")          # the SHARED, amortised fact store
 
-STAGES = ["QUEUED", "SCOUTED", "PLANNED", "FACTS", "GENERATED", "AUDITED", "SCORED", "READY"]
+STAGES = ["QUEUED", "SCOUTED", "PLANNED", "FACTS", "GENERATED", "AUDITED", "SCORED", "READY", "DEFERRED", "ERROR", "KILLED"]
 
 
 def load():
@@ -97,25 +97,32 @@ def advance(site, p):
 
     if s == "QUEUED":
         if not site.get("serpFile") or not os.path.exists(os.path.join(ROOT, site["serpFile"])):
-            return "blocked: no SERP data (needs a SERP API key)"
+            site["status"] = "DEFERRED"
+            site["reason"] = "NEEDS_DATA: no SERP artifact"
+            return "DEFERRED"
         r = subprocess.run([sys.executable, os.path.join(ROOT, "scout", "site.py"),
                             os.path.join(ROOT, site["serpFile"])],
                            capture_output=True, text=True, cwd=ROOT)
         out = os.path.join(ROOT, "scout", "out",
                            "site-" + slug(site["metro"].split(",")[0] + "-" + site["niche"]) + ".json")
         if not os.path.exists(out):
-            site["status"] = "KILLED"; site["reason"] = "scout produced nothing"
-            return "KILLED"
+            site["status"] = "ERROR"
+            site["reason"] = "Scout process produced no artifact"
+            return "ERROR"
         v = json.load(open(out, encoding="utf-8"))
         site["scout"] = {"verdict": v["verdict"], "ev": [v["evLow"], v["evHigh"]],
-                         "pages": len(v["pages"]), "dropped": len(v["dropped"])}
+                         "pages": len(v["pages"]), "dropped": len(v["dropped"]),
+                         "economicsStatus": v.get("economicsStatus"),
+                         "monetization": v.get("monetization", {})}
         site["cities"] = [{"name": pg["city"].split(",")[0], "state": pg["city"].split(",")[-1].strip()}
                           for pg in v["pages"]]
-        if v["verdict"] != "GO":
-            # FAIL FAST. A market that fails the gates costs us NOTHING downstream --
-            # no fact research, no generation, no domain. This is the whole economics
-            # of doing this a hundred times.
-            site["status"] = "KILLED"; site["reason"] = f"scout NO-GO: {v['why'][:90]}"
+        if not v.get("buildAuthorized", v["verdict"] in ("GO", "GO-EXPERIMENT")):
+            if v["verdict"] in ("NEEDS_DATA", "DEFERRED"):
+                site["status"] = "DEFERRED"
+                site["reason"] = f"scout {v['verdict']}: {v['why'][:120]}"
+                return "DEFERRED"
+            site["status"] = "KILLED"
+            site["reason"] = f"scout hard NO-GO: {v['why'][:120]}"
             return "KILLED"
         site["scoutFile"] = os.path.relpath(out, ROOT)
         site["status"] = "SCOUTED"
@@ -161,10 +168,12 @@ def cmd_status(p):
         print(f"  {s['name']:30s} {s['status']:10s} {sc:8s} "
               f"{str(need) + ' new / ' + str(reuse) + ' reused':>14s}  {note}")
     print("  " + "-" * 84)
-    live = [s for s in p["sites"] if s["status"] not in ("KILLED",)]
+    live = [s for s in p["sites"] if s["status"] not in ("KILLED", "ERROR", "DEFERRED")]
     killed = [s for s in p["sites"] if s["status"] == "KILLED"]
+    deferred = [s for s in p["sites"] if s["status"] == "DEFERRED"]
+    errors = [s for s in p["sites"] if s["status"] == "ERROR"]
     ready = [s for s in p["sites"] if s["status"] == "READY"]
-    print(f"  {len(p['sites'])} sites   {len(live)} live   {len(killed)} killed by the gates   {len(ready)} ready to ship")
+    print(f"  {len(p['sites'])} sites   {len(live)} active   {len(deferred)} deferred   {len(killed)} hard-rejected   {len(errors)} errors   {len(ready)} ready")
     if killed:
         print()
         print("  KILLED BY THE GATES (cost us nothing -- no facts, no generation, no domain):")
@@ -178,7 +187,7 @@ def cmd_work(p):
     all_need = defaultdict(list)
     reused = 0
     for s in p["sites"]:
-        if s["status"] in ("KILLED", "QUEUED"):
+        if s["status"] in ("KILLED", "ERROR", "DEFERRED", "QUEUED"):
             continue
         need, have = missing_facts(s)
         reused += len(have)
@@ -214,7 +223,7 @@ def cmd_work(p):
 def cmd_run(p):
     print("advancing every site as far as it can go without an agent...\n")
     for s in p["sites"]:
-        if s["status"] in ("KILLED", "READY"):
+        if s["status"] in ("KILLED", "ERROR", "DEFERRED", "READY"):
             continue
         before = s["status"]
         msg = advance(s, p)

@@ -22,7 +22,7 @@ carries none of the ban risk that automating the web UI does.
 
 THE COMPLIANCE LINE, ENFORCED IN THE PROMPT (not hoped for afterward)
 --------------------------------------------------------------------
-We are a referral service. We have no technicians, no trucks, no completed jobs. So:
+Generated photos must illustrate the service honestly, regardless of operating model. So:
 
     ALLOWED   generic EQUIPMENT in a real setting -- a condenser beside a house, a
               thermostat on a wall, a clogged filter. These illustrate the TOPIC and
@@ -37,8 +37,7 @@ Every prompt below hard-codes: no people, no logos, no brand names, no text.
 THE REVIEW GATE IS NOT OPTIONAL
 -------------------------------
 Image models are unreliable on technical equipment -- impossible fin geometry, invented
-parts, garbled text. The person most likely to notice is the contractor who buys our
-lead. So every generated image is written to _review/ and NOTHING is wired into a site
+parts, garbled text. The person most likely to notice is a qualified trade professional. So every generated image is written to _review/ and NOTHING is wired into a site
 until a human (or this agent) has actually looked at it and moved it to public/img/.
 
 These images are per-TRADE, not per-site: one HVAC set serves every HVAC site we build.
@@ -50,8 +49,10 @@ from collections import defaultdict
 try:
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     import prompt_store
+    import factory_policy
 except Exception:
     prompt_store = None
+    factory_policy = None
 
 def _prompt(key, default):
     return prompt_store.get(key, default) if prompt_store else default
@@ -89,9 +90,9 @@ MANIFESTS = {
     "hvac": {
         "condenser-hero": ("16:9", "homepage / service hero",
             "A residential outdoor air-conditioning condenser unit on a concrete pad "
-            "beside a single-story stucco house with a tile roof, in a hot sunny desert "
-            "suburb (Las Vegas / Southwest). Xeriscape gravel yard, a few desert plants, "
-            "blue sky. The AC unit is clean and correctly installed with a copper line "
+            "beside an ordinary single-family home in a region-appropriate residential yard. "
+            "Natural seasonal landscaping and weather for the site location. The AC unit is "
+            "clean and correctly installed with a copper line "
             "set entering the wall."),
         "thermostat": ("4:3", "the 'check the thermostat first' section",
             "A modern digital wall thermostat mounted on a clean interior wall, its screen "
@@ -125,7 +126,7 @@ MANIFESTS = {
             "alt": "A residential water heater with copper and PEX supply lines in a home garage.",
             "prompt": "A modern residential tank water heater installed in a clean home garage utility "
             "corner, with neatly run copper and PEX water lines, a temperature-and-pressure relief valve "
-            "and a shutoff valve, in a hot Southwest desert home (Las Vegas). Tidy, correctly installed, an ordinary residential setting."},
+            "and a shutoff valve. Tidy, correctly installed, in an ordinary region-appropriate residential setting."},
         "pipe-scale": {"aspect": "4:3", "slot": "content", "page": "water-heater-repair",
             "heading": "What hard water leaves behind",
             "alt": "A cutaway copper pipe showing thick white calcium scale buildup on the inside wall from hard water.",
@@ -151,13 +152,13 @@ MANIFESTS = {
 # generated manifest is honesty-gated by accept_manifest() -- planner proposes, gate disposes.
 IMAGEPLAN_RULES = """
 =================== IMAGE DIRECTOR — DESIGN THE PHOTO SET ===================
-You are the image director for a local-service LEAD-GENERATION website. Design the set of
-photographs the site needs and WRITE THE PROMPTS an image model will use. You do not generate
-images; you output a JSON manifest.
+You are the image director for a local-service website. Design the set of photographs the
+site needs and WRITE THE PROMPTS an image model will use. You do not generate images; you
+output a JSON manifest.
 
-THE BUSINESS is a REFERRAL service (described below). It is NOT the contractor -- it owns no
-trucks, employs no one, has done no jobs. Photos illustrate the TRADE and the customer's
-PROBLEM, never "our work" or "our people".
+Photos illustrate the TRADE and the customer's PROBLEM. Generated people, branded vehicles,
+staff, and "our work" scenes would fabricate business evidence even for a licensed operator,
+so they are excluded. Real client-supplied project/staff photos use a separate provenance path.
 
 ABSOLUTE HONESTY RULES (an automated gate REJECTS the whole manifest on any violation):
 - EQUIPMENT AND SCENES ONLY. Never a person, worker, technician, crew, customer, or hands.
@@ -224,8 +225,10 @@ def planbrief(site):
     trade = trade_of(spec)
     rules = _prompt("imageplan:rules", IMAGEPLAN_RULES)
     b, n = spec["business"], spec["niche"]
+    model = factory_policy.operating_model(spec) if factory_policy else (
+        "referral_service" if b.get("isReferralService") else "licensed_operator")
     lines = [rules, "",
-             f"BUSINESS: {b['name']} — a referral service for {n['noun']} in {n['areaServed']}.",
+             f"BUSINESS: {b['name']} - operating model {model}; {n['noun']} in {n['areaServed']}.",
              f"TRADE (manifest key): {trade}", "",
              "SERVICES on this site (use these EXACT page slugs for per-service images):"]
     for s in spec["services"]:
@@ -501,7 +504,8 @@ def main():
         # image-dedup). Skipped for illustrations (shared brand art) and with --no-variation.
         if not illos and not novar:
             prompt = f"{prompt} Lighting and framing: {variation(site, name)}."
-        guard = ILLO_GUARD if illos else _prompt("photo:guard", GUARD)
+        extra = _prompt("photo:style", _prompt("photo:guard", ""))
+        guard = ILLO_GUARD if illos else (extra + " " + GUARD).strip()
         png = os.path.join(review, name + ".png")
         print(f"  generating {name}  ({intent}) ...")
         ok, tail = codex(prompt, png, guard=guard)

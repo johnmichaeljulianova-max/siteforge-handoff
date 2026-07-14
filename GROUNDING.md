@@ -87,7 +87,8 @@ Different hallucinations need different detectors. All of these are **code, not 
 These categories are **never produced by the model** — they are rendered from `client-provided` facts or **the block is omitted entirely**:
 
 - ❌ Reviews, testimonials, star ratings, `aggregateRating` schema
-- ❌ Licenses, certifications, insurance status, bonding
+- Generic operator licence status is allowed when the portfolio declaration covers the site's model, niche, and full geography.
+- Exact licence numbers, certifications, insurance status, or bonding require a matching claim-usable registry fact.
 - ❌ Years in business, jobs completed, crew size, "thousands of installs"
 - ❌ Specific prices, quotes, guarantees, warranties
 - ❌ "Our work" photos

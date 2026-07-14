@@ -43,7 +43,8 @@ Niche Hunter output ──▶ site-spec.json ──▶ SiteForge engine ──�
 **The site-spec.json is the contract.** One file fully describes a site. Example fields:
 ```json
 {
-  "business": { "name": "", "phone": "", "email": "", "address": {}, "hours": [], "founded": "", "license": "" },
+  "business": { "name": "", "legalName": "", "operatingModel": "licensed_operator", "phone": {}, "address": {}, "credentials": [] },
+  "monetization": { "model": "owned_operator" },
   "niche": "roofing",
   "primaryCity": "Racine, WI",
   "serviceAreas": ["Racine", "Kenosha", "Mount Pleasant"],

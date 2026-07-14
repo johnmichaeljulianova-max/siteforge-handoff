@@ -4,29 +4,29 @@
   "h1": "About Vegas HVAC Quotes",
   "heroSub": "What this site is, plainly.",
   "title": "About | Vegas HVAC Quotes",
-  "description": "We are a referral service, not an HVAC contractor. Here is exactly what that means, and why we tell you things that lose us the call.",
+  "description": "Vegas HVAC Quotes is a licensed HVAC operator serving Las Vegas, NV [F-BIZ-LICENSE] [F-BIZ-CITY]. See how our claims are grounded.",
   "blocks": [
     {
       "type": "section",
-      "heading": "What we are, and what we are not",
+      "heading": "A licensed HVAC operator",
       "items": [
         {
           "type": "p",
-          "text": "This page is not going to tell you we are the best HVAC company in Las Vegas. We are not an HVAC company at all."
+          "text": "Vegas HVAC Quotes is a licensed HVAC operator serving Las Vegas, NV [F-BIZ-LICENSE] [F-BIZ-CITY]. We do not publish unsupported rankings, awards, or credentials."
         },
         {
           "type": "p",
-          "text": "Vegas HVAC Quotes is a referral service. We hold no Nevada contractor's licence, employ no technicians, own no trucks, and have never repaired an air conditioner. When you call or send the form, the job goes to a licensed HVAC contractor working in the valley. They quote it, and they do the work. That is the whole arrangement, and you should know it before you use the site."
+          "text": "We provide the HVAC services listed on this site and quote the work directly [F-BIZ-LICENSE] [F-SVC-01] [F-SVC-02] [F-SVC-03]."
         },
         {
           "type": "p",
-          "text": "We get paid when a contractor takes the call. So the incentive to overstate things exists, which is exactly why the rest of this site is written the way it is."
+          "text": "The fact ledger supports the business, service, and local claims on every page. Missing details stay unpublished."
         }
       ]
     },
     {
       "type": "section",
-      "heading": "How to check the contractor — not us",
+      "heading": "How to verify Nevada licence requirements",
       "items": [
         {
           "type": "p",
@@ -48,15 +48,15 @@
     },
     {
       "type": "section",
-      "heading": "Why we tell you when not to call",
+      "heading": "Why we tell you when a service call may not be needed",
       "items": [
         {
           "type": "p",
-          "text": "Several pages here tell you to check your breaker and your filter before booking anyone. That advice costs us money — a homeowner who fixes it themselves is a call we do not get paid for."
+          "text": "Several pages tell you to check the breaker and filter before booking service. A simple fix can avoid an unnecessary visit."
         },
         {
           "type": "p",
-          "text": "We do it anyway, because the alternative is being one more site that gets a contractor into your house on a problem that did not need one. The valley runs 78 days a year at or above 100°F [F-HVAC-08]. There is plenty of genuine work here. We do not need to manufacture any."
+          "text": "We publish that advice because it is useful. The valley runs 78 days a year at or above 100?F [F-HVAC-08], so homeowners need clear guidance about genuine cooling problems."
         }
       ]
     }

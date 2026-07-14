@@ -25,8 +25,10 @@ from ledger import load_ledger, USABLE_IN_CLAIMS
 try:
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
     import prompt_store
+    import factory_policy
 except Exception:
     prompt_store = None
+    factory_policy = None
 
 def _prompt(key, default):
     return prompt_store.get(key, default) if prompt_store else default
@@ -81,62 +83,18 @@ def relevant_facts(facts, spec, slug):
     return keep
 
 
-CAGE_RULES = """
-=================== HARD RULES — THE CAGE ===================
-You are writing copy for a local-service website. You may use ONLY the FACTS listed
-below. Nothing else. These rules are absolute:
-
-1. EVERY factual statement you write MUST come from a fact in the FACT LIST, and you
-   MUST tag it with that fact's id, like this:  ...roots cause over half of all sewer
-   blockages [F-PLUMB-015].
-2. DO NOT invent ANYTHING. No street names, no neighborhoods, no subdivisions, no
-   statistics, no prices, no percentages, no years, no company history, no awards.
-   If a detail is not in the FACT LIST, it does not exist. An automated oracle checks
-   every number and every proper noun against the ledger and BLOCKS the build if it
-   finds one that isn't there.
-3. NEVER write any of these — they are legally dangerous and NOT in your fact list:
-   reviews, testimonials, star ratings, "customers say", licenses/certifications not
-   given to you, years in business not given to you, jobs completed, prices, warranty
-   terms, guarantees, "#1", "best in", "award-winning", "top-rated", named staff.
-
-3b. WE ARE NOT THE CONTRACTOR. THIS IS THE RULE THAT MATTERS MOST HERE.
-   This site is a REFERRAL SERVICE. We hold no licence, own no trucks, employ no
-   technicians, and have never repaired an air conditioner. The visitor calls, the call
-   routes to a LICENSED CONTRACTOR who bought the lead, and THEY do the work.
-   So you may NEVER write:
-     "our technicians"     "we'll fix"        "we install"      "we've served"
-     "our trucks"          "we're licensed"   "we're insured"   "call us out"
-     "we repaired"         "our team"         "our crew"        "we arrive"
-   Every "we" on this page refers to a website that CONNECTS people, not one that
-   does HVAC work. Write "the contractor", "a licensed contractor", "they".
-   Service Direct's own ToS forbids "implying we ARE the contractor if we aren't",
-   and the FTC prices a fabricated credential at up to $53,088 per violation, with the
-   liability reaching the SITE BUILDER. This is contractual and statutory, not a style note.
-
-3c. THE TRUST PLAY IS THE OPPOSITE OF A BADGE.
-   Every competitor stamps "Licensed & Insured" on the header. We cannot — and that is an
-   ADVANTAGE, so use it. Instead of CLAIMING credentials, TEACH THE HOMEOWNER TO DEMAND
-   THEM: Nevada law, the licence class, how to check it. Being genuinely useful about
-   Las Vegas air conditioning is more persuasive than a badge anyone can fake, and it is
-   the only trust we are entitled to.
-
-4. FAIL CLOSED. If you don't have a fact to support a section, WRITE LESS. Omission is
-   always safe. A plausible-sounding sentence with no fact behind it is a liability.
-   Do not pad. Do not smooth over gaps.
-5. Write for a homeowner with a problem, not for a search engine. Plain language.
-   Short sentences. No word-count target (Google explicitly says there is none, and
-   padding buries the phone number). Length is an OUTPUT of having something to say.
-6. Use the primary keyword naturally in the H1, the first paragraph, and a subhead or
-   two. Then stop. There is no density target — that is folklore.
-7. The goal is a phone call. Be useful and be honest; that is what makes people call.
-   Telling someone when they DON'T need us is the strongest trust signal we have.
+CAGE_STYLE = """
+=================== EDITABLE WRITER STYLE ===================
+Write for a homeowner with a problem, not for a search engine. Use plain language and
+short sentences. There is no word-count target. Use the primary keyword naturally in
+the H1, first paragraph, and a useful subhead or two, then stop. Be specific and useful.
 
 RETURN STRICT JSON ONLY (no markdown fences):
 {
   "h1": "...",
   "heroSub": "...",
-  "title": "<= 60 chars, front-load service + city. NO superlatives/claims (#1, best, top-rated, award-winning, guaranteed, 5-star, licensed & insured) -- the scorer BLOCKS them.",
-  "description": "110-160 chars (aim ~150). MUST contain the focus keyword phrase verbatim. NO superlatives/claims (same banned list as the title).",
+  "title": "<= 60 chars; front-load service + city; no unsupported superlatives, ratings, guarantees, or credentials.",
+  "description": "110-160 chars; include the focus keyword naturally; no unsupported claims.",
   "blocks": [
     {"type":"section","heading":"...","items":[{"type":"p","text":"... [F-XXX-000]"}]},
     {"type":"section","heading":"...","items":[{"type":"bullet","text":"... [F-XXX-000]"}]},
@@ -144,8 +102,54 @@ RETURN STRICT JSON ONLY (no markdown fences):
      "items":[{"q":"...","a":"... [F-XXX-000]"}]}
   ]
 }
-============================================================
+=============================================================
 """
+
+CAGE_INVARIANTS = """
+=================== IMMUTABLE FACT + CLAIM RULES ===================
+1. Use ONLY the FACT LIST below. Tag every factual statement with its supporting fact id.
+2. Invent nothing: no locations, statistics, prices, dates, history, awards, staff,
+   reviews, ratings, jobs, warranties, guarantees, availability, or credentials.
+3. The owner has declared portfolio-wide licence coverage in factory-policy.json. A
+   generic "licensed" statement is permitted only when the policy covers this site's
+   niche, states, and localities. An exact licence number, certification, insurance, or
+   bond claim requires its own matching fact in the FACT LIST.
+4. Fail closed. If a sentence or section is unsupported, omit it. Never pad.
+5. City pages must use city-specific facts. A page that stays true after swapping the
+   city name is a doorway-page failure and will be blocked.
+====================================================================
+"""
+
+
+def _operating_context(spec):
+    model = factory_policy.operating_model(spec) if factory_policy else (
+        "referral_service" if spec.get("business", {}).get("isReferralService") else "licensed_operator")
+    business = spec.get("business", {})
+    name = business.get("name", "the business")
+    licence_declared = bool(factory_policy and factory_policy.license_declared_for_site(spec))
+    if model == "referral_service":
+        return f"""=================== OPERATING MODEL: REFERRAL SERVICE ===================
+{name} connects visitors with providers and does not perform the listed trade services.
+Never say "our technicians", "we install", "we repair", "we arrive", "we're licensed",
+or "we're insured". Describe the connection accurately. Do not say a referred provider
+is licensed unless a fact explicitly supports it.
+=============================================================================="""
+    if model == "hybrid":
+        return f"""=================== OPERATING MODEL: HYBRID ===================
+{name} may perform fact-listed services directly and refer others. State that boundary
+clearly. First-person work language is allowed only for fact-listed direct services.
+Generic licence status is {"DECLARED FOR THIS COVERAGE" if licence_declared else "NOT DECLARED"}.
+Exact credential details still require their own fact.
+===================================================================="""
+    return f"""=================== OPERATING MODEL: LICENSED OPERATOR ===================
+{name} is the service operator. First-person work language is allowed for services in
+the FACT LIST. Portfolio licence coverage is {"DECLARED FOR THIS SITE" if licence_declared else "NOT DECLARED FOR THIS SITE"}.
+Do not invent an exact licence number, insurance, bond, certification, staff member, job,
+or other detail that is absent from the FACT LIST.
+============================================================================="""
+
+
+CAGE_RULES = CAGE_STYLE
 
 
 def brief(slug):
@@ -173,9 +177,12 @@ def brief(slug):
         out.append(
             f"\nThis page must be about {name} SPECIFICALLY. It must be impossible to swap the town "
             f"name and still have the page be true — that is how we stay out of Google's doorway policy. "
-            f"Lean hard on the {name}-specific facts below (sewer/septic, permits, housing age)."
+            f"Lean hard on the {name}-specific facts below (local conditions, rules, infrastructure, and housing)."
         )
-    out.append(_prompt("cage:rules", CAGE_RULES))
+    style = _prompt("cage:style", CAGE_STYLE)
+    out.append(style)
+    out.append(_operating_context(spec))
+    out.append(CAGE_INVARIANTS)
     out.append(f"=================== FACT LIST ({len(keep)} facts — THIS IS ALL YOU HAVE) ===================")
     by_subject = {}
     for f in keep:
@@ -216,7 +223,8 @@ def accept(slug, jsonfile):
     proper noun must trace to a fact, and it may never claim to be the contractor."""
     facts, spec = load_ledger()
     try:
-        pg = json.load(open(jsonfile, encoding="utf-8"))
+        with open(jsonfile, encoding="utf-8") as fh:
+            pg = json.load(fh)
     except Exception as e:
         return False, f"not valid JSON: {e}"
     for k in ("h1", "heroSub", "title", "description", "blocks"):
@@ -233,32 +241,45 @@ def accept(slug, jsonfile):
     text = "\n".join(x for x in parts if x)
 
     bad_n, bad_p = check_prose(text, facts, spec)
-    # finditer + group(0) so we report the ACTUAL matched phrase. (findall on a pattern with
-    # one capture group returned '' for every no-group branch -- a misleading false hit.) And
-    # the old "we(?:'| a)?re" matched the bare word "were"; require an apostrophe or " are".
-    # The rule is "WE are not the contractor" -- so every branch is anchored to a FIRST-PERSON
-    # subject (we/our/us). A blanket ban on "licensed and insured" also blocked legitimate
-    # copy: describing the LAW ("Nevada requires contractors to be licensed and insured") and
-    # DEBUNKING a competitor's badge ('every rival stamps "Licensed & Insured" -- anyone can
-    # type that'). Those aren't the site claiming the credential; they're the opposite. The
-    # violation is the site asserting it holds the licence or does the work, in first person.
-    _banned_re = re.compile(
+    # First-person performance claims are model-aware.
+    _service_claim_re = re.compile(
         r"\bour (?:technicians?|techs?|crews?|teams?|trucks?|plumbers?|electricians?)\b"
-        r"|\bwe(?:'re| are)\b[^.]{0,20}\b(?:licensed|insured|bonded|certified)\b"
-        r"|\bour (?:company|business|team|crew|shop)\b[^.]{0,20}\b(?:is|are)\b[^.]{0,15}\b(?:licensed|insured|bonded)\b"
         r"|\bwe (?:install|repair|fix|service|replace|arrive|serve)\b"
         r"|\bwe've (?:served|repaired|fixed|installed|serviced)\b"
         r"|\bwe'll (?:fix|install|repair|arrive|be there)\b"
         r"|\bcall us out\b", re.I)
-    banned = [m.group(0) for m in _banned_re.finditer(text)]
+    _credential_claims = {
+        "license": re.compile(r"\b(?:we(?:'re| are)|our (?:company|business|team|crew|shop) (?:is|are))\b[^.]{0,30}\blicen[cs]ed\b", re.I),
+        "insurance": re.compile(r"\b(?:we(?:'re| are)|our (?:company|business|team|crew|shop) (?:is|are))\b[^.]{0,30}\binsured\b", re.I),
+        "bond": re.compile(r"\b(?:we(?:'re| are)|our (?:company|business|team|crew|shop) (?:is|are))\b[^.]{0,30}\bbonded\b", re.I),
+        "certification": re.compile(r"\b(?:we(?:'re| are)|our (?:company|business|team|crew|shop) (?:is|are))\b[^.]{0,30}\bcertified\b", re.I),
+    }
+    model = factory_policy.operating_model(spec) if factory_policy else (
+        "referral_service" if spec.get("business", {}).get("isReferralService") else "licensed_operator")
+    banned = []
+    if model == "referral_service":
+        banned.extend(m.group(0) for m in _service_claim_re.finditer(text))
+    for kind, pattern in _credential_claims.items():
+        hits = [m.group(0) for m in pattern.finditer(text)]
+        if not hits:
+            continue
+        if kind == "license":
+            supported = bool(factory_policy and (
+                factory_policy.license_declared_for_site(spec)
+                or factory_policy.verified_credentials(spec, "license")))
+        else:
+            supported = bool(factory_policy and factory_policy.verified_credentials(spec, kind))
+        if model == "referral_service" or not supported:
+            banned.extend(hits)
     if bad_n or bad_p or banned:
         return False, (f"REJECTED — ungrounded numbers: {bad_n or 'none'}; "
                        f"ungrounded proper nouns: {bad_p or 'none'}; "
-                       f"contractor-claims: {sorted(set(banned)) or 'none'}")
+                       f"operating-model claims: {sorted(set(banned)) or 'none'}")
 
     dst = os.path.join(ROOT, "content", "pages", slug + ".json")
     os.makedirs(os.path.dirname(dst), exist_ok=True)
-    json.dump(pg, open(dst, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    with open(dst, "w", encoding="utf-8") as fh:
+        json.dump(pg, fh, indent=2, ensure_ascii=False)
     return True, f"installed content/pages/{slug}.json ({len(text.split())} words, grounded)"
 
 

@@ -15,7 +15,7 @@ import json, os, sys, io
 # ===========================================================================
 # GATE 1 — BUYER
 # ===========================================================================
-def gate_buyer(niche, city, buyers=None, book=None):
+def gate_buyer(niche, city, buyers=None, book=None, monetization_model="lead_sale"):
     """
     TWO QUESTIONS, AND THEY ARE NOT THE SAME QUESTION.
 
@@ -29,6 +29,10 @@ def gate_buyer(niche, city, buyers=None, book=None):
     guess. A market can absolutely pass this gate and still be UNPRICEABLE -- that is a
     real and useful state, and it means "go ask a rep", not "assume $40".
     """
+    if monetization_model == "owned_operator":
+        return {"pass": True, "priced": False, "payout": None, "notApplicable": True,
+                "why": "Owned operator: calls route to this business, so no external call buyer is required."}
+
     from payouts import load_book, covers, best_buyer, CAN_GATE
 
     book = book if book is not None else load_book()
@@ -42,9 +46,11 @@ def gate_buyer(niche, city, buyers=None, book=None):
 
     # (a) THE GATE — is there anyone to sell to at all?
     if not entries:
+        if monetization_model == "hybrid":
+            return {"pass": True, "payout": None, "priced": False, "notApplicable": True,
+                    "why": "Hybrid operator: no external buyer is configured, so this market is evaluated on direct-service economics."}
         return {"pass": False, "payout": 0, "priced": False, "provenance": None,
-                "why": f"NO BUYER for {niche} in {city}. "
-                       f"Every call we generate earns $0. Nothing else matters."}
+                "why": f"NO BUYER for {niche} in {city}. Lead-sale monetization cannot route this call."}
 
     # (b) THE PRICE — and how much do we actually believe it?
     bid = best_buyer(niche, city, entries, require_gateable=False)
@@ -92,29 +98,31 @@ VISITOR_TO_CALL = (0.10, 0.15)   # Service Direct's own published benchmark
 BILLABLE_RATE   = 0.60           # SD: ~60% of calls are monetizable
 
 
-def gate_valuable(volume, cpc, position, features, payout, build_cost_monthly=25):
+def gate_valuable(volume, cpc, position, features, payout, build_cost_monthly=25,
+                  visitor_to_action=VISITOR_TO_CALL, realization_rate=BILLABLE_RATE,
+                  map_pack_multiplier=LAYOUT_MULT["mapPack"]):
     """Expected monthly revenue, as a RANGE. Gate on the pessimistic end."""
     lo_ctr, hi_ctr = CTR_BANDS.get(position, (0.01, 0.03))
     mult = 1.0
     applied = []
-    if features.get("mapPack"):
-        mult *= LAYOUT_MULT["mapPack"]; applied.append("map pack")
+    if features.get("mapPack") and map_pack_multiplier is not None:
+        mult *= map_pack_multiplier; applied.append("map pack")
     if features.get("aiOverview"):
         mult *= LAYOUT_MULT["aiOverview"]; applied.append("AI Overview")
     if features.get("ads", 0) >= 3:
         mult *= LAYOUT_MULT["adsHeavy"]; applied.append("ads")
 
     def rev(ctr, conv):
-        return volume * ctr * mult * conv * BILLABLE_RATE * payout
+        return volume * ctr * mult * conv * realization_rate * payout
 
-    lo = rev(lo_ctr, VISITOR_TO_CALL[0])
-    hi = rev(hi_ctr, VISITOR_TO_CALL[1])
+    lo = rev(lo_ctr, visitor_to_action[0])
+    hi = rev(hi_ctr, visitor_to_action[1])
     passed = lo >= build_cost_monthly
 
     why = (f"vol {volume}/mo x CTR@#{position} {lo_ctr:.0%}-{hi_ctr:.0%}"
            + (f" x layout {mult:.2f} ({', '.join(applied)})" if applied else "")
-           + f" x call-rate {VISITOR_TO_CALL[0]:.0%}-{VISITOR_TO_CALL[1]:.0%}"
-             f" x billable {BILLABLE_RATE:.0%} x ${payout} "
+           + f" x action-rate {visitor_to_action[0]:.0%}-{visitor_to_action[1]:.0%}"
+             f" x realization {realization_rate:.0%} x USD {payout} "
            + f"=> ${lo:.0f}-${hi:.0f}/mo")
     if not passed:
         why += f".  REJECTED: pessimistic case (${lo:.0f}) does not clear build cost (${build_cost_monthly})."

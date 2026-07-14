@@ -1,6 +1,6 @@
 {
   "h1": "Plumber in Paradise, NV",
-  "heroSub": "Need a plumber in Paradise, NV [F-CITY-03]? Vegas Plumbing Quotes [F-BIZ-NAME] is a referral service — you call, the call routes to a licensed contractor who does the work. Call (000) 000-0000 [F-BIZ-PHONE].",
+  "heroSub": "Need a plumber in Paradise, NV [F-CITY-03]? Vegas Plumbing Co [F-BIZ-NAME] is a referral service — you call, the call routes to a licensed contractor who does the work. Call (000) 000-0000 [F-BIZ-PHONE].",
   "title": "Plumber in Paradise, NV | Drain & Water Heater Help",
   "description": "Searching for a plumber Paradise NV homeowners trust? Learn what breaks in older homes here and how to verify a contractor's Nevada C-1 license.",
   "blocks": [
@@ -68,7 +68,7 @@
         },
         {
           "type": "p",
-          "text": "To be clear: Vegas Plumbing Quotes [F-BIZ-NAME] connects Paradise, NV [F-CITY-03] homeowners with a licensed contractor [F-PLUMB-01]. They hold the license and do the work — this website does not."
+          "text": "To be clear: Vegas Plumbing Co [F-BIZ-NAME] connects Paradise, NV [F-CITY-03] homeowners with a licensed contractor [F-PLUMB-01]. They hold the license and do the work — this website does not."
         }
       ]
     },
@@ -78,7 +78,7 @@
       "items": [
         {
           "q": "Are you the plumber?",
-          "a": "No. Vegas Plumbing Quotes [F-BIZ-NAME] is a referral service that connects Paradise, NV [F-CITY-03] homeowners with a licensed contractor [F-PLUMB-01] who does the actual work."
+          "a": "No. Vegas Plumbing Co [F-BIZ-NAME] is a referral service that connects Paradise, NV [F-CITY-03] homeowners with a licensed contractor [F-PLUMB-01] who does the actual work."
         },
         {
           "q": "How do I know a Paradise plumber is licensed?",

@@ -25,15 +25,12 @@ So there is now ONE canonical engine/ and each site holds ONLY its own data:
       facts/                    the fact ledger for this site
       public/                   per-site assets (images, robots, favicon)
 
-A build ASSEMBLES a throwaway Astro project in sites/<name>/.build/ by laying the site's
-data on top of the shared engine, then runs astro build. .build/ is gitignored — it is a
-build artifact, never edited. Fix a component once in engine/ and every site gets it on
-its next build. That is the whole point.
-
-Concurrency: each site assembles into its OWN .build/, so parallel bulk builds never
-collide (unlike swapping one shared engine project in and out).
+A build temporarily lays one site's data over the shared engine, builds to that site's
+dist directory, and removes the transient data. A cross-process lock serializes this short
+assembly/build phase so parallel generation jobs can never mix two sites' specs or assets.
+Fix a component once in engine/ and every site gets it on its next build.
 """
-import json, os, shutil, subprocess, sys, io
+import contextlib, json, os, shutil, subprocess, sys, io, time
 
 if __name__ == "__main__":
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
@@ -66,7 +63,7 @@ def _clean_engine():
             shutil.rmtree(p)
 
 
-def build_site(site):
+def _build_site_unlocked(site):
     """
     Build IN engine/ (which has the real node_modules — symlinking node_modules breaks
     Vite resolution on Windows). Lay the site's data on top of the shared engine, build to
@@ -125,6 +122,50 @@ def build_site(site):
         return n
     finally:
         _clean_engine()          # always restore engine to a clean source tree
+
+
+@contextlib.contextmanager
+def _assembly_lock():
+    """Cross-process queue for the engine paths shared by every site build."""
+    path = os.path.join(ROOT, ".siteforge-assemble.lock")
+    timeout = float(os.environ.get("SITEFORGE_ASSEMBLE_LOCK_TIMEOUT", "900"))
+    deadline = time.monotonic() + timeout
+    fh = open(path, "a+b")
+    acquired = False
+    try:
+        if os.path.getsize(path) == 0:
+            fh.write(b"0"); fh.flush()
+        fh.seek(0)
+        if os.name == "nt":
+            import msvcrt
+            while not acquired:
+                try:
+                    msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+                    acquired = True
+                except OSError:
+                    if time.monotonic() >= deadline:
+                        raise TimeoutError(f"timed out waiting {timeout:g}s for the SiteForge assembly lock")
+                    time.sleep(0.2)
+        else:
+            import fcntl
+            fcntl.flock(fh.fileno(), fcntl.LOCK_EX)
+            acquired = True
+        yield
+    finally:
+        if acquired:
+            fh.seek(0)
+            if os.name == "nt":
+                import msvcrt
+                msvcrt.locking(fh.fileno(), msvcrt.LK_UNLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(fh.fileno(), fcntl.LOCK_UN)
+        fh.close()
+
+
+def build_site(site):
+    with _assembly_lock():
+        return _build_site_unlocked(site)
 
 
 def main():

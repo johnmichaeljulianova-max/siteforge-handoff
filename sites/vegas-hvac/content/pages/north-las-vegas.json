@@ -2,8 +2,8 @@
   "slug": "north-las-vegas",
   "focusKeyword": "ac repair north las vegas",
   "h1": "AC Repair in North Las Vegas, NV",
-  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering North Las Vegas. Free quote, no obligation. This is a referral service — the contractor does the work.",
-  "title": "AC Repair North Las Vegas NV | Free Quote, Licensed Contractor",
+  "heroSub": "Describe the problem and request a free quote from our licensed HVAC business serving North Las Vegas [F-BIZ-LICENSE].",
+  "title": "AC Repair North Las Vegas NV | Licensed HVAC Service",
   "description": "AC repair in North Las Vegas, NV. Newer homes running first-generation systems. What that means for the quote you get.",
   "blocks": [
     {
@@ -52,7 +52,7 @@
       "items": [
         {
           "type": "p",
-          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+          "text": "Vegas HVAC Quotes is a licensed HVAC operator [F-BIZ-LICENSE]. Ask us for the licence details that apply to your work."
         },
         {
           "type": "bullet",
@@ -82,7 +82,7 @@
         },
         {
           "q": "Are you the contractor?",
-          "a": "No. This is a referral service. We connect you with a licensed HVAC contractor who performs the work."
+          "a": "Yes. Vegas HVAC Quotes is a licensed HVAC operator that performs the work [F-BIZ-LICENSE]."
         }
       ]
     }

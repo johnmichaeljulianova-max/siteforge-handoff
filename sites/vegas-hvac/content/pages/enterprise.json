@@ -2,8 +2,8 @@
   "slug": "enterprise",
   "focusKeyword": "ac repair enterprise",
   "h1": "AC Repair in Enterprise, NV",
-  "heroSub": "Describe the problem and we will connect you with a licensed HVAC contractor covering Enterprise. Free quote, no obligation. This is a referral service — the contractor does the work.",
-  "title": "AC Repair Enterprise NV | Free Quote, Licensed Contractor",
+  "heroSub": "Describe the problem and request a free quote from our licensed HVAC business serving Enterprise [F-BIZ-LICENSE].",
+  "title": "AC Repair Enterprise NV | Licensed HVAC Service",
   "description": "AC repair in Enterprise, NV. The newest housing in the valley — so it is usually a failed part, not a dead machine. Do not get sold a replacement.",
   "blocks": [
     {
@@ -52,7 +52,7 @@
       "items": [
         {
           "type": "p",
-          "text": "This site is a referral service and holds no contractor's licence. The contractor holds it, and they are the one to check."
+          "text": "Vegas HVAC Quotes is a licensed HVAC operator [F-BIZ-LICENSE]. Ask us for the licence details that apply to your work."
         },
         {
           "type": "bullet",
@@ -82,7 +82,7 @@
         },
         {
           "q": "Do you do the repair yourselves?",
-          "a": "No. This is a referral service. We connect you with a licensed HVAC contractor, and they do the work and quote it."
+          "a": "Yes. Vegas HVAC Quotes is a licensed HVAC operator that performs and quotes the work [F-BIZ-LICENSE]."
         }
       ]
     }
