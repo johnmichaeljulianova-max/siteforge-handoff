@@ -177,8 +177,11 @@ def ship(name, dry=False):
         shutil.copytree(fn_src, fn_dst)
         print(f"  attached lead endpoint -> /api/lead")
 
+    # --branch main forces a PRODUCTION deployment (the project's production branch). Without
+    # it, wrangler infers the branch from git and may publish a PREVIEW, leaving the live
+    # <project>.pages.dev + custom domain pointing at an older production build.
     cmd = ["npx", "wrangler", "pages", "deploy", "dist",
-           "--project-name", project, "--commit-dirty=true"]
+           "--project-name", project, "--branch", "main", "--commit-dirty=true"]
     print(f"\n  {'DRY RUN: ' if dry else ''}{' '.join(cmd)}")
     if dry:
         print(f"\n  would deploy  : sites/{name}/dist")
@@ -191,7 +194,9 @@ def ship(name, dry=False):
         print(f"  lead endpoint : POST /api/lead -> Brevo")
         print("\n  DRY RUN — nothing was uploaded.")
         return
-    r = subprocess.run(cmd, cwd=d, text=True)
+    # shell=True: on Windows `npx` is npx.cmd and CreateProcess can't find it without the
+    # shell (same reason assemble.py shells out for the astro build).
+    r = subprocess.run(" ".join(cmd), cwd=d, text=True, shell=True)
     if r.returncode != 0:
         sys.exit("DEPLOY FAILED")
     print(f"\n  LIVE. Now: attach {spec['business']['domain']} in the Cloudflare dashboard,")
