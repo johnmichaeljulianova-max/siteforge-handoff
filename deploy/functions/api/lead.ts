@@ -111,8 +111,16 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   // list for three hours is a lead that already called someone else.
   const results = await Promise.allSettled([
     brevo('/contacts', {
-      email: `${phone.replace(/\D/g, '')}@lead.${env.SITE_NAME}.invalid`, // Brevo requires an email; we usually only have a phone
-      attributes: { FIRSTNAME: name, SMS: phone, SERVICE: service, MESSAGE: message },
+      // Brevo requires an email and REJECTS ".invalid" TLDs, so key the contact off the site's
+      // real domain (a synthetic but valid-format address). SMS must be E.164 or Brevo drops
+      // the whole contact — normalize to +1XXXXXXXXXX.
+      email: `lead-${phone.replace(/\D/g, '')}@${env.SITE_NAME}`,
+      attributes: {
+        FIRSTNAME: name,
+        SMS: '+' + (phone.replace(/\D/g, '').length === 10 ? '1' : '') + phone.replace(/\D/g, ''),
+        SERVICE: service,
+        MESSAGE: message,
+      },
       listIds: [Number(env.BREVO_LIST_ID)],
       updateEnabled: true,
     }),
