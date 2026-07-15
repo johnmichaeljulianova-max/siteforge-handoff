@@ -535,3 +535,60 @@ p { margin: 0 0 1rem; }
 }
 [data-theme="classic"] .btn--call:hover { filter: none; background: var(--accent-dark); }
 [data-theme="classic"] .hero__frame { box-shadow: inset 0 0 0 1px rgba(255,255,255,.18), var(--e3); }
+
+/* ---- LUXURY — dark & elegant: inverts the light surfaces to deep charcoal, keeps the brand
+   accent, lifts numerals to a light gradient. Flips the surface tokens so most of the design
+   system follows automatically; the few hardcoded white surfaces are overridden below. */
+[data-theme="luxury"], [data-theme="luxury"] main {
+  /* define:vars injects these tokens as INLINE styles on <html>, <body> AND <main>. Inline
+     styles beat plain selectors, so the dark flip must (a) be !important — author-important
+     beats inline — and (b) target <main> too, since the content area inherits from <main>. */
+  --bg: #13161b !important; --bg-soft: #191d24 !important; --ink: #eef1f5 !important;
+  --muted: #9aa6b3 !important; --line: #2c333d !important;
+}
+[data-theme="luxury"] {
+  --radius: 14px; --hl: inset 0 1px 0 rgba(255,255,255,.06);
+  --e1: 0 1px 2px rgba(0,0,0,.4); --e2: 0 6px 20px rgba(0,0,0,.45);
+  --e3: 0 12px 34px rgba(0,0,0,.55); --e4: 0 20px 50px rgba(0,0,0,.6);
+}
+[data-theme="luxury"] .card, [data-theme="luxury"] .stat, [data-theme="luxury"] .why,
+[data-theme="luxury"] .faq details, [data-theme="luxury"] .chip, [data-theme="luxury"] .hero__stat,
+[data-theme="luxury"] .quote-form, [data-theme="luxury"] .record {
+  background: linear-gradient(180deg, #1e232b, #171b21);
+  box-shadow: var(--hl), inset 0 0 0 1px rgba(255,255,255,.06), var(--e2);
+}
+[data-theme="luxury"] .card::after {
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 45%, #d9b877));
+}
+/* numerals + gradient-text lift from dark-on-dark to a bright metallic sheen */
+[data-theme="luxury"] .stat__num, [data-theme="luxury"] .hero__stat-num, [data-theme="luxury"] .fact .n {
+  background: linear-gradient(180deg, #ffffff, #c9d2db);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+[data-theme="luxury"] .card p, [data-theme="luxury"] .stat__label, [data-theme="luxury"] .why p { color: var(--muted); }
+/* links default to --primary (a dark brand tone) — lift them off the dark cards/prose */
+[data-theme="luxury"] .card h3, [data-theme="luxury"] .card h3 a { color: var(--ink); }
+[data-theme="luxury"] .card > a:not(.btn), [data-theme="luxury"] .card__link, [data-theme="luxury"] .prose a {
+  color: color-mix(in srgb, var(--accent) 76%, #ffffff);
+}
+[data-theme="luxury"] .btn--outline { color: var(--ink); background: rgba(255,255,255,.04); box-shadow: inset 0 0 0 1px var(--line); }
+[data-theme="luxury"] .btn--outline:hover { background: rgba(255,255,255,.09); box-shadow: inset 0 0 0 1px var(--accent); }
+[data-theme="luxury"] .field input, [data-theme="luxury"] .field select, [data-theme="luxury"] .field textarea {
+  background: #12161c; color: var(--ink);
+  box-shadow: inset 0 2px 5px rgba(0,0,0,.4), inset 0 0 0 1.5px var(--line);
+}
+[data-theme="luxury"] .site-header { background: color-mix(in srgb, #13161b 82%, transparent); }
+[data-theme="luxury"] .figure img { background: #eef1f5; } /* ledger charts read as bright data panels */
+
+/* ---- PLAYFUL — rounded & friendly: pill buttons, round icon blobs, soft big shadows, a wink of
+   tilt on hover. Keeps the trade's colors + fonts; just makes everything approachable. */
+[data-theme="playful"] { --radius: 22px; }
+[data-theme="playful"] .btn, [data-theme="playful"] .chip { border-radius: 999px; }
+[data-theme="playful"] .card { border-radius: 24px;
+  box-shadow: var(--hl), inset 0 0 0 1px color-mix(in srgb, var(--primary) 8%, transparent),
+    0 12px 30px color-mix(in srgb, var(--primary) 15%, transparent); }
+[data-theme="playful"] .card:hover { transform: translateY(-8px) rotate(-.6deg); }
+[data-theme="playful"] .card__icon, [data-theme="playful"] .why__ic, [data-theme="playful"] .card__icon svg { border-radius: 50%; }
+[data-theme="playful"] .hero__stat, [data-theme="playful"] .quote-form { border-radius: 26px; }
+[data-theme="playful"] .field input, [data-theme="playful"] .field select, [data-theme="playful"] .field textarea { border-radius: 16px; }
+[data-theme="playful"] .hero__badges span { border-radius: 999px; }

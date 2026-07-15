@@ -82,14 +82,15 @@ python deploy/deploy.py ship vegas-plumbing             # live to Cloudflare Pag
 
 ## Design themes & customization (new)
 
-The engine now ships **four selectable design styles**, so the generator can produce
+The engine now ships **six selectable design styles**, so the generator can produce
 distinct-looking sites (not just recolored ones). The default is **Signature**; a spec opts
 into another via `brand.theme`, and fine-tunes with `brand.design` knobs. Themes change only
-shape/depth/density (not fonts, colors, or content), so the scorer is unaffected.
+shape/depth/density (and, for Luxury, dark surfaces) — not the trade's fonts or content — so the
+scorer is unaffected.
 
 ```jsonc
 "brand": {
-  "theme": "minimal",            // "minimal" | "bold" | "classic"  (omit = Signature)
+  "theme": "minimal",            // minimal | bold | classic | luxury | playful  (omit = Signature)
   "design": {                     // optional per-site knobs (all optional)
     "radius": "4px",              // corner roundness
     "hero": "flat",               // "flat" | "tilt"
@@ -102,8 +103,10 @@ shape/depth/density (not fonts, colors, or content), so the scorer is unaffected
 - **Minimal** — airy & flat: hairline borders, subtle shadows, straight hero, solid buttons.
 - **Bold** — high-impact: sharp corners, hard offset shadows, thick borders, heavy type.
 - **Classic** — formal: squared corners, restrained shadows, static cards, straight hero.
+- **Luxury** — dark & elegant: deep charcoal surfaces, brand accent, bright metallic numerals.
+- **Playful** — rounded & friendly: pill buttons, round icon blobs, soft big shadows, hover wink.
 
-All four are verified rendering on vegas-plumbing (scorer still PASS). Existing sites stay on
+All six are verified rendering on vegas-plumbing (scorer still PASS). Existing sites stay on
 Signature until a `brand.theme` is added.
 
 ## Notes
