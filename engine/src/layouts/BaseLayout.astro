@@ -31,6 +31,11 @@ const fontHref = f.googleHref ?? kit.googleHref ?? null;
 // Per-trade visual motif (e.g. garage-door → buttons that roll up like doors). Scoped CSS in
 // global.css keys off [data-motif="…"]. Spec override wins; otherwise the kit decides.
 const motif = (brand as any).motif ?? kit.motif ?? undefined;
+// Design THEME — a switchable visual style (corners, shadows, surfaces, type weight) layered on
+// the tokens. Default (unset) = the "editorial" base look. Opt in via spec.brand.theme, e.g.
+// "bold". Scoped CSS in global.css keys off [data-theme="…"]; any theme composes with any
+// palette/font, so one engine produces many distinct styles.
+const theme = (brand as any).theme ?? undefined;
 ---
 <html lang="en">
 <head>
@@ -65,7 +70,7 @@ const motif = (brand as any).motif ?? kit.motif ?? undefined;
     }
   </style>
 </head>
-<body data-motif={motif}>
+<body data-motif={motif} data-theme={theme}>
   <a class="skip-link" href="#main">Skip to content</a>
   <Header />
   {/* Honest trust strip — owned/operator sites only; referral sites must not claim licensed status. */}

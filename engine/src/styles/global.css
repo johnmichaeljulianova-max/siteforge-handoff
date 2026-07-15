@@ -373,6 +373,60 @@ p { margin: 0 0 1rem; }
 .skip-link:focus { left: 0; }
 
 /* ============================================================================
+   THEME: BOLD  —  opt-in via spec brand.theme:"bold"  →  <body data-theme="bold">
+   A neo-brutalist, high-impact style: sharp corners, thick ink borders, HARD offset
+   shadows (no blur), heavier flat type, and solid (non-gradient) buttons that press.
+   Built by re-pointing the shared depth/radius tokens + a handful of surface overrides,
+   so it re-tints to any palette. Fully scoped: the default "editorial" look is untouched.
+   ============================================================================ */
+:root { --shadow-ink: #16202b; }
+/* Re-point the elevation + radius tokens → every raised element turns into a hard-edged block */
+[data-theme="bold"] {
+  --radius: 3px; --hl: none;
+  --e1: 2px 2px 0 var(--shadow-ink);
+  --e2: 4px 4px 0 var(--shadow-ink);
+  --e3: 6px 6px 0 var(--shadow-ink);
+  --e4: 6px 6px 0 var(--shadow-ink);
+}
+/* Type: heavier, tighter, bigger */
+[data-theme="bold"] h1, [data-theme="bold"] h2, [data-theme="bold"] h3, [data-theme="bold"] h4 { font-weight: 700; letter-spacing: -.03em; }
+[data-theme="bold"] h1 { font-size: clamp(2.6rem, 6.2vw, 4.6rem); line-height: .98; }
+/* Eyebrow becomes a solid accent tag */
+[data-theme="bold"] .eyebrow { background: var(--accent); color: #fff; padding: .34rem .7rem; border-radius: 3px; font-weight: 700; letter-spacing: .12em; }
+[data-theme="bold"] .eyebrow::before { display: none; }
+[data-theme="bold"] .section--ink .eyebrow { background: var(--accent); color: #fff; }
+/* Buttons: flat, bordered, hard-shadowed, and they physically press */
+[data-theme="bold"] .btn { border-radius: 3px; font-weight: 700; border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); transition: transform .08s ease, box-shadow .08s ease; }
+[data-theme="bold"] .btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); filter: none; }
+[data-theme="bold"] .btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+[data-theme="bold"] .btn--call { background: var(--accent); color: #fff; }
+[data-theme="bold"] .btn--ghost { background: transparent; color: #fff; border-color: #fff; backdrop-filter: none; box-shadow: 4px 4px 0 rgba(0,0,0,.45); }
+[data-theme="bold"] .btn--ghost:hover { box-shadow: 6px 6px 0 rgba(0,0,0,.45); }
+[data-theme="bold"] .btn--outline, [data-theme="bold"] .btn--outline-ink { background: #fff; color: var(--ink); border-color: var(--ink); }
+/* Surfaces: flat + thick ink border + hard shadow (no gloss gradient) */
+[data-theme="bold"] .card, [data-theme="bold"] .stat, [data-theme="bold"] .why,
+[data-theme="bold"] .faq details, [data-theme="bold"] .chip, [data-theme="bold"] .quote-form {
+  background: var(--bg); border: 2px solid var(--ink); border-radius: 3px; box-shadow: 4px 4px 0 var(--ink);
+}
+[data-theme="bold"] .card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+[data-theme="bold"] .card::after, [data-theme="bold"] .stat::before { display: none; }
+[data-theme="bold"] .figure img { border: 2px solid var(--ink); border-radius: 3px; box-shadow: 4px 4px 0 var(--ink); }
+/* Icon chips: flat solid ink blocks */
+[data-theme="bold"] .card__icon, [data-theme="bold"] .why__ic { background: var(--ink); border-radius: 3px; box-shadow: none; }
+/* Header: solid, heavy underline */
+[data-theme="bold"] .site-header { background: var(--bg); backdrop-filter: none; box-shadow: none; border-bottom: 3px solid var(--ink); }
+/* Hero media: square, thick-bordered, untilted block */
+[data-theme="bold"] .hero__frame { transform: none; border: 3px solid var(--ink); border-radius: 3px; box-shadow: 10px 10px 0 rgba(0,0,0,.5); }
+[data-theme="bold"] .hero__stat { border: 2px solid var(--ink); border-radius: 3px; box-shadow: 5px 5px 0 var(--ink); }
+[data-theme="bold"] .hero__badges span { border-radius: 3px; background: rgba(255,255,255,.14); box-shadow: none; }
+/* Proof strip: a thick accent keel instead of a soft gloss */
+[data-theme="bold"] .proofstrip { box-shadow: inset 0 4px 0 var(--accent); }
+/* Form inputs: flat + bordered */
+[data-theme="bold"] .field input, [data-theme="bold"] .field select, [data-theme="bold"] .field textarea {
+  border-radius: 3px; box-shadow: inset 0 0 0 2px var(--ink); background: var(--bg);
+}
+
+/* ============================================================================
    GARAGE-DOOR MOTIF  —  opt-in via spec brand.motif:"garage-door"
    BaseLayout renders <body data-motif="garage-door">, so this whole block is
    SCOPED by attribute: no other trade/site is touched. Buttons read as segmented
