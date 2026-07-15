@@ -80,6 +80,32 @@ python deploy/deploy.py ship vegas-plumbing --dry-run   # full rehearsal, upload
 python deploy/deploy.py ship vegas-plumbing             # live to Cloudflare Pages
 ```
 
+## Design themes & customization (new)
+
+The engine now ships **four selectable design styles**, so the generator can produce
+distinct-looking sites (not just recolored ones). The default is **Signature**; a spec opts
+into another via `brand.theme`, and fine-tunes with `brand.design` knobs. Themes change only
+shape/depth/density (not fonts, colors, or content), so the scorer is unaffected.
+
+```jsonc
+"brand": {
+  "theme": "minimal",            // "minimal" | "bold" | "classic"  (omit = Signature)
+  "design": {                     // optional per-site knobs (all optional)
+    "radius": "4px",              // corner roundness
+    "hero": "flat",               // "flat" | "tilt"
+    "density": "spacious"         // "compact" | "comfortable" | "spacious"
+  }
+}
+```
+
+- **Signature** — warm editorial: rounded, glossy depth, tilted hero (the current look).
+- **Minimal** — airy & flat: hairline borders, subtle shadows, straight hero, solid buttons.
+- **Bold** — high-impact: sharp corners, hard offset shadows, thick borders, heavy type.
+- **Classic** — formal: squared corners, restrained shadows, static cards, straight hero.
+
+All four are verified rendering on vegas-plumbing (scorer still PASS). Existing sites stay on
+Signature until a `brand.theme` is added.
+
 ## Notes
 
 - All changes are **committed locally** on `premium-redesign`; **nothing pushed or deployed.**

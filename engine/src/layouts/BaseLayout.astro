@@ -36,6 +36,17 @@ const motif = (brand as any).motif ?? kit.motif ?? undefined;
 // "bold". Scoped CSS in global.css keys off [data-theme="…"]; any theme composes with any
 // palette/font, so one engine produces many distinct styles.
 const theme = (brand as any).theme ?? undefined;
+// Fine-grained per-site knobs layered on top of the theme: brand.design = { radius, hero, density }.
+// Each maps to a single design token, injected only when set — themes and Signature are untouched otherwise.
+const design = (brand as any).design ?? null;
+const DENSITY: Record<string, string> = {
+  compact: 'clamp(2rem,4vw,3.5rem)', comfortable: 'clamp(2.75rem,6.5vw,5rem)', spacious: 'clamp(3.25rem,8vw,7rem)',
+};
+const knobs = design ? [
+  design.radius ? `--radius:${design.radius};` : '',
+  design.hero === 'flat' ? '--hero-tilt:none;' : (design.hero === 'tilt' ? '--hero-tilt:rotateY(-11deg) rotateX(4deg);' : ''),
+  (design.density && DENSITY[design.density]) ? `--section-pad:${DENSITY[design.density]};` : '',
+].join('') : '';
 ---
 <html lang="en">
 <head>
@@ -69,6 +80,7 @@ const theme = (brand as any).theme ?? undefined;
       --font-display: var(--font-display); --font-body: var(--font-body); --font-mono: var(--font-mono);
     }
   </style>
+  {knobs && <style set:html={`:root{${knobs}}`} />}
 </head>
 <body data-motif={motif} data-theme={theme}>
   <a class="skip-link" href="#main">Skip to content</a>
