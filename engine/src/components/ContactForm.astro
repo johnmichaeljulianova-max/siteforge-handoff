@@ -45,18 +45,30 @@ import { business, services } from '../lib/site';
 </form>
 
 <style>
-  .quote-form { background:#fff; border:1px solid var(--line); border-radius:14px; padding:1.5rem; }
-  .field { margin-bottom:1rem; }
-  .field label { display:block; font-weight:600; margin-bottom:.35rem; font-size:.95rem; }
+  /* Raised glass panel with inset "pressed" inputs — matches the engine depth system. */
+  .quote-form {
+    position: relative; border: 0; border-radius: 20px; padding: 2rem;
+    background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--primary) 4%, #fff));
+    box-shadow: var(--hl), inset 0 0 0 1px rgba(255,255,255,.7), var(--e4);
+  }
+  .field { margin-bottom:1.1rem; }
+  .field label { display:block; font-weight:600; margin-bottom:.4rem; font-size:.9rem; color: var(--ink); }
   .field input, .field select, .field textarea {
-    width:100%; padding:.7rem .8rem; border:1px solid var(--line); border-radius:8px;
-    font:inherit; color:var(--ink); background:#fff;
+    width:100%; padding:.85rem .95rem; border:0; border-radius:12px; min-height:50px;
+    font:inherit; font-size:1rem; color:var(--ink); background:#fbfdfe;
+    box-shadow: inset 0 2px 5px color-mix(in srgb, var(--shadow) 9%, transparent), inset 0 0 0 1.5px var(--line);
+    transition: box-shadow .15s ease;
   }
+  .field textarea { min-height:auto; }
   .field input:focus, .field select:focus, .field textarea:focus {
-    outline:2px solid var(--primary); outline-offset:1px; border-color:var(--primary);
+    outline:none;
+    box-shadow: inset 0 2px 5px color-mix(in srgb, var(--shadow) 7%, transparent),
+      inset 0 0 0 2px var(--primary), 0 0 0 4px color-mix(in srgb, var(--primary) 12%, transparent);
   }
+  .quote-form .btn--call { width:100%; }
   .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
-  .consent { display:flex; gap:.6rem; align-items:flex-start; margin:1rem 0; font-size:.82rem; color:var(--muted); line-height:1.5; }
+  .consent { display:flex; gap:.6rem; align-items:flex-start; margin:1rem 0 1.2rem; font-size:.78rem; color:var(--muted); line-height:1.5; }
   .consent input { margin-top:.25rem; flex:0 0 auto; }
-  .form-alt { margin:.9rem 0 0; font-size:.95rem; color:var(--muted); }
+  .form-alt { margin:1rem 0 0; font-size:.95rem; color:var(--muted); text-align:center; }
+  .form-alt a { font-family: var(--font-mono, monospace); font-weight:700; }
 </style>

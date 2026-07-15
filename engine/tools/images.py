@@ -54,12 +54,90 @@ from generate import _slugify
 SITE = os.environ.get("SITEFORGE_SITE") or os.path.dirname(HERE)
 OUT = os.path.join(SITE, "public", "img")
 
+# Type stacks. These SVGs are referenced with <img src>, so the page's loaded webfonts
+# (Fraunces/Inter/Space Mono) are NOT available inside them — the renderer resolves against
+# SYSTEM fonts only. So we pick web-safe stacks that ECHO the site's premium type: a serif
+# for titles (reads like the Fraunces display face), a monospace for the "verify-it" data
+# labels (echoes Space Mono), and a system sans for supporting copy. Consistent everywhere.
+F_DISPLAY = "Georgia,'Times New Roman',serif"
+F_MONO = "'Space Mono',ui-monospace,'Cascadia Mono','Courier New',monospace"
+F_BODY = "system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"
+
+# Fallback palette (kept for any caller without a spec). Real colors come from _palette(spec)
+# so every chart re-tints itself to the site's OWN brand instead of hardcoding this navy.
 C = {"ink": "#16202b", "muted": "#5b6a78", "line": "#e2e8f0",
      "bar": "#0b4f6c", "hot": "#e07a3f", "bg": "#ffffff"}
 
 
 def esc(s):
     return (s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))
+
+
+# ---- color helpers: derive gradient stops + tints from the site's brand palette ----
+def _rgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def _hex(t):
+    return "#%02x%02x%02x" % tuple(max(0, min(255, round(v))) for v in t)
+
+
+def _mix(a, b, t):
+    ca, cb = _rgb(a), _rgb(b)
+    return _hex(tuple(ca[i] + (cb[i] - ca[i]) * t for i in range(3)))
+
+
+def _lighten(h, t):
+    return _mix(h, "#ffffff", t)
+
+
+def _palette(spec):
+    c = ((spec or {}).get("brand") or {}).get("colors") or {}
+    return {
+        "ink": c.get("ink", "#16202b"),
+        "muted": c.get("muted", "#5b6a78"),
+        "line": c.get("line", "#e2e8f0"),
+        "bar": c.get("primary", "#0b4f6c"),
+        "barDark": c.get("primaryDark", "#083b52"),
+        "hot": c.get("accent", "#e07a3f"),
+        "hotDark": c.get("accentDark", "#c2632a"),
+        "bg": c.get("bg", "#ffffff"),
+        "soft": c.get("bgSoft", "#f4f8fa"),
+    }
+
+
+def _defs(P):
+    """Shared gradient + soft-shadow defs. Bars get a top-lit vertical sheen (lighter top,
+    brand-dark bottom) so a flat rect reads as a rounded, raised object."""
+    return (
+        "<defs>"
+        f'<linearGradient id="gp" x1="0" y1="0" x2="0" y2="1">'
+        f'<stop offset="0" stop-color="{_lighten(P["bar"], .30)}"/>'
+        f'<stop offset="1" stop-color="{P["barDark"]}"/></linearGradient>'
+        f'<linearGradient id="ga" x1="0" y1="0" x2="0" y2="1">'
+        f'<stop offset="0" stop-color="{_lighten(P["hot"], .24)}"/>'
+        f'<stop offset="1" stop-color="{P["hotDark"]}"/></linearGradient>'
+        '<filter id="sh" x="-10%" y="-20%" width="120%" height="150%">'
+        f'<feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="{P["barDark"]}" flood-opacity="0.30"/>'
+        "</filter></defs>"
+    )
+
+
+def _header(P, title, subtitle_svg, W):
+    """Serif title + accent rule + sans subtitle + hairline — the shared chart masthead."""
+    return [
+        f'<text x="28" y="40" font-family="{F_DISPLAY}" font-size="21" font-weight="600" '
+        f'letter-spacing="-0.3" fill="{P["ink"]}">{esc(title)}</text>',
+        f'<rect x="28" y="50" width="34" height="3" rx="1.5" fill="{P["hot"]}"/>',
+        f'<text x="28" y="74" font-family="{F_BODY}" font-size="13" fill="{P["muted"]}">{subtitle_svg}</text>',
+        f'<line x1="28" y1="90" x2="{W - 28}" y2="90" stroke="{P["line"]}"/>',
+    ]
+
+
+def _source(P, W, H, text):
+    return (f'<text x="28" y="{H - 18}" font-family="{F_MONO}" font-size="10.5" '
+            f'fill="{P["muted"]}" letter-spacing="0.2">{esc(text)}</text>')
 
 
 def housing_age_chart(spec, facts):
@@ -82,12 +160,13 @@ def housing_age_chart(spec, facts):
         return None
     rows.sort(key=lambda r: -r[2])
 
+    P = _palette(spec)
     # W widened + barw trimmed so the longest bar's "NN yrs · built YYYY" label never runs off
     # the right edge (it did at W=720/barw=420 -- Paradise's "built 1987" was clipped).
-    W, rowh, top = 780, 34, 96
-    H = top + rowh * len(rows) + 62
+    W, rowh, top = 780, 38, 112
+    H = top + rowh * len(rows) + 54
     maxage = max(r[2] for r in rows)
-    x0, barw = 175, 360
+    x0, barw, bh = 180, 356, 22
 
     # The chart is shared across trades. The 10-year ENERGY STAR replacement line is an
     # HVAC fact -- it is meaningless on a plumbing (or roofing) site, so it renders ONLY for
@@ -100,69 +179,68 @@ def housing_age_chart(spec, facts):
 
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
          f'role="img" aria-label="Median home age by area in the Las Vegas Valley, from US Census data">',
-         f'<rect width="{W}" height="{H}" fill="{C["bg"]}"/>',
-         f'<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" '
-         f'fill="{C["ink"]}">How old are the homes where you live?</text>',
-         f'<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="{C["muted"]}">'
-         f'{subtitle}</text>',
-         f'<line x1="24" y1="74" x2="{W-24}" y2="74" stroke="{C["line"]}"/>']
+         _defs(P),
+         f'<rect width="{W}" height="{H}" fill="{P["bg"]}"/>']
+    s += _header(P, "How old are the homes where you live?", esc(subtitle), W)
 
     if is_hvac:
         # ENERGY STAR's 10-year line -- the whole point of the chart, for HVAC only.
         x10 = x0 + int(barw * (10 / maxage))
-        s.append(f'<line x1="{x10}" y1="{top-12}" x2="{x10}" y2="{top + rowh*len(rows) - 8}" '
-                 f'stroke="{C["hot"]}" stroke-width="1.5" stroke-dasharray="4 3"/>')
-        s.append(f'<text x="{x10+6}" y="{top-16}" font-family="system-ui,sans-serif" font-size="11" '
-                 f'fill="{C["hot"]}" font-weight="600">10 yrs — consider replacing</text>')
+        s.append(f'<line x1="{x10}" y1="{top-14}" x2="{x10}" y2="{top + rowh*len(rows) - 10}" '
+                 f'stroke="{P["hot"]}" stroke-width="1.5" stroke-dasharray="4 3"/>')
+        s.append(f'<text x="{x10+6}" y="{top-18}" font-family="{F_MONO}" font-size="11" '
+                 f'fill="{P["hot"]}" font-weight="700">10 yrs — consider replacing</text>')
 
     for i, (name, yr, age) in enumerate(rows):
         y = top + i * rowh
-        w = max(3, int(barw * (age / maxage)))
-        s.append(f'<text x="{x0-10}" y="{y+15}" text-anchor="end" font-family="system-ui,sans-serif" '
-                 f'font-size="13" fill="{C["ink"]}">{esc(name)}</text>')
-        s.append(f'<rect x="{x0}" y="{y+3}" width="{w}" height="17" rx="2" fill="{C["bar"]}"/>')
-        s.append(f'<text x="{x0+w+8}" y="{y+16}" font-family="system-ui,sans-serif" font-size="12" '
-                 f'fill="{C["muted"]}">{age} yrs · built {yr}</text>')
+        w = max(6, int(barw * (age / maxage)))
+        # faint full-width track so each bar reads as filling a common scale
+        s.append(f'<rect x="{x0}" y="{y}" width="{barw}" height="{bh}" rx="{bh//2}" fill="{P["soft"]}"/>')
+        s.append(f'<text x="{x0-12}" y="{y+bh-6}" text-anchor="end" font-family="{F_BODY}" '
+                 f'font-size="13" fill="{P["ink"]}">{esc(name)}</text>')
+        s.append(f'<rect x="{x0}" y="{y}" width="{w}" height="{bh}" rx="{bh//2}" fill="url(#gp)" filter="url(#sh)"/>')
+        # top highlight for a rounded, lit surface
+        s.append(f'<rect x="{x0+3}" y="{y+2}" width="{max(2,w-6)}" height="2.5" rx="1.25" '
+                 f'fill="#ffffff" opacity="0.28"/>')
+        s.append(f'<text x="{x0+w+10}" y="{y+bh-6}" font-family="{F_MONO}" font-size="12" '
+                 f'fill="{P["muted"]}">{age} yrs · built {yr}</text>')
 
-    s.append(f'<text x="24" y="{H-20}" font-family="system-ui,sans-serif" font-size="11" '
-             f'fill="{C["muted"]}">Source: U.S. Census Bureau, American Community Survey 2023 '
-             f'5-Year Estimates (table B25035).</text>')
+    s.append(_source(P, W, H, "Source: U.S. Census Bureau, ACS 2023 5-Year Estimates (table B25035)."))
     s.append("</svg>")
     return "\n".join(s)
 
 
-def cooling_load_chart(facts):
+def cooling_load_chart(facts, spec=None):
     """The Las Vegas duty cycle, from NOAA. This is the argument, drawn."""
     hi = next((f for f in facts if f["id"] == "F-HVAC-07"), None)     # 105F July avg high
     days = next((f for f in facts if f["id"] == "F-HVAC-08"), None)   # 78 days at 100F+
     if not (hi and days):
         return None
-    n, H, W = int(days["value"]), 250, 720
-    cols, cell, gap = 26, 18, 4
-    gx, gy = 24, 108
+    P = _palette(spec)
+    n, H, W = int(days["value"]), 258, 720
+    cols, cell, gap = 26, 18, 5
+    gx, gy = 28, 116
 
+    subtitle = (f'Las Vegas averages <tspan font-weight="700" fill="{P["hot"]}">{n} days a year</tspan> '
+                f'at or above 100°F. Average July high: {hi["value"]}°F.')
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
          f'role="img" aria-label="Las Vegas averages 78 days a year at or above 100 degrees Fahrenheit">',
-         f'<rect width="{W}" height="{H}" fill="{C["bg"]}"/>',
-         f'<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" '
-         f'fill="{C["ink"]}">What your air conditioner is up against</text>',
-         f'<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="{C["muted"]}">'
-         f'Las Vegas averages <tspan font-weight="600" fill="{C["hot"]}">{n} days a year</tspan> '
-         f'at or above 100°F. Average July high: {hi["value"]}°F.</text>',
-         f'<text x="24" y="84" font-family="system-ui,sans-serif" font-size="12" fill="{C["muted"]}">'
-         f'Each square is one of those days. A unit here does not have a season — it has a siege.</text>']
+         _defs(P),
+         f'<rect width="{W}" height="{H}" fill="{P["bg"]}"/>']
+    s += _header(P, "What your air conditioner is up against", subtitle, W)
+    s.append(f'<text x="28" y="108" font-family="{F_BODY}" font-size="12" fill="{P["muted"]}">'
+             f'Each square is one of those days. A unit here does not have a season — it has a siege.</text>')
     for i in range(n):
         cx = gx + (i % cols) * (cell + gap)
         cy = gy + (i // cols) * (cell + gap)
-        s.append(f'<rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="3" fill="{C["hot"]}" '
-                 f'opacity="{0.55 + 0.45*(i/n):.2f}"/>')
-    s.append(f'<text x="24" y="{H-14}" font-family="system-ui,sans-serif" font-size="11" '
-             f'fill="{C["muted"]}">Source: NOAA / NCEI 1991–2020 Climate Normals, Las Vegas.</text>')
+        s.append(f'<rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="4" fill="url(#ga)" '
+                 f'opacity="{0.5 + 0.5*(i/n):.2f}"/>')
+    s.append(_source(P, W, H, "Source: NOAA / NCEI 1991–2020 Climate Normals, Las Vegas."))
     s.append("</svg>")
     return "\n".join(s)
 
 
-def water_hardness_chart(facts):
+def water_hardness_chart(facts, spec=None):
     """
     The plumbing analog of the cooling-load chart: the ONE fact that explains why pipes,
     fixtures and water heaters fail early in this valley -- drawn. Las Vegas tap water is
@@ -174,35 +252,42 @@ def water_hardness_chart(facts):
     gr = next((f for f in facts if f["id"] == "F-PLUMB-04"), None)      # 16 grains/gallon
     if not gr:
         return None
+    P = _palette(spec)
     n = int(gr["value"])
-    W, H = 720, 250
-    x0, barw = 210, 430
+    W, H = 720, 258
+    x0, barw, bh = 210, 430, 34
+    subtitle = ('Water hardness, grains per gallon. Las Vegas has the '
+                f'<tspan font-family="{F_BODY}" font-weight="700" fill="{P["hot"]}">'
+                'hardest major supply in the U.S.</tspan>')
     s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
          f'role="img" aria-label="Las Vegas tap water is about {n} grains per gallon, the hardest '
          f'major municipal water supply in the United States">',
-         f'<rect width="{W}" height="{H}" fill="{C["bg"]}"/>',
-         f'<text x="24" y="34" font-family="system-ui,sans-serif" font-size="17" font-weight="600" '
-         f'fill="{C["ink"]}">Why plumbing wears out fast here</text>',
-         f'<text x="24" y="58" font-family="system-ui,sans-serif" font-size="13" fill="{C["muted"]}">'
-         f'Water hardness, grains per gallon. Las Vegas has the '
-         f'<tspan font-weight="600" fill="{C["hot"]}">hardest major supply in the U.S.</tspan></text>',
-         f'<line x1="24" y1="74" x2="{W-24}" y2="74" stroke="{C["line"]}"/>']
-    # Las Vegas bar -- the one cited number, drawn full-width and labelled.
-    y1 = 104
-    s.append(f'<text x="{x0-10}" y="{y1+19}" text-anchor="end" font-family="system-ui,sans-serif" '
-             f'font-size="13" fill="{C["ink"]}">Las Vegas</text>')
-    s.append(f'<rect x="{x0}" y="{y1}" width="{barw}" height="28" rx="3" fill="{C["hot"]}"/>')
-    s.append(f'<text x="{x0+barw-10}" y="{y1+20}" text-anchor="end" font-family="system-ui,sans-serif" '
-             f'font-size="14" font-weight="700" fill="#fff">{n} grains / gallon</text>')
+         _defs(P),
+         f'<rect width="{W}" height="{H}" fill="{P["bg"]}"/>']
+    s += _header(P, "Why plumbing wears out fast here", subtitle, W)
+
+    # Las Vegas bar -- the one cited number, drawn full-width on a track and labelled inside.
+    y1 = 112
+    s.append(f'<rect x="{x0}" y="{y1}" width="{barw}" height="{bh}" rx="{bh//2}" fill="{P["soft"]}"/>')
+    s.append(f'<text x="{x0-12}" y="{y1+bh//2+5}" text-anchor="end" font-family="{F_BODY}" '
+             f'font-size="13" fill="{P["ink"]}">Las Vegas</text>')
+    s.append(f'<rect x="{x0}" y="{y1}" width="{barw}" height="{bh}" rx="{bh//2}" fill="url(#ga)" filter="url(#sh)"/>')
+    s.append(f'<rect x="{x0+4}" y="{y1+3}" width="{barw-8}" height="3" rx="1.5" fill="#ffffff" opacity="0.28"/>')
+    s.append(f'<text x="{x0+barw-14}" y="{y1+bh//2+5}" text-anchor="end" font-family="{F_MONO}" '
+             f'font-size="14.5" font-weight="700" fill="#fff">{n} grains / gallon</text>')
+
     # U.S. average -- NO number (fact only says "more than twice"), so <half width, qualitative.
-    y2 = 150
-    s.append(f'<text x="{x0-10}" y="{y2+18}" text-anchor="end" font-family="system-ui,sans-serif" '
-             f'font-size="13" fill="{C["ink"]}">U.S. average</text>')
-    s.append(f'<rect x="{x0}" y="{y2}" width="{int(barw*0.42)}" height="26" rx="3" fill="{C["bar"]}"/>')
-    s.append(f'<text x="{x0+int(barw*0.42)+10}" y="{y2+18}" font-family="system-ui,sans-serif" '
-             f'font-size="12" fill="{C["muted"]}">less than half as hard</text>')
-    s.append(f'<text x="24" y="{H-16}" font-family="system-ui,sans-serif" font-size="11" '
-             f'fill="{C["muted"]}">Source: Las Vegas Valley Water District — Water Quality Facts.</text>')
+    y2 = y1 + 52
+    usw = int(barw * 0.42)
+    s.append(f'<rect x="{x0}" y="{y2}" width="{barw}" height="{bh-4}" rx="{(bh-4)//2}" fill="{P["soft"]}"/>')
+    s.append(f'<text x="{x0-12}" y="{y2+(bh-4)//2+5}" text-anchor="end" font-family="{F_BODY}" '
+             f'font-size="13" fill="{P["ink"]}">U.S. average</text>')
+    s.append(f'<rect x="{x0}" y="{y2}" width="{usw}" height="{bh-4}" rx="{(bh-4)//2}" fill="url(#gp)" filter="url(#sh)"/>')
+    s.append(f'<rect x="{x0+4}" y="{y2+3}" width="{max(2,usw-8)}" height="2.5" rx="1.25" fill="#ffffff" opacity="0.26"/>')
+    s.append(f'<text x="{x0+usw+12}" y="{y2+(bh-4)//2+5}" font-family="{F_MONO}" '
+             f'font-size="12" fill="{P["muted"]}">less than half as hard</text>')
+
+    s.append(_source(P, W, H, "Source: Las Vegas Valley Water District — Water Quality Facts."))
     s.append("</svg>")
     return "\n".join(s)
 
@@ -215,8 +300,8 @@ def main():
     # site draws cooling-load, a plumbing site draws water-hardness, and both draw housing-age
     # (Census), with no chart ever forced onto a trade whose ledger cannot back it.
     for name, svg in (("housing-age.svg", housing_age_chart(spec, facts)),
-                      ("cooling-load.svg", cooling_load_chart(facts)),
-                      ("water-hardness.svg", water_hardness_chart(facts))):
+                      ("cooling-load.svg", cooling_load_chart(facts, spec)),
+                      ("water-hardness.svg", water_hardness_chart(facts, spec))):
         if not svg:
             print(f"  X {name}: not enough facts — FAIL CLOSED, no image rather than a made-up one")
             continue

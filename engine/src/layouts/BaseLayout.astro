@@ -18,12 +18,26 @@ export interface Props {
 const { title, description, path, jsonLd = [], noindex = false, ogImage } = Astro.props;
 const c = brand.colors;
 const lb = businessSchema();
+
+// Optional premium type layer. A site opts in via spec.brand.fonts; sites that don't keep
+// the system stack (fallback below), so the shared engine upgrades no one against their will.
+const SYS_SANS = "'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif";
+const SYS_MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace";
+const f = ((brand as any).fonts ?? {}) as { display?: string; body?: string; mono?: string; googleHref?: string };
+const fontHref = f.googleHref ?? null;
 ---
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  {fontHref && (
+    <>
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link rel="stylesheet" href={fontHref} />
+    </>
+  )}
   <Seo title={title} description={description} path={path} jsonLd={jsonLd} noindex={noindex} ogImage={ogImage} />
   <!-- Site-wide business entity: LocalBusiness only for a truthful public location -->
   <script type="application/ld+json" set:html={JSON.stringify(lb)} />
@@ -31,12 +45,16 @@ const lb = businessSchema();
     primary: c.primary, 'primary-dark': c.primaryDark, accent: c.accent,
     'accent-dark': c.accentDark, ink: c.ink, muted: c.muted, line: c.line,
     bg: c.bg, 'bg-soft': c.bgSoft,
+    'font-display': f.display ?? SYS_SANS,
+    'font-body': f.body ?? SYS_SANS,
+    'font-mono': f.mono ?? SYS_MONO,
   }}>
     :root {
       --primary: var(--primary); --primary-dark: var(--primary-dark);
       --accent: var(--accent); --accent-dark: var(--accent-dark);
       --ink: var(--ink); --muted: var(--muted); --line: var(--line);
       --bg: var(--bg); --bg-soft: var(--bg-soft);
+      --font-display: var(--font-display); --font-body: var(--font-body); --font-mono: var(--font-mono);
     }
   </style>
 </head>

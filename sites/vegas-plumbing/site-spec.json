@@ -82,7 +82,14 @@
       "bg": "#ffffff",
       "bgSoft": "#f4f8fa"
     },
-    "logo": ""
+    "logo": "",
+    "fonts": {
+      "$comment": "Premium type layer (shared engine reads brand.fonts; sites without it keep the system stack). Display serif = editorial authority for the water-chemistry / licensing copy; mono = the 'verify-it' data voice.",
+      "display": "'Fraunces', Georgia, 'Times New Roman', serif",
+      "body": "'Inter', 'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif",
+      "mono": "'Space Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
+      "googleHref": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;450;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    }
   },
   "usps": [
     "Licensed Nevada plumbing service",
