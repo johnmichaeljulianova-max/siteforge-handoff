@@ -14,7 +14,13 @@ const strip = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '');
 let { title, description, path, noindex = false, ogImage, jsonLd = [] } = Astro.props;
 title = strip(title); description = strip(description);
 const canonical = absUrl(path);
-const image = absUrl(ogImage || site.meta.defaultOgImage);
+// Resolve a REAL image or nothing — never fall through to absUrl(undefined), which used to
+// emit the homepage URL as og:image (a link to HTML, not an image, so social cards had no
+// preview). Emit the image tags only when an actual image resolves.
+const rawImage = (ogImage || (site.meta as any).defaultOgImage) as string | undefined;
+const image = rawImage ? absUrl(rawImage) : null;
+// og:locale must be a real BCP-47-ish value; default to en_US when the spec omits it.
+const locale = (site.meta as any).locale || 'en_US';
 ---
 <title>{title}</title>
 <meta name="description" content={description} />
@@ -27,14 +33,16 @@ const image = absUrl(ogImage || site.meta.defaultOgImage);
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
-<meta property="og:image" content={image} />
-<meta property="og:locale" content={site.meta.locale} />
+<meta property="og:locale" content={locale} />
+{image && <meta property="og:image" content={image} />}
+{image && <meta property="og:image:alt" content={title} />}
 
 <!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-<meta name="twitter:image" content={image} />
+{image && <meta name="twitter:image" content={image} />}
+{image && <meta name="twitter:image:alt" content={title} />}
 
 <!-- Page-specific structured data -->
 {jsonLd.map((obj) => (

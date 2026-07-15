@@ -1,0 +1,17 @@
+{
+  "heading": "By the numbers",
+  "items": [
+    {
+      "value": "1993",
+      "unit": "",
+      "label": "External entrapment protection required (federal law)",
+      "source": "U.S. Consumer Product Safety Commission (Safety Alert Pub. 523)"
+    },
+    {
+      "value": "<1,500",
+      "unit": "cycles/yr",
+      "label": "Residential door cycle rating (ANSI/DASMA)",
+      "source": "ANSI/DASMA 102 (Specifications for Sectional Doors), via Public.Resource.Org"
+    }
+  ]
+}

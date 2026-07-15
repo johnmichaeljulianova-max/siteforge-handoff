@@ -1,0 +1,29 @@
+{
+  "heading": "By the numbers",
+  "items": [
+    {
+      "value": "78",
+      "unit": "days",
+      "label": "Days a year over 100°F",
+      "source": "NOAA NCEI 1991-2020 normals, via Current Results"
+    },
+    {
+      "value": "105",
+      "unit": "°F",
+      "label": "Average daily high in July",
+      "source": "NOAA / National Weather Service Las Vegas — 1991-2020 Climate Normals"
+    },
+    {
+      "value": "$1,000",
+      "unit": "",
+      "label": "Job size that requires a licensed contractor",
+      "source": "Nevada Revised Statutes Chapter 624 (Contractors), NRS 624.020"
+    },
+    {
+      "value": "C-21",
+      "unit": "",
+      "label": "Nevada license class for HVAC work",
+      "source": "Nevada State Contractors Board — license classifications"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+---
+/*
+  STAT STRIP — the site's headline figures, straight from the fact ledger (engine/tools/stats.py).
+  Every number here is a cited fact; the strip renders NOTHING when the ledger tagged none, so it
+  can never manufacture a statistic. Premium by construction: display-font numerals with a brand
+  gradient fill, a mono unit, and the design system's raised-tile depth. The per-tile `title` shows
+  the cited source on hover.
+*/
+import { stats, statHeading } from '../lib/stats';
+---
+{stats.length > 0 && (
+  <section class="section statstrip">
+    <div class="container">
+      <p class="eyebrow">{statHeading}</p>
+      <div class="statstrip__grid">
+        {stats.map((s) => (
+          <div class="stat" title={s.source ? `Source: ${s.source}` : undefined}>
+            <div class="stat__val">
+              <span class="stat__num">{s.value}</span>
+              {s.unit && <span class="stat__unit">{s.unit}</span>}
+            </div>
+            <div class="stat__label">{s.label}</div>
+          </div>
+        ))}
+      </div>
+      <p class="statstrip__src">Every figure here traces to a cited public source.</p>
+    </div>
+  </section>
+)}
+
+<style>
+  .statstrip__grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1.25rem; margin-top: 1.6rem;
+  }
+  .stat {
+    position: relative; border-radius: var(--radius); padding: 1.7rem 1.5rem; overflow: hidden;
+    background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--primary) 4%, #fff));
+    box-shadow: var(--hl), inset 0 0 0 1px color-mix(in srgb, var(--primary) 9%, transparent), var(--e2);
+  }
+  /* left accent keel — echoes the card top-bar + chart accent rule */
+  .stat::before {
+    content: ""; position: absolute; left: 0; top: 1.2rem; bottom: 1.2rem; width: 3px; border-radius: 0 2px 2px 0;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--primary) 60%, white), var(--accent));
+  }
+  .stat__val { display: flex; align-items: baseline; gap: .4rem; }
+  .stat__num {
+    font-family: var(--font-display); font-weight: 600; font-size: clamp(2.1rem, 4vw, 3rem);
+    line-height: 1; letter-spacing: -.03em;
+    background: linear-gradient(170deg, color-mix(in srgb, var(--primary) 72%, white) 0%, var(--primary-dark) 78%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .stat__unit {
+    font-family: var(--font-mono); font-size: .74rem; font-weight: 700; letter-spacing: .04em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .stat__label { margin-top: .55rem; color: var(--muted); font-size: .97rem; line-height: 1.35; }
+  .statstrip__src {
+    margin: 1.3rem 0 0; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .03em;
+    color: var(--muted);
+  }
+</style>

@@ -1,0 +1,77 @@
+---
+/*
+  PROOF STRIP — a premium glossy trust band under the hero. Replaces the old plain star strip.
+  Every point is derived from a GROUNDED spec signal (never asserted blind), and each is gated,
+  so the shared engine stays honest for referral sites and omits anything it can't support:
+    * licensed operator  — from spec.trustBadges (policy-vetted) or a trade+area line
+    * license verifiable  — only if the site actually ships a licence-verification guide page
+    * service area        — the printed areaServed
+    * free quotes         — only if the site's own CTA copy already offers one
+  No numbers are rendered here (the strip carries no count that isn't a ledger fact), so it can
+  never trip the grounding oracle. Renders nothing when no point qualifies.
+*/
+import { site, niche, isReferralService } from '../lib/site';
+const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
+
+const trade = (niche.plural || niche.category || niche.noun || '').toString().trim();
+const area = (niche.areaServed || '').toString().trim();
+const badges: string[] = (site as any).trustBadges || [];
+const licensed = !isReferralService
+  ? (badges.find((b) => /licens/i.test(b)) || (trade && area ? `Licensed ${trade} operator` : ''))
+  : '';
+const guides: any[] = (site as any).guides || [];
+const hasVerify = !isReferralService && guides.some((g) => /verif|licen/i.test(g?.slug || ''));
+const ctaText = [(niche as any).estimateLabel, (site as any).ctaSubline]
+  .filter(Boolean).join(' ').toLowerCase();
+const freeQuote = /free\s+(quote|estimate)/.test(ctaText);
+
+const ICONS: Record<string, string[]> = {
+  shield: ['M12 3l7 4v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V7l7-4Z', 'M9 12l2 2 4-4'],
+  verify: ['M12 2l2.4 1.8 3 .2.9 2.8L20 9.3l-.9 2.9.9 2.9-2.7 1.5-1 2.8-3-.2L12 21l-2.4-1.8-3 .2-1-2.8-2.7-1.5.9-2.9L3 9.3l1.8-2.5.9-2.8 3-.2Z', 'M9 12l2 2 4-4'],
+  pin: ['M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0Z', 'M12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z'],
+  tag: ['M12.6 3H20v7.4L11 19.4a2 2 0 0 1-2.8 0L4.6 15.8a2 2 0 0 1 0-2.8Z', 'M16 7h.01'],
+};
+
+const points: { icon: string; text: string }[] = [];
+if (licensed) points.push({ icon: 'shield', text: cite(licensed) });
+if (hasVerify) points.push({ icon: 'verify', text: 'License you can verify' });
+if (area) points.push({ icon: 'pin', text: `Serving ${cite(area)}` });
+if (freeQuote) points.push({ icon: 'tag', text: 'Free quotes, no obligation' });
+---
+{points.length > 0 && (
+  <div class="proofstrip" role="note" aria-label="Trust signals">
+    <div class="container proofstrip__inner">
+      {points.map((p) => (
+        <span class="proofstrip__item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            {ICONS[p.icon].map((d) => (<path d={d} />))}
+          </svg>
+          <span>{p.text}</span>
+        </span>
+      ))}
+    </div>
+  </div>
+)}
+
+<style>
+  /* Glossy dark band that continues the hero, with a top highlight + inner base shade. */
+  .proofstrip {
+    position: relative; color: #eaf4f8;
+    background: linear-gradient(180deg,
+      color-mix(in srgb, var(--primary-dark) 82%, black), var(--primary-dark));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,.22);
+  }
+  .proofstrip__inner {
+    display: flex; flex-wrap: wrap; gap: .6rem 2.2rem; justify-content: center; align-items: center;
+    padding: .95rem 20px;
+  }
+  .proofstrip__item { display: inline-flex; align-items: center; gap: .55rem; font-size: .95rem; font-weight: 500; position: relative; }
+  .proofstrip__item svg { width: 18px; height: 18px; color: var(--accent); flex: 0 0 auto; }
+  /* hairline separators between points on wider screens; hidden when they wrap on mobile */
+  @media (min-width: 720px) {
+    .proofstrip__item + .proofstrip__item::before {
+      content: ""; position: absolute; left: -1.1rem; top: 50%; transform: translateY(-50%);
+      width: 1px; height: 1.15em; background: rgba(255,255,255,.2);
+    }
+  }
+</style>

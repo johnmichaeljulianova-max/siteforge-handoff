@@ -9,7 +9,8 @@
     "sourceName": "Nevada Revised Statutes Chapter 624 (Contractors), NRS 624.020",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "Nevada: any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. A statutory floor, not a guideline. THIS IS THE LAW ABOUT CONTRACTORS -- it is NOT a statement that this website holds a licence."
+    "note": "Nevada: any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. A statutory floor, not a guideline. THIS IS THE LAW ABOUT CONTRACTORS -- it is NOT a statement that this website holds a licence.",
+    "stat": { "label": "Job size that requires a licensed contractor", "order": 3 }
   },
   {
     "id": "F-HVAC-02",
@@ -21,7 +22,8 @@
     "sourceName": "Nevada State Contractors Board — license classifications",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "The Nevada licence classification for air conditioning and refrigeration work is C-21. A homeowner can ask a contractor for their licence number and check it against the Board's public register."
+    "note": "The Nevada licence classification for air conditioning and refrigeration work is C-21. A homeowner can ask a contractor for their licence number and check it against the Board's public register.",
+    "stat": { "label": "Nevada license class for HVAC work", "order": 4 }
   },
   {
     "id": "F-HVAC-03",
@@ -81,7 +83,8 @@
     "sourceName": "NOAA / National Weather Service Las Vegas — 1991-2020 Climate Normals",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "Average daily high in Las Vegas in July, degrees Fahrenheit. This is the load the equipment is sized against."
+    "note": "Average daily high in Las Vegas in July, degrees Fahrenheit. This is the load the equipment is sized against.",
+    "stat": { "label": "Average daily high in July", "unit": "°F", "order": 2 }
   },
   {
     "id": "F-HVAC-08",
@@ -93,7 +96,8 @@
     "sourceName": "NOAA NCEI 1991-2020 normals, via Current Results",
     "retrieved": "2026-07-12",
     "confidence": "medium",
-    "note": "Las Vegas averages 78 days a year at or above 100F. An air conditioner here does not have a season, it has a siege -- which is why Vegas equipment wears out faster than the same unit installed in a mild climate."
+    "note": "Las Vegas averages 78 days a year at or above 100F. An air conditioner here does not have a season, it has a siege -- which is why Vegas equipment wears out faster than the same unit installed in a mild climate.",
+    "stat": { "label": "Days a year over 100°F", "unit": "days", "order": 1 }
   },
   {
     "id": "F-HVAC-09",

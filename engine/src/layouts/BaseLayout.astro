@@ -4,8 +4,9 @@ import Seo from '../components/Seo.astro';
 import Header from '../components/Header.astro';
 import TrustBar from '../components/TrustBar.astro';
 import Footer from '../components/Footer.astro';
-import { business, brand, isReferralService } from '../lib/site';
+import { business, brand, niche, isReferralService } from '../lib/site';
 import { businessSchema } from '../lib/schema';
+import { styleFor } from '../lib/stylekit';
 
 export interface Props {
   title: string;
@@ -16,20 +17,26 @@ export interface Props {
   ogImage?: string;
 }
 const { title, description, path, jsonLd = [], noindex = false, ogImage } = Astro.props;
-const c = brand.colors;
 const lb = businessSchema();
 
-// Optional premium type layer. A site opts in via spec.brand.fonts; sites that don't keep
-// the system stack (fallback below), so the shared engine upgrades no one against their will.
-const SYS_SANS = "'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif";
-const SYS_MONO = "ui-monospace, 'SF Mono', Menlo, Consolas, monospace";
-const f = ((brand as any).fonts ?? {}) as { display?: string; body?: string; mono?: string; googleHref?: string };
-const fontHref = f.googleHref ?? null;
+// PREMIUM BY DEFAULT. The style kit picks a trade-appropriate premium pairing (+ palette + motif)
+// for EVERY site automatically; a spec overrides any of it (brand.fonts / brand.colors / brand.motif).
+// So a freshly generated site is premium out of the box — no per-site opt-in required.
+const kit = styleFor(niche);
+// Colors: kit palette is the floor; the spec's own brand.colors override it per-key (a spec with a
+// full palette is unchanged; a color-less or partial spec is filled in with premium defaults).
+const c = { ...kit.palette, ...((brand as any).colors ?? {}) };
+const f = (((brand as any).fonts as { display?: string; body?: string; mono?: string; googleHref?: string }) ?? kit);
+const fontHref = f.googleHref ?? kit.googleHref ?? null;
+// Per-trade visual motif (e.g. garage-door → buttons that roll up like doors). Scoped CSS in
+// global.css keys off [data-motif="…"]. Spec override wins; otherwise the kit decides.
+const motif = (brand as any).motif ?? kit.motif ?? undefined;
 ---
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content={c.primary} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   {fontHref && (
     <>
@@ -45,9 +52,9 @@ const fontHref = f.googleHref ?? null;
     primary: c.primary, 'primary-dark': c.primaryDark, accent: c.accent,
     'accent-dark': c.accentDark, ink: c.ink, muted: c.muted, line: c.line,
     bg: c.bg, 'bg-soft': c.bgSoft,
-    'font-display': f.display ?? SYS_SANS,
-    'font-body': f.body ?? SYS_SANS,
-    'font-mono': f.mono ?? SYS_MONO,
+    'font-display': f.display ?? kit.display,
+    'font-body': f.body ?? kit.body,
+    'font-mono': f.mono ?? kit.mono,
   }}>
     :root {
       --primary: var(--primary); --primary-dark: var(--primary-dark);
@@ -58,7 +65,7 @@ const fontHref = f.googleHref ?? null;
     }
   </style>
 </head>
-<body>
+<body data-motif={motif}>
   <a class="skip-link" href="#main">Skip to content</a>
   <Header />
   {/* Honest trust strip — owned/operator sites only; referral sites must not claim licensed status. */}

@@ -89,6 +89,11 @@ def _build_site_unlocked(site):
             if f.endswith(".json"):
                 shutil.copyfile(os.path.join(content_src, f), os.path.join(content_dst, f))
                 n += 1
+        # Ledger-fed headline stats (engine/tools/stats.py) live beside content/pages. Lay it
+        # one level up (src/content/stats.json) where lib/stats.ts globs it. Absent = no strip.
+        stats_src = os.path.join(sdir, "content", "stats.json")
+        if os.path.isfile(stats_src):
+            shutil.copyfile(stats_src, os.path.join(ENGINE, "src", "content", "stats.json"))
         # spec (src/lib/site.ts imports ../../site-spec.json)
         shutil.copyfile(os.path.join(sdir, "site-spec.json"),
                         os.path.join(ENGINE, "site-spec.json"))

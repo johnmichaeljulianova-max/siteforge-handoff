@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
+import StatBlock from '../components/StatBlock.astro';
+import WhyUs from '../components/WhyUs.astro';
 import ContactForm from '../components/ContactForm.astro';
 import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
 import { faqSchema, serviceSchema } from '../lib/schema';
@@ -34,6 +36,12 @@ const hero = heroFor('index');
       </div>
     </div>
   </section>
+
+  <!-- Why-us band — policy-vetted selling points from spec.usps (renders only if present) -->
+  <WhyUs />
+
+  <!-- Headline figures — ledger-fed, fail-closed (renders only if cited facts are tagged) -->
+  <StatBlock />
 
   <Blocks blocks={page.blocks} />
 

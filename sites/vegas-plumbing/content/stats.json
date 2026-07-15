@@ -1,0 +1,29 @@
+{
+  "heading": "By the numbers",
+  "items": [
+    {
+      "value": "16",
+      "unit": "grains/gal",
+      "label": "Water hardness — hardest major U.S. supply",
+      "source": "Las Vegas Valley Water District — Water Quality Facts"
+    },
+    {
+      "value": "C-1",
+      "unit": "",
+      "label": "Nevada license class for plumbing work",
+      "source": "Nevada Administrative Code, NAC 624.190 (Classification C-1)"
+    },
+    {
+      "value": "$1,000",
+      "unit": "",
+      "label": "Job size that requires a licensed contractor",
+      "source": "Nevada Revised Statutes Chapter 624 (Contractors), NRS 624.020"
+    },
+    {
+      "value": "$10,000",
+      "unit": "",
+      "label": "Penalty for unlicensed work in Nevada",
+      "source": "Nevada Revised Statutes, NRS 624.300"
+    }
+  ]
+}

@@ -9,7 +9,8 @@
     "sourceName": "Nevada Revised Statutes Chapter 624 (Contractors), NRS 624.020",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "Nevada: any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. A statutory floor, not a guideline. THIS IS THE LAW ABOUT CONTRACTORS -- it is NOT a statement that this website holds a licence."
+    "note": "Nevada: any contracting work over $1,000 in combined labor and materials requires an active Nevada State Contractors Board license. A statutory floor, not a guideline. THIS IS THE LAW ABOUT CONTRACTORS -- it is NOT a statement that this website holds a licence.",
+    "stat": { "label": "Job size that requires a licensed contractor", "order": 3 }
   },
   {
     "id": "F-PLUMB-02",
@@ -21,7 +22,8 @@
     "sourceName": "Nevada Administrative Code, NAC 624.190 (Classification C-1)",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "The Nevada licence classification for plumbing and heating work is C-1 (plumbing itself is subclass C-1d). A homeowner can ask a contractor for their licence number and check it against the Nevada State Contractors Board's public register."
+    "note": "The Nevada licence classification for plumbing and heating work is C-1 (plumbing itself is subclass C-1d). A homeowner can ask a contractor for their licence number and check it against the Nevada State Contractors Board's public register.",
+    "stat": { "label": "Nevada license class for plumbing work", "order": 2 }
   },
   {
     "id": "F-PLUMB-03",
@@ -33,7 +35,8 @@
     "sourceName": "Nevada Revised Statutes, NRS 624.300",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "Civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation. A first offence is a misdemeanour."
+    "note": "Civil penalties for unlicensed contracting in Nevada run up to $10,000 per violation. A first offence is a misdemeanour.",
+    "stat": { "label": "Penalty for unlicensed work in Nevada", "order": 4 }
   },
   {
     "id": "F-PLUMB-04",
@@ -45,7 +48,8 @@
     "sourceName": "Las Vegas Valley Water District — Water Quality Facts",
     "retrieved": "2026-07-12",
     "confidence": "high",
-    "note": "Las Vegas tap water is about 16 grains per gallon (roughly 278 ppm) -- the hardest major municipal water supply in the United States, more than twice the national average. This is the single biggest driver of plumbing wear in the valley."
+    "note": "Las Vegas tap water is about 16 grains per gallon (roughly 278 ppm) -- the hardest major municipal water supply in the United States, more than twice the national average. This is the single biggest driver of plumbing wear in the valley.",
+    "stat": { "label": "Water hardness — hardest major U.S. supply", "unit": "grains/gal", "order": 1 }
   },
   {
     "id": "F-PLUMB-05",

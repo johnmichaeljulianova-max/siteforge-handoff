@@ -1,7 +1,13 @@
 ---
 import { business, site, niche } from '../lib/site';
+import { stats } from '../lib/stats';
+import ProofStrip from './ProofStrip.astro';
 export interface Props { h1: string; sub?: string | null; badges?: string[]; urgent?: boolean; heroImage?: any }
 const { h1, sub, badges = [], urgent = false, heroImage } = Astro.props;
+// Floating hero stat card — the site's single headline figure (same ledger-fed, fail-closed
+// data as the stat strip). Renders only when a stat exists AND a hero image is present.
+const topStat = stats[0] ?? null;
+const heroStatLabel = topStat ? (topStat.label.split('—')[0].trim() || topStat.label) : '';
 const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
 // FAIL CLOSED: no verified trust claims -> render no badges at all.
 const list = ((badges.length ? badges.filter((b: string) => !/call now/i.test(b)) : site.trustBadges) ?? []).map(cite);
@@ -42,24 +48,29 @@ const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent("Hi, I'd l
     </div>
     {hero && (
       <div class="hero__media">
-        {/* The hero is display:none on mobile (<=720px), but an <img src> still downloads.
-            A <picture> with an empty mobile source skips that ~60KB fetch on phones (where
-            most local traffic + LCP measurement is) while desktop keeps the real image. */}
-        <picture>
-          <source media="(max-width: 720px)"
-                  srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" />
-          <img class="hero__chart" src={hero.src} width={hero.width ?? 1600} height={hero.height ?? 900}
-               alt={hero.alt} fetchpriority="high" decoding="async" />
-        </picture>
+        <div class="hero__frame">
+          {/* The hero is display:none on mobile (<=720px), but an <img src> still downloads.
+              A <picture> with an empty mobile source skips that ~60KB fetch on phones (where
+              most local traffic + LCP measurement is) while desktop keeps the real image. */}
+          <picture>
+            <source media="(max-width: 720px)"
+                    srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" />
+            <img src={hero.src} width={hero.width ?? 1600} height={hero.height ?? 900}
+                 alt={hero.alt} fetchpriority="high" decoding="async" />
+          </picture>
+        </div>
+        {topStat && (
+          <div class="hero__stat">
+            <div class="hero__stat-num"><span>{topStat.value}</span>{topStat.unit && (
+              <span class="hero__stat-unit">{topStat.unit}</span>
+            )}</div>
+            <div class="hero__stat-label">{heroStatLabel}</div>
+          </div>
+        )}
       </div>
     )}
   </div>
 </section>
 
-{site.trustBadges.length > 0 && (
-<div class="trustbar">
-  <div class="container trustbar__inner">
-    {site.trustBadges.map((b: string) => (<span class="trustbar__item">★ {b}</span>))}
-  </div>
-</div>
-)}
+<!-- Premium proof band (grounded signals only) — replaces the old plain star strip. -->
+<ProofStrip />

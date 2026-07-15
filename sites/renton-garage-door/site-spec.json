@@ -87,6 +87,7 @@
     },
     "logo": ""
   },
+  "$comment_style": "Premium type + motif come from the shared engine style kit (stylekit.ts): garage-door → technical grotesque (Space Grotesk) AND the 'garage-door' motif (buttons roll up like doors) automatically. Add brand.fonts/brand.motif here only to override.",
   "usps": [
     "Local Renton & South King County garage-door service",
     "Free quote, no obligation",

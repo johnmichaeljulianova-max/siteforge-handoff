@@ -10,6 +10,7 @@
     "retrieved": "2026-07-14",
     "confidence": "high",
     "note": "Federal law requires automatic garage door openers to reverse. Every automatic residential opener manufactured or imported for U.S. sale after January 1, 1991 must have an automatic reversing system, and after 1993 must also have a secondary external entrapment-protection device (photoelectric 'electric eye', door-edge sensor, or equivalent). If an electric eye is used it should be mounted 4 to 6 inches above the floor. This traces to the Consumer Product Safety Improvement Act of 1990 and the UL 325 standard.",
+    "stat": { "label": "External entrapment protection required (federal law)", "order": 1 },
     "quote": "CPSC requires that all garage door openers manufactured or imported for sale in the United States after January 1, 1991 have reversing systems. A requirement for external entrapment protection system was added in 1993. This system can be an electric eye, a door edge sensor, or any other device that provides equivalent protection. If an electric eye is used, it should be installed at a height of 4 to 6 inches above the floor."
   },
   {
@@ -88,6 +89,7 @@
     "retrieved": "2026-07-14",
     "confidence": "high",
     "note": "The American National Standard ANSI/DASMA 102 defines one door 'cycle' as moving the door from fully closed to fully open and back to closed. It defines a residential sectional door as one normally expected to be operated less than 1,500 cycles per year (commercial doors, less than 5,000). This is the authoritative basis for talking about door and spring cycle life and expected usage.",
+    "stat": { "label": "Residential door cycle rating (ANSI/DASMA)", "unit": "cycles/yr", "display": "<1,500", "order": 2 },
     "quote": "One cycle of a door is complete when it is moved from the closed position to the fully open position and returned to the closed position. ... A sectional door which is intended for use in a residential garage, and normally expected to be operated less than 1,500 cycles per year."
   },
   {

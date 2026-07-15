@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/Hero.astro';
 import Blocks from '../components/Blocks.astro';
+import StatBlock from '../components/StatBlock.astro';
+import WhyUs from '../components/WhyUs.astro';
 import ContactForm from '../components/ContactForm.astro';
 import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
 import { faqSchema, serviceSchema, breadcrumbSchema } from '../lib/schema';
@@ -34,6 +36,9 @@ const pageType = page.type
 // or service page, not /contact — sending the CTA one click away is measurable drop-off,
 // and CONVERSION_MODEL says the short form "must exist on EVERY page". about stays clean.
 const showForm = pageType !== 'about';
+// Trust reinforcements (why-us + ledger stat strip) on content pages — proof before the ask.
+// Skipped on the thin utility pages (about/contact) to keep those focused.
+const showTrust = pageType !== 'about' && pageType !== 'contact';
 
 const faqBlock = page.blocks.find((b: any) => b.type === 'faq' && b.items?.length);
 const jsonLd: any[] = [
@@ -61,6 +66,13 @@ const hero = heroFor(page.slug);
   </div>
 
   <Blocks blocks={page.blocks} self={page.slug} />
+
+  {showTrust && (
+    <>
+      <WhyUs />
+      <StatBlock />
+    </>
+  )}
 
   {showForm && (
     <section id="lead-form" class="section section--soft">

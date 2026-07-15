@@ -1,0 +1,70 @@
+---
+/*
+  WHY-US band — the site's selling points, straight from spec.usps (already policy-vetted, so
+  no new claims are minted here). Renders nothing when a spec has no USPs. Each point gets a
+  keyword-matched icon in an accent chip; the copy is the USP verbatim (fact tags stripped).
+  Portable: every trade has USPs, so this lights up on every site with no per-site work.
+*/
+import { site } from '../lib/site';
+const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
+const usps: string[] = ((site as any).usps ?? []).map(cite).filter(Boolean);
+
+// Icon set — simple 24x24 stroke paths, same visual language as the hero/trust icons.
+const ICONS: Record<string, string[]> = {
+  shield: ['M12 3l7 4v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V7l7-4Z', 'M9 12l2 2 4-4'],
+  pin: ['M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0Z', 'M12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z'],
+  clock: ['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z', 'M12 7.5v5l3 2'],
+  tag: ['M12.6 3H20v7.4L11 19.4a2 2 0 0 1-2.8 0L4.6 15.8a2 2 0 0 1 0-2.8Z', 'M16 7h.01'],
+  tools: ['M14.5 5.5a3.5 3.5 0 0 1 4.9 4.2l-8 8-3.6.7.7-3.6 8-8Z', 'M13 7l4 4'],
+  check: ['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z', 'M8.5 12l2.4 2.4L15.5 9'],
+};
+function pick(u: string): string {
+  const s = u.toLowerCase();
+  if (/licen|certif|insur|bond/.test(s)) return 'shield';
+  if (/same.?day|emergency|24|hour|fast|urgent|quick/.test(s)) return 'clock';
+  if (/free|quote|estimate|no obligation|no.?pressure|no cost/.test(s)) return 'tag';
+  if (/serv|area|local|valley|county|nearby|region|serving/.test(s)) return 'pin';
+  if (/spring|opener|repair|install|track|broken|fix|part/.test(s)) return 'tools';
+  return 'check';
+}
+const items = usps.map((u) => ({ text: u, icon: pick(u) }));
+---
+{items.length > 0 && (
+  <section class="section whyus">
+    <div class="container">
+      <p class="eyebrow">Why homeowners choose us</p>
+      <div class="whyus__grid">
+        {items.map((it) => (
+          <div class="why">
+            <span class="why__ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                {ICONS[it.icon].map((d) => (<path d={d} />))}
+              </svg>
+            </span>
+            <p class="why__t">{it.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .whyus__grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem; margin-top: 1.6rem;
+  }
+  .why {
+    display: flex; align-items: center; gap: 1rem; border-radius: var(--radius); padding: 1.2rem 1.35rem;
+    background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--primary) 4%, #fff));
+    box-shadow: var(--hl), inset 0 0 0 1px color-mix(in srgb, var(--primary) 9%, transparent), var(--e1);
+  }
+  .why__ic {
+    flex: 0 0 auto; width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; color: #fff;
+    background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 78%, white), var(--accent) 55%, var(--accent-dark));
+    box-shadow: inset 0 1.5px 1px rgba(255,255,255,.5), inset 0 -4px 8px color-mix(in srgb, var(--accent-dark) 45%, transparent),
+      0 8px 16px color-mix(in srgb, var(--accent) 38%, transparent);
+  }
+  .why__ic svg { width: 24px; height: 24px; filter: drop-shadow(0 1px 1px rgba(0,0,0,.2)); }
+  .why__t { margin: 0; font-weight: 600; color: var(--ink); font-size: 1.02rem; line-height: 1.3; }
+</style>
