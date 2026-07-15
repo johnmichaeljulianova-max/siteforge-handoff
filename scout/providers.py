@@ -212,6 +212,35 @@ class DataForSEO:
                                "cache an empty result that would read as zero demand.")
         return _cache_put("volume", ck, out)["data"]
 
+    # ---- what people ACTUALLY type, instead of what we guessed they type ----
+    # Seeding a hunt with hand-written keywords measures our imagination, not the market:
+    # pick the wrong phrasing and every market reads as dead. This asks Google Ads for the
+    # real related-keyword set (with volumes) so the keyword list is discovered, not
+    # invented. Same $0.09/call as search_volume, and it returns hundreds of keywords.
+    def ideas(self, seeds, location, limit=700):
+        ck = f"ideas:{','.join(sorted(seeds))}:{location}"
+        hit = _cache_get("volume", ck)
+        if hit:
+            return hit["data"]
+        res = self._post_all("/keywords_data/google_ads/keywords_for_keywords/live",
+                             {"keywords": seeds, "location_name": location,
+                              "language_code": "en", "sort_by": "search_volume",
+                              "limit": limit},
+                             cost=self.COST["search_volume"],
+                             what=f"ideas:{len(seeds)}seeds")
+        out = []
+        for it in res:
+            if isinstance(it, dict) and it.get("keyword"):
+                out.append({"keyword": it["keyword"],
+                            "volume": it.get("search_volume") or 0,
+                            "cpc": it.get("cpc") or 0.0,
+                            "competition": it.get("competition")})
+        if not out:
+            raise RuntimeError("keywords_for_keywords returned nothing -- refusing to cache "
+                               "an empty idea set that would read as 'no demand'.")
+        out.sort(key=lambda k: k["volume"], reverse=True)
+        return _cache_put("volume", ck, out)["data"]
+
     # ---- authority: WORKS, BUT DO NOT USE IT ----
     # $0.024 PER REQUEST. A 500-market hunt touches ~1,500 unique domains = ~$36.
     # OpenPageRank returns the same signal (domain rank + referring domains) for FREE,
@@ -350,6 +379,8 @@ class Split:
         return {d: self.auth_p.authority(d) for d in ds}
     def serp(self, kw, loc):         return self.serp_p.serp(kw, loc)
     def volume(self, kws, loc):      return self.serp_p.volume(kws, loc)
+    def ideas(self, seeds, loc, limit=700):
+        return self.serp_p.ideas(seeds, loc, limit)
 
 
 def provider():

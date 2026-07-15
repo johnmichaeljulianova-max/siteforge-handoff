@@ -1,0 +1,62 @@
+{
+  "h1": "Garage Door Opener Repair in Renton, WA",
+  "heroSub": "Opener acting up? We fix garage door openers in Renton and nearby cities, with the auto-reverse safety system front and center.",
+  "title": "Garage Door Opener Repair in Renton, WA",
+  "description": "Garage door opener repair in Renton, WA built around safety: we check the auto-reverse system, run the 2x4 reverse test, and confirm a balanced door.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Garage door opener repair in Renton",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co handles Garage Door Opener Repair for homeowners in Renton, WA. [F-BIZ-NAME] [F-BIZ-CITY] [F-SVC-03]"},
+        {"type": "p", "text": "We also serve nearby Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue. [F-CITY-01] [F-CITY-02] [F-CITY-03] [F-CITY-04] [F-CITY-05] [F-CITY-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Your opener is legally required to reverse",
+      "items": [
+        {"type": "p", "text": "Every automatic residential opener made or imported for U.S. sale after January 1, 1991 must have an automatic reversing system, and openers after 1993 must also have a secondary external entrapment-protection device such as a photoelectric 'electric eye', a door-edge sensor, or an equivalent. [F-GARAGE-01]"},
+        {"type": "p", "text": "If your opener uses an electric eye, it should be mounted 4 to 6 inches above the floor so it can catch a person or object in the door's path. [F-GARAGE-01]"},
+        {"type": "p", "text": "This law exists because the reversing system saves lives: about 73 children between ages 2 and 14 were trapped and killed under automatic garage doors since March 1982, roughly three deaths per year on average, when doors failed to stop and reverse. [F-GARAGE-02]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Test your opener with the 2x4 reverse test",
+      "items": [
+        {"type": "p", "text": "You can check the auto-reverse yourself: lay a 2x4 flat on the floor in the door's path and close the door. If the door does not reverse when it strikes the 2x4, the opener should be disengaged until it is adjusted, repaired, or replaced. [F-GARAGE-03]"},
+        {"type": "p", "text": "It is also worth inspecting the door and opener every 30 days so a failing reverse gets caught early. [F-GARAGE-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "A safe opener needs a balanced door",
+      "items": [
+        {"type": "p", "text": "A safe opener depends on a properly balanced door. A balanced door stays in place when stopped in any partially-open position, while a severely unbalanced door can unexpectedly crash to the floor and strike someone underneath. [F-GARAGE-06]"},
+        {"type": "bullet", "text": "To check balance, pull the quick-release to disconnect the opener and move the door by hand. [F-GARAGE-06]"},
+        {"type": "bullet", "text": "If the door binds, sticks, or is not balanced, it should be serviced by a professional. [F-GARAGE-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Hire a registered Washington contractor",
+      "items": [
+        {"type": "p", "text": "Washington's Contractor Registration Act requires every construction contractor to register with the Department of Labor & Industries, which requires posting a bond and carrying liability insurance, and this covers repairing building components such as garage doors. [F-WA-01]"},
+        {"type": "p", "text": "Working as a contractor without an active registration is a gross misdemeanor in Washington, which is why hiring a registered garage door contractor matters. [F-WA-02]"},
+        {"type": "p", "text": "Renton Garage Door Co is licensed for Garage Door Repair services in WA and the listed service areas. [F-BIZ-LICENSE]"},
+        {"type": "p", "text": "You can confirm any contractor's standing before hiring using L&I's free 'Verify a Contractor, Tradesperson or Business' tool at https://secure.lni.wa.gov/verify/, which shows registration, bond, and insurance status. [F-WA-03]"}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "How do I know if my garage door opener is safe?", "a": "Run the 2x4 reverse test: place a 2x4 flat on the floor in the door's path, and if the door does not reverse when it strikes the board, the opener should be disengaged until it is adjusted, repaired, or replaced. [F-GARAGE-03]"},
+        {"q": "Does my opener need an electric eye?", "a": "Openers made or imported for U.S. sale after 1993 must have a secondary external entrapment-protection device, and if an electric eye is used it should be mounted 4 to 6 inches above the floor. [F-GARAGE-01]"},
+        {"q": "Why does the door balance matter for the opener?", "a": "A balanced door stays in place when stopped in any partially-open position; a severely unbalanced door can unexpectedly crash to the floor, so a door that binds or sticks should be serviced by a professional. [F-GARAGE-06]"},
+        {"q": "How can I check that your company is registered?", "a": "Use Washington L&I's free 'Verify a Contractor, Tradesperson or Business' tool at https://secure.lni.wa.gov/verify/ to see registration, bond, and insurance status. [F-WA-03]"}
+      ]
+    }
+  ]
+}

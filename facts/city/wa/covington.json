@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F-COVINGTON-01",
+    "value": "20957",
+    "type": "demographic",
+    "subject": "Covington city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-COVINGTON-02",
+    "value": "1994",
+    "type": "housing",
+    "subject": "Covington city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-COVINGTON-03",
+    "value": "32",
+    "type": "housing",
+    "subject": "Covington city, WA",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-COVINGTON-02 (median year built 1994)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-COVINGTON-04",
+    "value": "590100",
+    "type": "housing",
+    "subject": "Covington city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-COVINGTON-05",
+    "value": "79",
+    "type": "housing",
+    "subject": "Covington city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-COVINGTON-06",
+    "value": "7499",
+    "type": "housing",
+    "subject": "Covington city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-COVINGTON-07",
+    "value": "126730",
+    "type": "demographic",
+    "subject": "Covington city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "median household income (USD)"
+  }
+]

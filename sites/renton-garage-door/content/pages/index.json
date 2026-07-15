@@ -1,0 +1,105 @@
+{
+  "h1": "Garage Door Technician in Renton, WA",
+  "heroSub": "A licensed local crew for broken springs, opener problems, and off-track doors in Renton and nearby cities.",
+  "title": "Garage Door Technician in Renton, WA | Repair & Openers",
+  "description": "Renton Garage Door Co is a licensed garage door technician in Renton, WA for broken springs, opener problems, and off-track or unbalanced doors.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Your garage door technician in Renton",
+      "items": [
+        {
+          "type": "p",
+          "text": "Renton Garage Door Co is a local garage door technician based in Renton, WA [F-BIZ-NAME] [F-BIZ-CITY]. We are licensed for garage door repair in Washington and the service areas we cover [F-BIZ-LICENSE]."
+        },
+        {
+          "type": "p",
+          "text": "Renton is home to about 105,279 residents and around 43,066 housing units, and roughly 55% of occupied homes are owner-occupied [F-RENTON-01] [F-RENTON-06] [F-RENTON-05]. The median home here was built in 1989, which puts it at about 37 years old, so a lot of local doors, springs, and openers are reaching the age where parts wear out [F-RENTON-02] [F-RENTON-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we fix in Renton",
+      "items": [
+        {
+          "type": "p",
+          "text": "Your garage door is probably the largest moving part in your home and is typically used every day, so when something goes wrong you notice fast [F-GARAGE-04]. We handle three core repairs:"
+        },
+        {
+          "type": "bullet",
+          "text": "Broken springs. Garage door counterbalance springs are under high tension, and a spring that breaks can cause injury, so this is pro-only work handled through our garage door spring repair service [F-GARAGE-05] [F-SVC-02]."
+        },
+        {
+          "type": "bullet",
+          "text": "Opener problems. Federal rules require residential openers to have an automatic reversing system, plus a secondary entrapment-protection device such as a photoelectric electric eye added in 1993, and if an electric eye is used it should sit 4 to 6 inches above the floor; our garage door opener repair service covers this [F-GARAGE-01] [F-SVC-03]."
+        },
+        {
+          "type": "bullet",
+          "text": "Off-track or unbalanced doors. A properly operating door is balanced and stays in place when stopped in any partly open position; a severely unbalanced door can unexpectedly crash to the floor and strike someone underneath, so our garage door repair service gets it running true again [F-GARAGE-06] [F-SVC-01]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "A few safety basics worth knowing",
+      "items": [
+        {
+          "type": "p",
+          "text": "If a door binds, sticks, or will not balance, it should be serviced by a professional, and spring systems are dangerous enough that DASMA says they should be repaired only by trained professionals [F-GARAGE-06] [F-GARAGE-05]."
+        },
+        {
+          "type": "p",
+          "text": "One thing you can safely check yourself is the opener's auto-reverse: lay a 2x4 flat on the floor in the door's path, and if the door does not reverse when it strikes the board, disengage the opener until it is adjusted, repaired, or replaced [F-GARAGE-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Licensed and verifiable in Washington",
+      "items": [
+        {
+          "type": "p",
+          "text": "Washington's Contractor Registration Act requires every construction contractor to register with the Department of Labor & Industries, which means posting a bond and carrying liability insurance, and it is illegal to advertise, bid, or perform contractor work without an active registration [F-WA-01]."
+        },
+        {
+          "type": "p",
+          "text": "Renton Garage Door Co is licensed for garage door repair in WA and the listed service areas [F-BIZ-LICENSE]. You can confirm any contractor's standing for free using L&I's official Verify a Contractor, Tradesperson or Business tool at https://secure.lni.wa.gov/verify/ [F-WA-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Where we work",
+      "items": [
+        {
+          "type": "p",
+          "text": "We are based in Renton, WA and also serve nearby cities including Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue [F-BIZ-CITY] [F-CITY-01] [F-CITY-02] [F-CITY-03] [F-CITY-04] [F-CITY-05] [F-CITY-06]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "What garage door services do you offer in Renton?",
+          "a": "We offer garage door repair, garage door spring repair, and garage door opener repair [F-SVC-01] [F-SVC-02] [F-SVC-03]."
+        },
+        {
+          "q": "Can I replace a broken garage door spring myself?",
+          "a": "It is not recommended. Garage door springs are under high tension and a breaking spring can cause injury, so DASMA says spring systems should be repaired only by trained professionals [F-GARAGE-05]."
+        },
+        {
+          "q": "How can I test whether my opener reverses safely?",
+          "a": "Lay a 2x4 flat on the floor in the door's path. If the door does not reverse when it strikes the board, disengage the opener until it is adjusted, repaired, or replaced [F-GARAGE-03]."
+        },
+        {
+          "q": "How do I confirm a garage door contractor is registered in Washington?",
+          "a": "Use L&I's free official Verify a Contractor, Tradesperson or Business tool at https://secure.lni.wa.gov/verify/, which shows registration, bond, and insurance status [F-WA-03]."
+        }
+      ]
+    }
+  ],
+  "slug": "index"
+}

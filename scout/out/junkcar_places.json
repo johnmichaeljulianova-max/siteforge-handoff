@@ -1,0 +1,7397 @@
+[
+  {
+    "name": "Atlanta city, Georgia",
+    "pop": 499287,
+    "state": "GA"
+  },
+  {
+    "name": "Omaha city, Nebraska",
+    "pop": 488197,
+    "state": "NE"
+  },
+  {
+    "name": "Colorado Springs city, Colorado",
+    "pop": 483099,
+    "state": "CO"
+  },
+  {
+    "name": "Raleigh city, North Carolina",
+    "pop": 470763,
+    "state": "NC"
+  },
+  {
+    "name": "Long Beach city, California",
+    "pop": 458491,
+    "state": "CA"
+  },
+  {
+    "name": "Virginia Beach city, Virginia",
+    "pop": 457066,
+    "state": "VA"
+  },
+  {
+    "name": "Miami city, Florida",
+    "pop": 446663,
+    "state": "FL"
+  },
+  {
+    "name": "Oakland city, California",
+    "pop": 438072,
+    "state": "CA"
+  },
+  {
+    "name": "Minneapolis city, Minnesota",
+    "pop": 426845,
+    "state": "MN"
+  },
+  {
+    "name": "Tulsa city, Oklahoma",
+    "pop": 412322,
+    "state": "OK"
+  },
+  {
+    "name": "Bakersfield city, California",
+    "pop": 408366,
+    "state": "CA"
+  },
+  {
+    "name": "Wichita city, Kansas",
+    "pop": 396488,
+    "state": "KS"
+  },
+  {
+    "name": "Arlington city, Texas",
+    "pop": 394769,
+    "state": "TX"
+  },
+  {
+    "name": "Tampa city, Florida",
+    "pop": 393389,
+    "state": "FL"
+  },
+  {
+    "name": "Aurora city, Colorado",
+    "pop": 390201,
+    "state": "CO"
+  },
+  {
+    "name": "New Orleans city, Louisiana",
+    "pop": 376035,
+    "state": "LA"
+  },
+  {
+    "name": "Cleveland city, Ohio",
+    "pop": 367523,
+    "state": "OH"
+  },
+  {
+    "name": "Anaheim city, California",
+    "pop": 344553,
+    "state": "CA"
+  },
+  {
+    "name": "Henderson city, Nevada",
+    "pop": 324523,
+    "state": "NV"
+  },
+  {
+    "name": "Lexington-Fayette urban county, Kentucky",
+    "pop": 321122,
+    "state": "KY"
+  },
+  {
+    "name": "San Juan zona urbana, Puerto Rico",
+    "pop": 320691,
+    "state": "PR"
+  },
+  {
+    "name": "Stockton city, California",
+    "pop": 320470,
+    "state": "CA"
+  },
+  {
+    "name": "Corpus Christi city, Texas",
+    "pop": 317383,
+    "state": "TX"
+  },
+  {
+    "name": "Riverside city, California",
+    "pop": 316241,
+    "state": "CA"
+  },
+  {
+    "name": "Orlando city, Florida",
+    "pop": 311732,
+    "state": "FL"
+  },
+  {
+    "name": "Santa Ana city, California",
+    "pop": 311639,
+    "state": "CA"
+  },
+  {
+    "name": "Cincinnati city, Ohio",
+    "pop": 309595,
+    "state": "OH"
+  },
+  {
+    "name": "Irvine city, California",
+    "pop": 308160,
+    "state": "CA"
+  },
+  {
+    "name": "St. Paul city, Minnesota",
+    "pop": 307762,
+    "state": "MN"
+  },
+  {
+    "name": "Newark city, New Jersey",
+    "pop": 307188,
+    "state": "NJ"
+  },
+  {
+    "name": "Pittsburgh city, Pennsylvania",
+    "pop": 303620,
+    "state": "PA"
+  },
+  {
+    "name": "Greensboro city, North Carolina",
+    "pop": 298564,
+    "state": "NC"
+  },
+  {
+    "name": "St. Louis city, Missouri",
+    "pop": 293109,
+    "state": "MO"
+  },
+  {
+    "name": "Lincoln city, Nebraska",
+    "pop": 291932,
+    "state": "NE"
+  },
+  {
+    "name": "Jersey City city, New Jersey",
+    "pop": 289691,
+    "state": "NJ"
+  },
+  {
+    "name": "Durham city, North Carolina",
+    "pop": 288465,
+    "state": "NC"
+  },
+  {
+    "name": "Plano city, Texas",
+    "pop": 287339,
+    "state": "TX"
+  },
+  {
+    "name": "Chandler city, Arizona",
+    "pop": 278123,
+    "state": "AZ"
+  },
+  {
+    "name": "Buffalo city, New York",
+    "pop": 276397,
+    "state": "NY"
+  },
+  {
+    "name": "Madison city, Wisconsin",
+    "pop": 275568,
+    "state": "WI"
+  },
+  {
+    "name": "Chula Vista city, California",
+    "pop": 275030,
+    "state": "CA"
+  },
+  {
+    "name": "Gilbert town, Arizona",
+    "pop": 271118,
+    "state": "AZ"
+  },
+  {
+    "name": "North Las Vegas city, Nevada",
+    "pop": 270773,
+    "state": "NV"
+  },
+  {
+    "name": "Reno city, Nevada",
+    "pop": 268959,
+    "state": "NV"
+  },
+  {
+    "name": "Toledo city, Ohio",
+    "pop": 268461,
+    "state": "OH"
+  },
+  {
+    "name": "Fort Wayne city, Indiana",
+    "pop": 266235,
+    "state": "IN"
+  },
+  {
+    "name": "Lubbock city, Texas",
+    "pop": 261078,
+    "state": "TX"
+  },
+  {
+    "name": "St. Petersburg city, Florida",
+    "pop": 260646,
+    "state": "FL"
+  },
+  {
+    "name": "Laredo city, Texas",
+    "pop": 255949,
+    "state": "TX"
+  },
+  {
+    "name": "Irving city, Texas",
+    "pop": 255036,
+    "state": "TX"
+  },
+  {
+    "name": "Chesapeake city, Virginia",
+    "pop": 251153,
+    "state": "VA"
+  },
+  {
+    "name": "Winston-Salem city, North Carolina",
+    "pop": 250887,
+    "state": "NC"
+  },
+  {
+    "name": "Glendale city, Arizona",
+    "pop": 250193,
+    "state": "AZ"
+  },
+  {
+    "name": "Garland city, Texas",
+    "pop": 245298,
+    "state": "TX"
+  },
+  {
+    "name": "Scottsdale city, Arizona",
+    "pop": 242169,
+    "state": "AZ"
+  },
+  {
+    "name": "Boise City city, Idaho",
+    "pop": 235701,
+    "state": "ID"
+  },
+  {
+    "name": "Arlington CDP, Virginia",
+    "pop": 235463,
+    "state": "VA"
+  },
+  {
+    "name": "Norfolk city, Virginia",
+    "pop": 235037,
+    "state": "VA"
+  },
+  {
+    "name": "Enterprise CDP, Nevada",
+    "pop": 232043,
+    "state": "NV"
+  },
+  {
+    "name": "Spokane city, Washington",
+    "pop": 229228,
+    "state": "WA"
+  },
+  {
+    "name": "Santa Clarita city, California",
+    "pop": 229021,
+    "state": "CA"
+  },
+  {
+    "name": "Fremont city, California",
+    "pop": 228518,
+    "state": "CA"
+  },
+  {
+    "name": "Richmond city, Virginia",
+    "pop": 227595,
+    "state": "VA"
+  },
+  {
+    "name": "Baton Rouge city, Louisiana",
+    "pop": 223699,
+    "state": "LA"
+  },
+  {
+    "name": "Hialeah city, Florida",
+    "pop": 221901,
+    "state": "FL"
+  },
+  {
+    "name": "San Bernardino city, California",
+    "pop": 221774,
+    "state": "CA"
+  },
+  {
+    "name": "Tacoma city, Washington",
+    "pop": 220482,
+    "state": "WA"
+  },
+  {
+    "name": "Port St. Lucie city, Florida",
+    "pop": 220453,
+    "state": "FL"
+  },
+  {
+    "name": "Spring Valley CDP, Nevada",
+    "pop": 219913,
+    "state": "NV"
+  },
+  {
+    "name": "Huntsville city, Alabama",
+    "pop": 218814,
+    "state": "AL"
+  },
+  {
+    "name": "Modesto city, California",
+    "pop": 218614,
+    "state": "CA"
+  },
+  {
+    "name": "Des Moines city, Iowa",
+    "pop": 212464,
+    "state": "IA"
+  },
+  {
+    "name": "Fontana city, California",
+    "pop": 211921,
+    "state": "CA"
+  },
+  {
+    "name": "Moreno Valley city, California",
+    "pop": 210378,
+    "state": "CA"
+  },
+  {
+    "name": "Frisco city, Texas",
+    "pop": 210238,
+    "state": "TX"
+  },
+  {
+    "name": "Rochester city, New York",
+    "pop": 209720,
+    "state": "NY"
+  },
+  {
+    "name": "Fayetteville city, North Carolina",
+    "pop": 209692,
+    "state": "NC"
+  },
+  {
+    "name": "Yonkers city, New York",
+    "pop": 209529,
+    "state": "NY"
+  },
+  {
+    "name": "Cape Coral city, Florida",
+    "pop": 206387,
+    "state": "FL"
+  },
+  {
+    "name": "Worcester city, Massachusetts",
+    "pop": 205501,
+    "state": "MA"
+  },
+  {
+    "name": "Columbus city, Georgia",
+    "pop": 204383,
+    "state": "GA"
+  },
+  {
+    "name": "Salt Lake City city, Utah",
+    "pop": 203888,
+    "state": "UT"
+  },
+  {
+    "name": "Little Rock city, Arkansas",
+    "pop": 202739,
+    "state": "AR"
+  },
+  {
+    "name": "McKinney city, Texas",
+    "pop": 202314,
+    "state": "TX"
+  },
+  {
+    "name": "Augusta-Richmond County consolidated government (balance), Georgia",
+    "pop": 201504,
+    "state": "GA"
+  },
+  {
+    "name": "Oxnard city, California",
+    "pop": 201014,
+    "state": "CA"
+  },
+  {
+    "name": "Amarillo city, Texas",
+    "pop": 200945,
+    "state": "TX"
+  },
+  {
+    "name": "Tallahassee city, Florida",
+    "pop": 199696,
+    "state": "FL"
+  },
+  {
+    "name": "Birmingham city, Alabama",
+    "pop": 199322,
+    "state": "AL"
+  },
+  {
+    "name": "Sunrise Manor CDP, Nevada",
+    "pop": 199099,
+    "state": "NV"
+  },
+  {
+    "name": "Grand Prairie city, Texas",
+    "pop": 198564,
+    "state": "TX"
+  },
+  {
+    "name": "Montgomery city, Alabama",
+    "pop": 198440,
+    "state": "AL"
+  },
+  {
+    "name": "Grand Rapids city, Michigan",
+    "pop": 197768,
+    "state": "MI"
+  },
+  {
+    "name": "Sioux Falls city, South Dakota",
+    "pop": 197642,
+    "state": "SD"
+  },
+  {
+    "name": "Overland Park city, Kansas",
+    "pop": 197199,
+    "state": "KS"
+  },
+  {
+    "name": "Huntington Beach city, California",
+    "pop": 196010,
+    "state": "CA"
+  },
+  {
+    "name": "Peoria city, Arizona",
+    "pop": 194338,
+    "state": "AZ"
+  },
+  {
+    "name": "Knoxville city, Tennessee",
+    "pop": 193721,
+    "state": "TN"
+  },
+  {
+    "name": "Vancouver city, Washington",
+    "pop": 192696,
+    "state": "WA"
+  },
+  {
+    "name": "Glendale city, California",
+    "pop": 192270,
+    "state": "CA"
+  },
+  {
+    "name": "Providence city, Rhode Island",
+    "pop": 190214,
+    "state": "RI"
+  },
+  {
+    "name": "Akron city, Ohio",
+    "pop": 189526,
+    "state": "OH"
+  },
+  {
+    "name": "Brownsville city, Texas",
+    "pop": 188023,
+    "state": "TX"
+  },
+  {
+    "name": "Tempe city, Arizona",
+    "pop": 186419,
+    "state": "AZ"
+  },
+  {
+    "name": "Paradise CDP, Nevada",
+    "pop": 186178,
+    "state": "NV"
+  },
+  {
+    "name": "Mobile city, Alabama",
+    "pop": 185097,
+    "state": "AL"
+  },
+  {
+    "name": "Newport News city, Virginia",
+    "pop": 184774,
+    "state": "VA"
+  },
+  {
+    "name": "Shreveport city, Louisiana",
+    "pop": 183483,
+    "state": "LA"
+  },
+  {
+    "name": "Fort Lauderdale city, Florida",
+    "pop": 183032,
+    "state": "FL"
+  },
+  {
+    "name": "Chattanooga city, Tennessee",
+    "pop": 182832,
+    "state": "TN"
+  },
+  {
+    "name": "Aurora city, Illinois",
+    "pop": 179867,
+    "state": "IL"
+  },
+  {
+    "name": "Ontario city, California",
+    "pop": 178347,
+    "state": "CA"
+  },
+  {
+    "name": "Eugene city, Oregon",
+    "pop": 177520,
+    "state": "OR"
+  },
+  {
+    "name": "Elk Grove city, California",
+    "pop": 177221,
+    "state": "CA"
+  },
+  {
+    "name": "Santa Rosa city, California",
+    "pop": 177216,
+    "state": "CA"
+  },
+  {
+    "name": "Cary town, North Carolina",
+    "pop": 176686,
+    "state": "NC"
+  },
+  {
+    "name": "Salem city, Oregon",
+    "pop": 176666,
+    "state": "OR"
+  },
+  {
+    "name": "Rancho Cucamonga city, California",
+    "pop": 174693,
+    "state": "CA"
+  },
+  {
+    "name": "Oceanside city, California",
+    "pop": 172542,
+    "state": "CA"
+  },
+  {
+    "name": "Clarksville city, Tennessee",
+    "pop": 171897,
+    "state": "TN"
+  },
+  {
+    "name": "Garden Grove city, California",
+    "pop": 170603,
+    "state": "CA"
+  },
+  {
+    "name": "Pembroke Pines city, Florida",
+    "pop": 170557,
+    "state": "FL"
+  },
+  {
+    "name": "Lancaster city, California",
+    "pop": 170013,
+    "state": "CA"
+  },
+  {
+    "name": "Fort Collins city, Colorado",
+    "pop": 169705,
+    "state": "CO"
+  },
+  {
+    "name": "Springfield city, Missouri",
+    "pop": 169432,
+    "state": "MO"
+  },
+  {
+    "name": "Bayamón zona urbana, Puerto Rico",
+    "pop": 167312,
+    "state": "PR"
+  },
+  {
+    "name": "Palmdale city, California",
+    "pop": 165487,
+    "state": "CA"
+  },
+  {
+    "name": "Salinas city, California",
+    "pop": 161993,
+    "state": "CA"
+  },
+  {
+    "name": "Hayward city, California",
+    "pop": 159201,
+    "state": "CA"
+  },
+  {
+    "name": "Corona city, California",
+    "pop": 158839,
+    "state": "CA"
+  },
+  {
+    "name": "Paterson city, New Jersey",
+    "pop": 157660,
+    "state": "NJ"
+  },
+  {
+    "name": "Murfreesboro city, Tennessee",
+    "pop": 157547,
+    "state": "TN"
+  },
+  {
+    "name": "Alexandria city, Virginia",
+    "pop": 156788,
+    "state": "VA"
+  },
+  {
+    "name": "Macon-Bibb County, Georgia",
+    "pop": 156543,
+    "state": "GA"
+  },
+  {
+    "name": "Lakewood city, Colorado",
+    "pop": 156309,
+    "state": "CO"
+  },
+  {
+    "name": "Killeen city, Texas",
+    "pop": 156144,
+    "state": "TX"
+  },
+  {
+    "name": "Kansas City city, Kansas",
+    "pop": 154776,
+    "state": "KS"
+  },
+  {
+    "name": "Springfield city, Massachusetts",
+    "pop": 154751,
+    "state": "MA"
+  },
+  {
+    "name": "Sunnyvale city, California",
+    "pop": 153455,
+    "state": "CA"
+  },
+  {
+    "name": "Hollywood city, Florida",
+    "pop": 152935,
+    "state": "FL"
+  },
+  {
+    "name": "Roseville city, California",
+    "pop": 152438,
+    "state": "CA"
+  },
+  {
+    "name": "Charleston city, South Carolina",
+    "pop": 152014,
+    "state": "SC"
+  },
+  {
+    "name": "Bellevue city, Washington",
+    "pop": 151199,
+    "state": "WA"
+  },
+  {
+    "name": "Escondido city, California",
+    "pop": 149913,
+    "state": "CA"
+  },
+  {
+    "name": "Jackson city, Mississippi",
+    "pop": 149827,
+    "state": "MS"
+  },
+  {
+    "name": "Joliet city, Illinois",
+    "pop": 149785,
+    "state": "IL"
+  },
+  {
+    "name": "Surprise city, Arizona",
+    "pop": 149519,
+    "state": "AZ"
+  },
+  {
+    "name": "Naperville city, Illinois",
+    "pop": 149424,
+    "state": "IL"
+  },
+  {
+    "name": "Pasadena city, Texas",
+    "pop": 149345,
+    "state": "TX"
+  },
+  {
+    "name": "Mesquite city, Texas",
+    "pop": 148848,
+    "state": "TX"
+  },
+  {
+    "name": "Pomona city, California",
+    "pop": 148391,
+    "state": "CA"
+  },
+  {
+    "name": "Bridgeport city, Connecticut",
+    "pop": 148012,
+    "state": "CT"
+  },
+  {
+    "name": "Rockford city, Illinois",
+    "pop": 147649,
+    "state": "IL"
+  },
+  {
+    "name": "Savannah city, Georgia",
+    "pop": 147546,
+    "state": "GA"
+  },
+  {
+    "name": "Denton city, Texas",
+    "pop": 146987,
+    "state": "TX"
+  },
+  {
+    "name": "Syracuse city, New York",
+    "pop": 146211,
+    "state": "NY"
+  },
+  {
+    "name": "McAllen city, Texas",
+    "pop": 143789,
+    "state": "TX"
+  },
+  {
+    "name": "Olathe city, Kansas",
+    "pop": 143720,
+    "state": "KS"
+  },
+  {
+    "name": "Gainesville city, Florida",
+    "pop": 143611,
+    "state": "FL"
+  },
+  {
+    "name": "Torrance city, California",
+    "pop": 143499,
+    "state": "CA"
+  },
+  {
+    "name": "Thornton city, Colorado",
+    "pop": 142878,
+    "state": "CO"
+  },
+  {
+    "name": "Visalia city, California",
+    "pop": 142649,
+    "state": "CA"
+  },
+  {
+    "name": "Waco city, Texas",
+    "pop": 141925,
+    "state": "TX"
+  },
+  {
+    "name": "Fullerton city, California",
+    "pop": 141278,
+    "state": "CA"
+  },
+  {
+    "name": "Carolina zona urbana, Puerto Rico",
+    "pop": 139051,
+    "state": "PR"
+  },
+  {
+    "name": "Metairie CDP, Louisiana",
+    "pop": 138995,
+    "state": "LA"
+  },
+  {
+    "name": "Orange city, California",
+    "pop": 138723,
+    "state": "CA"
+  },
+  {
+    "name": "Warren city, Michigan",
+    "pop": 138128,
+    "state": "MI"
+  },
+  {
+    "name": "Columbia city, South Carolina",
+    "pop": 138019,
+    "state": "SC"
+  },
+  {
+    "name": "West Valley City city, Utah",
+    "pop": 137955,
+    "state": "UT"
+  },
+  {
+    "name": "Hampton city, Virginia",
+    "pop": 137334,
+    "state": "VA"
+  },
+  {
+    "name": "Cedar Rapids city, Iowa",
+    "pop": 136859,
+    "state": "IA"
+  },
+  {
+    "name": "Dayton city, Ohio",
+    "pop": 136741,
+    "state": "OH"
+  },
+  {
+    "name": "Pasadena city, California",
+    "pop": 136462,
+    "state": "CA"
+  },
+  {
+    "name": "Miramar city, Florida",
+    "pop": 135986,
+    "state": "FL"
+  },
+  {
+    "name": "Victorville city, California",
+    "pop": 135983,
+    "state": "CA"
+  },
+  {
+    "name": "Elizabeth city, New Jersey",
+    "pop": 135887,
+    "state": "NJ"
+  },
+  {
+    "name": "Stamford city, Connecticut",
+    "pop": 135806,
+    "state": "CT"
+  },
+  {
+    "name": "Kent city, Washington",
+    "pop": 135015,
+    "state": "WA"
+  },
+  {
+    "name": "Midland city, Texas",
+    "pop": 133998,
+    "state": "TX"
+  },
+  {
+    "name": "Coral Springs city, Florida",
+    "pop": 133962,
+    "state": "FL"
+  },
+  {
+    "name": "Sterling Heights city, Michigan",
+    "pop": 133473,
+    "state": "MI"
+  },
+  {
+    "name": "New Haven city, Connecticut",
+    "pop": 132893,
+    "state": "CT"
+  },
+  {
+    "name": "Carrollton city, Texas",
+    "pop": 132741,
+    "state": "TX"
+  },
+  {
+    "name": "Santa Clara city, California",
+    "pop": 129239,
+    "state": "CA"
+  },
+  {
+    "name": "Fargo city, North Dakota",
+    "pop": 129064,
+    "state": "ND"
+  },
+  {
+    "name": "Norman city, Oklahoma",
+    "pop": 128714,
+    "state": "OK"
+  },
+  {
+    "name": "Lewisville city, Texas",
+    "pop": 128313,
+    "state": "TX"
+  },
+  {
+    "name": "Lehigh Acres CDP, Florida",
+    "pop": 127391,
+    "state": "FL"
+  },
+  {
+    "name": "Columbia city, Missouri",
+    "pop": 127200,
+    "state": "MO"
+  },
+  {
+    "name": "Abilene city, Texas",
+    "pop": 127130,
+    "state": "TX"
+  },
+  {
+    "name": "Athens-Clarke County unified government (balance), Georgia",
+    "pop": 126987,
+    "state": "GA"
+  },
+  {
+    "name": "Topeka city, Kansas",
+    "pop": 126103,
+    "state": "KS"
+  },
+  {
+    "name": "Pearland city, Texas",
+    "pop": 125983,
+    "state": "TX"
+  },
+  {
+    "name": "Simi Valley city, California",
+    "pop": 125769,
+    "state": "CA"
+  },
+  {
+    "name": "Thousand Oaks city, California",
+    "pop": 125676,
+    "state": "CA"
+  },
+  {
+    "name": "Allentown city, Pennsylvania",
+    "pop": 125320,
+    "state": "PA"
+  },
+  {
+    "name": "Palm Bay city, Florida",
+    "pop": 125273,
+    "state": "FL"
+  },
+  {
+    "name": "Meridian city, Idaho",
+    "pop": 124865,
+    "state": "ID"
+  },
+  {
+    "name": "Vallejo city, California",
+    "pop": 124637,
+    "state": "CA"
+  },
+  {
+    "name": "Round Rock city, Texas",
+    "pop": 124288,
+    "state": "TX"
+  },
+  {
+    "name": "Concord city, California",
+    "pop": 124260,
+    "state": "CA"
+  },
+  {
+    "name": "Arvada city, Colorado",
+    "pop": 122835,
+    "state": "CO"
+  },
+  {
+    "name": "Clovis city, California",
+    "pop": 122719,
+    "state": "CA"
+  },
+  {
+    "name": "College Station city, Texas",
+    "pop": 122280,
+    "state": "TX"
+  },
+  {
+    "name": "Independence city, Missouri",
+    "pop": 121944,
+    "state": "MO"
+  },
+  {
+    "name": "Rochester city, Minnesota",
+    "pop": 121638,
+    "state": "MN"
+  },
+  {
+    "name": "Lafayette city, Louisiana",
+    "pop": 121537,
+    "state": "LA"
+  },
+  {
+    "name": "Ann Arbor city, Michigan",
+    "pop": 121179,
+    "state": "MI"
+  },
+  {
+    "name": "Berkeley city, California",
+    "pop": 120223,
+    "state": "CA"
+  },
+  {
+    "name": "Fairfield city, California",
+    "pop": 119985,
+    "state": "CA"
+  },
+  {
+    "name": "Hartford city, Connecticut",
+    "pop": 119970,
+    "state": "CT"
+  },
+  {
+    "name": "West Palm Beach city, Florida",
+    "pop": 119508,
+    "state": "FL"
+  },
+  {
+    "name": "Spring Hill CDP, Florida",
+    "pop": 118814,
+    "state": "FL"
+  },
+  {
+    "name": "Wilmington city, North Carolina",
+    "pop": 118578,
+    "state": "NC"
+  },
+  {
+    "name": "Billings city, Montana",
+    "pop": 118321,
+    "state": "MT"
+  },
+  {
+    "name": "Richardson city, Texas",
+    "pop": 118269,
+    "state": "TX"
+  },
+  {
+    "name": "Cambridge city, Massachusetts",
+    "pop": 117794,
+    "state": "MA"
+  },
+  {
+    "name": "North Charleston city, South Carolina",
+    "pop": 117460,
+    "state": "SC"
+  },
+  {
+    "name": "Clearwater city, Florida",
+    "pop": 117075,
+    "state": "FL"
+  },
+  {
+    "name": "Lakeland city, Florida",
+    "pop": 117030,
+    "state": "FL"
+  },
+  {
+    "name": "The Woodlands CDP, Texas",
+    "pop": 116916,
+    "state": "TX"
+  },
+  {
+    "name": "Evansville city, Indiana",
+    "pop": 116441,
+    "state": "IN"
+  },
+  {
+    "name": "Brandon CDP, Florida",
+    "pop": 116365,
+    "state": "FL"
+  },
+  {
+    "name": "West Jordan city, Utah",
+    "pop": 116277,
+    "state": "UT"
+  },
+  {
+    "name": "Broken Arrow city, Oklahoma",
+    "pop": 115919,
+    "state": "OK"
+  },
+  {
+    "name": "Antioch city, California",
+    "pop": 115759,
+    "state": "CA"
+  },
+  {
+    "name": "Westminster city, Colorado",
+    "pop": 115546,
+    "state": "CO"
+  },
+  {
+    "name": "Manchester city, New Hampshire",
+    "pop": 115415,
+    "state": "NH"
+  },
+  {
+    "name": "Richmond city, California",
+    "pop": 115396,
+    "state": "CA"
+  },
+  {
+    "name": "High Point city, North Carolina",
+    "pop": 115263,
+    "state": "NC"
+  },
+  {
+    "name": "League City city, Texas",
+    "pop": 114885,
+    "state": "TX"
+  },
+  {
+    "name": "Lowell city, Massachusetts",
+    "pop": 114799,
+    "state": "MA"
+  },
+  {
+    "name": "East Los Angeles CDP, California",
+    "pop": 114617,
+    "state": "CA"
+  },
+  {
+    "name": "Carlsbad city, California",
+    "pop": 114500,
+    "state": "CA"
+  },
+  {
+    "name": "Waterbury city, Connecticut",
+    "pop": 114356,
+    "state": "CT"
+  },
+  {
+    "name": "Provo city, Utah",
+    "pop": 114303,
+    "state": "UT"
+  },
+  {
+    "name": "Elgin city, Illinois",
+    "pop": 114106,
+    "state": "IL"
+  },
+  {
+    "name": "Odessa city, Texas",
+    "pop": 114080,
+    "state": "TX"
+  },
+  {
+    "name": "Springfield city, Illinois",
+    "pop": 113714,
+    "state": "IL"
+  },
+  {
+    "name": "Beaumont city, Texas",
+    "pop": 113710,
+    "state": "TX"
+  },
+  {
+    "name": "Gresham city, Oregon",
+    "pop": 112818,
+    "state": "OR"
+  },
+  {
+    "name": "Las Cruces city, New Mexico",
+    "pop": 112612,
+    "state": "NM"
+  },
+  {
+    "name": "Lansing city, Michigan",
+    "pop": 112546,
+    "state": "MI"
+  },
+  {
+    "name": "Pompano Beach city, Florida",
+    "pop": 112212,
+    "state": "FL"
+  },
+  {
+    "name": "Peoria city, Illinois",
+    "pop": 112126,
+    "state": "IL"
+  },
+  {
+    "name": "Downey city, California",
+    "pop": 111793,
+    "state": "CA"
+  },
+  {
+    "name": "Murrieta city, California",
+    "pop": 111621,
+    "state": "CA"
+  },
+  {
+    "name": "Pueblo city, Colorado",
+    "pop": 111514,
+    "state": "CO"
+  },
+  {
+    "name": "Miami Gardens city, Florida",
+    "pop": 111264,
+    "state": "FL"
+  },
+  {
+    "name": "Everett city, Washington",
+    "pop": 111083,
+    "state": "WA"
+  },
+  {
+    "name": "Costa Mesa city, California",
+    "pop": 110538,
+    "state": "CA"
+  },
+  {
+    "name": "Temecula city, California",
+    "pop": 110404,
+    "state": "CA"
+  },
+  {
+    "name": "San Buenaventura (Ventura) city, California",
+    "pop": 109900,
+    "state": "CA"
+  },
+  {
+    "name": "Santa Maria city, California",
+    "pop": 109880,
+    "state": "CA"
+  },
+  {
+    "name": "Ponce zona urbana, Puerto Rico",
+    "pop": 109765,
+    "state": "PR"
+  },
+  {
+    "name": "Sugar Land city, Texas",
+    "pop": 109735,
+    "state": "TX"
+  },
+  {
+    "name": "Greeley city, Colorado",
+    "pop": 109421,
+    "state": "CO"
+  },
+  {
+    "name": "South Fulton city, Georgia",
+    "pop": 109157,
+    "state": "GA"
+  },
+  {
+    "name": "Sparks city, Nevada",
+    "pop": 109106,
+    "state": "NV"
+  },
+  {
+    "name": "Dearborn city, Michigan",
+    "pop": 107846,
+    "state": "MI"
+  },
+  {
+    "name": "Riverview CDP, Florida",
+    "pop": 107776,
+    "state": "FL"
+  },
+  {
+    "name": "Tyler city, Texas",
+    "pop": 107718,
+    "state": "TX"
+  },
+  {
+    "name": "Tuscaloosa city, Alabama",
+    "pop": 107699,
+    "state": "AL"
+  },
+  {
+    "name": "Allen city, Texas",
+    "pop": 107684,
+    "state": "TX"
+  },
+  {
+    "name": "West Covina city, California",
+    "pop": 107436,
+    "state": "CA"
+  },
+  {
+    "name": "Centennial city, Colorado",
+    "pop": 107386,
+    "state": "CO"
+  },
+  {
+    "name": "Sandy Springs city, Georgia",
+    "pop": 107198,
+    "state": "GA"
+  },
+  {
+    "name": "El Monte city, California",
+    "pop": 107066,
+    "state": "CA"
+  },
+  {
+    "name": "Hillsboro city, Oregon",
+    "pop": 107050,
+    "state": "OR"
+  },
+  {
+    "name": "Menifee city, California",
+    "pop": 107020,
+    "state": "CA"
+  },
+  {
+    "name": "Green Bay city, Wisconsin",
+    "pop": 106585,
+    "state": "WI"
+  },
+  {
+    "name": "Rio Rancho city, New Mexico",
+    "pop": 106533,
+    "state": "NM"
+  },
+  {
+    "name": "Concord city, North Carolina",
+    "pop": 106518,
+    "state": "NC"
+  },
+  {
+    "name": "Davie town, Florida",
+    "pop": 106412,
+    "state": "FL"
+  },
+  {
+    "name": "Nampa city, Idaho",
+    "pop": 106289,
+    "state": "ID"
+  },
+  {
+    "name": "Boulder city, Colorado",
+    "pop": 106274,
+    "state": "CO"
+  },
+  {
+    "name": "Jurupa Valley city, California",
+    "pop": 106244,
+    "state": "CA"
+  },
+  {
+    "name": "Columbia CDP, Maryland",
+    "pop": 105871,
+    "state": "MD"
+  },
+  {
+    "name": "Inglewood city, California",
+    "pop": 105575,
+    "state": "CA"
+  },
+  {
+    "name": "Spokane Valley city, Washington",
+    "pop": 105460,
+    "state": "WA"
+  },
+  {
+    "name": "Renton city, Washington",
+    "pop": 105279,
+    "state": "WA"
+  },
+  {
+    "name": "San Tan Valley CDP, Arizona",
+    "pop": 105231,
+    "state": "AZ"
+  },
+  {
+    "name": "Burbank city, California",
+    "pop": 105165,
+    "state": "CA"
+  },
+  {
+    "name": "Brockton city, Massachusetts",
+    "pop": 105080,
+    "state": "MA"
+  },
+  {
+    "name": "El Cajon city, California",
+    "pop": 104909,
+    "state": "CA"
+  },
+  {
+    "name": "Rialto city, California",
+    "pop": 103866,
+    "state": "CA"
+  },
+  {
+    "name": "San Mateo city, California",
+    "pop": 103555,
+    "state": "CA"
+  },
+  {
+    "name": "Goodyear city, Arizona",
+    "pop": 102891,
+    "state": "AZ"
+  },
+  {
+    "name": "South Bend city, Indiana",
+    "pop": 102866,
+    "state": "IN"
+  },
+  {
+    "name": "Lee's Summit city, Missouri",
+    "pop": 102583,
+    "state": "MO"
+  },
+  {
+    "name": "Edinburg city, Texas",
+    "pop": 102561,
+    "state": "TX"
+  },
+  {
+    "name": "Daly City city, California",
+    "pop": 102560,
+    "state": "CA"
+  },
+  {
+    "name": "Wichita Falls city, Texas",
+    "pop": 102558,
+    "state": "TX"
+  },
+  {
+    "name": "Vacaville city, California",
+    "pop": 102085,
+    "state": "CA"
+  },
+  {
+    "name": "Chico city, California",
+    "pop": 102032,
+    "state": "CA"
+  },
+  {
+    "name": "Bend city, Oregon",
+    "pop": 101472,
+    "state": "OR"
+  },
+  {
+    "name": "Highlands Ranch CDP, Colorado",
+    "pop": 101437,
+    "state": "CO"
+  },
+  {
+    "name": "Quincy city, Massachusetts",
+    "pop": 101361,
+    "state": "MA"
+  },
+  {
+    "name": "Davenport city, Iowa",
+    "pop": 101083,
+    "state": "IA"
+  },
+  {
+    "name": "Fishers city, Indiana",
+    "pop": 100918,
+    "state": "IN"
+  },
+  {
+    "name": "Lynn city, Massachusetts",
+    "pop": 100905,
+    "state": "MA"
+  },
+  {
+    "name": "New Bedford city, Massachusetts",
+    "pop": 100731,
+    "state": "MA"
+  },
+  {
+    "name": "Norwalk city, California",
+    "pop": 100713,
+    "state": "CA"
+  },
+  {
+    "name": "Carmel city, Indiana",
+    "pop": 100501,
+    "state": "IN"
+  },
+  {
+    "name": "Hesperia city, California",
+    "pop": 100141,
+    "state": "CA"
+  },
+  {
+    "name": "Albany city, New York",
+    "pop": 100081,
+    "state": "NY"
+  },
+  {
+    "name": "Buckeye city, Arizona",
+    "pop": 99844,
+    "state": "AZ"
+  },
+  {
+    "name": "San Angelo city, Texas",
+    "pop": 99507,
+    "state": "TX"
+  },
+  {
+    "name": "Federal Way city, Washington",
+    "pop": 99232,
+    "state": "WA"
+  },
+  {
+    "name": "St. George city, Utah",
+    "pop": 99184,
+    "state": "UT"
+  },
+  {
+    "name": "Kenosha city, Wisconsin",
+    "pop": 99147,
+    "state": "WI"
+  },
+  {
+    "name": "Longmont city, Colorado",
+    "pop": 98958,
+    "state": "CO"
+  },
+  {
+    "name": "Boca Raton city, Florida",
+    "pop": 98833,
+    "state": "FL"
+  },
+  {
+    "name": "New Braunfels city, Texas",
+    "pop": 98700,
+    "state": "TX"
+  },
+  {
+    "name": "Roanoke city, Virginia",
+    "pop": 98677,
+    "state": "VA"
+  },
+  {
+    "name": "Vista city, California",
+    "pop": 98646,
+    "state": "CA"
+  },
+  {
+    "name": "Yuma city, Arizona",
+    "pop": 98461,
+    "state": "AZ"
+  },
+  {
+    "name": "Beaverton city, Oregon",
+    "pop": 97502,
+    "state": "OR"
+  },
+  {
+    "name": "Portsmouth city, Virginia",
+    "pop": 97299,
+    "state": "VA"
+  },
+  {
+    "name": "Fayetteville city, Arkansas",
+    "pop": 97227,
+    "state": "AR"
+  },
+  {
+    "name": "Orem city, Utah",
+    "pop": 97048,
+    "state": "UT"
+  },
+  {
+    "name": "Conroe city, Texas",
+    "pop": 96976,
+    "state": "TX"
+  },
+  {
+    "name": "Yakima city, Washington",
+    "pop": 96810,
+    "state": "WA"
+  },
+  {
+    "name": "Suffolk city, Virginia",
+    "pop": 96638,
+    "state": "VA"
+  },
+  {
+    "name": "Sunrise city, Florida",
+    "pop": 96633,
+    "state": "FL"
+  },
+  {
+    "name": "Arden-Arcade CDP, California",
+    "pop": 96319,
+    "state": "CA"
+  },
+  {
+    "name": "Deltona city, Florida",
+    "pop": 95682,
+    "state": "FL"
+  },
+  {
+    "name": "Edmond city, Oklahoma",
+    "pop": 95618,
+    "state": "OK"
+  },
+  {
+    "name": "Lawrence city, Kansas",
+    "pop": 95459,
+    "state": "KS"
+  },
+  {
+    "name": "Tracy city, California",
+    "pop": 95358,
+    "state": "CA"
+  },
+  {
+    "name": "Reading city, Pennsylvania",
+    "pop": 94836,
+    "state": "PA"
+  },
+  {
+    "name": "Sandy city, Utah",
+    "pop": 94723,
+    "state": "UT"
+  },
+  {
+    "name": "Asheville city, North Carolina",
+    "pop": 94369,
+    "state": "NC"
+  },
+  {
+    "name": "Palm Coast city, Florida",
+    "pop": 94362,
+    "state": "FL"
+  },
+  {
+    "name": "Erie city, Pennsylvania",
+    "pop": 94156,
+    "state": "PA"
+  },
+  {
+    "name": "San Marcos city, California",
+    "pop": 94078,
+    "state": "CA"
+  },
+  {
+    "name": "Livonia city, Michigan",
+    "pop": 94058,
+    "state": "MI"
+  },
+  {
+    "name": "Plantation city, Florida",
+    "pop": 94002,
+    "state": "FL"
+  },
+  {
+    "name": "Atascocita CDP, Texas",
+    "pop": 93926,
+    "state": "TX"
+  },
+  {
+    "name": "Toms River CDP, New Jersey",
+    "pop": 93915,
+    "state": "NJ"
+  },
+  {
+    "name": "Fall River city, Massachusetts",
+    "pop": 93764,
+    "state": "MA"
+  },
+  {
+    "name": "Compton city, California",
+    "pop": 93525,
+    "state": "CA"
+  },
+  {
+    "name": "Carson city, California",
+    "pop": 93523,
+    "state": "CA"
+  },
+  {
+    "name": "Redding city, California",
+    "pop": 93268,
+    "state": "CA"
+  },
+  {
+    "name": "O'Fallon city, Missouri",
+    "pop": 92697,
+    "state": "MO"
+  },
+  {
+    "name": "Mount Pleasant town, South Carolina",
+    "pop": 92662,
+    "state": "SC"
+  },
+  {
+    "name": "Roswell city, Georgia",
+    "pop": 92577,
+    "state": "GA"
+  },
+  {
+    "name": "Mission Viejo city, California",
+    "pop": 92415,
+    "state": "CA"
+  },
+  {
+    "name": "Hoover city, Alabama",
+    "pop": 92401,
+    "state": "AL"
+  },
+  {
+    "name": "Bellingham city, Washington",
+    "pop": 92367,
+    "state": "WA"
+  },
+  {
+    "name": "South Gate city, California",
+    "pop": 91836,
+    "state": "CA"
+  },
+  {
+    "name": "Chino city, California",
+    "pop": 91775,
+    "state": "CA"
+  },
+  {
+    "name": "Fort Myers city, Florida",
+    "pop": 91730,
+    "state": "FL"
+  },
+  {
+    "name": "Kirkland city, Washington",
+    "pop": 91614,
+    "state": "WA"
+  },
+  {
+    "name": "Santa Monica city, California",
+    "pop": 91535,
+    "state": "CA"
+  },
+  {
+    "name": "Norwalk city, Connecticut",
+    "pop": 91375,
+    "state": "CT"
+  },
+  {
+    "name": "Nashua city, New Hampshire",
+    "pop": 91131,
+    "state": "NH"
+  },
+  {
+    "name": "Alafaya CDP, Florida",
+    "pop": 90874,
+    "state": "FL"
+  },
+  {
+    "name": "Indio city, California",
+    "pop": 90669,
+    "state": "CA"
+  },
+  {
+    "name": "Lawton city, Oklahoma",
+    "pop": 90662,
+    "state": "OK"
+  },
+  {
+    "name": "Hemet city, California",
+    "pop": 90646,
+    "state": "CA"
+  },
+  {
+    "name": "Avondale city, Arizona",
+    "pop": 90644,
+    "state": "AZ"
+  },
+  {
+    "name": "Germantown CDP, Maryland",
+    "pop": 90521,
+    "state": "MD"
+  },
+  {
+    "name": "Westminster city, California",
+    "pop": 90147,
+    "state": "CA"
+  },
+  {
+    "name": "Trenton city, New Jersey",
+    "pop": 89966,
+    "state": "NJ"
+  },
+  {
+    "name": "Merced city, California",
+    "pop": 89766,
+    "state": "CA"
+  },
+  {
+    "name": "Fort Smith city, Arkansas",
+    "pop": 89496,
+    "state": "AR"
+  },
+  {
+    "name": "Clifton city, New Jersey",
+    "pop": 89247,
+    "state": "NJ"
+  },
+  {
+    "name": "Waukegan city, Illinois",
+    "pop": 88919,
+    "state": "IL"
+  },
+  {
+    "name": "Bloomington city, Minnesota",
+    "pop": 88838,
+    "state": "MN"
+  },
+  {
+    "name": "Champaign city, Illinois",
+    "pop": 88822,
+    "state": "IL"
+  },
+  {
+    "name": "Greenville city, North Carolina",
+    "pop": 88540,
+    "state": "NC"
+  },
+  {
+    "name": "San Leandro city, California",
+    "pop": 88531,
+    "state": "CA"
+  },
+  {
+    "name": "Newton city, Massachusetts",
+    "pop": 88504,
+    "state": "MA"
+  },
+  {
+    "name": "Lawrence city, Massachusetts",
+    "pop": 88297,
+    "state": "MA"
+  },
+  {
+    "name": "Santa Fe city, New Mexico",
+    "pop": 88224,
+    "state": "NM"
+  },
+  {
+    "name": "Santa Barbara city, California",
+    "pop": 88024,
+    "state": "CA"
+  },
+  {
+    "name": "Springdale city, Arkansas",
+    "pop": 87388,
+    "state": "AR"
+  },
+  {
+    "name": "Troy city, Michigan",
+    "pop": 87307,
+    "state": "MI"
+  },
+  {
+    "name": "Citrus Heights city, California",
+    "pop": 87036,
+    "state": "CA"
+  },
+  {
+    "name": "Ogden city, Utah",
+    "pop": 86973,
+    "state": "UT"
+  },
+  {
+    "name": "Duluth city, Minnesota",
+    "pop": 86863,
+    "state": "MN"
+  },
+  {
+    "name": "Deerfield Beach city, Florida",
+    "pop": 86742,
+    "state": "FL"
+  },
+  {
+    "name": "Town 'n' Country CDP, Florida",
+    "pop": 86544,
+    "state": "FL"
+  },
+  {
+    "name": "Manteca city, California",
+    "pop": 86521,
+    "state": "CA"
+  },
+  {
+    "name": "Temple city, Texas",
+    "pop": 86358,
+    "state": "TX"
+  },
+  {
+    "name": "Mission city, Texas",
+    "pop": 86234,
+    "state": "TX"
+  },
+  {
+    "name": "Bryan city, Texas",
+    "pop": 86169,
+    "state": "TX"
+  },
+  {
+    "name": "Danbury city, Connecticut",
+    "pop": 86086,
+    "state": "CT"
+  },
+  {
+    "name": "Hawthorne city, California",
+    "pop": 85933,
+    "state": "CA"
+  },
+  {
+    "name": "Whittier city, California",
+    "pop": 85925,
+    "state": "CA"
+  },
+  {
+    "name": "Livermore city, California",
+    "pop": 85870,
+    "state": "CA"
+  },
+  {
+    "name": "Lake Forest city, California",
+    "pop": 85846,
+    "state": "CA"
+  },
+  {
+    "name": "Medford city, Oregon",
+    "pop": 85794,
+    "state": "OR"
+  },
+  {
+    "name": "San Ramon city, California",
+    "pop": 85734,
+    "state": "CA"
+  },
+  {
+    "name": "Melbourne city, Florida",
+    "pop": 85718,
+    "state": "FL"
+  },
+  {
+    "name": "Sioux City city, Iowa",
+    "pop": 85651,
+    "state": "IA"
+  },
+  {
+    "name": "Franklin city, Tennessee",
+    "pop": 85575,
+    "state": "TN"
+  },
+  {
+    "name": "Auburn city, Washington",
+    "pop": 85455,
+    "state": "WA"
+  },
+  {
+    "name": "Baytown city, Texas",
+    "pop": 84538,
+    "state": "TX"
+  },
+  {
+    "name": "Kennewick city, Washington",
+    "pop": 84389,
+    "state": "WA"
+  },
+  {
+    "name": "Brooklyn Park city, Minnesota",
+    "pop": 84349,
+    "state": "MN"
+  },
+  {
+    "name": "Newport Beach city, California",
+    "pop": 84304,
+    "state": "CA"
+  },
+  {
+    "name": "Westland city, Michigan",
+    "pop": 84155,
+    "state": "MI"
+  },
+  {
+    "name": "Farmington Hills city, Michigan",
+    "pop": 83316,
+    "state": "MI"
+  },
+  {
+    "name": "Cicero town, Illinois",
+    "pop": 83223,
+    "state": "IL"
+  },
+  {
+    "name": "Buena Park city, California",
+    "pop": 83052,
+    "state": "CA"
+  },
+  {
+    "name": "Warwick city, Rhode Island",
+    "pop": 82871,
+    "state": "RI"
+  },
+  {
+    "name": "Longview city, Texas",
+    "pop": 82765,
+    "state": "TX"
+  },
+  {
+    "name": "Cranston city, Rhode Island",
+    "pop": 82632,
+    "state": "RI"
+  },
+  {
+    "name": "Waldorf CDP, Maryland",
+    "pop": 82541,
+    "state": "MD"
+  },
+  {
+    "name": "Layton city, Utah",
+    "pop": 82512,
+    "state": "UT"
+  },
+  {
+    "name": "Largo city, Florida",
+    "pop": 82506,
+    "state": "FL"
+  },
+  {
+    "name": "Redwood City city, California",
+    "pop": 82423,
+    "state": "CA"
+  },
+  {
+    "name": "Mountain View city, California",
+    "pop": 82363,
+    "state": "CA"
+  },
+  {
+    "name": "Pine Hills CDP, Florida",
+    "pop": 82264,
+    "state": "FL"
+  },
+  {
+    "name": "Folsom city, California",
+    "pop": 82140,
+    "state": "CA"
+  },
+  {
+    "name": "Silver Spring CDP, Maryland",
+    "pop": 82129,
+    "state": "MD"
+  },
+  {
+    "name": "Johns Creek city, Georgia",
+    "pop": 82115,
+    "state": "GA"
+  },
+  {
+    "name": "The Villages CDP, Florida",
+    "pop": 82108,
+    "state": "FL"
+  },
+  {
+    "name": "Lake Charles city, Louisiana",
+    "pop": 81679,
+    "state": "LA"
+  },
+  {
+    "name": "Gastonia city, North Carolina",
+    "pop": 81632,
+    "state": "NC"
+  },
+  {
+    "name": "New Rochelle city, New York",
+    "pop": 81591,
+    "state": "NY"
+  },
+  {
+    "name": "Alhambra city, California",
+    "pop": 81483,
+    "state": "CA"
+  },
+  {
+    "name": "Warner Robins city, Georgia",
+    "pop": 81438,
+    "state": "GA"
+  },
+  {
+    "name": "Miami Beach city, Florida",
+    "pop": 81319,
+    "state": "FL"
+  },
+  {
+    "name": "Lehi city, Utah",
+    "pop": 81039,
+    "state": "UT"
+  },
+  {
+    "name": "Flint city, Michigan",
+    "pop": 80835,
+    "state": "MI"
+  },
+  {
+    "name": "Homestead city, Florida",
+    "pop": 80725,
+    "state": "FL"
+  },
+  {
+    "name": "Rancho Cordova city, California",
+    "pop": 80656,
+    "state": "CA"
+  },
+  {
+    "name": "Frederick city, Maryland",
+    "pop": 80617,
+    "state": "MD"
+  },
+  {
+    "name": "Boynton Beach city, Florida",
+    "pop": 80601,
+    "state": "FL"
+  },
+  {
+    "name": "Somerville city, Massachusetts",
+    "pop": 80549,
+    "state": "MA"
+  },
+  {
+    "name": "North Port city, Florida",
+    "pop": 80512,
+    "state": "FL"
+  },
+  {
+    "name": "Lakewood city, California",
+    "pop": 80510,
+    "state": "CA"
+  },
+  {
+    "name": "South Jordan city, Utah",
+    "pop": 80331,
+    "state": "UT"
+  },
+  {
+    "name": "Parma city, Ohio",
+    "pop": 80131,
+    "state": "OH"
+  },
+  {
+    "name": "Pharr city, Texas",
+    "pop": 79809,
+    "state": "TX"
+  },
+  {
+    "name": "Plymouth city, Minnesota",
+    "pop": 79526,
+    "state": "MN"
+  },
+  {
+    "name": "Kissimmee city, Florida",
+    "pop": 79504,
+    "state": "FL"
+  },
+  {
+    "name": "Perris city, California",
+    "pop": 79349,
+    "state": "CA"
+  },
+  {
+    "name": "Lynchburg city, Virginia",
+    "pop": 79255,
+    "state": "VA"
+  },
+  {
+    "name": "Jonesboro city, Arkansas",
+    "pop": 79187,
+    "state": "AR"
+  },
+  {
+    "name": "Tustin city, California",
+    "pop": 79035,
+    "state": "CA"
+  },
+  {
+    "name": "Upland city, California",
+    "pop": 78940,
+    "state": "CA"
+  },
+  {
+    "name": "Napa city, California",
+    "pop": 78816,
+    "state": "CA"
+  },
+  {
+    "name": "Georgetown city, Texas",
+    "pop": 78803,
+    "state": "TX"
+  },
+  {
+    "name": "Bloomington city, Indiana",
+    "pop": 78791,
+    "state": "IN"
+  },
+  {
+    "name": "Auburn city, Alabama",
+    "pop": 78738,
+    "state": "AL"
+  },
+  {
+    "name": "Bloomington city, Illinois",
+    "pop": 78703,
+    "state": "IL"
+  },
+  {
+    "name": "Kendall CDP, Florida",
+    "pop": 78527,
+    "state": "FL"
+  },
+  {
+    "name": "Pasco city, Washington",
+    "pop": 78446,
+    "state": "WA"
+  },
+  {
+    "name": "Milpitas city, California",
+    "pop": 78216,
+    "state": "CA"
+  },
+  {
+    "name": "Carmichael CDP, California",
+    "pop": 78070,
+    "state": "CA"
+  },
+  {
+    "name": "Chino Hills city, California",
+    "pop": 78024,
+    "state": "CA"
+  },
+  {
+    "name": "Flower Mound town, Texas",
+    "pop": 77886,
+    "state": "TX"
+  },
+  {
+    "name": "Pleasanton city, California",
+    "pop": 77500,
+    "state": "CA"
+  },
+  {
+    "name": "Cedar Park city, Texas",
+    "pop": 77474,
+    "state": "TX"
+  },
+  {
+    "name": "Bellflower city, California",
+    "pop": 77396,
+    "state": "CA"
+  },
+  {
+    "name": "Loveland city, Colorado",
+    "pop": 77350,
+    "state": "CO"
+  },
+  {
+    "name": "Racine city, Wisconsin",
+    "pop": 77155,
+    "state": "WI"
+  },
+  {
+    "name": "Hammond city, Indiana",
+    "pop": 77098,
+    "state": "IN"
+  },
+  {
+    "name": "Bethlehem city, Pennsylvania",
+    "pop": 77069,
+    "state": "PA"
+  },
+  {
+    "name": "Woodbury city, Minnesota",
+    "pop": 76945,
+    "state": "MN"
+  },
+  {
+    "name": "Alameda city, California",
+    "pop": 76876,
+    "state": "CA"
+  },
+  {
+    "name": "Wyoming city, Michigan",
+    "pop": 76865,
+    "state": "MI"
+  },
+  {
+    "name": "Rapid City city, South Dakota",
+    "pop": 76836,
+    "state": "SD"
+  },
+  {
+    "name": "Schaumburg village, Illinois",
+    "pop": 76780,
+    "state": "IL"
+  },
+  {
+    "name": "Castle Rock town, Colorado",
+    "pop": 76614,
+    "state": "CO"
+  },
+  {
+    "name": "Evanston city, Illinois",
+    "pop": 76552,
+    "state": "IL"
+  },
+  {
+    "name": "Doral city, Florida",
+    "pop": 76490,
+    "state": "FL"
+  },
+  {
+    "name": "Flagstaff city, Arizona",
+    "pop": 76333,
+    "state": "AZ"
+  },
+  {
+    "name": "Cheektowaga CDP, New York",
+    "pop": 76251,
+    "state": "NY"
+  },
+  {
+    "name": "Arlington Heights village, Illinois",
+    "pop": 76220,
+    "state": "IL"
+  },
+  {
+    "name": "Rochester Hills city, Michigan",
+    "pop": 76086,
+    "state": "MI"
+  },
+  {
+    "name": "Scranton city, Pennsylvania",
+    "pop": 76074,
+    "state": "PA"
+  },
+  {
+    "name": "Southfield city, Michigan",
+    "pop": 76025,
+    "state": "MI"
+  },
+  {
+    "name": "Daytona Beach city, Florida",
+    "pop": 75924,
+    "state": "FL"
+  },
+  {
+    "name": "Pittsburg city, California",
+    "pop": 75868,
+    "state": "CA"
+  },
+  {
+    "name": "Redmond city, Washington",
+    "pop": 75721,
+    "state": "WA"
+  },
+  {
+    "name": "Missoula city, Montana",
+    "pop": 75600,
+    "state": "MT"
+  },
+  {
+    "name": "Apple Valley town, California",
+    "pop": 75478,
+    "state": "CA"
+  },
+  {
+    "name": "Mansfield city, Texas",
+    "pop": 75398,
+    "state": "TX"
+  },
+  {
+    "name": "Pawtucket city, Rhode Island",
+    "pop": 75280,
+    "state": "RI"
+  },
+  {
+    "name": "Iowa City city, Iowa",
+    "pop": 75264,
+    "state": "IA"
+  },
+  {
+    "name": "Missouri City city, Texas",
+    "pop": 75234,
+    "state": "TX"
+  },
+  {
+    "name": "Broomfield city, Colorado",
+    "pop": 75110,
+    "state": "CO"
+  },
+  {
+    "name": "Appleton city, Wisconsin",
+    "pop": 74873,
+    "state": "WI"
+  },
+  {
+    "name": "Rock Hill city, South Carolina",
+    "pop": 74769,
+    "state": "SC"
+  },
+  {
+    "name": "Bismarck city, North Dakota",
+    "pop": 74146,
+    "state": "ND"
+  },
+  {
+    "name": "Lauderhill city, Florida",
+    "pop": 73961,
+    "state": "FL"
+  },
+  {
+    "name": "Bolingbrook village, Illinois",
+    "pop": 73813,
+    "state": "IL"
+  },
+  {
+    "name": "Ellicott City CDP, Maryland",
+    "pop": 73737,
+    "state": "MD"
+  },
+  {
+    "name": "Bowling Green city, Kentucky",
+    "pop": 73638,
+    "state": "KY"
+  },
+  {
+    "name": "Jacksonville city, North Carolina",
+    "pop": 73507,
+    "state": "NC"
+  },
+  {
+    "name": "New Britain city, Connecticut",
+    "pop": 73301,
+    "state": "CT"
+  },
+  {
+    "name": "Kalamazoo city, Michigan",
+    "pop": 73132,
+    "state": "MI"
+  },
+  {
+    "name": "Redlands city, California",
+    "pop": 72985,
+    "state": "CA"
+  },
+  {
+    "name": "Caguas zona urbana, Puerto Rico",
+    "pop": 72862,
+    "state": "PR"
+  },
+  {
+    "name": "Dale City CDP, Virginia",
+    "pop": 72793,
+    "state": "VA"
+  },
+  {
+    "name": "Glen Burnie CDP, Maryland",
+    "pop": 72772,
+    "state": "MD"
+  },
+  {
+    "name": "Gulfport city, Mississippi",
+    "pop": 72533,
+    "state": "MS"
+  },
+  {
+    "name": "Mount Vernon city, New York",
+    "pop": 72528,
+    "state": "NY"
+  },
+  {
+    "name": "Lakeville city, Minnesota",
+    "pop": 72480,
+    "state": "MN"
+  },
+  {
+    "name": "Turlock city, California",
+    "pop": 72400,
+    "state": "CA"
+  },
+  {
+    "name": "Rocklin city, California",
+    "pop": 72340,
+    "state": "CA"
+  },
+  {
+    "name": "Framingham city, Massachusetts",
+    "pop": 72013,
+    "state": "MA"
+  },
+  {
+    "name": "Wesley Chapel CDP, Florida",
+    "pop": 71965,
+    "state": "FL"
+  },
+  {
+    "name": "Noblesville city, Indiana",
+    "pop": 71940,
+    "state": "IN"
+  },
+  {
+    "name": "Tamarac city, Florida",
+    "pop": 71887,
+    "state": "FL"
+  },
+  {
+    "name": "Centreville CDP, Virginia",
+    "pop": 71885,
+    "state": "VA"
+  },
+  {
+    "name": "Greenville city, South Carolina",
+    "pop": 71755,
+    "state": "SC"
+  },
+  {
+    "name": "Harlingen city, Texas",
+    "pop": 71669,
+    "state": "TX"
+  },
+  {
+    "name": "Poinciana CDP, Florida",
+    "pop": 71665,
+    "state": "FL"
+  },
+  {
+    "name": "Marysville city, Washington",
+    "pop": 71570,
+    "state": "WA"
+  },
+  {
+    "name": "St. Joseph city, Missouri",
+    "pop": 71542,
+    "state": "MO"
+  },
+  {
+    "name": "Lake Elsinore city, California",
+    "pop": 71516,
+    "state": "CA"
+  },
+  {
+    "name": "Camden city, New Jersey",
+    "pop": 71471,
+    "state": "NJ"
+  },
+  {
+    "name": "Johnson City city, Tennessee",
+    "pop": 71455,
+    "state": "TN"
+  },
+  {
+    "name": "Rogers city, Arkansas",
+    "pop": 71411,
+    "state": "AR"
+  },
+  {
+    "name": "Blaine city, Minnesota",
+    "pop": 71261,
+    "state": "MN"
+  },
+  {
+    "name": "Wilmington city, Delaware",
+    "pop": 71124,
+    "state": "DE"
+  },
+  {
+    "name": "Dothan city, Alabama",
+    "pop": 71118,
+    "state": "AL"
+  },
+  {
+    "name": "St. Charles city, Missouri",
+    "pop": 71048,
+    "state": "MO"
+  },
+  {
+    "name": "Waukesha city, Wisconsin",
+    "pop": 70779,
+    "state": "WI"
+  },
+  {
+    "name": "Casas Adobes CDP, Arizona",
+    "pop": 70770,
+    "state": "AZ"
+  },
+  {
+    "name": "Baldwin Park city, California",
+    "pop": 70720,
+    "state": "CA"
+  },
+  {
+    "name": "Lafayette city, Indiana",
+    "pop": 70650,
+    "state": "IN"
+  },
+  {
+    "name": "Dublin city, California",
+    "pop": 70542,
+    "state": "CA"
+  },
+  {
+    "name": "Ankeny city, Iowa",
+    "pop": 70542,
+    "state": "IA"
+  },
+  {
+    "name": "Maple Grove city, Minnesota",
+    "pop": 70539,
+    "state": "MN"
+  },
+  {
+    "name": "Bayonne city, New Jersey",
+    "pop": 70468,
+    "state": "NJ"
+  },
+  {
+    "name": "Decatur city, Illinois",
+    "pop": 70368,
+    "state": "IL"
+  },
+  {
+    "name": "North Richland Hills city, Texas",
+    "pop": 70338,
+    "state": "TX"
+  },
+  {
+    "name": "Camarillo city, California",
+    "pop": 70244,
+    "state": "CA"
+  },
+  {
+    "name": "Eastvale city, California",
+    "pop": 70179,
+    "state": "CA"
+  },
+  {
+    "name": "Canton city, Ohio",
+    "pop": 70105,
+    "state": "OH"
+  },
+  {
+    "name": "Guaynabo zona urbana, Puerto Rico",
+    "pop": 70087,
+    "state": "PR"
+  },
+  {
+    "name": "Tulare city, California",
+    "pop": 69984,
+    "state": "CA"
+  },
+  {
+    "name": "St. Cloud city, Minnesota",
+    "pop": 69926,
+    "state": "MN"
+  },
+  {
+    "name": "West Des Moines city, Iowa",
+    "pop": 69893,
+    "state": "IA"
+  },
+  {
+    "name": "Lakewood CDP, New Jersey",
+    "pop": 69884,
+    "state": "NJ"
+  },
+  {
+    "name": "Redondo Beach city, California",
+    "pop": 69814,
+    "state": "CA"
+  },
+  {
+    "name": "Walnut Creek city, California",
+    "pop": 69790,
+    "state": "CA"
+  },
+  {
+    "name": "Passaic city, New Jersey",
+    "pop": 69651,
+    "state": "NJ"
+  },
+  {
+    "name": "Yuba City city, California",
+    "pop": 69545,
+    "state": "CA"
+  },
+  {
+    "name": "Eau Claire city, Wisconsin",
+    "pop": 69274,
+    "state": "WI"
+  },
+  {
+    "name": "Gaithersburg city, Maryland",
+    "pop": 69225,
+    "state": "MD"
+  },
+  {
+    "name": "East Orange city, New Jersey",
+    "pop": 69183,
+    "state": "NJ"
+  },
+  {
+    "name": "San Marcos city, Texas",
+    "pop": 68920,
+    "state": "TX"
+  },
+  {
+    "name": "Gary city, Indiana",
+    "pop": 68604,
+    "state": "IN"
+  },
+  {
+    "name": "Schenectady city, New York",
+    "pop": 68521,
+    "state": "NY"
+  },
+  {
+    "name": "Portland city, Maine",
+    "pop": 68505,
+    "state": "ME"
+  },
+  {
+    "name": "Shawnee city, Kansas",
+    "pop": 68175,
+    "state": "KS"
+  },
+  {
+    "name": "South Hill CDP, Washington",
+    "pop": 68161,
+    "state": "WA"
+  },
+  {
+    "name": "Eagan city, Minnesota",
+    "pop": 68158,
+    "state": "MN"
+  },
+  {
+    "name": "Union City city, California",
+    "pop": 68141,
+    "state": "CA"
+  },
+  {
+    "name": "Jackson city, Tennessee",
+    "pop": 68098,
+    "state": "TN"
+  },
+  {
+    "name": "Weston city, Florida",
+    "pop": 67952,
+    "state": "FL"
+  },
+  {
+    "name": "Albany city, Georgia",
+    "pop": 67939,
+    "state": "GA"
+  },
+  {
+    "name": "Leander city, Texas",
+    "pop": 67880,
+    "state": "TX"
+  },
+  {
+    "name": "Apex town, North Carolina",
+    "pop": 67765,
+    "state": "NC"
+  },
+  {
+    "name": "Yorba Linda city, California",
+    "pop": 67407,
+    "state": "CA"
+  },
+  {
+    "name": "Bethesda CDP, Maryland",
+    "pop": 67403,
+    "state": "MD"
+  },
+  {
+    "name": "Haverhill city, Massachusetts",
+    "pop": 67387,
+    "state": "MA"
+  },
+  {
+    "name": "Palo Alto city, California",
+    "pop": 67231,
+    "state": "CA"
+  },
+  {
+    "name": "Rockville city, Maryland",
+    "pop": 67218,
+    "state": "MD"
+  },
+  {
+    "name": "Madera city, California",
+    "pop": 67133,
+    "state": "CA"
+  },
+  {
+    "name": "Spring CDP, Texas",
+    "pop": 67103,
+    "state": "TX"
+  },
+  {
+    "name": "Grand Junction city, Colorado",
+    "pop": 67027,
+    "state": "CO"
+  },
+  {
+    "name": "Lodi city, California",
+    "pop": 67008,
+    "state": "CA"
+  },
+  {
+    "name": "Waterloo city, Iowa",
+    "pop": 66947,
+    "state": "IA"
+  },
+  {
+    "name": "Delray Beach city, Florida",
+    "pop": 66940,
+    "state": "FL"
+  },
+  {
+    "name": "Davis city, California",
+    "pop": 66801,
+    "state": "CA"
+  },
+  {
+    "name": "Idaho Falls city, Idaho",
+    "pop": 66672,
+    "state": "ID"
+  },
+  {
+    "name": "Palatine village, Illinois",
+    "pop": 66548,
+    "state": "IL"
+  },
+  {
+    "name": "Skokie village, Illinois",
+    "pop": 66427,
+    "state": "IL"
+  },
+  {
+    "name": "Union City city, New Jersey",
+    "pop": 66375,
+    "state": "NJ"
+  },
+  {
+    "name": "Sammamish city, Washington",
+    "pop": 66375,
+    "state": "WA"
+  },
+  {
+    "name": "Queen Creek town, Arizona",
+    "pop": 66369,
+    "state": "AZ"
+  },
+  {
+    "name": "Alpharetta city, Georgia",
+    "pop": 66355,
+    "state": "GA"
+  },
+  {
+    "name": "Conway city, Arkansas",
+    "pop": 66288,
+    "state": "AR"
+  },
+  {
+    "name": "Oshkosh city, Wisconsin",
+    "pop": 66247,
+    "state": "WI"
+  },
+  {
+    "name": "Novi city, Michigan",
+    "pop": 66224,
+    "state": "MI"
+  },
+  {
+    "name": "Ames city, Iowa",
+    "pop": 66112,
+    "state": "IA"
+  },
+  {
+    "name": "Janesville city, Wisconsin",
+    "pop": 65813,
+    "state": "WI"
+  },
+  {
+    "name": "Victoria city, Texas",
+    "pop": 65514,
+    "state": "TX"
+  },
+  {
+    "name": "Malden city, Massachusetts",
+    "pop": 65509,
+    "state": "MA"
+  },
+  {
+    "name": "Dundalk CDP, Maryland",
+    "pop": 65441,
+    "state": "MD"
+  },
+  {
+    "name": "Castro Valley CDP, California",
+    "pop": 65389,
+    "state": "CA"
+  },
+  {
+    "name": "Lynwood city, California",
+    "pop": 65291,
+    "state": "CA"
+  },
+  {
+    "name": "Lorain city, Ohio",
+    "pop": 65207,
+    "state": "OH"
+  },
+  {
+    "name": "Pflugerville city, Texas",
+    "pop": 65162,
+    "state": "TX"
+  },
+  {
+    "name": "Kenner city, Louisiana",
+    "pop": 65113,
+    "state": "LA"
+  },
+  {
+    "name": "Cheyenne city, Wyoming",
+    "pop": 64976,
+    "state": "WY"
+  },
+  {
+    "name": "Port Charlotte CDP, Florida",
+    "pop": 64971,
+    "state": "FL"
+  },
+  {
+    "name": "Ocala city, Florida",
+    "pop": 64903,
+    "state": "FL"
+  },
+  {
+    "name": "Muncie city, Indiana",
+    "pop": 64739,
+    "state": "IN"
+  },
+  {
+    "name": "Waltham city, Massachusetts",
+    "pop": 64723,
+    "state": "MA"
+  },
+  {
+    "name": "Commerce City city, Colorado",
+    "pop": 64640,
+    "state": "CO"
+  },
+  {
+    "name": "Brentwood city, California",
+    "pop": 64609,
+    "state": "CA"
+  },
+  {
+    "name": "North Little Rock city, Arkansas",
+    "pop": 64504,
+    "state": "AR"
+  },
+  {
+    "name": "South San Francisco city, California",
+    "pop": 64487,
+    "state": "CA"
+  },
+  {
+    "name": "Utica city, New York",
+    "pop": 64440,
+    "state": "NY"
+  },
+  {
+    "name": "Bellevue city, Nebraska",
+    "pop": 64355,
+    "state": "NE"
+  },
+  {
+    "name": "Burnsville city, Minnesota",
+    "pop": 64295,
+    "state": "MN"
+  },
+  {
+    "name": "Greenwood city, Indiana",
+    "pop": 64237,
+    "state": "IN"
+  },
+  {
+    "name": "Rowlett city, Texas",
+    "pop": 64139,
+    "state": "TX"
+  },
+  {
+    "name": "Laguna Niguel city, California",
+    "pop": 64023,
+    "state": "CA"
+  },
+  {
+    "name": "Port Orange city, Florida",
+    "pop": 63818,
+    "state": "FL"
+  },
+  {
+    "name": "West Hartford CDP, Connecticut",
+    "pop": 63809,
+    "state": "CT"
+  },
+  {
+    "name": "Reston CDP, Virginia",
+    "pop": 63542,
+    "state": "VA"
+  },
+  {
+    "name": "San Clemente city, California",
+    "pop": 63510,
+    "state": "CA"
+  },
+  {
+    "name": "Caldwell city, Idaho",
+    "pop": 63465,
+    "state": "ID"
+  },
+  {
+    "name": "Coon Rapids city, Minnesota",
+    "pop": 63348,
+    "state": "MN"
+  },
+  {
+    "name": "Millcreek city, Utah",
+    "pop": 63342,
+    "state": "UT"
+  },
+  {
+    "name": "Eden Prairie city, Minnesota",
+    "pop": 63249,
+    "state": "MN"
+  },
+  {
+    "name": "Hamilton city, Ohio",
+    "pop": 63124,
+    "state": "OH"
+  },
+  {
+    "name": "Moore city, Oklahoma",
+    "pop": 63045,
+    "state": "OK"
+  },
+  {
+    "name": "Lakewood city, Washington",
+    "pop": 63034,
+    "state": "WA"
+  },
+  {
+    "name": "Maricopa city, Arizona",
+    "pop": 62986,
+    "state": "AZ"
+  },
+  {
+    "name": "Bossier City city, Louisiana",
+    "pop": 62832,
+    "state": "LA"
+  },
+  {
+    "name": "Brookline CDP, Massachusetts",
+    "pop": 62822,
+    "state": "MA"
+  },
+  {
+    "name": "Porterville city, California",
+    "pop": 62765,
+    "state": "CA"
+  },
+  {
+    "name": "Council Bluffs city, Iowa",
+    "pop": 62564,
+    "state": "IA"
+  },
+  {
+    "name": "Huntersville town, North Carolina",
+    "pop": 62458,
+    "state": "NC"
+  },
+  {
+    "name": "Taylor city, Michigan",
+    "pop": 62405,
+    "state": "MI"
+  },
+  {
+    "name": "Hendersonville city, Tennessee",
+    "pop": 62390,
+    "state": "TN"
+  },
+  {
+    "name": "Sanford city, Florida",
+    "pop": 62292,
+    "state": "FL"
+  },
+  {
+    "name": "La Habra city, California",
+    "pop": 62233,
+    "state": "CA"
+  },
+  {
+    "name": "Horizon West CDP, Florida",
+    "pop": 62152,
+    "state": "FL"
+  },
+  {
+    "name": "Dearborn Heights city, Michigan",
+    "pop": 62099,
+    "state": "MI"
+  },
+  {
+    "name": "St. Cloud city, Florida",
+    "pop": 61963,
+    "state": "FL"
+  },
+  {
+    "name": "Pontiac city, Michigan",
+    "pop": 61914,
+    "state": "MI"
+  },
+  {
+    "name": "Richland city, Washington",
+    "pop": 61912,
+    "state": "WA"
+  },
+  {
+    "name": "Marietta city, Georgia",
+    "pop": 61773,
+    "state": "GA"
+  },
+  {
+    "name": "Florence-Graham CDP, California",
+    "pop": 61723,
+    "state": "CA"
+  },
+  {
+    "name": "Springfield city, Oregon",
+    "pop": 61642,
+    "state": "OR"
+  },
+  {
+    "name": "Encinitas city, California",
+    "pop": 61585,
+    "state": "CA"
+  },
+  {
+    "name": "Wellington village, Florida",
+    "pop": 61497,
+    "state": "FL"
+  },
+  {
+    "name": "Palm Harbor CDP, Florida",
+    "pop": 61454,
+    "state": "FL"
+  },
+  {
+    "name": "Montebello city, California",
+    "pop": 61376,
+    "state": "CA"
+  },
+  {
+    "name": "Woodland city, California",
+    "pop": 61256,
+    "state": "CA"
+  },
+  {
+    "name": "Bristol city, Connecticut",
+    "pop": 61129,
+    "state": "CT"
+  },
+  {
+    "name": "Jupiter town, Florida",
+    "pop": 61097,
+    "state": "FL"
+  },
+  {
+    "name": "Santa Cruz city, California",
+    "pop": 60953,
+    "state": "CA"
+  },
+  {
+    "name": "La Mesa city, California",
+    "pop": 60835,
+    "state": "CA"
+  },
+  {
+    "name": "Pico Rivera city, California",
+    "pop": 60821,
+    "state": "CA"
+  },
+  {
+    "name": "Vineland city, New Jersey",
+    "pop": 60692,
+    "state": "NJ"
+  },
+  {
+    "name": "San Rafael city, California",
+    "pop": 60604,
+    "state": "CA"
+  },
+  {
+    "name": "Four Corners CDP, Florida",
+    "pop": 60443,
+    "state": "FL"
+  },
+  {
+    "name": "Corvallis city, Oregon",
+    "pop": 60424,
+    "state": "OR"
+  },
+  {
+    "name": "Meriden city, Connecticut",
+    "pop": 60418,
+    "state": "CT"
+  },
+  {
+    "name": "Great Falls city, Montana",
+    "pop": 60412,
+    "state": "MT"
+  },
+  {
+    "name": "Euless city, Texas",
+    "pop": 60373,
+    "state": "TX"
+  },
+  {
+    "name": "Parker town, Colorado",
+    "pop": 60115,
+    "state": "CO"
+  },
+  {
+    "name": "Owensboro city, Kentucky",
+    "pop": 60112,
+    "state": "KY"
+  },
+  {
+    "name": "Revere city, Massachusetts",
+    "pop": 59933,
+    "state": "MA"
+  },
+  {
+    "name": "Stonecrest city, Georgia",
+    "pop": 59917,
+    "state": "GA"
+  },
+  {
+    "name": "Chapel Hill town, North Carolina",
+    "pop": 59889,
+    "state": "NC"
+  },
+  {
+    "name": "White Plains city, New York",
+    "pop": 59818,
+    "state": "NY"
+  },
+  {
+    "name": "Gardena city, California",
+    "pop": 59765,
+    "state": "CA"
+  },
+  {
+    "name": "Palm Beach Gardens city, Florida",
+    "pop": 59751,
+    "state": "FL"
+  },
+  {
+    "name": "Taunton city, Massachusetts",
+    "pop": 59719,
+    "state": "MA"
+  },
+  {
+    "name": "Monterey Park city, California",
+    "pop": 59639,
+    "state": "CA"
+  },
+  {
+    "name": "Youngstown city, Ohio",
+    "pop": 59605,
+    "state": "OH"
+  },
+  {
+    "name": "West Allis city, Wisconsin",
+    "pop": 59588,
+    "state": "WI"
+  },
+  {
+    "name": "Santee city, California",
+    "pop": 59485,
+    "state": "CA"
+  },
+  {
+    "name": "North Miami city, Florida",
+    "pop": 59429,
+    "state": "FL"
+  },
+  {
+    "name": "Mayagüez zona urbana, Puerto Rico",
+    "pop": 59427,
+    "state": "PR"
+  },
+  {
+    "name": "Blue Springs city, Missouri",
+    "pop": 59416,
+    "state": "MO"
+  },
+  {
+    "name": "Des Plaines city, Illinois",
+    "pop": 59408,
+    "state": "IL"
+  },
+  {
+    "name": "Hanford city, California",
+    "pop": 59389,
+    "state": "CA"
+  },
+  {
+    "name": "Kokomo city, Indiana",
+    "pop": 59375,
+    "state": "IN"
+  },
+  {
+    "name": "Petaluma city, California",
+    "pop": 59321,
+    "state": "CA"
+  },
+  {
+    "name": "Shoreline city, Washington",
+    "pop": 59280,
+    "state": "WA"
+  },
+  {
+    "name": "Dubuque city, Iowa",
+    "pop": 59271,
+    "state": "IA"
+  },
+  {
+    "name": "Medford city, Massachusetts",
+    "pop": 59062,
+    "state": "MA"
+  },
+  {
+    "name": "Taylorsville city, Utah",
+    "pop": 59010,
+    "state": "UT"
+  },
+  {
+    "name": "Wylie city, Texas",
+    "pop": 58991,
+    "state": "TX"
+  },
+  {
+    "name": "Cupertino city, California",
+    "pop": 58886,
+    "state": "CA"
+  },
+  {
+    "name": "Grand Forks city, North Dakota",
+    "pop": 58882,
+    "state": "ND"
+  },
+  {
+    "name": "Casper city, Wyoming",
+    "pop": 58754,
+    "state": "WY"
+  },
+  {
+    "name": "Burlington city, North Carolina",
+    "pop": 58599,
+    "state": "NC"
+  },
+  {
+    "name": "Hempstead village, New York",
+    "pop": 58569,
+    "state": "NY"
+  },
+  {
+    "name": "Gilroy city, California",
+    "pop": 58561,
+    "state": "CA"
+  },
+  {
+    "name": "The Hammocks CDP, Florida",
+    "pop": 58548,
+    "state": "FL"
+  },
+  {
+    "name": "Terre Haute city, Indiana",
+    "pop": 58491,
+    "state": "IN"
+  },
+  {
+    "name": "Margate city, Florida",
+    "pop": 58418,
+    "state": "FL"
+  },
+  {
+    "name": "Springfield city, Ohio",
+    "pop": 58410,
+    "state": "OH"
+  },
+  {
+    "name": "Carson City, Nevada",
+    "pop": 58364,
+    "state": "NV"
+  },
+  {
+    "name": "Hoboken city, New Jersey",
+    "pop": 58340,
+    "state": "NJ"
+  },
+  {
+    "name": "Madison city, Alabama",
+    "pop": 58335,
+    "state": "AL"
+  },
+  {
+    "name": "St. Clair Shores city, Michigan",
+    "pop": 58287,
+    "state": "MI"
+  },
+  {
+    "name": "St. Peters city, Missouri",
+    "pop": 58200,
+    "state": "MO"
+  },
+  {
+    "name": "Midwest City city, Oklahoma",
+    "pop": 58170,
+    "state": "OK"
+  },
+  {
+    "name": "Severn CDP, Maryland",
+    "pop": 58041,
+    "state": "MD"
+  },
+  {
+    "name": "Lake Havasu City city, Arizona",
+    "pop": 58037,
+    "state": "AZ"
+  },
+  {
+    "name": "Lenexa city, Kansas",
+    "pop": 57986,
+    "state": "KS"
+  },
+  {
+    "name": "Orland Park village, Illinois",
+    "pop": 57961,
+    "state": "IL"
+  },
+  {
+    "name": "Royal Oak city, Michigan",
+    "pop": 57880,
+    "state": "MI"
+  },
+  {
+    "name": "Weymouth Town city, Massachusetts",
+    "pop": 57786,
+    "state": "MA"
+  },
+  {
+    "name": "Bowie city, Maryland",
+    "pop": 57771,
+    "state": "MD"
+  },
+  {
+    "name": "Decatur city, Alabama",
+    "pop": 57760,
+    "state": "AL"
+  },
+  {
+    "name": "Bel Air South CDP, Maryland",
+    "pop": 57702,
+    "state": "MD"
+  },
+  {
+    "name": "Towson CDP, Maryland",
+    "pop": 57683,
+    "state": "MD"
+  },
+  {
+    "name": "Lancaster city, Pennsylvania",
+    "pop": 57683,
+    "state": "PA"
+  },
+  {
+    "name": "Casa Grande city, Arizona",
+    "pop": 57590,
+    "state": "AZ"
+  },
+  {
+    "name": "Coconut Creek city, Florida",
+    "pop": 57587,
+    "state": "FL"
+  },
+  {
+    "name": "Kettering city, Ohio",
+    "pop": 57442,
+    "state": "OH"
+  },
+  {
+    "name": "Herriman city, Utah",
+    "pop": 57336,
+    "state": "UT"
+  },
+  {
+    "name": "Brookhaven city, Georgia",
+    "pop": 57224,
+    "state": "GA"
+  },
+  {
+    "name": "Pocatello city, Idaho",
+    "pop": 57152,
+    "state": "ID"
+  },
+  {
+    "name": "Oak Lawn village, Illinois",
+    "pop": 57098,
+    "state": "IL"
+  },
+  {
+    "name": "Lacey city, Washington",
+    "pop": 57088,
+    "state": "WA"
+  },
+  {
+    "name": "Bartlett city, Tennessee",
+    "pop": 56998,
+    "state": "TN"
+  },
+  {
+    "name": "Tonawanda Town CDP, New York",
+    "pop": 56973,
+    "state": "NY"
+  },
+  {
+    "name": "Albany city, Oregon",
+    "pop": 56773,
+    "state": "OR"
+  },
+  {
+    "name": "Highland city, California",
+    "pop": 56690,
+    "state": "CA"
+  },
+  {
+    "name": "Kannapolis city, North Carolina",
+    "pop": 56470,
+    "state": "NC"
+  },
+  {
+    "name": "Fountainebleau CDP, Florida",
+    "pop": 56453,
+    "state": "FL"
+  },
+  {
+    "name": "Fountain Valley city, California",
+    "pop": 56358,
+    "state": "CA"
+  },
+  {
+    "name": "Bentonville city, Arkansas",
+    "pop": 56326,
+    "state": "AR"
+  },
+  {
+    "name": "Bradenton city, Florida",
+    "pop": 56289,
+    "state": "FL"
+  },
+  {
+    "name": "Smyrna city, Georgia",
+    "pop": 56285,
+    "state": "GA"
+  },
+  {
+    "name": "Sarasota city, Florida",
+    "pop": 56218,
+    "state": "FL"
+  },
+  {
+    "name": "Apopka city, Florida",
+    "pop": 56202,
+    "state": "FL"
+  },
+  {
+    "name": "National City city, California",
+    "pop": 55960,
+    "state": "CA"
+  },
+  {
+    "name": "DeSoto city, Texas",
+    "pop": 55896,
+    "state": "TX"
+  },
+  {
+    "name": "Berwyn city, Illinois",
+    "pop": 55888,
+    "state": "IL"
+  },
+  {
+    "name": "Kingsport city, Tennessee",
+    "pop": 55807,
+    "state": "TN"
+  },
+  {
+    "name": "Port Arthur city, Texas",
+    "pop": 55779,
+    "state": "TX"
+  },
+  {
+    "name": "New Brunswick city, New Jersey",
+    "pop": 55744,
+    "state": "NJ"
+  },
+  {
+    "name": "Apple Valley city, Minnesota",
+    "pop": 55696,
+    "state": "MN"
+  },
+  {
+    "name": "Mount Prospect village, Illinois",
+    "pop": 55648,
+    "state": "IL"
+  },
+  {
+    "name": "Olympia city, Washington",
+    "pop": 55583,
+    "state": "WA"
+  },
+  {
+    "name": "Coeur d'Alene city, Idaho",
+    "pop": 55558,
+    "state": "ID"
+  },
+  {
+    "name": "Arcadia city, California",
+    "pop": 55550,
+    "state": "CA"
+  },
+  {
+    "name": "Southaven city, Mississippi",
+    "pop": 55531,
+    "state": "MS"
+  },
+  {
+    "name": "Tigard city, Oregon",
+    "pop": 55395,
+    "state": "OR"
+  },
+  {
+    "name": "Perth Amboy city, New Jersey",
+    "pop": 55278,
+    "state": "NJ"
+  },
+  {
+    "name": "Valdosta city, Georgia",
+    "pop": 55222,
+    "state": "GA"
+  },
+  {
+    "name": "Chicopee city, Massachusetts",
+    "pop": 55213,
+    "state": "MA"
+  },
+  {
+    "name": "South Whittier CDP, California",
+    "pop": 55201,
+    "state": "CA"
+  },
+  {
+    "name": "West Haven city, Connecticut",
+    "pop": 55147,
+    "state": "CT"
+  },
+  {
+    "name": "Smyrna town, Tennessee",
+    "pop": 55066,
+    "state": "TN"
+  },
+  {
+    "name": "Bozeman city, Montana",
+    "pop": 55042,
+    "state": "MT"
+  },
+  {
+    "name": "Tinley Park village, Illinois",
+    "pop": 55007,
+    "state": "IL"
+  },
+  {
+    "name": "Hacienda Heights CDP, California",
+    "pop": 54956,
+    "state": "CA"
+  },
+  {
+    "name": "Anderson city, Indiana",
+    "pop": 54930,
+    "state": "IN"
+  },
+  {
+    "name": "Bonita Springs city, Florida",
+    "pop": 54830,
+    "state": "FL"
+  },
+  {
+    "name": "Beaumont city, California",
+    "pop": 54817,
+    "state": "CA"
+  },
+  {
+    "name": "San Jacinto city, California",
+    "pop": 54756,
+    "state": "CA"
+  },
+  {
+    "name": "Plainfield city, New Jersey",
+    "pop": 54515,
+    "state": "NJ"
+  },
+  {
+    "name": "West Sacramento city, California",
+    "pop": 54496,
+    "state": "CA"
+  },
+  {
+    "name": "Marana town, Arizona",
+    "pop": 54487,
+    "state": "AZ"
+  },
+  {
+    "name": "Yucaipa city, California",
+    "pop": 54348,
+    "state": "CA"
+  },
+  {
+    "name": "Peabody city, Massachusetts",
+    "pop": 54180,
+    "state": "MA"
+  },
+  {
+    "name": "Rocky Mount city, North Carolina",
+    "pop": 54175,
+    "state": "NC"
+  },
+  {
+    "name": "Texas City city, Texas",
+    "pop": 54159,
+    "state": "TX"
+  },
+  {
+    "name": "Kentwood city, Michigan",
+    "pop": 54114,
+    "state": "MI"
+  },
+  {
+    "name": "Pensacola city, Florida",
+    "pop": 54011,
+    "state": "FL"
+  },
+  {
+    "name": "Manhattan city, Kansas",
+    "pop": 53951,
+    "state": "KS"
+  },
+  {
+    "name": "Logan city, Utah",
+    "pop": 53923,
+    "state": "UT"
+  },
+  {
+    "name": "Colton city, California",
+    "pop": 53798,
+    "state": "CA"
+  },
+  {
+    "name": "Aspen Hill CDP, Maryland",
+    "pop": 53752,
+    "state": "MD"
+  },
+  {
+    "name": "Diamond Bar city, California",
+    "pop": 53750,
+    "state": "CA"
+  },
+  {
+    "name": "Elkhart city, Indiana",
+    "pop": 53726,
+    "state": "IN"
+  },
+  {
+    "name": "Huntington Park city, California",
+    "pop": 53658,
+    "state": "CA"
+  },
+  {
+    "name": "Spring Hill city, Tennessee",
+    "pop": 53585,
+    "state": "TN"
+  },
+  {
+    "name": "Wheaton city, Illinois",
+    "pop": 53453,
+    "state": "IL"
+  },
+  {
+    "name": "Pinellas Park city, Florida",
+    "pop": 53423,
+    "state": "FL"
+  },
+  {
+    "name": "Aloha CDP, Oregon",
+    "pop": 53362,
+    "state": "OR"
+  },
+  {
+    "name": "Galveston city, Texas",
+    "pop": 53348,
+    "state": "TX"
+  },
+  {
+    "name": "Oak Park village, Illinois",
+    "pop": 53315,
+    "state": "IL"
+  },
+  {
+    "name": "Minnetonka city, Minnesota",
+    "pop": 53256,
+    "state": "MN"
+  },
+  {
+    "name": "Twin Falls city, Idaho",
+    "pop": 53219,
+    "state": "ID"
+  },
+  {
+    "name": "Edina city, Minnesota",
+    "pop": 53125,
+    "state": "MN"
+  },
+  {
+    "name": "Westchester CDP, Florida",
+    "pop": 53082,
+    "state": "FL"
+  },
+  {
+    "name": "Methuen Town city, Massachusetts",
+    "pop": 53043,
+    "state": "MA"
+  },
+  {
+    "name": "Normal town, Illinois",
+    "pop": 52908,
+    "state": "IL"
+  },
+  {
+    "name": "Winter Haven city, Florida",
+    "pop": 52846,
+    "state": "FL"
+  },
+  {
+    "name": "Elyria city, Ohio",
+    "pop": 52833,
+    "state": "OH"
+  },
+  {
+    "name": "Grand Island city, Nebraska",
+    "pop": 52761,
+    "state": "NE"
+  },
+  {
+    "name": "Novato city, California",
+    "pop": 52689,
+    "state": "CA"
+  },
+  {
+    "name": "Paramount city, California",
+    "pop": 52546,
+    "state": "CA"
+  },
+  {
+    "name": "Kyle city, Texas",
+    "pop": 52439,
+    "state": "TX"
+  },
+  {
+    "name": "Battle Creek city, Michigan",
+    "pop": 52392,
+    "state": "MI"
+  },
+  {
+    "name": "Placentia city, California",
+    "pop": 52384,
+    "state": "CA"
+  },
+  {
+    "name": "Joplin city, Missouri",
+    "pop": 52218,
+    "state": "MO"
+  },
+  {
+    "name": "Wheaton CDP, Maryland",
+    "pop": 52172,
+    "state": "MD"
+  },
+  {
+    "name": "Kendale Lakes CDP, Florida",
+    "pop": 52141,
+    "state": "FL"
+  },
+  {
+    "name": "Cathedral City city, California",
+    "pop": 52047,
+    "state": "CA"
+  },
+  {
+    "name": "Watsonville city, California",
+    "pop": 51968,
+    "state": "CA"
+  },
+  {
+    "name": "Florissant city, Missouri",
+    "pop": 51915,
+    "state": "MO"
+  },
+  {
+    "name": "La Crosse city, Wisconsin",
+    "pop": 51791,
+    "state": "WI"
+  },
+  {
+    "name": "Catalina Foothills CDP, Arizona",
+    "pop": 51756,
+    "state": "AZ"
+  },
+  {
+    "name": "West New York town, New Jersey",
+    "pop": 51683,
+    "state": "NJ"
+  },
+  {
+    "name": "Lincoln city, California",
+    "pop": 51629,
+    "state": "CA"
+  },
+  {
+    "name": "Dunwoody city, Georgia",
+    "pop": 51563,
+    "state": "GA"
+  },
+  {
+    "name": "Levittown CDP, New York",
+    "pop": 51557,
+    "state": "NY"
+  },
+  {
+    "name": "Palm Desert city, California",
+    "pop": 51551,
+    "state": "CA"
+  },
+  {
+    "name": "Harrisonburg city, Virginia",
+    "pop": 51492,
+    "state": "VA"
+  },
+  {
+    "name": "Mooresville town, North Carolina",
+    "pop": 51447,
+    "state": "NC"
+  },
+  {
+    "name": "Little Elm city, Texas",
+    "pop": 51426,
+    "state": "TX"
+  },
+  {
+    "name": "Glendora city, California",
+    "pop": 51350,
+    "state": "CA"
+  },
+  {
+    "name": "Burien city, Washington",
+    "pop": 51331,
+    "state": "WA"
+  },
+  {
+    "name": "Aliso Viejo city, California",
+    "pop": 51320,
+    "state": "CA"
+  },
+  {
+    "name": "Summerville town, South Carolina",
+    "pop": 51262,
+    "state": "SC"
+  },
+  {
+    "name": "Collierville town, Tennessee",
+    "pop": 51212,
+    "state": "TN"
+  },
+  {
+    "name": "Tamiami CDP, Florida",
+    "pop": 51201,
+    "state": "FL"
+  },
+  {
+    "name": "Wake Forest town, North Carolina",
+    "pop": 51199,
+    "state": "NC"
+  },
+  {
+    "name": "Hoffman Estates village, Illinois",
+    "pop": 51186,
+    "state": "IL"
+  },
+  {
+    "name": "Westfield city, Indiana",
+    "pop": 51109,
+    "state": "IN"
+  },
+  {
+    "name": "Columbus city, Indiana",
+    "pop": 51104,
+    "state": "IN"
+  },
+  {
+    "name": "Troy city, New York",
+    "pop": 51054,
+    "state": "NY"
+  },
+  {
+    "name": "Country Club CDP, Florida",
+    "pop": 51000,
+    "state": "FL"
+  },
+  {
+    "name": "Burleson city, Texas",
+    "pop": 50981,
+    "state": "TX"
+  },
+  {
+    "name": "Levittown CDP, Pennsylvania",
+    "pop": 50930,
+    "state": "PA"
+  },
+  {
+    "name": "Mishawaka city, Indiana",
+    "pop": 50907,
+    "state": "IN"
+  },
+  {
+    "name": "Grapevine city, Texas",
+    "pop": 50875,
+    "state": "TX"
+  },
+  {
+    "name": "Cuyahoga Falls city, Ohio",
+    "pop": 50864,
+    "state": "OH"
+  },
+  {
+    "name": "Delano city, California",
+    "pop": 50835,
+    "state": "CA"
+  },
+  {
+    "name": "Enid city, Oklahoma",
+    "pop": 50821,
+    "state": "OK"
+  },
+  {
+    "name": "East Hartford CDP, Connecticut",
+    "pop": 50798,
+    "state": "CT"
+  },
+  {
+    "name": "Milford city (balance), Connecticut",
+    "pop": 50749,
+    "state": "CT"
+  },
+  {
+    "name": "Middletown city, Ohio",
+    "pop": 50607,
+    "state": "OH"
+  },
+  {
+    "name": "El Dorado Hills CDP, California",
+    "pop": 50553,
+    "state": "CA"
+  },
+  {
+    "name": "Irondequoit CDP, New York",
+    "pop": 50438,
+    "state": "NY"
+  },
+  {
+    "name": "Newark city, Ohio",
+    "pop": 50393,
+    "state": "OH"
+  },
+  {
+    "name": "Rosemead city, California",
+    "pop": 50340,
+    "state": "CA"
+  },
+  {
+    "name": "McLean CDP, Virginia",
+    "pop": 50232,
+    "state": "VA"
+  },
+  {
+    "name": "Lakewood city, Ohio",
+    "pop": 50229,
+    "state": "OH"
+  },
+  {
+    "name": "Jeffersonville city, Indiana",
+    "pop": 50176,
+    "state": "IN"
+  },
+  {
+    "name": "Draper city, Utah",
+    "pop": 50159,
+    "state": "UT"
+  },
+  {
+    "name": "Covina city, California",
+    "pop": 50143,
+    "state": "CA"
+  },
+  {
+    "name": "Harrisburg city, Pennsylvania",
+    "pop": 50092,
+    "state": "PA"
+  },
+  {
+    "name": "Murray city, Utah",
+    "pop": 49904,
+    "state": "UT"
+  },
+  {
+    "name": "Downers Grove village, Illinois",
+    "pop": 49867,
+    "state": "IL"
+  },
+  {
+    "name": "Sheboygan city, Wisconsin",
+    "pop": 49812,
+    "state": "WI"
+  },
+  {
+    "name": "Rockwall city, Texas",
+    "pop": 49605,
+    "state": "TX"
+  },
+  {
+    "name": "Chesterfield city, Missouri",
+    "pop": 49591,
+    "state": "MO"
+  },
+  {
+    "name": "St. Louis Park city, Minnesota",
+    "pop": 49541,
+    "state": "MN"
+  },
+  {
+    "name": "Florin CDP, California",
+    "pop": 49536,
+    "state": "CA"
+  },
+  {
+    "name": "Cypress city, California",
+    "pop": 49531,
+    "state": "CA"
+  },
+  {
+    "name": "Eagle Mountain city, Utah",
+    "pop": 49514,
+    "state": "UT"
+  },
+  {
+    "name": "North Bethesda CDP, Maryland",
+    "pop": 49498,
+    "state": "MD"
+  },
+  {
+    "name": "Azusa city, California",
+    "pop": 49318,
+    "state": "CA"
+  },
+  {
+    "name": "Lawrence city, Indiana",
+    "pop": 49284,
+    "state": "IN"
+  },
+  {
+    "name": "Coral Gables city, Florida",
+    "pop": 49243,
+    "state": "FL"
+  },
+  {
+    "name": "Everett city, Massachusetts",
+    "pop": 49236,
+    "state": "MA"
+  },
+  {
+    "name": "Barnstable Town city, Massachusetts",
+    "pop": 49232,
+    "state": "MA"
+  },
+  {
+    "name": "Bedford city, Texas",
+    "pop": 49191,
+    "state": "TX"
+  },
+  {
+    "name": "Antelope CDP, California",
+    "pop": 49080,
+    "state": "CA"
+  },
+  {
+    "name": "Dublin city, Ohio",
+    "pop": 49031,
+    "state": "OH"
+  },
+  {
+    "name": "Portage city, Michigan",
+    "pop": 49015,
+    "state": "MI"
+  },
+  {
+    "name": "Biloxi city, Mississippi",
+    "pop": 49011,
+    "state": "MS"
+  },
+  {
+    "name": "Titusville city, Florida",
+    "pop": 49004,
+    "state": "FL"
+  },
+  {
+    "name": "Euclid city, Ohio",
+    "pop": 48991,
+    "state": "OH"
+  },
+  {
+    "name": "Ceres city, California",
+    "pop": 48918,
+    "state": "CA"
+  },
+  {
+    "name": "University CDP (Hillsborough County), Florida",
+    "pop": 48868,
+    "state": "FL"
+  },
+  {
+    "name": "Stillwater city, Oklahoma",
+    "pop": 48818,
+    "state": "OK"
+  },
+  {
+    "name": "Leesburg town, Virginia",
+    "pop": 48788,
+    "state": "VA"
+  },
+  {
+    "name": "Tuckahoe CDP, Virginia",
+    "pop": 48610,
+    "state": "VA"
+  },
+  {
+    "name": "Bothell city, Washington",
+    "pop": 48610,
+    "state": "WA"
+  },
+  {
+    "name": "Cedar Hill city, Texas",
+    "pop": 48547,
+    "state": "TX"
+  },
+  {
+    "name": "Poway city, California",
+    "pop": 48515,
+    "state": "CA"
+  },
+  {
+    "name": "Hattiesburg city, Mississippi",
+    "pop": 48507,
+    "state": "MS"
+  },
+  {
+    "name": "Cerritos city, California",
+    "pop": 48340,
+    "state": "CA"
+  },
+  {
+    "name": "Niagara Falls city, New York",
+    "pop": 48198,
+    "state": "NY"
+  },
+  {
+    "name": "Cleveland city, Tennessee",
+    "pop": 48185,
+    "state": "TN"
+  },
+  {
+    "name": "Fort Pierce city, Florida",
+    "pop": 48094,
+    "state": "FL"
+  },
+  {
+    "name": "Prescott Valley town, Arizona",
+    "pop": 48048,
+    "state": "AZ"
+  },
+  {
+    "name": "San Luis Obispo city, California",
+    "pop": 48039,
+    "state": "CA"
+  },
+  {
+    "name": "Minot city, North Dakota",
+    "pop": 47922,
+    "state": "ND"
+  },
+  {
+    "name": "Charleston city, West Virginia",
+    "pop": 47918,
+    "state": "WV"
+  },
+  {
+    "name": "North Highlands CDP, California",
+    "pop": 47900,
+    "state": "CA"
+  },
+  {
+    "name": "Ocoee city, Florida",
+    "pop": 47885,
+    "state": "FL"
+  },
+  {
+    "name": "Roswell city, New Mexico",
+    "pop": 47823,
+    "state": "NM"
+  },
+  {
+    "name": "Wilson city, North Carolina",
+    "pop": 47740,
+    "state": "NC"
+  },
+  {
+    "name": "Wauwatosa city, Wisconsin",
+    "pop": 47718,
+    "state": "WI"
+  },
+  {
+    "name": "Mansfield city, Ohio",
+    "pop": 47686,
+    "state": "OH"
+  },
+  {
+    "name": "Glenview village, Illinois",
+    "pop": 47682,
+    "state": "IL"
+  },
+  {
+    "name": "Middletown city, Connecticut",
+    "pop": 47646,
+    "state": "CT"
+  },
+  {
+    "name": "Oro Valley town, Arizona",
+    "pop": 47595,
+    "state": "AZ"
+  },
+  {
+    "name": "Binghamton city, New York",
+    "pop": 47357,
+    "state": "NY"
+  },
+  {
+    "name": "Brea city, California",
+    "pop": 47337,
+    "state": "CA"
+  },
+  {
+    "name": "Rancho Santa Margarita city, California",
+    "pop": 47257,
+    "state": "CA"
+  },
+  {
+    "name": "Monroe city, Louisiana",
+    "pop": 47241,
+    "state": "LA"
+  },
+  {
+    "name": "Roseville city, Michigan",
+    "pop": 47240,
+    "state": "MI"
+  },
+  {
+    "name": "Mentor city, Ohio",
+    "pop": 47215,
+    "state": "OH"
+  },
+  {
+    "name": "Winter Garden city, Florida",
+    "pop": 47182,
+    "state": "FL"
+  },
+  {
+    "name": "Newark city, California",
+    "pop": 47145,
+    "state": "CA"
+  },
+  {
+    "name": "East Providence city, Rhode Island",
+    "pop": 46970,
+    "state": "RI"
+  },
+  {
+    "name": "Goose Creek city, South Carolina",
+    "pop": 46964,
+    "state": "SC"
+  },
+  {
+    "name": "La Mirada city, California",
+    "pop": 46945,
+    "state": "CA"
+  },
+  {
+    "name": "Huntsville city, Texas",
+    "pop": 46917,
+    "state": "TX"
+  },
+  {
+    "name": "Rowland Heights CDP, California",
+    "pop": 46787,
+    "state": "CA"
+  },
+  {
+    "name": "Beavercreek city, Ohio",
+    "pop": 46787,
+    "state": "OH"
+  },
+  {
+    "name": "Los Banos city, California",
+    "pop": 46776,
+    "state": "CA"
+  },
+  {
+    "name": "Prescott city, Arizona",
+    "pop": 46744,
+    "state": "AZ"
+  },
+  {
+    "name": "Gallatin city, Tennessee",
+    "pop": 46667,
+    "state": "TN"
+  },
+  {
+    "name": "Olive Branch city, Mississippi",
+    "pop": 46538,
+    "state": "MS"
+  },
+  {
+    "name": "Attleboro city, Massachusetts",
+    "pop": 46499,
+    "state": "MA"
+  },
+  {
+    "name": "Salina city, Kansas",
+    "pop": 46432,
+    "state": "KS"
+  },
+  {
+    "name": "Farmington city, New Mexico",
+    "pop": 46339,
+    "state": "NM"
+  },
+  {
+    "name": "Whitney CDP, Nevada",
+    "pop": 46268,
+    "state": "NV"
+  },
+  {
+    "name": "Potomac CDP, Maryland",
+    "pop": 46230,
+    "state": "MD"
+  },
+  {
+    "name": "Huntington city, West Virginia",
+    "pop": 46189,
+    "state": "WV"
+  },
+  {
+    "name": "Urbandale city, Iowa",
+    "pop": 46026,
+    "state": "IA"
+  },
+  {
+    "name": "Strongsville city, Ohio",
+    "pop": 46022,
+    "state": "OH"
+  },
+  {
+    "name": "Arlington CDP, Massachusetts",
+    "pop": 46015,
+    "state": "MA"
+  },
+  {
+    "name": "Charlottesville city, Virginia",
+    "pop": 45863,
+    "state": "VA"
+  },
+  {
+    "name": "Pahrump CDP, Nevada",
+    "pop": 45811,
+    "state": "NV"
+  },
+  {
+    "name": "Hackensack city, New Jersey",
+    "pop": 45768,
+    "state": "NJ"
+  },
+  {
+    "name": "Wentzville city, Missouri",
+    "pop": 45734,
+    "state": "MO"
+  },
+  {
+    "name": "Plainfield village, Illinois",
+    "pop": 45705,
+    "state": "IL"
+  },
+  {
+    "name": "Haltom City city, Texas",
+    "pop": 45681,
+    "state": "TX"
+  },
+  {
+    "name": "Altamonte Springs city, Florida",
+    "pop": 45657,
+    "state": "FL"
+  },
+  {
+    "name": "Keller city, Texas",
+    "pop": 45598,
+    "state": "TX"
+  },
+  {
+    "name": "Odenton CDP, Maryland",
+    "pop": 45585,
+    "state": "MD"
+  },
+  {
+    "name": "Ashburn CDP, Virginia",
+    "pop": 45551,
+    "state": "VA"
+  },
+  {
+    "name": "Elmhurst city, Illinois",
+    "pop": 45538,
+    "state": "IL"
+  },
+  {
+    "name": "East Lansing city, Michigan",
+    "pop": 45394,
+    "state": "MI"
+  },
+  {
+    "name": "West Seneca CDP, New York",
+    "pop": 45329,
+    "state": "NY"
+  },
+  {
+    "name": "Blacksburg town, Virginia",
+    "pop": 45288,
+    "state": "VA"
+  },
+  {
+    "name": "Brentwood city, Tennessee",
+    "pop": 45272,
+    "state": "TN"
+  },
+  {
+    "name": "Sayreville borough, New Jersey",
+    "pop": 45237,
+    "state": "NJ"
+  },
+  {
+    "name": "Sierra Vista city, Arizona",
+    "pop": 45203,
+    "state": "AZ"
+  },
+  {
+    "name": "Morgan Hill city, California",
+    "pop": 45152,
+    "state": "CA"
+  },
+  {
+    "name": "Bountiful city, Utah",
+    "pop": 45093,
+    "state": "UT"
+  },
+  {
+    "name": "Littleton city, Colorado",
+    "pop": 45092,
+    "state": "CO"
+  },
+  {
+    "name": "Sherman city, Texas",
+    "pop": 45036,
+    "state": "TX"
+  },
+  {
+    "name": "Lake Ridge CDP, Virginia",
+    "pop": 45007,
+    "state": "VA"
+  },
+  {
+    "name": "Shakopee city, Minnesota",
+    "pop": 45002,
+    "state": "MN"
+  },
+  {
+    "name": "Palm Springs city, California",
+    "pop": 44998,
+    "state": "CA"
+  },
+  {
+    "name": "Clermont city, Florida",
+    "pop": 44984,
+    "state": "FL"
+  },
+  {
+    "name": "Riverton city, Utah",
+    "pop": 44944,
+    "state": "UT"
+  },
+  {
+    "name": "The Colony city, Texas",
+    "pop": 44916,
+    "state": "TX"
+  },
+  {
+    "name": "Mankato city, Minnesota",
+    "pop": 44882,
+    "state": "MN"
+  },
+  {
+    "name": "York city, Pennsylvania",
+    "pop": 44830,
+    "state": "PA"
+  },
+  {
+    "name": "West Lafayette city, Indiana",
+    "pop": 44802,
+    "state": "IN"
+  },
+  {
+    "name": "Moorhead city, Minnesota",
+    "pop": 44706,
+    "state": "MN"
+  },
+  {
+    "name": "Cleveland Heights city, Ohio",
+    "pop": 44694,
+    "state": "OH"
+  },
+  {
+    "name": "North Lauderdale city, Florida",
+    "pop": 44650,
+    "state": "FL"
+  },
+  {
+    "name": "Burlington city, Vermont",
+    "pop": 44649,
+    "state": "VT"
+  },
+  {
+    "name": "Fairfield city, Ohio",
+    "pop": 44597,
+    "state": "OH"
+  },
+  {
+    "name": "Alexandria city, Louisiana",
+    "pop": 44566,
+    "state": "LA"
+  },
+  {
+    "name": "Bremerton city, Washington",
+    "pop": 44531,
+    "state": "WA"
+  },
+  {
+    "name": "Sicklerville CDP, New Jersey",
+    "pop": 44500,
+    "state": "NJ"
+  },
+  {
+    "name": "Fond du Lac city, Wisconsin",
+    "pop": 44491,
+    "state": "WI"
+  },
+  {
+    "name": "Cutler Bay town, Florida",
+    "pop": 44483,
+    "state": "FL"
+  },
+  {
+    "name": "Rohnert Park city, California",
+    "pop": 44461,
+    "state": "CA"
+  },
+  {
+    "name": "Oakley city, California",
+    "pop": 44311,
+    "state": "CA"
+  },
+  {
+    "name": "Salem city, Massachusetts",
+    "pop": 44241,
+    "state": "MA"
+  },
+  {
+    "name": "Concord city, New Hampshire",
+    "pop": 44219,
+    "state": "NH"
+  },
+  {
+    "name": "Wilkes-Barre city, Pennsylvania",
+    "pop": 44217,
+    "state": "PA"
+  },
+  {
+    "name": "North Fort Myers CDP, Florida",
+    "pop": 44189,
+    "state": "FL"
+  },
+  {
+    "name": "El Centro city, California",
+    "pop": 44186,
+    "state": "CA"
+  },
+  {
+    "name": "Freeport village, New York",
+    "pop": 44102,
+    "state": "NY"
+  },
+  {
+    "name": "Saratoga Springs city, Utah",
+    "pop": 44070,
+    "state": "UT"
+  },
+  {
+    "name": "Gainesville city, Georgia",
+    "pop": 44051,
+    "state": "GA"
+  },
+  {
+    "name": "Oakland Park city, Florida",
+    "pop": 44015,
+    "state": "FL"
+  },
+  {
+    "name": "Columbia city, Tennessee",
+    "pop": 43971,
+    "state": "TN"
+  },
+  {
+    "name": "Saginaw city, Michigan",
+    "pop": 43879,
+    "state": "MI"
+  },
+  {
+    "name": "Greenacres city, Florida",
+    "pop": 43871,
+    "state": "FL"
+  },
+  {
+    "name": "Hicksville CDP, New York",
+    "pop": 43868,
+    "state": "NY"
+  },
+  {
+    "name": "Lompoc city, California",
+    "pop": 43819,
+    "state": "CA"
+  },
+  {
+    "name": "Trujillo Alto zona urbana, Puerto Rico",
+    "pop": 43752,
+    "state": "PR"
+  },
+  {
+    "name": "Hickory city, North Carolina",
+    "pop": 43747,
+    "state": "NC"
+  },
+  {
+    "name": "Lombard village, Illinois",
+    "pop": 43722,
+    "state": "IL"
+  },
+  {
+    "name": "Leominster city, Massachusetts",
+    "pop": 43697,
+    "state": "MA"
+  },
+  {
+    "name": "Spanish Fork city, Utah",
+    "pop": 43632,
+    "state": "UT"
+  },
+  {
+    "name": "Linden city, New Jersey",
+    "pop": 43614,
+    "state": "NJ"
+  },
+  {
+    "name": "Waxahachie city, Texas",
+    "pop": 43591,
+    "state": "TX"
+  },
+  {
+    "name": "Pittsfield city, Massachusetts",
+    "pop": 43559,
+    "state": "MA"
+  },
+  {
+    "name": "Channelview CDP, Texas",
+    "pop": 43536,
+    "state": "TX"
+  },
+  {
+    "name": "Ormond Beach city, Florida",
+    "pop": 43514,
+    "state": "FL"
+  },
+  {
+    "name": "Newnan city, Georgia",
+    "pop": 43510,
+    "state": "GA"
+  },
+  {
+    "name": "Altoona city, Pennsylvania",
+    "pop": 43508,
+    "state": "PA"
+  },
+  {
+    "name": "Hagerstown city, Maryland",
+    "pop": 43490,
+    "state": "MD"
+  },
+  {
+    "name": "Woodbridge CDP, Virginia",
+    "pop": 43443,
+    "state": "VA"
+  },
+  {
+    "name": "Holly Springs town, North Carolina",
+    "pop": 43429,
+    "state": "NC"
+  },
+  {
+    "name": "Danville town, California",
+    "pop": 43426,
+    "state": "CA"
+  },
+  {
+    "name": "Burke CDP, Virginia",
+    "pop": 43336,
+    "state": "VA"
+  },
+  {
+    "name": "Huber Heights city, Ohio",
+    "pop": 43266,
+    "state": "OH"
+  },
+  {
+    "name": "West Babylon CDP, New York",
+    "pop": 43239,
+    "state": "NY"
+  },
+  {
+    "name": "Delaware city, Ohio",
+    "pop": 43168,
+    "state": "OH"
+  },
+  {
+    "name": "Schertz city, Texas",
+    "pop": 43128,
+    "state": "TX"
+  },
+  {
+    "name": "North Miami Beach city, Florida",
+    "pop": 43104,
+    "state": "FL"
+  },
+  {
+    "name": "Woonsocket city, Rhode Island",
+    "pop": 43074,
+    "state": "RI"
+  },
+  {
+    "name": "Sumter city, South Carolina",
+    "pop": 43065,
+    "state": "SC"
+  },
+  {
+    "name": "Hollister city, California",
+    "pop": 43003,
+    "state": "CA"
+  },
+  {
+    "name": "Campbell city, California",
+    "pop": 42848,
+    "state": "CA"
+  },
+  {
+    "name": "Buffalo Grove village, Illinois",
+    "pop": 42824,
+    "state": "IL"
+  },
+  {
+    "name": "Edmonds city, Washington",
+    "pop": 42783,
+    "state": "WA"
+  },
+  {
+    "name": "Catonsville CDP, Maryland",
+    "pop": 42717,
+    "state": "MD"
+  },
+  {
+    "name": "Manassas city, Virginia",
+    "pop": 42674,
+    "state": "VA"
+  },
+  {
+    "name": "Lake Worth Beach city, Florida",
+    "pop": 42650,
+    "state": "FL"
+  },
+  {
+    "name": "Vineyard CDP, California",
+    "pop": 42645,
+    "state": "CA"
+  },
+  {
+    "name": "Puyallup city, Washington",
+    "pop": 42642,
+    "state": "WA"
+  },
+  {
+    "name": "San Bruno city, California",
+    "pop": 42612,
+    "state": "CA"
+  },
+  {
+    "name": "Coachella city, California",
+    "pop": 42594,
+    "state": "CA"
+  },
+  {
+    "name": "Jefferson City city, Missouri",
+    "pop": 42565,
+    "state": "MO"
+  },
+  {
+    "name": "French Valley CDP, California",
+    "pop": 42550,
+    "state": "CA"
+  },
+  {
+    "name": "University CDP (Orange County), Florida",
+    "pop": 42481,
+    "state": "FL"
+  },
+  {
+    "name": "Midland city, Michigan",
+    "pop": 42461,
+    "state": "MI"
+  },
+  {
+    "name": "Beverly city, Massachusetts",
+    "pop": 42408,
+    "state": "MA"
+  },
+  {
+    "name": "Mableton CDP, Georgia",
+    "pop": 42403,
+    "state": "GA"
+  },
+  {
+    "name": "Danville city, Virginia",
+    "pop": 42239,
+    "state": "VA"
+  },
+  {
+    "name": "Moline city, Illinois",
+    "pop": 42235,
+    "state": "IL"
+  },
+  {
+    "name": "Bullhead City city, Arizona",
+    "pop": 42193,
+    "state": "AZ"
+  },
+  {
+    "name": "Peachtree Corners city, Georgia",
+    "pop": 42184,
+    "state": "GA"
+  },
+  {
+    "name": "Linton Hall CDP, Virginia",
+    "pop": 42077,
+    "state": "VA"
+  },
+  {
+    "name": "Coppell city, Texas",
+    "pop": 42029,
+    "state": "TX"
+  },
+  {
+    "name": "Annandale CDP, Virginia",
+    "pop": 41982,
+    "state": "VA"
+  },
+  {
+    "name": "Lebanon city, Tennessee",
+    "pop": 41951,
+    "state": "TN"
+  },
+  {
+    "name": "Altadena CDP, California",
+    "pop": 41921,
+    "state": "CA"
+  },
+  {
+    "name": "Land O' Lakes CDP, Florida",
+    "pop": 41845,
+    "state": "FL"
+  },
+  {
+    "name": "Grove City city, Ohio",
+    "pop": 41831,
+    "state": "OH"
+  },
+  {
+    "name": "Belleville city, Illinois",
+    "pop": 41722,
+    "state": "IL"
+  },
+  {
+    "name": "Post Falls city, Idaho",
+    "pop": 41716,
+    "state": "ID"
+  },
+  {
+    "name": "Marion city, Iowa",
+    "pop": 41690,
+    "state": "IA"
+  },
+  {
+    "name": "Fitchburg city, Massachusetts",
+    "pop": 41633,
+    "state": "MA"
+  },
+  {
+    "name": "Brookfield city, Wisconsin",
+    "pop": 41592,
+    "state": "WI"
+  },
+  {
+    "name": "Coram CDP, New York",
+    "pop": 41527,
+    "state": "NY"
+  },
+  {
+    "name": "Princeton CDP, Florida",
+    "pop": 41476,
+    "state": "FL"
+  },
+  {
+    "name": "Weslaco city, Texas",
+    "pop": 41437,
+    "state": "TX"
+  },
+  {
+    "name": "Shelton city, Connecticut",
+    "pop": 41402,
+    "state": "CT"
+  },
+  {
+    "name": "Marlborough city, Massachusetts",
+    "pop": 41398,
+    "state": "MA"
+  },
+  {
+    "name": "Milton city, Georgia",
+    "pop": 41305,
+    "state": "GA"
+  },
+  {
+    "name": "Rancho Palos Verdes city, California",
+    "pop": 41259,
+    "state": "CA"
+  },
+  {
+    "name": "Florence city, Alabama",
+    "pop": 41231,
+    "state": "AL"
+  },
+  {
+    "name": "Hallandale Beach city, Florida",
+    "pop": 41224,
+    "state": "FL"
+  },
+  {
+    "name": "Woburn city, Massachusetts",
+    "pop": 41205,
+    "state": "MA"
+  },
+  {
+    "name": "Brighton city, Colorado",
+    "pop": 41196,
+    "state": "CO"
+  },
+  {
+    "name": "Indian Trail town, North Carolina",
+    "pop": 41146,
+    "state": "NC"
+  },
+  {
+    "name": "Reynoldsburg city, Ohio",
+    "pop": 41032,
+    "state": "OH"
+  },
+  {
+    "name": "Romeoville village, Illinois",
+    "pop": 40996,
+    "state": "IL"
+  },
+  {
+    "name": "Maplewood city, Minnesota",
+    "pop": 40981,
+    "state": "MN"
+  },
+  {
+    "name": "Lynnwood city, Washington",
+    "pop": 40953,
+    "state": "WA"
+  },
+  {
+    "name": "Covington city, Kentucky",
+    "pop": 40902,
+    "state": "KY"
+  },
+  {
+    "name": "Lancaster city, Ohio",
+    "pop": 40902,
+    "state": "OH"
+  },
+  {
+    "name": "Mount Juliet city, Tennessee",
+    "pop": 40828,
+    "state": "TN"
+  },
+  {
+    "name": "Friendswood city, Texas",
+    "pop": 40827,
+    "state": "TX"
+  },
+  {
+    "name": "Germantown city, Tennessee",
+    "pop": 40812,
+    "state": "TN"
+  },
+  {
+    "name": "Lancaster city, Texas",
+    "pop": 40753,
+    "state": "TX"
+  },
+  {
+    "name": "Annapolis city, Maryland",
+    "pop": 40744,
+    "state": "MD"
+  },
+  {
+    "name": "Meadow Woods CDP, Florida",
+    "pop": 40741,
+    "state": "FL"
+  },
+  {
+    "name": "Westfield city, Massachusetts",
+    "pop": 40673,
+    "state": "MA"
+  },
+  {
+    "name": "Essex CDP, Maryland",
+    "pop": 40670,
+    "state": "MD"
+  },
+  {
+    "name": "State College borough, Pennsylvania",
+    "pop": 40669,
+    "state": "PA"
+  },
+  {
+    "name": "Cedar Falls city, Iowa",
+    "pop": 40662,
+    "state": "IA"
+  },
+  {
+    "name": "Kearny town, New Jersey",
+    "pop": 40570,
+    "state": "NJ"
+  },
+  {
+    "name": "Bartlett village, Illinois",
+    "pop": 40531,
+    "state": "IL"
+  },
+  {
+    "name": "Woodlawn CDP (Baltimore County), Maryland",
+    "pop": 40476,
+    "state": "MD"
+  },
+  {
+    "name": "DeKalb city, Illinois",
+    "pop": 40464,
+    "state": "IL"
+  },
+  {
+    "name": "Pine Bluff city, Arkansas",
+    "pop": 40436,
+    "state": "AR"
+  },
+  {
+    "name": "Crystal Lake city, Illinois",
+    "pop": 40436,
+    "state": "IL"
+  },
+  {
+    "name": "New Berlin city, Wisconsin",
+    "pop": 40384,
+    "state": "WI"
+  },
+  {
+    "name": "Lake Oswego city, Oregon",
+    "pop": 40367,
+    "state": "OR"
+  },
+  {
+    "name": "Findlay city, Ohio",
+    "pop": 40280,
+    "state": "OH"
+  },
+  {
+    "name": "Valley Stream village, New York",
+    "pop": 40278,
+    "state": "NY"
+  },
+  {
+    "name": "Arecibo zona urbana, Puerto Rico",
+    "pop": 40255,
+    "state": "PR"
+  },
+  {
+    "name": "Florence city, South Carolina",
+    "pop": 40205,
+    "state": "SC"
+  },
+  {
+    "name": "The Acreage CDP, Florida",
+    "pop": 40188,
+    "state": "FL"
+  },
+  {
+    "name": "Cottage Grove city, Minnesota",
+    "pop": 40124,
+    "state": "MN"
+  },
+  {
+    "name": "Cape Girardeau city, Missouri",
+    "pop": 40047,
+    "state": "MO"
+  },
+  {
+    "name": "Plant City city, Florida",
+    "pop": 40009,
+    "state": "FL"
+  },
+  {
+    "name": "Culver City city, California",
+    "pop": 39993,
+    "state": "CA"
+  },
+  {
+    "name": "Norwich city, Connecticut",
+    "pop": 39992,
+    "state": "CT"
+  },
+  {
+    "name": "Oviedo city, Florida",
+    "pop": 39990,
+    "state": "FL"
+  },
+  {
+    "name": "Hurst city, Texas",
+    "pop": 39912,
+    "state": "TX"
+  },
+  {
+    "name": "Wausau city, Wisconsin",
+    "pop": 39893,
+    "state": "WI"
+  },
+  {
+    "name": "Hobbs city, New Mexico",
+    "pop": 39887,
+    "state": "NM"
+  },
+  {
+    "name": "Duncanville city, Texas",
+    "pop": 39879,
+    "state": "TX"
+  },
+  {
+    "name": "Hutchinson city, Kansas",
+    "pop": 39837,
+    "state": "KS"
+  },
+  {
+    "name": "DeLand city, Florida",
+    "pop": 39832,
+    "state": "FL"
+  },
+  {
+    "name": "Fort Lee borough, New Jersey",
+    "pop": 39818,
+    "state": "NJ"
+  },
+  {
+    "name": "Apache Junction city, Arizona",
+    "pop": 39746,
+    "state": "AZ"
+  },
+  {
+    "name": "Rexburg city, Idaho",
+    "pop": 39589,
+    "state": "ID"
+  },
+  {
+    "name": "Lincoln Park city, Michigan",
+    "pop": 39511,
+    "state": "MI"
+  },
+  {
+    "name": "Lake Stevens city, Washington",
+    "pop": 39500,
+    "state": "WA"
+  },
+  {
+    "name": "Severna Park CDP, Maryland",
+    "pop": 39499,
+    "state": "MD"
+  },
+  {
+    "name": "Dover city, Delaware",
+    "pop": 39491,
+    "state": "DE"
+  },
+  {
+    "name": "Issaquah city, Washington",
+    "pop": 39472,
+    "state": "WA"
+  },
+  {
+    "name": "Rosenberg city, Texas",
+    "pop": 39467,
+    "state": "TX"
+  },
+  {
+    "name": "Chelsea city, Massachusetts",
+    "pop": 39460,
+    "state": "MA"
+  },
+  {
+    "name": "Lakewood Ranch CDP, Florida",
+    "pop": 39434,
+    "state": "FL"
+  },
+  {
+    "name": "Carol Stream village, Illinois",
+    "pop": 39427,
+    "state": "IL"
+  },
+  {
+    "name": "Aventura city, Florida",
+    "pop": 39372,
+    "state": "FL"
+  },
+  {
+    "name": "West Fargo city, North Dakota",
+    "pop": 39325,
+    "state": "ND"
+  },
+  {
+    "name": "Bettendorf city, Iowa",
+    "pop": 39297,
+    "state": "IA"
+  },
+  {
+    "name": "Park Ridge city, Illinois",
+    "pop": 39241,
+    "state": "IL"
+  },
+  {
+    "name": "Greer city, South Carolina",
+    "pop": 39191,
+    "state": "SC"
+  },
+  {
+    "name": "Quincy city, Illinois",
+    "pop": 39188,
+    "state": "IL"
+  },
+  {
+    "name": "Grants Pass city, Oregon",
+    "pop": 39183,
+    "state": "OR"
+  },
+  {
+    "name": "Parkland CDP, Washington",
+    "pop": 39174,
+    "state": "WA"
+  },
+  {
+    "name": "Royal Palm Beach village, Florida",
+    "pop": 39089,
+    "state": "FL"
+  },
+  {
+    "name": "Warren city, Ohio",
+    "pop": 39057,
+    "state": "OH"
+  },
+  {
+    "name": "Streamwood village, Illinois",
+    "pop": 39055,
+    "state": "IL"
+  },
+  {
+    "name": "Roy city, Utah",
+    "pop": 39021,
+    "state": "UT"
+  },
+  {
+    "name": "Owasso city, Oklahoma",
+    "pop": 39013,
+    "state": "OK"
+  },
+  {
+    "name": "Keizer city, Oregon",
+    "pop": 39013,
+    "state": "OR"
+  },
+  {
+    "name": "Navarre CDP, Florida",
+    "pop": 38988,
+    "state": "FL"
+  },
+  {
+    "name": "Peachtree City city, Georgia",
+    "pop": 38977,
+    "state": "GA"
+  },
+  {
+    "name": "Menomonee Falls village, Wisconsin",
+    "pop": 38963,
+    "state": "WI"
+  },
+  {
+    "name": "La Vergne city, Tennessee",
+    "pop": 38944,
+    "state": "TN"
+  },
+  {
+    "name": "Prattville city, Alabama",
+    "pop": 38850,
+    "state": "AL"
+  },
+  {
+    "name": "Valrico CDP, Florida",
+    "pop": 38820,
+    "state": "FL"
+  },
+  {
+    "name": "San Gabriel city, California",
+    "pop": 38764,
+    "state": "CA"
+  },
+  {
+    "name": "Braintree Town city, Massachusetts",
+    "pop": 38762,
+    "state": "MA"
+  },
+  {
+    "name": "Clinton CDP, Maryland",
+    "pop": 38756,
+    "state": "MD"
+  },
+  {
+    "name": "Vestavia Hills city, Alabama",
+    "pop": 38704,
+    "state": "AL"
+  },
+  {
+    "name": "Bell Gardens city, California",
+    "pop": 38661,
+    "state": "CA"
+  },
+  {
+    "name": "Security-Widefield CDP, Colorado",
+    "pop": 38659,
+    "state": "CO"
+  },
+  {
+    "name": "Stanton city, California",
+    "pop": 38639,
+    "state": "CA"
+  },
+  {
+    "name": "Spartanburg city, South Carolina",
+    "pop": 38578,
+    "state": "SC"
+  },
+  {
+    "name": "Westerville city, Ohio",
+    "pop": 38543,
+    "state": "OH"
+  },
+  {
+    "name": "Wheeling village, Illinois",
+    "pop": 38495,
+    "state": "IL"
+  },
+  {
+    "name": "Atlantic City city, New Jersey",
+    "pop": 38486,
+    "state": "NJ"
+  },
+  {
+    "name": "Phenix City city, Alabama",
+    "pop": 38477,
+    "state": "AL"
+  },
+  {
+    "name": "Calexico city, California",
+    "pop": 38476,
+    "state": "CA"
+  },
+  {
+    "name": "Winter Springs city, Florida",
+    "pop": 38448,
+    "state": "FL"
+  },
+  {
+    "name": "Urbana city, Illinois",
+    "pop": 38447,
+    "state": "IL"
+  },
+  {
+    "name": "Mechanicsville CDP, Virginia",
+    "pop": 38437,
+    "state": "VA"
+  },
+  {
+    "name": "La Quinta city, California",
+    "pop": 38299,
+    "state": "CA"
+  },
+  {
+    "name": "East Point city, Georgia",
+    "pop": 38233,
+    "state": "GA"
+  },
+  {
+    "name": "Georgetown city, Kentucky",
+    "pop": 38206,
+    "state": "KY"
+  },
+  {
+    "name": "Clovis city, New Mexico",
+    "pop": 38153,
+    "state": "NM"
+  },
+  {
+    "name": "Riviera Beach city, Florida",
+    "pop": 38032,
+    "state": "FL"
+  },
+  {
+    "name": "Hot Springs city, Arkansas",
+    "pop": 38023,
+    "state": "AR"
+  },
+  {
+    "name": "Sun City CDP, Arizona",
+    "pop": 38018,
+    "state": "AZ"
+  },
+  {
+    "name": "Adelanto city, California",
+    "pop": 38010,
+    "state": "CA"
+  },
+  {
+    "name": "Northglenn city, Colorado",
+    "pop": 37953,
+    "state": "CO"
+  },
+  {
+    "name": "Portage city, Indiana",
+    "pop": 37951,
+    "state": "IN"
+  },
+  {
+    "name": "Holyoke city, Massachusetts",
+    "pop": 37949,
+    "state": "MA"
+  },
+  {
+    "name": "Lewiston city, Maine",
+    "pop": 37886,
+    "state": "ME"
+  },
+  {
+    "name": "Longview city, Washington",
+    "pop": 37836,
+    "state": "WA"
+  },
+  {
+    "name": "Tupelo city, Mississippi",
+    "pop": 37825,
+    "state": "MS"
+  },
+  {
+    "name": "Montclair city, California",
+    "pop": 37809,
+    "state": "CA"
+  },
+  {
+    "name": "Hilton Head Island town, South Carolina",
+    "pop": 37805,
+    "state": "SC"
+  },
+  {
+    "name": "Winchester CDP, Nevada",
+    "pop": 37774,
+    "state": "NV"
+  },
+  {
+    "name": "Rome city, Georgia",
+    "pop": 37754,
+    "state": "GA"
+  },
+  {
+    "name": "Central Islip CDP, New York",
+    "pop": 37751,
+    "state": "NY"
+  },
+  {
+    "name": "Fuquay-Varina town, North Carolina",
+    "pop": 37749,
+    "state": "NC"
+  },
+  {
+    "name": "Evans CDP, Georgia",
+    "pop": 37718,
+    "state": "GA"
+  },
+  {
+    "name": "New Albany city, Indiana",
+    "pop": 37589,
+    "state": "IN"
+  },
+  {
+    "name": "Bartlesville city, Oklahoma",
+    "pop": 37559,
+    "state": "OK"
+  },
+  {
+    "name": "Monrovia city, California",
+    "pop": 37553,
+    "state": "CA"
+  },
+  {
+    "name": "Carpentersville village, Illinois",
+    "pop": 37544,
+    "state": "IL"
+  },
+  {
+    "name": "Pleasant Grove city, Utah",
+    "pop": 37544,
+    "state": "UT"
+  },
+  {
+    "name": "Pacifica city, California",
+    "pop": 37527,
+    "state": "CA"
+  },
+  {
+    "name": "South Miami Heights CDP, Florida",
+    "pop": 37525,
+    "state": "FL"
+  },
+  {
+    "name": "Oregon City city, Oregon",
+    "pop": 37482,
+    "state": "OR"
+  },
+  {
+    "name": "La Puente city, California",
+    "pop": 37404,
+    "state": "CA"
+  },
+  {
+    "name": "Greenfield city, Wisconsin",
+    "pop": 37361,
+    "state": "WI"
+  },
+  {
+    "name": "Foothill Farms CDP, California",
+    "pop": 37332,
+    "state": "CA"
+  },
+  {
+    "name": "Mission Bend CDP, Texas",
+    "pop": 37280,
+    "state": "TX"
+  },
+  {
+    "name": "Tooele city, Utah",
+    "pop": 37265,
+    "state": "UT"
+  },
+  {
+    "name": "Estero village, Florida",
+    "pop": 37258,
+    "state": "FL"
+  },
+  {
+    "name": "Midlothian city, Texas",
+    "pop": 37256,
+    "state": "TX"
+  },
+  {
+    "name": "Myrtle Beach city, South Carolina",
+    "pop": 37214,
+    "state": "SC"
+  },
+  {
+    "name": "Muskegon city, Michigan",
+    "pop": 37203,
+    "state": "MI"
+  },
+  {
+    "name": "Cedar City city, Utah",
+    "pop": 37202,
+    "state": "UT"
+  },
+  {
+    "name": "Leavenworth city, Kansas",
+    "pop": 37176,
+    "state": "KS"
+  },
+  {
+    "name": "Copperas Cove city, Texas",
+    "pop": 37149,
+    "state": "TX"
+  },
+  {
+    "name": "Kearns metro township, Utah",
+    "pop": 37058,
+    "state": "UT"
+  },
+  {
+    "name": "Tucker city, Georgia",
+    "pop": 37022,
+    "state": "GA"
+  },
+  {
+    "name": "Wildomar city, California",
+    "pop": 36953,
+    "state": "CA"
+  },
+  {
+    "name": "Martinez city, California",
+    "pop": 36926,
+    "state": "CA"
+  },
+  {
+    "name": "Hanover Park village, Illinois",
+    "pop": 36850,
+    "state": "IL"
+  },
+  {
+    "name": "Muskogee city, Oklahoma",
+    "pop": 36819,
+    "state": "OK"
+  },
+  {
+    "name": "Oakton CDP, Virginia",
+    "pop": 36776,
+    "state": "VA"
+  },
+  {
+    "name": "Rock Island city, Illinois",
+    "pop": 36758,
+    "state": "IL"
+  },
+  {
+    "name": "Richfield city, Minnesota",
+    "pop": 36725,
+    "state": "MN"
+  },
+  {
+    "name": "La Presa CDP, California",
+    "pop": 36669,
+    "state": "CA"
+  },
+  {
+    "name": "Brighton CDP, New York",
+    "pop": 36633,
+    "state": "NY"
+  },
+  {
+    "name": "South Valley CDP, New Mexico",
+    "pop": 36605,
+    "state": "NM"
+  },
+  {
+    "name": "Kiryas Joel village, New York",
+    "pop": 36572,
+    "state": "NY"
+  },
+  {
+    "name": "Manchester CDP, Connecticut",
+    "pop": 36561,
+    "state": "CT"
+  },
+  {
+    "name": "Hilliard city, Ohio",
+    "pop": 36560,
+    "state": "OH"
+  },
+  {
+    "name": "Beloit city, Wisconsin",
+    "pop": 36554,
+    "state": "WI"
+  },
+  {
+    "name": "Claremont city, California",
+    "pop": 36553,
+    "state": "CA"
+  },
+  {
+    "name": "Oak Creek city, Wisconsin",
+    "pop": 36473,
+    "state": "WI"
+  },
+  {
+    "name": "Sun Prairie city, Wisconsin",
+    "pop": 36455,
+    "state": "WI"
+  },
+  {
+    "name": "Elmont CDP, New York",
+    "pop": 36436,
+    "state": "NY"
+  },
+  {
+    "name": "Commack CDP, New York",
+    "pop": 36353,
+    "state": "NY"
+  },
+  {
+    "name": "Merrillville town, Indiana",
+    "pop": 36343,
+    "state": "IN"
+  },
+  {
+    "name": "Upper Arlington city, Ohio",
+    "pop": 36319,
+    "state": "OH"
+  },
+  {
+    "name": "Woodstock city, Georgia",
+    "pop": 36297,
+    "state": "GA"
+  },
+  {
+    "name": "Douglasville city, Georgia",
+    "pop": 36284,
+    "state": "GA"
+  },
+  {
+    "name": "Farmers Branch city, Texas",
+    "pop": 36254,
+    "state": "TX"
+  },
+  {
+    "name": "Socorro city, Texas",
+    "pop": 36237,
+    "state": "TX"
+  },
+  {
+    "name": "La Porte city, Texas",
+    "pop": 36077,
+    "state": "TX"
+  },
+  {
+    "name": "Dunedin city, Florida",
+    "pop": 36060,
+    "state": "FL"
+  },
+  {
+    "name": "North Ridgeville city, Ohio",
+    "pop": 36043,
+    "state": "OH"
+  },
+  {
+    "name": "Texarkana city, Texas",
+    "pop": 36039,
+    "state": "TX"
+  },
+  {
+    "name": "Olney CDP, Maryland",
+    "pop": 36000,
+    "state": "MD"
+  },
+  {
+    "name": "San Luis city, Arizona",
+    "pop": 35998,
+    "state": "AZ"
+  },
+  {
+    "name": "Richmond West CDP, Florida",
+    "pop": 35988,
+    "state": "FL"
+  },
+  {
+    "name": "Randallstown CDP, Maryland",
+    "pop": 35975,
+    "state": "MD"
+  },
+  {
+    "name": "Moorpark city, California",
+    "pop": 35957,
+    "state": "CA"
+  },
+  {
+    "name": "Benton city, Arkansas",
+    "pop": 35954,
+    "state": "AR"
+  },
+  {
+    "name": "Lauderdale Lakes city, Florida",
+    "pop": 35924,
+    "state": "FL"
+  },
+  {
+    "name": "Windsor town, Colorado",
+    "pop": 35918,
+    "state": "CO"
+  },
+  {
+    "name": "Roseville city, Minnesota",
+    "pop": 35905,
+    "state": "MN"
+  },
+  {
+    "name": "El Mirage city, Arizona",
+    "pop": 35823,
+    "state": "AZ"
+  },
+  {
+    "name": "East Meadow CDP, New York",
+    "pop": 35806,
+    "state": "NY"
+  },
+  {
+    "name": "Parkland city, Florida",
+    "pop": 35799,
+    "state": "FL"
+  },
+  {
+    "name": "Plainfield town, Indiana",
+    "pop": 35783,
+    "state": "IN"
+  },
+  {
+    "name": "Norristown borough, Pennsylvania",
+    "pop": 35782,
+    "state": "PA"
+  },
+  {
+    "name": "Inver Grove Heights city, Minnesota",
+    "pop": 35772,
+    "state": "MN"
+  },
+  {
+    "name": "Marion city, Ohio",
+    "pop": 35771,
+    "state": "OH"
+  },
+  {
+    "name": "Franklin city, Wisconsin",
+    "pop": 35751,
+    "state": "WI"
+  },
+  {
+    "name": "Temple City city, California",
+    "pop": 35749,
+    "state": "CA"
+  },
+  {
+    "name": "Midvale city, Utah",
+    "pop": 35736,
+    "state": "UT"
+  },
+  {
+    "name": "Salisbury city, North Carolina",
+    "pop": 35730,
+    "state": "NC"
+  },
+  {
+    "name": "Egypt Lake-Leto CDP, Florida",
+    "pop": 35709,
+    "state": "FL"
+  },
+  {
+    "name": "San Juan city, Texas",
+    "pop": 35674,
+    "state": "TX"
+  },
+  {
+    "name": "Carrollwood CDP, Florida",
+    "pop": 35645,
+    "state": "FL"
+  },
+  {
+    "name": "Owings Mills CDP, Maryland",
+    "pop": 35626,
+    "state": "MD"
+  },
+  {
+    "name": "Fruit Cove CDP, Florida",
+    "pop": 35609,
+    "state": "FL"
+  },
+  {
+    "name": "Monroe city, North Carolina",
+    "pop": 35596,
+    "state": "NC"
+  },
+  {
+    "name": "Richmond city, Indiana",
+    "pop": 35551,
+    "state": "IN"
+  },
+  {
+    "name": "Cookeville city, Tennessee",
+    "pop": 35544,
+    "state": "TN"
+  },
+  {
+    "name": "Wenatchee city, Washington",
+    "pop": 35502,
+    "state": "WA"
+  },
+  {
+    "name": "Richmond city, Kentucky",
+    "pop": 35498,
+    "state": "KY"
+  },
+  {
+    "name": "Kendall West CDP, Florida",
+    "pop": 35492,
+    "state": "FL"
+  },
+  {
+    "name": "Torrington city, Connecticut",
+    "pop": 35481,
+    "state": "CT"
+  },
+  {
+    "name": "Stockbridge city, Georgia",
+    "pop": 35475,
+    "state": "GA"
+  },
+  {
+    "name": "Springville city, Utah",
+    "pop": 35474,
+    "state": "UT"
+  },
+  {
+    "name": "Amherst Town city, Massachusetts",
+    "pop": 35472,
+    "state": "MA"
+  },
+  {
+    "name": "Fair Oaks CDP, Virginia",
+    "pop": 35472,
+    "state": "VA"
+  },
+  {
+    "name": "Addison village, Illinois",
+    "pop": 35470,
+    "state": "IL"
+  },
+  {
+    "name": "Oswego village, Illinois",
+    "pop": 35463,
+    "state": "IL"
+  },
+  {
+    "name": "Gahanna city, Ohio",
+    "pop": 35438,
+    "state": "OH"
+  },
+  {
+    "name": "American Fork city, Utah",
+    "pop": 35312,
+    "state": "UT"
+  },
+  {
+    "name": "Mount Vernon city, Washington",
+    "pop": 35312,
+    "state": "WA"
+  },
+  {
+    "name": "Lima city, Ohio",
+    "pop": 35304,
+    "state": "OH"
+  },
+  {
+    "name": "Brunswick city, Ohio",
+    "pop": 35284,
+    "state": "OH"
+  },
+  {
+    "name": "Hinesville city, Georgia",
+    "pop": 35282,
+    "state": "GA"
+  },
+  {
+    "name": "Watertown Town city, Massachusetts",
+    "pop": 35270,
+    "state": "MA"
+  },
+  {
+    "name": "Calumet City city, Illinois",
+    "pop": 35253,
+    "state": "IL"
+  },
+  {
+    "name": "Orangevale CDP, California",
+    "pop": 35219,
+    "state": "CA"
+  },
+  {
+    "name": "Wildwood city, Missouri",
+    "pop": 35168,
+    "state": "MO"
+  },
+  {
+    "name": "Oakville CDP, Missouri",
+    "pop": 35166,
+    "state": "MO"
+  },
+  {
+    "name": "Chillum CDP, Maryland",
+    "pop": 35163,
+    "state": "MD"
+  },
+  {
+    "name": "Redmond city, Oregon",
+    "pop": 35161,
+    "state": "OR"
+  },
+  {
+    "name": "Fair Lawn borough, New Jersey",
+    "pop": 35153,
+    "state": "NJ"
+  },
+  {
+    "name": "Mason city, Ohio",
+    "pop": 35148,
+    "state": "OH"
+  },
+  {
+    "name": "West Hollywood city, California",
+    "pop": 35090,
+    "state": "CA"
+  },
+  {
+    "name": "Graham CDP, Washington",
+    "pop": 35090,
+    "state": "WA"
+  },
+  {
+    "name": "Golden Glades CDP, Florida",
+    "pop": 35042,
+    "state": "FL"
+  },
+  {
+    "name": "Sahuarita town, Arizona",
+    "pop": 35012,
+    "state": "AZ"
+  },
+  {
+    "name": "Prairieville CDP, Louisiana",
+    "pop": 35010,
+    "state": "LA"
+  },
+  {
+    "name": "San Juan Capistrano city, California",
+    "pop": 34998,
+    "state": "CA"
+  },
+  {
+    "name": "Pueblo West CDP, Colorado",
+    "pop": 34992,
+    "state": "CO"
+  },
+  {
+    "name": "Timberwood Park CDP, Texas",
+    "pop": 34980,
+    "state": "TX"
+  },
+  {
+    "name": "Oildale CDP, California",
+    "pop": 34971,
+    "state": "CA"
+  },
+  {
+    "name": "Butte-Silver Bow (balance), Montana",
+    "pop": 34929,
+    "state": "MT"
+  },
+  {
+    "name": "University Place city, Washington",
+    "pop": 34850,
+    "state": "WA"
+  },
+  {
+    "name": "Long Beach city, New York",
+    "pop": 34741,
+    "state": "NY"
+  },
+  {
+    "name": "Merritt Island CDP, Florida",
+    "pop": 34718,
+    "state": "FL"
+  },
+  {
+    "name": "Randolph Town city, Massachusetts",
+    "pop": 34683,
+    "state": "MA"
+  },
+  {
+    "name": "University City city, Missouri",
+    "pop": 34655,
+    "state": "MO"
+  },
+  {
+    "name": "Northbrook village, Illinois",
+    "pop": 34642,
+    "state": "IL"
+  },
+  {
+    "name": "Del Rio city, Texas",
+    "pop": 34638,
+    "state": "TX"
+  },
+  {
+    "name": "Canton city, Georgia",
+    "pop": 34587,
+    "state": "GA"
+  },
+  {
+    "name": "Manhattan Beach city, California",
+    "pop": 34584,
+    "state": "CA"
+  },
+  {
+    "name": "Prosper town, Texas",
+    "pop": 34567,
+    "state": "TX"
+  },
+  {
+    "name": "Manitowoc city, Wisconsin",
+    "pop": 34553,
+    "state": "WI"
+  },
+  {
+    "name": "Fairborn city, Ohio",
+    "pop": 34506,
+    "state": "OH"
+  },
+  {
+    "name": "McMinnville city, Oregon",
+    "pop": 34493,
+    "state": "OR"
+  },
+  {
+    "name": "Lewiston city, Idaho",
+    "pop": 34471,
+    "state": "ID"
+  },
+  {
+    "name": "Meridian city, Mississippi",
+    "pop": 34466,
+    "state": "MS"
+  },
+  {
+    "name": "Dalton city, Georgia",
+    "pop": 34402,
+    "state": "GA"
+  },
+  {
+    "name": "College Park city, Maryland",
+    "pop": 34397,
+    "state": "MD"
+  },
+  {
+    "name": "Valparaiso city, Indiana",
+    "pop": 34377,
+    "state": "IN"
+  },
+  {
+    "name": "Goshen city, Indiana",
+    "pop": 34374,
+    "state": "IN"
+  },
+  {
+    "name": "Pleasant Hill city, California",
+    "pop": 34335,
+    "state": "CA"
+  },
+  {
+    "name": "Spanaway CDP, Washington",
+    "pop": 34322,
+    "state": "WA"
+  },
+  {
+    "name": "Stow city, Ohio",
+    "pop": 34317,
+    "state": "OH"
+  },
+  {
+    "name": "Westmont CDP, California",
+    "pop": 34291,
+    "state": "CA"
+  },
+  {
+    "name": "Holland city, Michigan",
+    "pop": 34266,
+    "state": "MI"
+  },
+  {
+    "name": "Pikesville CDP, Maryland",
+    "pop": 34253,
+    "state": "MD"
+  },
+  {
+    "name": "Panama City city, Florida",
+    "pop": 34211,
+    "state": "FL"
+  },
+  {
+    "name": "South Riding CDP, Virginia",
+    "pop": 34200,
+    "state": "VA"
+  },
+  {
+    "name": "Cooper City city, Florida",
+    "pop": 34166,
+    "state": "FL"
+  },
+  {
+    "name": "Montgomery Village CDP, Maryland",
+    "pop": 34161,
+    "state": "MD"
+  },
+  {
+    "name": "Dakota Ridge CDP, Colorado",
+    "pop": 34159,
+    "state": "CO"
+  },
+  {
+    "name": "Lufkin city, Texas",
+    "pop": 34158,
+    "state": "TX"
+  },
+  {
+    "name": "New City CDP, New York",
+    "pop": 34133,
+    "state": "NY"
+  },
+  {
+    "name": "San Dimas city, California",
+    "pop": 34099,
+    "state": "CA"
+  },
+  {
+    "name": "Lexington CDP, Massachusetts",
+    "pop": 34085,
+    "state": "MA"
+  },
+  {
+    "name": "Crown Point city, Indiana",
+    "pop": 34042,
+    "state": "IN"
+  },
+  {
+    "name": "Westlake city, Ohio",
+    "pop": 34036,
+    "state": "OH"
+  },
+  {
+    "name": "Kearney city, Nebraska",
+    "pop": 34024,
+    "state": "NE"
+  },
+  {
+    "name": "Syracuse city, Utah",
+    "pop": 34009,
+    "state": "UT"
+  },
+  {
+    "name": "Eastpointe city, Michigan",
+    "pop": 34003,
+    "state": "MI"
+  },
+  {
+    "name": "Weatherford city, Texas",
+    "pop": 33924,
+    "state": "TX"
+  },
+  {
+    "name": "Woodridge village, Illinois",
+    "pop": 33889,
+    "state": "IL"
+  },
+  {
+    "name": "Kingman city, Arizona",
+    "pop": 33850,
+    "state": "AZ"
+  },
+  {
+    "name": "Leawood city, Kansas",
+    "pop": 33844,
+    "state": "KS"
+  },
+  {
+    "name": "Cibolo city, Texas",
+    "pop": 33829,
+    "state": "TX"
+  },
+  {
+    "name": "Deer Park city, Texas",
+    "pop": 33823,
+    "state": "TX"
+  },
+  {
+    "name": "Englewood city, Colorado",
+    "pop": 33774,
+    "state": "CO"
+  },
+  {
+    "name": "Walla Walla city, Washington",
+    "pop": 33766,
+    "state": "WA"
+  },
+  {
+    "name": "Statesboro city, Georgia",
+    "pop": 33705,
+    "state": "GA"
+  },
+  {
+    "name": "Uniondale CDP, New York",
+    "pop": 33637,
+    "state": "NY"
+  },
+  {
+    "name": "Alabaster city, Alabama",
+    "pop": 33633,
+    "state": "AL"
+  },
+  {
+    "name": "Kennesaw city, Georgia",
+    "pop": 33627,
+    "state": "GA"
+  },
+  {
+    "name": "Gadsden city, Alabama",
+    "pop": 33617,
+    "state": "AL"
+  },
+  {
+    "name": "Baldwin CDP, New York",
+    "pop": 33595,
+    "state": "NY"
+  },
+  {
+    "name": "Harker Heights city, Texas",
+    "pop": 33595,
+    "state": "TX"
+  },
+  {
+    "name": "Goldsboro city, North Carolina",
+    "pop": 33448,
+    "state": "NC"
+  },
+  {
+    "name": "Ken Caryl CDP, Colorado",
+    "pop": 33407,
+    "state": "CO"
+  },
+  {
+    "name": "Petersburg city, Virginia",
+    "pop": 33365,
+    "state": "VA"
+  },
+  {
+    "name": "Huntington Station CDP, New York",
+    "pop": 33283,
+    "state": "NY"
+  },
+  {
+    "name": "Gillette city, Wyoming",
+    "pop": 33278,
+    "state": "WY"
+  },
+  {
+    "name": "Chester city, Pennsylvania",
+    "pop": 33209,
+    "state": "PA"
+  },
+  {
+    "name": "West Little River CDP, Florida",
+    "pop": 33147,
+    "state": "FL"
+  },
+  {
+    "name": "Helena city, Montana",
+    "pop": 33126,
+    "state": "MT"
+  },
+  {
+    "name": "Salisbury city, Maryland",
+    "pop": 33080,
+    "state": "MD"
+  },
+  {
+    "name": "Dover city, New Hampshire",
+    "pop": 33070,
+    "state": "NH"
+  },
+  {
+    "name": "Bethel Park municipality, Pennsylvania",
+    "pop": 33070,
+    "state": "PA"
+  },
+  {
+    "name": "Franklin Town city, Massachusetts",
+    "pop": 33067,
+    "state": "MA"
+  },
+  {
+    "name": "East Lake CDP, Florida",
+    "pop": 33019,
+    "state": "FL"
+  },
+  {
+    "name": "Martinez CDP, Georgia",
+    "pop": 33019,
+    "state": "GA"
+  },
+  {
+    "name": "Spring Valley village, New York",
+    "pop": 32995,
+    "state": "NY"
+  },
+  {
+    "name": "Cottonwood Heights city, Utah",
+    "pop": 32984,
+    "state": "UT"
+  },
+  {
+    "name": "Cleburne city, Texas",
+    "pop": 32966,
+    "state": "TX"
+  },
+  {
+    "name": "Foster City city, California",
+    "pop": 32964,
+    "state": "CA"
+  },
+  {
+    "name": "Canyon Lake CDP, Texas",
+    "pop": 32924,
+    "state": "TX"
+  },
+  {
+    "name": "Sherwood city, Arkansas",
+    "pop": 32915,
+    "state": "AR"
+  },
+  {
+    "name": "Clearfield city, Utah",
+    "pop": 32895,
+    "state": "UT"
+  },
+  {
+    "name": "Dana Point city, California",
+    "pop": 32883,
+    "state": "CA"
+  },
+  {
+    "name": "Rochester city, New Hampshire",
+    "pop": 32866,
+    "state": "NH"
+  },
+  {
+    "name": "Glendale Heights village, Illinois",
+    "pop": 32864,
+    "state": "IL"
+  },
+  {
+    "name": "Kaysville city, Utah",
+    "pop": 32861,
+    "state": "UT"
+  },
+  {
+    "name": "Bell city, California",
+    "pop": 32830,
+    "state": "CA"
+  },
+  {
+    "name": "Andover city, Minnesota",
+    "pop": 32825,
+    "state": "MN"
+  },
+  {
+    "name": "Brooklyn Center city, Minnesota",
+    "pop": 32811,
+    "state": "MN"
+  },
+  {
+    "name": "Desert Hot Springs city, California",
+    "pop": 32786,
+    "state": "CA"
+  },
+  {
+    "name": "Menlo Park city, California",
+    "pop": 32775,
+    "state": "CA"
+  },
+  {
+    "name": "Los Gatos town, California",
+    "pop": 32773,
+    "state": "CA"
+  },
+  {
+    "name": "Houma city, Louisiana",
+    "pop": 32760,
+    "state": "LA"
+  },
+  {
+    "name": "St. Charles city, Illinois",
+    "pop": 32733,
+    "state": "IL"
+  },
+  {
+    "name": "Pasadena CDP, Maryland",
+    "pop": 32717,
+    "state": "MD"
+  },
+  {
+    "name": "Savage city, Minnesota",
+    "pop": 32706,
+    "state": "MN"
+  },
+  {
+    "name": "Lathrop city, California",
+    "pop": 32696,
+    "state": "CA"
+  },
+  {
+    "name": "Goleta city, California",
+    "pop": 32693,
+    "state": "CA"
+  },
+  {
+    "name": "Des Moines city, Washington",
+    "pop": 32545,
+    "state": "WA"
+  },
+  {
+    "name": "Garner town, North Carolina",
+    "pop": 32543,
+    "state": "NC"
+  },
+  {
+    "name": "Garfield city, New Jersey",
+    "pop": 32502,
+    "state": "NJ"
+  },
+  {
+    "name": "Fallbrook CDP, California",
+    "pop": 32467,
+    "state": "CA"
+  },
+  {
+    "name": "Bay City city, Michigan",
+    "pop": 32445,
+    "state": "MI"
+  },
+  {
+    "name": "Florence city, Kentucky",
+    "pop": 32334,
+    "state": "KY"
+  },
+  {
+    "name": "Aiken city, South Carolina",
+    "pop": 32334,
+    "state": "SC"
+  },
+  {
+    "name": "Buenaventura Lakes CDP, Florida",
+    "pop": 32310,
+    "state": "FL"
+  },
+  {
+    "name": "Spring Valley CDP (San Diego County), California",
+    "pop": 32215,
+    "state": "CA"
+  },
+  {
+    "name": "Maryville city, Tennessee",
+    "pop": 32196,
+    "state": "TN"
+  },
+  {
+    "name": "Hutto city, Texas",
+    "pop": 32188,
+    "state": "TX"
+  },
+  {
+    "name": "Long Branch city, New Jersey",
+    "pop": 32184,
+    "state": "NJ"
+  },
+  {
+    "name": "Massillon city, Ohio",
+    "pop": 32177,
+    "state": "OH"
+  },
+  {
+    "name": "Wheat Ridge city, Colorado",
+    "pop": 32158,
+    "state": "CO"
+  },
+  {
+    "name": "O'Fallon city, Illinois",
+    "pop": 32139,
+    "state": "IL"
+  },
+  {
+    "name": "Elk Grove Village village, Illinois",
+    "pop": 32132,
+    "state": "IL"
+  },
+  {
+    "name": "Nacogdoches city, Texas",
+    "pop": 32104,
+    "state": "TX"
+  },
+  {
+    "name": "Oak Ridge city, Tennessee",
+    "pop": 32088,
+    "state": "TN"
+  },
+  {
+    "name": "Needham CDP, Massachusetts",
+    "pop": 32059,
+    "state": "MA"
+  },
+  {
+    "name": "North Olmsted city, Ohio",
+    "pop": 32031,
+    "state": "OH"
+  },
+  {
+    "name": "Fair Oaks CDP, California",
+    "pop": 32030,
+    "state": "CA"
+  },
+  {
+    "name": "Atwater city, California",
+    "pop": 32013,
+    "state": "CA"
+  },
+  {
+    "name": "Cornelius town, North Carolina",
+    "pop": 32009,
+    "state": "NC"
+  },
+  {
+    "name": "West Odessa CDP, Texas",
+    "pop": 31985,
+    "state": "TX"
+  },
+  {
+    "name": "Seaside city, California",
+    "pop": 31964,
+    "state": "CA"
+  },
+  {
+    "name": "Duluth city, Georgia",
+    "pop": 31958,
+    "state": "GA"
+  },
+  {
+    "name": "Beverly Hills city, California",
+    "pop": 31955,
+    "state": "CA"
+  },
+  {
+    "name": "Opelika city, Alabama",
+    "pop": 31944,
+    "state": "AL"
+  },
+  {
+    "name": "Milford Mill CDP, Maryland",
+    "pop": 31939,
+    "state": "MD"
+  },
+  {
+    "name": "Pullman city, Washington",
+    "pop": 31939,
+    "state": "WA"
+  },
+  {
+    "name": "Erie town, Colorado",
+    "pop": 31927,
+    "state": "CO"
+  },
+  {
+    "name": "Oceanside CDP, New York",
+    "pop": 31907,
+    "state": "NY"
+  },
+  {
+    "name": "Michigan City city, Indiana",
+    "pop": 31894,
+    "state": "IN"
+  },
+  {
+    "name": "Elizabethtown city, Kentucky",
+    "pop": 31870,
+    "state": "KY"
+  },
+  {
+    "name": "Marrero CDP, Louisiana",
+    "pop": 31866,
+    "state": "LA"
+  },
+  {
+    "name": "Laramie city, Wyoming",
+    "pop": 31848,
+    "state": "WY"
+  },
+  {
+    "name": "Carlsbad city, New Mexico",
+    "pop": 31813,
+    "state": "NM"
+  },
+  {
+    "name": "Pekin city, Illinois",
+    "pop": 31812,
+    "state": "IL"
+  },
+  {
+    "name": "Sun City Center CDP, Florida",
+    "pop": 31801,
+    "state": "FL"
+  },
+  {
+    "name": "Rome city, New York",
+    "pop": 31795,
+    "state": "NY"
+  },
+  {
+    "name": "Ithaca city, New York",
+    "pop": 31792,
+    "state": "NY"
+  },
+  {
+    "name": "Seguin city, Texas",
+    "pop": 31789,
+    "state": "TX"
+  },
+  {
+    "name": "Poughkeepsie city, New York",
+    "pop": 31778,
+    "state": "NY"
+  },
+  {
+    "name": "San Pablo city, California",
+    "pop": 31771,
+    "state": "CA"
+  },
+  {
+    "name": "Dania Beach city, Florida",
+    "pop": 31739,
+    "state": "FL"
+  },
+  {
+    "name": "Lake Magdalene CDP, Florida",
+    "pop": 31733,
+    "state": "FL"
+  },
+  {
+    "name": "West Bend city, Wisconsin",
+    "pop": 31722,
+    "state": "WI"
+  },
+  {
+    "name": "Bethany CDP, Oregon",
+    "pop": 31700,
+    "state": "OR"
+  },
+  {
+    "name": "Bangor city, Maine",
+    "pop": 31663,
+    "state": "ME"
+  },
+  {
+    "name": "Naugatuck borough, Connecticut",
+    "pop": 31634,
+    "state": "CT"
+  },
+  {
+    "name": "Mundelein village, Illinois",
+    "pop": 31632,
+    "state": "IL"
+  },
+  {
+    "name": "Nicholasville city, Kentucky",
+    "pop": 31625,
+    "state": "KY"
+  },
+  {
+    "name": "Middle River CDP, Maryland",
+    "pop": 31616,
+    "state": "MD"
+  },
+  {
+    "name": "Bel Air North CDP, Maryland",
+    "pop": 31599,
+    "state": "MD"
+  },
+  {
+    "name": "Fitchburg city, Wisconsin",
+    "pop": 31566,
+    "state": "WI"
+  },
+  {
+    "name": "New Bern city, North Carolina",
+    "pop": 31563,
+    "state": "NC"
+  },
+  {
+    "name": "Lakeside CDP, Florida",
+    "pop": 31548,
+    "state": "FL"
+  },
+  {
+    "name": "Shawnee city, Oklahoma",
+    "pop": 31511,
+    "state": "OK"
+  },
+  {
+    "name": "Centereach CDP, New York",
+    "pop": 31501,
+    "state": "NY"
+  },
+  {
+    "name": "Eagle city, Idaho",
+    "pop": 31490,
+    "state": "ID"
+  },
+  {
+    "name": "LaGrange city, Georgia",
+    "pop": 31479,
+    "state": "GA"
+  },
+  {
+    "name": "Zionsville town, Indiana",
+    "pop": 31442,
+    "state": "IN"
+  },
+  {
+    "name": "El Paso de Robles (Paso Robles) city, California",
+    "pop": 31399,
+    "state": "CA"
+  },
+  {
+    "name": "Norwood CDP, Massachusetts",
+    "pop": 31380,
+    "state": "MA"
+  },
+  {
+    "name": "Bluffton town, South Carolina",
+    "pop": 31323,
+    "state": "SC"
+  },
+  {
+    "name": "Orcutt CDP, California",
+    "pop": 31284,
+    "state": "CA"
+  },
+  {
+    "name": "Bay Shore CDP, New York",
+    "pop": 31275,
+    "state": "NY"
+  },
+  {
+    "name": "Sterling CDP, Virginia",
+    "pop": 31251,
+    "state": "VA"
+  },
+  {
+    "name": "Holladay city, Utah",
+    "pop": 31236,
+    "state": "UT"
+  },
+  {
+    "name": "New Smyrna Beach city, Florida",
+    "pop": 31212,
+    "state": "FL"
+  },
+  {
+    "name": "Jackson city, Michigan",
+    "pop": 31206,
+    "state": "MI"
+  },
+  {
+    "name": "Santa Paula city, California",
+    "pop": 31202,
+    "state": "CA"
+  },
+  {
+    "name": "Port Chester village, New York",
+    "pop": 31162,
+    "state": "NY"
+  },
+  {
+    "name": "Haines City city, Florida",
+    "pop": 31156,
+    "state": "FL"
+  },
+  {
+    "name": "SeaTac city, Washington",
+    "pop": 31143,
+    "state": "WA"
+  },
+  {
+    "name": "Lawndale city, California",
+    "pop": 31113,
+    "state": "CA"
+  },
+  {
+    "name": "Alamogordo city, New Mexico",
+    "pop": 31063,
+    "state": "NM"
+  },
+  {
+    "name": "Southlake city, Texas",
+    "pop": 31044,
+    "state": "TX"
+  },
+  {
+    "name": "North Royalton city, Ohio",
+    "pop": 31013,
+    "state": "OH"
+  },
+  {
+    "name": "Hopkinsville city, Kentucky",
+    "pop": 31011,
+    "state": "KY"
+  },
+  {
+    "name": "Northport city, Alabama",
+    "pop": 30991,
+    "state": "AL"
+  },
+  {
+    "name": "Morristown city, Tennessee",
+    "pop": 30983,
+    "state": "TN"
+  },
+  {
+    "name": "Bella Vista city, Arkansas",
+    "pop": 30935,
+    "state": "AR"
+  },
+  {
+    "name": "Laguna Hills city, California",
+    "pop": 30921,
+    "state": "CA"
+  },
+  {
+    "name": "Springfield CDP, Virginia",
+    "pop": 30894,
+    "state": "VA"
+  },
+  {
+    "name": "North Attleborough Town city, Massachusetts",
+    "pop": 30842,
+    "state": "MA"
+  },
+  {
+    "name": "Ballwin city, Missouri",
+    "pop": 30835,
+    "state": "MO"
+  },
+  {
+    "name": "Sanford city, North Carolina",
+    "pop": 30833,
+    "state": "NC"
+  },
+  {
+    "name": "La Verne city, California",
+    "pop": 30804,
+    "state": "CA"
+  },
+  {
+    "name": "North Chicago city, Illinois",
+    "pop": 30772,
+    "state": "IL"
+  },
+  {
+    "name": "Westfield town, New Jersey",
+    "pop": 30760,
+    "state": "NJ"
+  },
+  {
+    "name": "Oakleaf Plantation CDP, Florida",
+    "pop": 30737,
+    "state": "FL"
+  },
+  {
+    "name": "Los Altos city, California",
+    "pop": 30736,
+    "state": "CA"
+  },
+  {
+    "name": "Miami Lakes town, Florida",
+    "pop": 30731,
+    "state": "FL"
+  },
+  {
+    "name": "Washington city, Utah",
+    "pop": 30686,
+    "state": "UT"
+  },
+  {
+    "name": "Banning city, California",
+    "pop": 30680,
+    "state": "CA"
+  },
+  {
+    "name": "West Falls Church CDP, Virginia",
+    "pop": 30660,
+    "state": "VA"
+  },
+  {
+    "name": "Lawrenceville city, Georgia",
+    "pop": 30626,
+    "state": "GA"
+  },
+  {
+    "name": "Eldersburg CDP, Maryland",
+    "pop": 30626,
+    "state": "MD"
+  },
+  {
+    "name": "Franklin Square CDP, New York",
+    "pop": 30559,
+    "state": "NY"
+  },
+  {
+    "name": "Newington CDP, Connecticut",
+    "pop": 30551,
+    "state": "CT"
+  },
+  {
+    "name": "Burlingame city, California",
+    "pop": 30526,
+    "state": "CA"
+  },
+  {
+    "name": "Gurnee village, Illinois",
+    "pop": 30486,
+    "state": "IL"
+  },
+  {
+    "name": "Lafayette city, Colorado",
+    "pop": 30471,
+    "state": "CO"
+  },
+  {
+    "name": "Morrisville town, North Carolina",
+    "pop": 30471,
+    "state": "NC"
+  },
+  {
+    "name": "Ferry Pass CDP, Florida",
+    "pop": 30467,
+    "state": "FL"
+  },
+  {
+    "name": "Princeton, New Jersey",
+    "pop": 30451,
+    "state": "NJ"
+  },
+  {
+    "name": "Liberty city, Missouri",
+    "pop": 30446,
+    "state": "MO"
+  },
+  {
+    "name": "Redan CDP, Georgia",
+    "pop": 30426,
+    "state": "GA"
+  },
+  {
+    "name": "Parkville CDP, Maryland",
+    "pop": 30423,
+    "state": "MD"
+  },
+  {
+    "name": "Chamblee city, Georgia",
+    "pop": 30369,
+    "state": "GA"
+  },
+  {
+    "name": "North Tonawanda city, New York",
+    "pop": 30338,
+    "state": "NY"
+  },
+  {
+    "name": "Saratoga city, California",
+    "pop": 30335,
+    "state": "CA"
+  },
+  {
+    "name": "Brownsburg town, Indiana",
+    "pop": 30310,
+    "state": "IN"
+  },
+  {
+    "name": "Newark city, Delaware",
+    "pop": 30309,
+    "state": "DE"
+  },
+  {
+    "name": "Granger CDP, Indiana",
+    "pop": 30279,
+    "state": "IN"
+  },
+  {
+    "name": "Morgantown city, West Virginia",
+    "pop": 30273,
+    "state": "WV"
+  },
+  {
+    "name": "Niles village, Illinois",
+    "pop": 30262,
+    "state": "IL"
+  },
+  {
+    "name": "Highland Park city, Illinois",
+    "pop": 30229,
+    "state": "IL"
+  },
+  {
+    "name": "Middletown city, New York",
+    "pop": 30227,
+    "state": "NY"
+  },
+  {
+    "name": "Austintown CDP, Ohio",
+    "pop": 30215,
+    "state": "OH"
+  },
+  {
+    "name": "Summerlin South CDP, Nevada",
+    "pop": 30075,
+    "state": "NV"
+  },
+  {
+    "name": "Ruskin CDP, Florida",
+    "pop": 30074,
+    "state": "FL"
+  },
+  {
+    "name": "McDonough city, Georgia",
+    "pop": 30056,
+    "state": "GA"
+  },
+  {
+    "name": "Bowling Green city, Ohio",
+    "pop": 30051,
+    "state": "OH"
+  },
+  {
+    "name": "Drexel Hill CDP, Pennsylvania",
+    "pop": 30015,
+    "state": "PA"
+  }
+]

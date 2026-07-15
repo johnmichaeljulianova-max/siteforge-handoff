@@ -1,0 +1,59 @@
+{
+  "h1": "Your Garage Door Technician in Renton, WA",
+  "heroSub": "Garage door repair, spring repair, and opener repair for Renton, WA and nearby cities. [F-BIZ-CITY][F-SVC-01][F-SVC-02][F-SVC-03]",
+  "title": "Garage Door Technician in Renton, WA",
+  "description": "Renton Garage Door Co is your licensed garage door technician in Renton, WA for garage door repair, spring repair, and opener repair.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "What We Do",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co is a garage door repair service based in Renton, WA. [F-BIZ-NAME][F-BIZ-CITY][F-SVC-01]"},
+        {"type": "bullet", "text": "Garage door repair [F-SVC-01]"},
+        {"type": "bullet", "text": "Garage door spring repair [F-SVC-02]"},
+        {"type": "bullet", "text": "Garage door opener repair [F-SVC-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Areas We Serve",
+      "items": [
+        {"type": "p", "text": "We work in Renton, WA and the nearby cities below. [F-BIZ-CITY]"},
+        {"type": "bullet", "text": "Kent, WA [F-CITY-01]"},
+        {"type": "bullet", "text": "Tukwila, WA [F-CITY-02]"},
+        {"type": "bullet", "text": "Newcastle, WA [F-CITY-03]"},
+        {"type": "bullet", "text": "Maple Valley, WA [F-CITY-04]"},
+        {"type": "bullet", "text": "Covington, WA [F-CITY-05]"},
+        {"type": "bullet", "text": "Bellevue, WA [F-CITY-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Licensed and Registered in Washington",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co is licensed for garage door repair services in WA and the listed service areas. [F-BIZ-LICENSE]"},
+        {"type": "p", "text": "Washington law requires every construction contractor to register with the Department of Labor & Industries (L&I), which means posting a bond and carrying liability insurance. [F-WA-01]"},
+        {"type": "p", "text": "Doing contractor work in Washington without an active L&I registration is illegal and treated as a gross misdemeanor. [F-WA-02]"},
+        {"type": "p", "text": "Before you hire anyone, you can confirm a contractor's registration, bond, and insurance for free using L&I's official Verify a Contractor tool at https://secure.lni.wa.gov/verify/. [F-WA-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Working Safely on Your Door",
+      "items": [
+        {"type": "p", "text": "Garage door springs are under high tension and can cause injury if they break, so spring systems should be repaired only by trained professionals. [F-GARAGE-05]"},
+        {"type": "p", "text": "A properly operating door is balanced, meaning it stays in place when stopped part way open; a severely unbalanced door can crash to the floor. [F-GARAGE-06]"}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "What garage door services do you offer?", "a": "We offer garage door repair, garage door spring repair, and garage door opener repair. [F-SVC-01][F-SVC-02][F-SVC-03]"},
+        {"q": "Which areas do you serve?", "a": "We serve Renton, WA along with Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue. [F-BIZ-CITY][F-CITY-01][F-CITY-02][F-CITY-03][F-CITY-04][F-CITY-05][F-CITY-06]"},
+        {"q": "How do I confirm a garage door contractor is registered in Washington?", "a": "Washington requires contractors to register with L&I, post a bond, and carry insurance, and you can verify any contractor for free on L&I's official tool at https://secure.lni.wa.gov/verify/. [F-WA-01][F-WA-03]"},
+        {"q": "Can I replace a broken garage door spring myself?", "a": "It is not recommended. Springs are under high tension and can cause injury, so they should be repaired only by trained professionals. [F-GARAGE-05]"}
+      ]
+    }
+  ]
+}

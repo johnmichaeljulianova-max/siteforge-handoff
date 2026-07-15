@@ -1,0 +1,12 @@
+{
+  "key": "opr:edmunds.com",
+  "at": 1784014982,
+  "data": {
+    "domain": "edmunds.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.24,
+    "referringDomains": 5866,
+    "asOf": "2026-06-01"
+  }
+}

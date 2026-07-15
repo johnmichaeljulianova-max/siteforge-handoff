@@ -1,0 +1,56 @@
+{
+  "h1": "Garage Door Repair in Maple Valley, WA",
+  "heroSub": "Maple Valley's homes are mostly around 2000 vintage [F-MAPLE-VALLEY-02], so the original springs and openers are now reaching the age where they wear out. Renton Garage Door Co handles repairs across Maple Valley [F-CITY-04].",
+  "title": "Garage Door Repair Maple Valley, WA - Springs & Openers",
+  "description": "Garage door repair Maple Valley, WA for the area's newer homes, most built around 2000, with original springs and openers now reaching repair age.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Maple Valley homes are hitting garage-door repair age",
+      "items": [
+        {"type": "p", "text": "The typical Maple Valley home was built around 2000 [F-MAPLE-VALLEY-02], which makes the median house here about 26 years old [F-MAPLE-VALLEY-03]."},
+        {"type": "p", "text": "That is a newer housing stock than most towns, but 26 years is the point where the original garage door spring and opener have run through years of daily use and start to fail [F-MAPLE-VALLEY-03]."},
+        {"type": "p", "text": "About 84 percent of Maple Valley's occupied homes are lived in by their owners [F-MAPLE-VALLEY-05], so the person dealing with a door that has stopped working is usually the homeowner, not a landlord, and owners tend to fix a failing door rather than let it sit [F-MAPLE-VALLEY-05]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we fix",
+      "items": [
+        {"type": "bullet", "text": "Garage Door Repair for doors that stick, sag, or come off track [F-SVC-01]."},
+        {"type": "bullet", "text": "Garage Door Spring Repair, the part on a door from around 2000 most likely to break first [F-SVC-02] [F-MAPLE-VALLEY-02]."},
+        {"type": "bullet", "text": "Garage Door Opener Repair for openers that have run for years and quit [F-SVC-03] [F-MAPLE-VALLEY-03]."},
+        {"type": "bullet", "text": "Renton Garage Door Co is licensed for garage door repair services in WA and the areas we serve, including Maple Valley [F-BIZ-LICENSE] [F-CITY-04]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why spring and opener work is not a DIY job",
+      "items": [
+        {"type": "p", "text": "Garage door counterbalance springs are under high tension and are dangerous; a breaking spring can cause injury, so spring systems should be repaired only by trained professionals, not homeowners [F-GARAGE-05]."},
+        {"type": "p", "text": "A garage door should also be balanced, meaning it stays in place when stopped part-way open; a severely unbalanced door can crash to the floor and strike someone underneath, and one that binds or sticks should be serviced by a professional [F-GARAGE-06]."},
+        {"type": "p", "text": "Federal law requires automatic openers to reverse, and openers made after 1993 must also have an external entrapment-protection device such as an electric eye, mounted 4 to 6 inches above the floor [F-GARAGE-01]. On a Maple Valley door built around 2000 [F-MAPLE-VALLEY-02], that safety hardware is decades old and worth checking when the opener acts up [F-MAPLE-VALLEY-03]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Serving Maple Valley and nearby",
+      "items": [
+        {"type": "p", "text": "Maple Valley is home to about 28,121 people [F-MAPLE-VALLEY-01] across roughly 9,553 housing units [F-MAPLE-VALLEY-06], so there are a lot of same-age doors in one town."},
+        {"type": "p", "text": "With a median owner-occupied home value near $672,000 [F-MAPLE-VALLEY-04] and a median household income around $147,546 [F-MAPLE-VALLEY-07], Maple Valley owners tend to keep their homes maintained rather than let a broken door sit."},
+        {"type": "p", "text": "We are based in Renton, WA [F-BIZ-CITY] and also serve Kent [F-CITY-01], Tukwila [F-CITY-02], Newcastle [F-CITY-03], Covington [F-CITY-05], and Bellevue [F-CITY-06]."},
+        {"type": "p", "text": "Before hiring any garage door contractor in Washington, you can confirm the company is properly registered using L&I's free official verify tool at https://secure.lni.wa.gov/verify/ [F-WA-03]."}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "My Maple Valley house is from around 2000. Is that why my garage door is acting up?", "a": "It often is. Maple Valley's median home was built around 2000 [F-MAPLE-VALLEY-02] and is about 26 years old [F-MAPLE-VALLEY-03], which is the age where original springs and openers commonly wear out and need repair [F-MAPLE-VALLEY-03]."},
+        {"q": "Can I replace a broken garage door spring myself?", "a": "No. Counterbalance springs are under high tension and are dangerous; a breaking spring can cause injury, so they should be repaired only by trained professionals [F-GARAGE-05]. That is what our Garage Door Spring Repair is for [F-SVC-02]."},
+        {"q": "How do I know a Washington garage door contractor is legitimate?", "a": "Confirm the company is properly registered using L&I's free official verify tool at https://secure.lni.wa.gov/verify/ before you hire [F-WA-03]. Renton Garage Door Co is licensed for garage door repair services in WA and the areas we serve, including Maple Valley [F-BIZ-LICENSE] [F-CITY-04]."},
+        {"q": "My garage door does not stay put when I stop it partway. Is that a problem?", "a": "Yes. A properly working door is balanced and stays in place when stopped in any partly open position; a severely unbalanced door can crash to the floor, so a door that binds or sticks should be serviced by a professional [F-GARAGE-06]."}
+      ]
+    }
+  ]
+}

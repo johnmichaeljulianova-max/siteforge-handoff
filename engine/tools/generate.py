@@ -60,6 +60,7 @@ def relevant_facts(facts, spec, slug):
     city_slugs = {c["slug"] for c in spec["cities"]}
     svc_slugs = {s["slug"] for s in spec["services"]}
     niche = spec["niche"]["plural"].split()[0].lower()          # 'hvac'
+    niche_full = _slugify(spec["niche"]["plural"])              # 'garage-door' (multi-word trades)
     primary = _slugify(spec["business"]["address"]["city"])     # 'las-vegas'
 
     # The homepage IS the primary city page.
@@ -74,8 +75,8 @@ def relevant_facts(facts, spec, slug):
         ssub = _slugify(subj)
         if subj in ("business", "region"):
             keep.append(f)                       # true on every page
-        elif ssub == niche or subj.lower() == niche:
-            keep.append(f)                       # the trade itself
+        elif ssub in (niche, niche_full) or subj.lower() in (niche, niche_full):
+            keep.append(f)                       # the trade itself (single- or multi-word)
         elif want_city and ssub == want_city:
             keep.append(f)                       # this page's OWN city only
         elif slug in svc_slugs and ssub not in {c for c in city_slugs} | {primary}:

@@ -1,0 +1,12 @@
+{
+  "key": "opr:peddle.com",
+  "at": 1784014898,
+  "data": {
+    "domain": "peddle.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 3.84,
+    "referringDomains": 76,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:pyp.com",
+  "at": 1784016877,
+  "data": {
+    "domain": "pyp.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 1.56,
+    "referringDomains": 4,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key": "opr:gsoauto.com",
+  "at": 1784016764,
+  "data": {
+    "domain": "gsoauto.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 0.5,
+    "referringDomains": 3,
+    "asOf": "2026-06-01"
+  }
+}

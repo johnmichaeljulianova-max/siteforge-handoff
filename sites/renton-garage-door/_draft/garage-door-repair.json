@@ -1,0 +1,59 @@
+{
+  "h1": "Garage Door Repair in Renton, WA",
+  "heroSub": "Off-track doors, broken springs, and dead openers, fixed by a licensed local crew.",
+  "title": "Garage Door Repair in Renton, WA | Renton Garage Door",
+  "description": "Garage door repair in Renton, WA for off-track doors, broken springs, and dead openers. Renton Garage Door Co is licensed for this work in WA.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Garage door repair in Renton",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co handles garage door repair for homeowners in Renton, WA [F-BIZ-NAME] [F-BIZ-CITY] [F-SVC-01]. Your garage door is probably the largest moving part in your home and is typically used every day, so when it sticks, drops, or refuses to open you notice fast [F-GARAGE-04]."},
+        {"type": "p", "text": "We also cover the surrounding area, including Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue [F-CITY-01] [F-CITY-02] [F-CITY-03] [F-CITY-04] [F-CITY-05] [F-CITY-06]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Problems we fix",
+      "items": [
+        {"type": "bullet", "text": "Off-track or binding doors. A properly operating garage door is balanced, meaning it stays in place when stopped in any partly open position; a severely unbalanced door can unexpectedly crash to the floor and strike someone underneath [F-GARAGE-06]. If a door is not balanced, binds, or sticks, it should be serviced by a professional [F-GARAGE-06]."},
+        {"type": "bullet", "text": "Broken springs. Garage door counterbalance springs are under high tension, and a spring that breaks can cause injury, so spring systems should be repaired only by trained professionals [F-GARAGE-05] [F-SVC-02]."},
+        {"type": "bullet", "text": "Opener problems. Federal rules require residential openers to have an automatic reversing system, plus a secondary entrapment-protection device such as a photoelectric electric eye added in 1993; if an electric eye is used it should sit 4 to 6 inches above the floor [F-GARAGE-01] [F-SVC-03]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why spring work is not a DIY job",
+      "items": [
+        {"type": "p", "text": "When the door is down, the springs are under high tension, and DASMA warns that spring systems are dangerous and should be repaired only by trained professionals, not homeowners [F-GARAGE-05]."},
+        {"type": "p", "text": "Springs wear out with use. One door cycle runs the door from closed to fully open and back to closed, and a residential door is normally expected to run fewer than 1,500 cycles per year [F-GARAGE-07]. Surface rust reduces the effective area of the spring wire and creates corrosion pits where fatigue cracks accelerate, which shortens cycle life; corrosive environments, extreme climate exposure, lack of lubrication, and improper installation do the same [F-GARAGE-08]. Over-winding a torsion spring puts excess force on the counterbalance parts and is a safety hazard for the installer, which is why springs should be serviced per the manufacturer's instructions by trained technicians [F-GARAGE-08]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Check your opener safety",
+      "items": [
+        {"type": "p", "text": "About 73 children between ages 2 and 14 were trapped and killed under automatic garage doors since March 1982, roughly three deaths per year on average, which is the reason the reversing-opener law exists [F-GARAGE-02]."},
+        {"type": "p", "text": "You can test the auto-reverse yourself: lay a 2x4 flat on the floor in the door's path, and if the door does not reverse when it strikes the board, disengage the opener until it is adjusted, repaired, or replaced [F-GARAGE-03]. CPSC also advises inspecting the door and opener every 30 days [F-GARAGE-03]."}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Licensed and verifiable in Washington",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co is licensed for garage door repair services in WA and the listed service areas [F-BIZ-LICENSE]. Washington's Contractor Registration Act requires every construction contractor to register with the Department of Labor & Industries, which requires posting a bond and carrying liability insurance, and it is illegal to advertise, bid, or perform contractor work without an active registration [F-WA-01]."},
+        {"type": "p", "text": "Contracting in Washington without an active L&I registration is a gross misdemeanor, so hiring a registered garage door contractor matters [F-WA-02]. You can confirm any contractor's standing for free using L&I's official Verify a Contractor, Tradesperson or Business tool at https://secure.lni.wa.gov/verify/ [F-WA-03]."}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Can I replace a broken garage door spring myself?", "a": "It is not recommended. Garage door springs are under high tension and a breaking spring can cause injury, so DASMA says spring systems should be repaired only by trained professionals [F-GARAGE-05]."},
+        {"q": "How do I know if my garage door is off-balance?", "a": "A balanced door stays in place when stopped in any partly open position; a severely unbalanced door can crash to the floor and strike someone underneath, and if it does not balance, binds, or sticks it should be serviced by a professional [F-GARAGE-06]."},
+        {"q": "How can I test whether my opener reverses safely?", "a": "Lay a 2x4 flat on the floor in the door's path. If the door does not reverse when it strikes the board, disengage the opener until it is adjusted, repaired, or replaced, and inspect the door and opener every 30 days [F-GARAGE-03]."},
+        {"q": "How do I confirm a garage door contractor is registered in Washington?", "a": "Use L&I's free official Verify a Contractor, Tradesperson or Business tool at https://secure.lni.wa.gov/verify/, which searches by name or license number and shows registration, bond, and insurance status [F-WA-03]."}
+      ]
+    }
+  ]
+}

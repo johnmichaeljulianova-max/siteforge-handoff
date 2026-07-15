@@ -1,0 +1,12 @@
+{
+  "key": "opr:medium.com",
+  "at": 1784014930,
+  "data": {
+    "domain": "medium.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 9.35,
+    "referringDomains": 167827,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "F-BELLEVUE-01",
+    "value": "151199",
+    "type": "demographic",
+    "subject": "Bellevue city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B01003_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "population"
+  },
+  {
+    "id": "F-BELLEVUE-02",
+    "value": "1981",
+    "type": "housing",
+    "subject": "Bellevue city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25035_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "median year the town's homes were built"
+  },
+  {
+    "id": "F-BELLEVUE-03",
+    "value": "45",
+    "type": "housing",
+    "subject": "Bellevue city, WA",
+    "provenance": "derived",
+    "source": "derived: 2026 - F-BELLEVUE-02 (median year built 1981)",
+    "sourceName": "arithmetic on U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "age in years of the median home -- THE fact for what breaks"
+  },
+  {
+    "id": "F-BELLEVUE-04",
+    "value": "1203100",
+    "type": "housing",
+    "subject": "Bellevue city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25077_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "median owner-occupied home value (USD)"
+  },
+  {
+    "id": "F-BELLEVUE-05",
+    "value": "52",
+    "type": "housing",
+    "subject": "Bellevue city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25003_002E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "percent of occupied homes that are OWNER-occupied (owners buy service; renters call a landlord)"
+  },
+  {
+    "id": "F-BELLEVUE-06",
+    "value": "65536",
+    "type": "housing",
+    "subject": "Bellevue city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B25024_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "total housing units"
+  },
+  {
+    "id": "F-BELLEVUE-07",
+    "value": "161300",
+    "type": "demographic",
+    "subject": "Bellevue city, WA",
+    "provenance": "researched-cited",
+    "source": "https://api.census.gov/data/2023/acs/acs5?get=NAME,B19013_001E&for=place:*&in=state:53",
+    "sourceName": "U.S. Census Bureau, American Community Survey 2023 5-Year Estimates",
+    "retrieved": "2026-07-14",
+    "confidence": "high",
+    "note": "median household income (USD)"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "key": "opr:wepaythemax.com",
+  "at": 1784016553,
+  "data": {
+    "domain": "wepaythemax.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 2.1,
+    "referringDomains": 10,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "h1": "Garage Door Repair in Tukwila, WA",
+  "heroSub": "Renton Garage Door Co fixes springs, openers, and doors for Tukwila's older homes [F-BIZ-NAME] [F-SVC-01] [F-SVC-02] [F-SVC-03] [F-CITY-02].",
+  "title": "Garage Door Repair Tukwila WA | Renton Garage Door Co",
+  "description": "Garage door repair Tukwila homeowners can rely on. Renton Garage Door Co services springs, openers, and doors across Tukwila's older, mostly 1978-era homes.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Garage door repair built for Tukwila's older homes",
+      "items": [
+        {
+          "type": "p",
+          "text": "Tukwila's housing stock is not new. The median home here was built in 1978 [F-TUKWILA-02], which puts the typical house at about 48 years old [F-TUKWILA-03]."
+        },
+        {
+          "type": "p",
+          "text": "A door that has been opening and closing for four to five decades wears out its hardware, and that is exactly the age most Tukwila homes sit at [F-TUKWILA-03]. Renton Garage Door Co handles garage door repair for homes like these [F-BIZ-NAME] [F-SVC-01] [F-CITY-02]."
+        },
+        {
+          "type": "p",
+          "text": "Across Tukwila there are 8,431 housing units [F-TUKWILA-06] serving a population of 21,479 [F-TUKWILA-01], so there are a lot of aging doors in one small city."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we fix",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Garage Door Repair for worn panels, rollers, tracks, and cables [F-SVC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Garage Door Spring Repair, the part most likely to fail first on a door that has cycled for decades [F-SVC-02] [F-TUKWILA-03]."
+        },
+        {
+          "type": "bullet",
+          "text": "Garage Door Opener Repair when an older opener stops responding or reverses on its own [F-SVC-03]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Springs are not a DIY fix",
+      "items": [
+        {
+          "type": "p",
+          "text": "On the roughly 48-year-old median Tukwila home, the counterbalance spring has cycled tens of thousands of times [F-TUKWILA-03]. Those springs are under high tension and are dangerous; a breaking spring can cause injury, so they should be repaired only by trained professionals, not homeowners [F-GARAGE-05]."
+        },
+        {
+          "type": "p",
+          "text": "A properly working door is also balanced, meaning it stays put when stopped part-way open. A severely unbalanced door can crash to the floor, so if yours binds or sticks it should be serviced by a pro [F-GARAGE-06]. Call for Garage Door Spring Repair instead of adjusting it yourself [F-SVC-02]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Owners and landlords in Tukwila",
+      "items": [
+        {
+          "type": "p",
+          "text": "Only 40 percent of occupied Tukwila homes are owner-occupied [F-TUKWILA-05], so a large share of doors here sit in rental properties. Whether you own the home or manage it for a tenant, Renton Garage Door Co can take the repair call [F-BIZ-NAME] [F-SVC-01] [F-CITY-02]."
+        },
+        {
+          "type": "p",
+          "text": "The median owner-occupied home in Tukwila is valued at $462,800 [F-TUKWILA-04], and a garage door is one of its largest moving parts, so keeping it working protects the property."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Licensed and easy to verify",
+      "items": [
+        {
+          "type": "p",
+          "text": "Renton Garage Door Co is licensed for Garage Door Repair services in Washington and its listed service areas, which include Tukwila [F-BIZ-LICENSE] [F-CITY-02]. We work out of Renton, WA and serve Tukwila nearby [F-BIZ-CITY] [F-CITY-02]."
+        },
+        {
+          "type": "p",
+          "text": "You can confirm any Washington contractor's standing before hiring using L&I's free official Verify a Contractor tool at https://secure.lni.wa.gov/verify/ [F-WA-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Why do so many Tukwila garage doors need repair?",
+          "a": "The median Tukwila home was built in 1978 [F-TUKWILA-02], making it about 48 years old [F-TUKWILA-03], and hardware on a door that old commonly wears out."
+        },
+        {
+          "q": "Can you help if I rent out the home?",
+          "a": "Yes. Only 40 percent of Tukwila's occupied homes are owner-occupied [F-TUKWILA-05], so we regularly take repair calls on rentals as well as owner homes [F-SVC-01]."
+        },
+        {
+          "q": "Should I try to fix a broken spring myself?",
+          "a": "No. Garage door springs are under high tension and dangerous, and should be repaired only by trained professionals [F-GARAGE-05]; use Garage Door Spring Repair instead [F-SVC-02]."
+        },
+        {
+          "q": "How do I check that you're properly registered in Washington?",
+          "a": "Use L&I's free Verify a Contractor tool at https://secure.lni.wa.gov/verify/ to confirm any contractor's registration before hiring [F-WA-03]."
+        }
+      ]
+    }
+  ],
+  "slug": "tukwila"
+}

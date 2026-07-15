@@ -1,0 +1,54 @@
+{
+  "hero-home": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "index",
+    "alt": "A clean sectional garage door on a suburban Pacific Northwest home in soft natural daylight",
+    "prompt": "Photorealistic wide exterior shot of an ordinary two-car residential sectional garage door on a Pacific-Northwest suburban home, painted panels with hinged sections, evergreen trees and damp concrete driveway, soft overcast natural daylight, inviting and clean, no people, no logos, no text."
+  },
+  "hero-garage-door-repair": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "garage-door-repair",
+    "alt": "An open residential sectional garage door from inside showing rollers riding in vertical and horizontal steel tracks with panel hinges",
+    "prompt": "Photorealistic interior view of an open residential sectional garage door, hinged panels with rollers riding in vertical steel tracks curving into horizontal ceiling tracks, visible panel hinges and mounting brackets, ordinary garage with natural daylight from the opening, no people, no logos, no text."
+  },
+  "hero-garage-door-spring-repair": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "garage-door-spring-repair",
+    "alt": "The header above a garage door showing a torsion spring mounted on a steel shaft with cable drums at each end",
+    "prompt": "Photorealistic view of the wall header directly above a residential sectional garage door, a coiled torsion spring mounted on a horizontal steel shaft with a center bearing plate and grooved cable drums at each end feeding lift cables down the door sides, ordinary garage ceiling and natural daylight, no people, no logos, no text."
+  },
+  "hero-garage-door-opener-repair": {
+    "aspect": "16:9",
+    "slot": "hero",
+    "page": "garage-door-opener-repair",
+    "alt": "A ceiling-mounted garage door opener motor unit with a rail and trolley running to the top of the door",
+    "prompt": "Photorealistic view of a ceiling-mounted residential garage door opener motor unit hung from steel angle brackets, a long rail with trolley and drawbar arm connecting to the top section of the door, ordinary garage ceiling with natural daylight, no people, no logos, no text."
+  },
+  "detail-repair": {
+    "aspect": "4:3",
+    "slot": "content",
+    "page": "garage-door-repair",
+    "alt": "Close-up of a garage door roller seated in a steel track beside a panel hinge",
+    "prompt": "Photorealistic close-up of a nylon garage door roller with its stem seated in a galvanized steel vertical track, an adjacent panel hinge bolted to the section edge, shallow depth of field, ordinary garage with soft natural light, no people, no logos, no text.",
+    "heading": "Rollers & Tracks"
+  },
+  "detail-spring": {
+    "aspect": "4:3",
+    "slot": "content",
+    "page": "garage-door-spring-repair",
+    "alt": "Close-up of a torsion spring on a steel shaft with its winding cone and set screws",
+    "prompt": "Photorealistic close-up of a coiled torsion spring wound onto a horizontal steel shaft above a garage door, black winding cone with set screws and winding-bar holes at the spring end, mounting hardware visible, soft natural light, no people, no logos, no text.",
+    "heading": "Torsion Spring"
+  },
+  "detail-opener": {
+    "aspect": "4:3",
+    "slot": "content",
+    "page": "garage-door-opener-repair",
+    "alt": "Close-up of a floor-level photo-eye safety sensor mounted on the garage door track bracket",
+    "prompt": "Photorealistic close-up of a small photo-eye safety sensor mounted a few inches above the floor on the bottom bracket of a garage door's vertical steel track, small lens facing across the doorway with a thin wire lead, ordinary garage floor and natural light, no people, no logos, no text.",
+    "heading": "Safety Sensor"
+  }
+}

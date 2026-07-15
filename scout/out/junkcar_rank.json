@@ -1,0 +1,2765 @@
+{
+  "build": [],
+  "all": [
+    {
+      "city": "Chicago",
+      "state": "Illinois",
+      "pop": 2707648,
+      "geoVol": 4760,
+      "per10k": 17.579833124542038,
+      "cpc": 49.35,
+      "pool": "big",
+      "pMin": 0.319,
+      "pAvg": 0.3423333333333333,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "picknpull.com",
+        "usjunkcars.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.346,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.319,
+          "beatable": 4.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.362,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "yelp.com",
+            "usjunkcars.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Los Angeles",
+      "state": "California",
+      "pop": 3857897,
+      "geoVol": 4270,
+      "per10k": 11.068206331065863,
+      "cpc": 21.13,
+      "pool": "big",
+      "pMin": 0.207,
+      "pAvg": 0.3693333333333333,
+      "beatable": 3.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.321,
+          "beatable": 4.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.207,
+          "beatable": 3.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.58,
+          "beatable": 6.5,
+          "blocked": 0,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "usjunkcars.com",
+            "tonysautoremoval.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Houston",
+      "state": "Texas",
+      "pop": 2300419,
+      "geoVol": 3520,
+      "per10k": 15.3015602809749,
+      "cpc": 22.46,
+      "pool": "big",
+      "pMin": 0.331,
+      "pAvg": 0.38799999999999996,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "yelp.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.481,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "wheelsaway.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "New York",
+      "state": "New York",
+      "pop": 8516202,
+      "geoVol": 3210,
+      "per10k": 3.769285885891387,
+      "cpc": 18.94,
+      "pool": "big",
+      "pMin": 0.362,
+      "pAvg": 0.428,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "yelp.com",
+        "peddle.com",
+        "junkcarscash.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.487,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "yelp.com",
+            "peddle.com",
+            "junkcarscash.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.435,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "yelp.com",
+            "newyorkcashforcar.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.362,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Detroit",
+      "state": "Michigan",
+      "pop": 636644,
+      "geoVol": 2060,
+      "per10k": 32.35717292552824,
+      "cpc": 21.77,
+      "pool": "big",
+      "pMin": 0.352,
+      "pAvg": 0.4626666666666666,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "peddle.com",
+        "junkmycardetroit.net",
+        "atjunkcardetroit.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.57,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "junkmycardetroit.net",
+            "atjunkcardetroit.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkmycardetroit.net",
+            "yelp.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Philadelphia",
+      "state": "Pennsylvania",
+      "pop": 1582432,
+      "geoVol": 2050,
+      "per10k": 12.954743079007502,
+      "cpc": 18.39,
+      "pool": "big",
+      "pMin": 0.331,
+      "pAvg": 0.414,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "essingtonavenue.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.445,
+          "beatable": 5.0,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "essingtonavenue.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "essingtonavenue.com",
+            "yelp.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "essingtonavenue.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Indianapolis",
+      "state": "Indiana",
+      "pop": 882043,
+      "geoVol": 1890,
+      "per10k": 21.42752677590548,
+      "cpc": 30.13,
+      "pool": "big",
+      "pMin": 0.352,
+      "pAvg": 0.44333333333333336,
+      "beatable": 4.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "peddle.com",
+        "cashcarheroes.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.553,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "peddle.com",
+            "cashcarheroes.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "wheelzy.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.425,
+          "beatable": 4.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "cashcarheroes.com",
+            "pullapart.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Charlotte",
+      "state": "North Carolina",
+      "pop": 886283,
+      "geoVol": 1860,
+      "per10k": 20.986524620239813,
+      "cpc": 22.5,
+      "pool": "big",
+      "pMin": 0.335,
+      "pAvg": 0.48100000000000004,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "junkcarsclt.com",
+        "usjunkcars.com",
+        "pullapart.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarsclt.com",
+            "usjunkcars.com",
+            "pullapart.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.335,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "cashforcars.com",
+            "cashforcars0.godaddysites.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.549,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarsclt.com",
+            "usjunkcars.com",
+            "pullapart.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Dallas",
+      "state": "Texas",
+      "pop": 1299553,
+      "geoVol": 1820,
+      "per10k": 14.00481550194567,
+      "cpc": 28.25,
+      "pool": "big",
+      "pMin": 0.435,
+      "pAvg": 0.44333333333333336,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "picknpull.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.435,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "picknpull.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.439,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "usjunkcars.com",
+            "picknpull.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.456,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "dallasjunkcarremoval.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Atlanta",
+      "state": "Georgia",
+      "pop": 499287,
+      "geoVol": 1780,
+      "per10k": 35.650838095123646,
+      "cpc": 20.1,
+      "pool": "big",
+      "pMin": 0.342,
+      "pAvg": 0.4143333333333334,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "sanfordandsonjunkcars.com",
+        "usjunkcars.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "sanfordandsonjunkcars.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.435,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "gopullit.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.342,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "usjunkcars.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Denver",
+      "state": "Colorado",
+      "pop": 713734,
+      "geoVol": 1740,
+      "per10k": 24.378830208453007,
+      "cpc": 26.35,
+      "pool": "big",
+      "pMin": 0.466,
+      "pAvg": 0.5316666666666666,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "coloradojunkcars.com",
+        "junkcarboysdenverco.com",
+        "reddit.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.58,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "coloradojunkcars.com",
+            "junkcarboysdenverco.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "coloradojunkcars.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.549,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "coloradojunkcars.com",
+            "junkcarboysdenverco.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Nashville",
+      "state": "Tennessee",
+      "pop": 684298,
+      "geoVol": 1690,
+      "per10k": 24.69684260366098,
+      "cpc": 17.38,
+      "pool": "big",
+      "pMin": 0.362,
+      "pAvg": 0.49733333333333335,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "peddle.com",
+        "reddit.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.362,
+          "beatable": 6.0,
+          "blocked": 0,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "peddle.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.591,
+          "beatable": 7.0,
+          "blocked": 0,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "wheelzy.com",
+            "junkcarboysnashvilletn.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.539,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "peddle.com",
+            "junkcarboysnashvilletn.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Phoenix",
+      "state": "Arizona",
+      "pop": 1624832,
+      "geoVol": 1660,
+      "per10k": 10.216440838191271,
+      "cpc": 20.95,
+      "pool": "big",
+      "pMin": 0.29,
+      "pAvg": 0.3833333333333333,
+      "beatable": 2.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "upullandpay.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.394,
+          "beatable": 7.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "reddit.com",
+            "sellusyourcaronline.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.29,
+          "beatable": 2.5,
+          "blocked": 4,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Cleveland",
+      "state": "Ohio",
+      "pop": 367523,
+      "geoVol": 1580,
+      "per10k": 42.990506716586445,
+      "cpc": 20.83,
+      "pool": "big",
+      "pMin": 0.362,
+      "pAvg": 0.428,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 6,
+      "top3": [
+        "pullapart.com",
+        "usjunkcars.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.456,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 6,
+          "top3": [
+            "pullapart.com",
+            "usjunkcars.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 0,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "scrapmonster.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.362,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Jacksonville",
+      "state": "Florida",
+      "pop": 961739,
+      "geoVol": 1570,
+      "per10k": 16.32459534239539,
+      "cpc": 20.53,
+      "pool": "big",
+      "pMin": 0.477,
+      "pAvg": 0.6096666666666667,
+      "beatable": 6.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "acepickapart.com",
+        "gopullit.com",
+        "asaptowing.net"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.782,
+          "beatable": 6.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "acepickapart.com",
+            "gopullit.com",
+            "asaptowing.net"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.57,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "acepickapart.com",
+            "gopullit.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.477,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": false,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "cashforcar-removal.com",
+            "carremovalnow.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Milwaukee",
+      "state": "Wisconsin",
+      "pop": 569756,
+      "geoVol": 1520,
+      "per10k": 26.678086759946364,
+      "cpc": 17.11,
+      "pool": "big",
+      "pMin": 0.477,
+      "pAvg": 0.48100000000000004,
+      "beatable": 6.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "kmkbuysjunkcars.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.477,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "kmkbuysjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.481,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "kmkbuysjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.485,
+          "beatable": 7.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "kmkbuysjunkcars.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Washington",
+      "state": "District of Columbia",
+      "pop": 672079,
+      "geoVol": 1420,
+      "per10k": 21.128468528253375,
+      "cpc": 30.11,
+      "pool": "big",
+      "pMin": 0.331,
+      "pAvg": 0.4383333333333333,
+      "beatable": 4.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "carbrain.com",
+        "wheelsaway.com",
+        "cashforcars.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "carbrain.com",
+            "wheelsaway.com",
+            "cashforcars.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.425,
+          "beatable": 4.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "wheelsaway.com",
+            "carbrain.com",
+            "reddit.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "wheelsaway.com",
+            "yelp.com",
+            "reddit.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Columbus",
+      "state": "Ohio",
+      "pop": 906480,
+      "geoVol": 1410,
+      "per10k": 15.554673020916072,
+      "cpc": 24.79,
+      "pool": "big",
+      "pMin": 0.58,
+      "pAvg": 0.6253333333333333,
+      "beatable": 6.5,
+      "mapPack": true,
+      "ads": 2,
+      "top3": [
+        "junkcarboyscolumbusoh.com",
+        "usjunkcars.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.591,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyscolumbusoh.com",
+            "usjunkcars.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.705,
+          "beatable": 7.5,
+          "blocked": 0,
+          "mapPack": true,
+          "ads": 2,
+          "top3": [
+            "edisonusedautoparts.com",
+            "junkcarboyscolumbusoh.com",
+            "wheelzy.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.58,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyscolumbusoh.com",
+            "columbusscrapcars.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "San Antonio",
+      "state": "Texas",
+      "pop": 1458954,
+      "geoVol": 1390,
+      "per10k": 9.527373721172841,
+      "cpc": 18.77,
+      "pool": "big",
+      "pMin": 0.331,
+      "pAvg": 0.41133333333333333,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "junkcarboyssanantoniotx.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.433,
+          "beatable": 5.0,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyssanantoniotx.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "cashforcars.com",
+            "junkcar.godaddysites.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.47,
+          "beatable": 6.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyssanantoniotx.com",
+            "yelp.com",
+            "usjunkcars.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Louisville",
+      "state": "Kentucky",
+      "pop": 627210,
+      "geoVol": 1370,
+      "per10k": 21.842763986543584,
+      "cpc": 15.38,
+      "pool": "big",
+      "pMin": 0.439,
+      "pAvg": 0.4683333333333333,
+      "beatable": 3.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "upullandsave.com",
+        "usjunkcars.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.454,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "upullandsave.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.512,
+          "beatable": 3.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandsave.com",
+            "pullapart.com",
+            "youcallwehaul.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.439,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "cashforjunkcarsky.net",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Minneapolis",
+      "state": "Minnesota",
+      "pop": 426845,
+      "geoVol": 1340,
+      "per10k": 31.39312865325821,
+      "cpc": 17.97,
+      "pool": "big",
+      "pMin": 0.321,
+      "pAvg": 0.3276666666666667,
+      "beatable": 4.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "peddle.com",
+        "usjunkcars.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.321,
+          "beatable": 4.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Fort Worth",
+      "state": "Texas",
+      "pop": 941311,
+      "geoVol": 1210,
+      "per10k": 12.854412622395786,
+      "cpc": 34.2,
+      "pool": "big",
+      "pMin": 0.414,
+      "pAvg": 0.47433333333333333,
+      "beatable": 3.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "peddle.com",
+        "picknpull.com",
+        "usjunkcars.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.414,
+          "beatable": 3.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "picknpull.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "junkcargirls.com",
+            "picknpull.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.45,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "junkcargirls.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "St. Louis",
+      "state": "Missouri",
+      "pop": 293109,
+      "geoVol": 1170,
+      "per10k": 39.916890985947205,
+      "cpc": 21.56,
+      "pool": "big",
+      "pMin": 0.321,
+      "pAvg": 0.4143333333333333,
+      "beatable": 4.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "picknpull.com",
+        "yelp.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.342,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.321,
+          "beatable": 4.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "picknpull.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.58,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "yelp.com",
+            "stlouistowingservice.com",
+            "fredsautoremoval.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Tampa",
+      "state": "Florida",
+      "pop": 393389,
+      "geoVol": 1110,
+      "per10k": 28.21634565277626,
+      "cpc": 27.26,
+      "pool": "big",
+      "pMin": 0.477,
+      "pAvg": 0.5283333333333333,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "tampabayjunkcarbuyers.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.477,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "tampabayjunkcarbuyers.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "tampabayjunkcarbuyers.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.549,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "tampabayjunkcarbuyers.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Newark",
+      "state": "New Jersey",
+      "pop": 307188,
+      "geoVol": 1050,
+      "per10k": 34.181022696199065,
+      "cpc": 18.89,
+      "pool": "big",
+      "pMin": 0.342,
+      "pAvg": 0.38999999999999996,
+      "beatable": 2.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "carbrain.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.342,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "carbrain.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.383,
+          "beatable": 2.0,
+          "blocked": 4,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "carbrain.com",
+            "cashforcars.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.445,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "webuyjunkcarsnewark.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Jackson",
+      "state": "Mississippi",
+      "pop": 149827,
+      "geoVol": 1020,
+      "per10k": 68.07851722319742,
+      "cpc": 17.47,
+      "pool": "rust",
+      "pMin": 0.352,
+      "pAvg": 0.47666666666666674,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "usjunkcars.com",
+        "facebook.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "usjunkcars.com",
+            "facebook.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.539,
+          "beatable": 4.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "broseautoplex.com",
+            "carbrain.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.539,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "broseautoplex.com",
+            "pullapart.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Kansas City",
+      "state": "Missouri",
+      "pop": 508233,
+      "geoVol": 1000,
+      "per10k": 19.676014741270244,
+      "cpc": 22.06,
+      "pool": "big",
+      "pMin": 0.352,
+      "pAvg": 0.4486666666666667,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "kcfastcashforcars.com",
+        "picknpull.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.445,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "kcfastcashforcars.com",
+            "picknpull.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.549,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "youcallwehaul.com",
+            "picknpull.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Aurora",
+      "state": "Colorado",
+      "pop": 390201,
+      "geoVol": 960,
+      "per10k": 24.602704759854536,
+      "cpc": 26.36,
+      "pool": "big",
+      "pMin": 0.559,
+      "pAvg": 0.5663333333333332,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "coloradojunkcars.com",
+        "peddle.com",
+        "usjunkcars.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.57,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "coloradojunkcars.com",
+            "peddle.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.57,
+          "beatable": 6.0,
+          "blocked": 0,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "coloradojunkcars.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "coloradojunkcars.com",
+            "peddle.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Cincinnati",
+      "state": "Ohio",
+      "pop": 309595,
+      "geoVol": 920,
+      "per10k": 29.71624218737383,
+      "cpc": 22.77,
+      "pool": "big",
+      "pMin": 0.47,
+      "pAvg": 0.5376666666666666,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "upullandpay.com",
+        "junkcarboyscincinnatioh.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "junkcarboyscincinnatioh.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.47,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "junkcarboyscincinnatioh.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.584,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyscincinnatioh.com",
+            "usjunkcars.com",
+            "peddle.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Miami",
+      "state": "Florida",
+      "pop": 446663,
+      "geoVol": 890,
+      "per10k": 19.92553670216696,
+      "cpc": 37.06,
+      "pool": "big",
+      "pMin": 0.259,
+      "pAvg": 0.3626666666666667,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "yelp.com",
+        "carscashforjunkclunkersmiamifl.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.477,
+          "beatable": 6.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "carscashforjunkclunkersmiamifl.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.259,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "facebook.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Baltimore",
+      "state": "Maryland",
+      "pop": 577193,
+      "geoVol": 880,
+      "per10k": 15.246200144492398,
+      "cpc": 20.99,
+      "pool": "big",
+      "pMin": 0.362,
+      "pAvg": 0.4673333333333334,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.362,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.481,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "sellcarforcashbaltimore.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.559,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": false,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "reapmyride.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Birmingham",
+      "state": "Alabama",
+      "pop": 199322,
+      "geoVol": 870,
+      "per10k": 43.64796660679704,
+      "cpc": 16.54,
+      "pool": "rust",
+      "pMin": 0.335,
+      "pAvg": 0.412,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.335,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.539,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "scrapmonster.com",
+            "youcallwehaul.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.362,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": false,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "New Orleans",
+      "state": "Louisiana",
+      "pop": 376035,
+      "geoVol": 860,
+      "per10k": 22.870211549456833,
+      "cpc": 18.26,
+      "pool": "big",
+      "pMin": 0.404,
+      "pAvg": 0.424,
+      "beatable": 3.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "usjunkcars.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.435,
+          "beatable": 4.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "usjunkcars.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.404,
+          "beatable": 3.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "peddle.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.433,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "usjunkcars.com",
+            "pullapart.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Orlando",
+      "state": "Florida",
+      "pop": 311732,
+      "geoVol": 840,
+      "per10k": 26.946223037737543,
+      "cpc": 33.11,
+      "pool": "big",
+      "pMin": 0.352,
+      "pAvg": 0.4386666666666666,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "upullandpay.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.373,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "upullandpay.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.591,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "orlandojunkcars.com",
+            "junkcarsfl.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Las Vegas",
+      "state": "Nevada",
+      "pop": 650873,
+      "geoVol": 830,
+      "per10k": 12.752103713013138,
+      "cpc": 20.32,
+      "pool": "big",
+      "pMin": 0.466,
+      "pAvg": 0.47300000000000003,
+      "beatable": 6.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "yelp.com",
+        "vegascash4cars.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.487,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "vegascash4cars.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "nvpap.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "yelp.com",
+            "peddle.com",
+            "donsautoremoval702.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Portland",
+      "state": "Oregon",
+      "pop": 642715,
+      "geoVol": 740,
+      "per10k": 11.513656908583119,
+      "cpc": 29.13,
+      "pool": "big",
+      "pMin": 0.342,
+      "pAvg": 0.4663333333333333,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "peddle.com",
+        "picknpull.com",
+        "cashforjunkcarsportland.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.58,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "picknpull.com",
+            "cashforjunkcarsportland.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.342,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "peddle.com",
+            "yelp.com",
+            "carbrain.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.477,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "tonysautoremoval.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "El Paso",
+      "state": "Texas",
+      "pop": 678147,
+      "geoVol": 730,
+      "per10k": 10.76462772820642,
+      "cpc": 12.52,
+      "pool": "big",
+      "pMin": 0.439,
+      "pAvg": 0.5186666666666667,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "junkcarboyselpasotx.com",
+        "usjunkcars.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.439,
+          "beatable": 5.0,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyselpasotx.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.533,
+          "beatable": 4.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "junkcarboyselpasotx.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.584,
+          "beatable": 5.0,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "junkcarboyselpasotx.com",
+            "pullapart.com",
+            "sellmyjunkcarlongview.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Tucson",
+      "state": "Arizona",
+      "pop": 543348,
+      "geoVol": 730,
+      "per10k": 13.435220153566407,
+      "cpc": 22.21,
+      "pool": "big",
+      "pMin": 0.466,
+      "pAvg": 0.5043333333333333,
+      "beatable": 6.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "usjunkcars.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "usjunkcars.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.57,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "youcallwehaul.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.477,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "carremovalnow.com",
+            "cashforcar-removal.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Sacramento",
+      "state": "California",
+      "pop": 524802,
+      "geoVol": 710,
+      "per10k": 13.528911856281034,
+      "cpc": 28.58,
+      "pool": "big",
+      "pMin": 0.321,
+      "pAvg": 0.3276666666666667,
+      "beatable": 4.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "peddle.com",
+        "yelp.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.321,
+          "beatable": 4.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "carbrain.com",
+            "usjunkcars.com",
+            "yelp.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "peddle.com",
+            "yelp.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Baton Rouge",
+      "state": "Louisiana",
+      "pop": 223699,
+      "geoVol": 710,
+      "per10k": 31.73907795743387,
+      "cpc": 13.6,
+      "pool": "rust",
+      "pMin": 0.435,
+      "pAvg": 0.44133333333333336,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "byotautoparts.com",
+        "usjunkcars.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.435,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "byotautoparts.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.45,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "carfax.com",
+            "junkcarboyssanantoniotx.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.439,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "byotautoparts.com",
+            "peddle.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Canton",
+      "state": "Ohio",
+      "pop": 70105,
+      "geoVol": 580,
+      "per10k": 82.73304329220454,
+      "cpc": 23.23,
+      "pool": "rust",
+      "pMin": 0.466,
+      "pAvg": 0.5973333333333334,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "pullapart.com",
+        "cantonjunkcars.com",
+        "advautocanton.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.663,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "cantonjunkcars.com",
+            "advautocanton.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.663,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "cantonjunkcars.com",
+            "advautocanton.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.466,
+          "beatable": 6.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "yelp.com",
+            "cantonjunkcars.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Gary",
+      "state": "Indiana",
+      "pop": 68604,
+      "geoVol": 370,
+      "per10k": 53.93271529356888,
+      "cpc": 35.3,
+      "pool": "rust",
+      "pMin": 0.331,
+      "pAvg": 0.35000000000000003,
+      "beatable": 4.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "facebook.com",
+        "wheelzy.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "facebook.com",
+            "wheelzy.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.331,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "wheelzy.com",
+            "usjunkcars.com",
+            "facebook.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.367,
+          "beatable": 4.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "expressautotowingandrecovery.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Flint",
+      "state": "Michigan",
+      "pop": 80835,
+      "geoVol": 350,
+      "per10k": 43.29807632832312,
+      "cpc": 28.28,
+      "pool": "rust",
+      "pMin": 0.315,
+      "pAvg": 0.3333333333333333,
+      "beatable": 4.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "yelp.com",
+        "peddle.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.315,
+          "beatable": 4.0,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "peddle.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.325,
+          "beatable": 4.5,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "carbrain.com",
+            "yelp.com",
+            "usjunkcars.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.36,
+          "beatable": 4.5,
+          "blocked": 3,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "cashforcarsgeneseecounty.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Akron",
+      "state": "Ohio",
+      "pop": 189526,
+      "geoVol": 650,
+      "per10k": 34.29608602513639,
+      "cpc": 23.74,
+      "pool": "rust",
+      "pMin": 0.352,
+      "pAvg": 0.5076666666666666,
+      "beatable": 5.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "picknpull.com",
+        "cashforcars.com",
+        "cashforcars0.godaddysites.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.352,
+          "beatable": 5.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "cashforcars.com",
+            "cashforcars0.godaddysites.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.694,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "pullapart.com",
+            "junkcarboysakronoh.com",
+            "cash4carsakron.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.477,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "picknpull.com",
+            "usjunkcars.com",
+            "cashforcar-removal.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Pontiac",
+      "state": "Michigan",
+      "pop": 61914,
+      "geoVol": 200,
+      "per10k": 32.30287172529638,
+      "cpc": 21.37,
+      "pool": "rust",
+      "pMin": 0.46,
+      "pAvg": 0.5193333333333333,
+      "beatable": 5.0,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "usjunkcars.com",
+        "u-pullandsave.com",
+        "wheelzy.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.549,
+          "beatable": 5.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "u-pullandsave.com",
+            "wheelzy.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.549,
+          "beatable": 5.0,
+          "blocked": 2,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "u-pullandsave.com",
+            "usjunkcars.com",
+            "carbrain.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.46,
+          "beatable": 6.0,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "usjunkcars.com",
+            "yelp.com",
+            "u-pullandsave.com"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Harrisburg",
+      "state": "Pennsylvania",
+      "pop": 50092,
+      "geoVol": 160,
+      "per10k": 31.94122814022199,
+      "cpc": 25.17,
+      "pool": "rust",
+      "pMin": 0.58,
+      "pAvg": 0.6473333333333334,
+      "beatable": 6.5,
+      "mapPack": true,
+      "ads": 0,
+      "top3": [
+        "sellmyjunkcarz.com",
+        "usjunkcars.com",
+        "hirttowing.com"
+      ],
+      "grades": [
+        {
+          "kw": "cash for junk cars",
+          "p": 0.678,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "sellmyjunkcarz.com",
+            "usjunkcars.com",
+            "hirttowing.com"
+          ]
+        },
+        {
+          "kw": "sell my junk car",
+          "p": 0.58,
+          "beatable": 7.0,
+          "blocked": 1,
+          "mapPack": false,
+          "ads": 0,
+          "top3": [
+            "sellmyjunkcarz.com",
+            "usjunkcars.com",
+            "harrisburgjunkmycar.com"
+          ]
+        },
+        {
+          "kw": "junk car removal",
+          "p": 0.684,
+          "beatable": 6.5,
+          "blocked": 1,
+          "mapPack": true,
+          "ads": 0,
+          "top3": [
+            "sellmyjunkcarz.com",
+            "usjunkcars.com",
+            "hirttowing.com"
+          ]
+        }
+      ]
+    }
+  ]
+}

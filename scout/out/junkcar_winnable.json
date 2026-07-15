@@ -1,0 +1,3345 @@
+{
+  "rows": [
+    {
+      "city": "Columbus",
+      "kw": "sell my junk car Columbus",
+      "grade": "WINNABLE",
+      "p": 0.777,
+      "beatable": 5.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "columbusscrapcars.com",
+        "junkcarscolumbus.org",
+        "edisonusedautoparts.com"
+      ]
+    },
+    {
+      "city": "Columbus",
+      "kw": "cash for junk cars Columbus",
+      "grade": "WINNABLE",
+      "p": 0.684,
+      "beatable": 6.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "columbusscrapcars.com",
+        "junkcarscolumbus.org",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Detroit",
+      "kw": "sell my junk car Detroit",
+      "grade": "WINNABLE",
+      "p": 0.674,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "detroitjunkcarbuyer.com",
+        "junkmycardetroit.net",
+        "atjunkcardetroit.com"
+      ]
+    },
+    {
+      "city": "Tampa",
+      "kw": "cash for junk cars Tampa",
+      "grade": "WINNABLE",
+      "p": 0.674,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "tampabayjunkcarbuyers.com",
+        "peddle.com",
+        "towingsouthtampa.com"
+      ]
+    },
+    {
+      "city": "Charlotte",
+      "kw": "cash for junk cars Charlotte",
+      "grade": "WINNABLE",
+      "p": 0.667,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "pullapart.com",
+        "junkcarsclt.com",
+        "cashforjunkcarscharlottenc.com"
+      ]
+    },
+    {
+      "city": "New York",
+      "kw": "cash for junk cars New York",
+      "grade": "WINNABLE",
+      "p": 0.663,
+      "beatable": 5.5,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "newyorkcashforcar.com",
+        "cashforcars.nyc",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Detroit",
+      "kw": "cash for junk cars Detroit",
+      "grade": "WINNABLE",
+      "p": 0.653,
+      "beatable": 5.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "atjunkcardetroit.com",
+        "junkmycardetroit.net",
+        "usautosupplymi.com"
+      ]
+    },
+    {
+      "city": "Milwaukee",
+      "kw": "cash for junk cars Milwaukee",
+      "grade": "WINNABLE",
+      "p": 0.647,
+      "beatable": 7.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "kmkbuysjunkcars.com",
+        "usjunkcars.com",
+        "webuyjunkcarsmilwaukee.com"
+      ]
+    },
+    {
+      "city": "Cleveland",
+      "kw": "cash for junk cars Cleveland",
+      "grade": "WINNABLE",
+      "p": 0.626,
+      "beatable": 7.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "pullapart.com",
+        "cash4carscleveland.com",
+        "junkcarboysclevelandoh.com"
+      ]
+    },
+    {
+      "city": "Cincinnati",
+      "kw": "sell my junk car Cincinnati",
+      "grade": "WINNABLE",
+      "p": 0.626,
+      "beatable": 6.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "upullandpay.com",
+        "junkmycarcincinnati.com",
+        "sellcarforcashcincinnati.com"
+      ]
+    },
+    {
+      "city": "Indianapolis",
+      "kw": "cash for junk cars Indianapolis",
+      "grade": "HARD FIGHT",
+      "p": 0.574,
+      "beatable": 6.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.8,
+      "top3": [
+        "pullapart.com",
+        "cashcarheroes.com",
+        "wheelzy.com"
+      ]
+    },
+    {
+      "city": "New York",
+      "kw": "sell my junk car New York",
+      "grade": "HARD FIGHT",
+      "p": 0.57,
+      "beatable": 6.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "newyorkcashforcar.com",
+        "cashforcars.nyc",
+        "yelp.com"
+      ]
+    },
+    {
+      "city": "Pittsburgh",
+      "kw": "cash for junk cars Pittsburgh",
+      "grade": "HARD FIGHT",
+      "p": 0.564,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "upullandpay.com",
+        "rustyhookautosalvage.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "San Antonio",
+      "kw": "cash for junk cars San Antonio",
+      "grade": "HARD FIGHT",
+      "p": 0.564,
+      "beatable": 6.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "junkcarboyssanantoniotx.com",
+        "wrenchapart.com",
+        "facebook.com"
+      ]
+    },
+    {
+      "city": "Chicago",
+      "kw": "cash for junk cars Chicago",
+      "grade": "HARD FIGHT",
+      "p": 0.553,
+      "beatable": 5.5,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "picknpull.com",
+        "amigoscashforjunkcars.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Dallas",
+      "kw": "cash for junk cars Dallas",
+      "grade": "HARD FIGHT",
+      "p": 0.549,
+      "beatable": 5.0,
+      "blocked": 3,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "usjunkcars.com",
+        "picknpull.com",
+        "junkcargirls.com"
+      ]
+    },
+    {
+      "city": "Kansas City",
+      "kw": "cash for junk cars Kansas City",
+      "grade": "HARD FIGHT",
+      "p": 0.549,
+      "beatable": 5.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "picknpull.com",
+        "peddle.com",
+        "kansascitywebuyjunkcars.com"
+      ]
+    },
+    {
+      "city": "St. Louis",
+      "kw": "cash for junk cars St. Louis",
+      "grade": "HARD FIGHT",
+      "p": 0.518,
+      "beatable": 3.5,
+      "blocked": 3,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "junkcarsforcashstl.com",
+        "picknpull.com",
+        "usjunkcars.com"
+      ]
+    },
+    {
+      "city": "Milwaukee",
+      "kw": "sell my junk car Milwaukee",
+      "grade": "HARD FIGHT",
+      "p": 0.501,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "webuyjunkcarsmilwaukee.com",
+        "reddit.com",
+        "kmkbuysjunkcars.com"
+      ]
+    },
+    {
+      "city": "Cleveland",
+      "kw": "sell my junk car Cleveland",
+      "grade": "HARD FIGHT",
+      "p": 0.477,
+      "beatable": 6.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "pullapart.com",
+        "clevelandscrapcars.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Tampa",
+      "kw": "sell my junk car Tampa",
+      "grade": "HARD FIGHT",
+      "p": 0.466,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "tampabayjunkcarbuyers.com",
+        "peddle.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Cincinnati",
+      "kw": "cash for junk cars Cincinnati",
+      "grade": "HARD FIGHT",
+      "p": 0.46,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "upullandpay.com",
+        "junkcarboyscincinnatioh.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "San Antonio",
+      "kw": "sell my junk car San Antonio",
+      "grade": "HARD FIGHT",
+      "p": 0.46,
+      "beatable": 6.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.8,
+      "top3": [
+        "junkcarboyssanantoniotx.com",
+        "picknpull.com",
+        "facebook.com"
+      ]
+    },
+    {
+      "city": "Miami",
+      "kw": "cash for junk cars Miami",
+      "grade": "HARD FIGHT",
+      "p": 0.456,
+      "beatable": 5.5,
+      "blocked": 3,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "usjunkcars.com",
+        "facebook.com",
+        "cash-4-junk-cars-miami.com"
+      ]
+    },
+    {
+      "city": "Indianapolis",
+      "kw": "sell my junk car Indianapolis",
+      "grade": "HARD FIGHT",
+      "p": 0.456,
+      "beatable": 5.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "pullapart.com",
+        "reddit.com",
+        "cashcarheroes.com"
+      ]
+    },
+    {
+      "city": "Charlotte",
+      "kw": "sell my junk car Charlotte",
+      "grade": "HARD FIGHT",
+      "p": 0.456,
+      "beatable": 5.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "pullapart.com",
+        "junkcarsclt.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Philadelphia",
+      "kw": "cash for junk cars Philadelphia",
+      "grade": "HARD FIGHT",
+      "p": 0.45,
+      "beatable": 5.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "essingtonavenue.com",
+        "peddle.com",
+        "instagram.com"
+      ]
+    },
+    {
+      "city": "Philadelphia",
+      "kw": "sell my junk car Philadelphia",
+      "grade": "HARD FIGHT",
+      "p": 0.45,
+      "beatable": 5.5,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "peddle.com",
+        "essingtonavenue.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Atlanta",
+      "kw": "sell my junk car Atlanta",
+      "grade": "HARD FIGHT",
+      "p": 0.445,
+      "beatable": 5.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "pullapart.com",
+        "sanfordandsonjunkcars.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "St. Louis",
+      "kw": "sell my junk car St. Louis",
+      "grade": "HARD FIGHT",
+      "p": 0.445,
+      "beatable": 5.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "junkcarsforcashstl.com",
+        "reddit.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Kansas City",
+      "kw": "sell my junk car Kansas City",
+      "grade": "HARD FIGHT",
+      "p": 0.414,
+      "beatable": 3.5,
+      "blocked": 3,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "reddit.com",
+        "kansascitywebuyjunkcars.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Dallas",
+      "kw": "sell my junk car Dallas",
+      "grade": "HARD FIGHT",
+      "p": 0.362,
+      "beatable": 5.5,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "usjunkcars.com",
+        "picknpull.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Atlanta",
+      "kw": "cash for junk cars Atlanta",
+      "grade": "HARD FIGHT",
+      "p": 0.362,
+      "beatable": 6.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "pullapart.com",
+        "yelp.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Pittsburgh",
+      "kw": "sell my junk car Pittsburgh",
+      "grade": "HARD FIGHT",
+      "p": 0.356,
+      "beatable": 6.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "upullandpay.com",
+        "reddit.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Miami",
+      "kw": "sell my junk car Miami",
+      "grade": "HARD FIGHT",
+      "p": 0.352,
+      "beatable": 5.5,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "usjunkcars.com",
+        "yelp.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Chicago",
+      "kw": "sell my junk car Chicago",
+      "grade": "HARD FIGHT",
+      "p": 0.342,
+      "beatable": 5.0,
+      "blocked": 1,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "picknpull.com",
+        "reddit.com",
+        "peddle.com"
+      ]
+    },
+    {
+      "city": "Houston",
+      "kw": "sell my junk car Houston",
+      "grade": "HARD FIGHT",
+      "p": 0.342,
+      "beatable": 5.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "upullandpay.com",
+        "peddle.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Los Angeles",
+      "kw": "cash for junk cars Los Angeles",
+      "grade": "BRUTAL",
+      "p": 0.259,
+      "beatable": 6.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "yelp.com",
+        "peddle.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "city": "Houston",
+      "kw": "cash for junk cars Houston",
+      "grade": "BRUTAL",
+      "p": 0.248,
+      "beatable": 5.5,
+      "blocked": 3,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 1.0,
+      "top3": [
+        "upullandpay.com",
+        "yelp.com",
+        "facebook.com"
+      ]
+    },
+    {
+      "city": "Los Angeles",
+      "kw": "sell my junk car Los Angeles",
+      "grade": "BRUTAL",
+      "p": 0.232,
+      "beatable": 5.0,
+      "blocked": 2,
+      "mapPack": true,
+      "ads": 0,
+      "cov": 0.9,
+      "top3": [
+        "peddle.com",
+        "reddit.com",
+        "yelp.com"
+      ]
+    }
+  ],
+  "volume": {
+    "cash for junk cars New York": {
+      "volume": 50,
+      "cpc": 13.33,
+      "lowBid": 5.39,
+      "highBid": 14.14,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 40
+        }
+      ]
+    },
+    "sell my junk car New York": {
+      "volume": 10,
+      "cpc": 17.02,
+      "lowBid": 5.12,
+      "highBid": 13.56,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Los Angeles": {
+      "volume": 170,
+      "cpc": 14.94,
+      "lowBid": 4.55,
+      "highBid": 14.96,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 210
+        }
+      ]
+    },
+    "sell my junk car Los Angeles": {
+      "volume": 70,
+      "cpc": 14.7,
+      "lowBid": 4.54,
+      "highBid": 14.06,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 140
+        }
+      ]
+    },
+    "cash for junk cars Chicago": {
+      "volume": 590,
+      "cpc": 27.5,
+      "lowBid": 6.13,
+      "highBid": 28.84,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 1000
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 390
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 390
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 480
+        }
+      ]
+    },
+    "sell my junk car Chicago": {
+      "volume": 170,
+      "cpc": 20.37,
+      "lowBid": 5.78,
+      "highBid": 21.89,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 880
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 140
+        }
+      ]
+    },
+    "cash for junk cars Houston": {
+      "volume": 320,
+      "cpc": 15.49,
+      "lowBid": 6.17,
+      "highBid": 17.34,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 140
+        }
+      ]
+    },
+    "sell my junk car Houston": {
+      "volume": 70,
+      "cpc": 14.82,
+      "lowBid": 6.37,
+      "highBid": 14.38,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 70
+        }
+      ]
+    },
+    "cash for junk cars Dallas": {
+      "volume": 260,
+      "cpc": 13.43,
+      "lowBid": 5.19,
+      "highBid": 13.94,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 320
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 260
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 260
+        }
+      ]
+    },
+    "sell my junk car Dallas": {
+      "volume": 10,
+      "cpc": 9.9,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Philadelphia": {
+      "volume": 590,
+      "cpc": 14.16,
+      "lowBid": 5.32,
+      "highBid": 12.07,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 880
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 720
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 720
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 590
+        }
+      ]
+    },
+    "sell my junk car Philadelphia": {
+      "volume": 10,
+      "cpc": 26.74,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Atlanta": {
+      "volume": 590,
+      "cpc": 16.85,
+      "lowBid": 6.77,
+      "highBid": 15.79,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 720
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 880
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 590
+        }
+      ]
+    },
+    "sell my junk car Atlanta": {
+      "volume": 30,
+      "cpc": 22.22,
+      "lowBid": 9.25,
+      "highBid": 18.3,
+      "competition": "LOW",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Miami": {
+      "volume": 110,
+      "cpc": 24.3,
+      "lowBid": 5.66,
+      "highBid": 22.35,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 70
+        }
+      ]
+    },
+    "sell my junk car Miami": {
+      "volume": 10,
+      "cpc": 32.42,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Detroit": {
+      "volume": 1300,
+      "cpc": 13.26,
+      "lowBid": 5.08,
+      "highBid": 14.41,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 390
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 720
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 720
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 1000
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 720
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 1000
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 1000
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 2400
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 1900
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 1600
+        }
+      ]
+    },
+    "sell my junk car Detroit": {
+      "volume": 10,
+      "cpc": 0.0,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Pittsburgh": {
+      "volume": 70,
+      "cpc": 11.09,
+      "lowBid": 2.47,
+      "highBid": 12.75,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 70
+        }
+      ]
+    },
+    "sell my junk car Pittsburgh": {
+      "volume": 0,
+      "cpc": 0.0,
+      "lowBid": null,
+      "highBid": null,
+      "competition": null,
+      "monthly": []
+    },
+    "cash for junk cars St. Louis": {
+      "volume": 140,
+      "cpc": 16.08,
+      "lowBid": 6.19,
+      "highBid": 14.07,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 390
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 110
+        }
+      ]
+    },
+    "sell my junk car St. Louis": {
+      "volume": 20,
+      "cpc": 16.3,
+      "lowBid": 6.43,
+      "highBid": 12.41,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 30
+        }
+      ]
+    },
+    "cash for junk cars Cleveland": {
+      "volume": 70,
+      "cpc": 11.52,
+      "lowBid": 5.39,
+      "highBid": 15.39,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 50
+        }
+      ]
+    },
+    "sell my junk car Cleveland": {
+      "volume": 10,
+      "cpc": 0.0,
+      "lowBid": null,
+      "highBid": null,
+      "competition": null,
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 0
+        }
+      ]
+    },
+    "cash for junk cars Cincinnati": {
+      "volume": 50,
+      "cpc": 14.38,
+      "lowBid": 4.61,
+      "highBid": 13.66,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 40
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 40
+        }
+      ]
+    },
+    "sell my junk car Cincinnati": {
+      "volume": 10,
+      "cpc": 0.0,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Milwaukee": {
+      "volume": 170,
+      "cpc": 11.3,
+      "lowBid": 3.99,
+      "highBid": 12.22,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 170
+        }
+      ]
+    },
+    "sell my junk car Milwaukee": {
+      "volume": 10,
+      "cpc": 12.45,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 0
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Kansas City": {
+      "volume": 110,
+      "cpc": 13.36,
+      "lowBid": 5.58,
+      "highBid": 15.84,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 110
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 140
+        }
+      ]
+    },
+    "sell my junk car Kansas City": {
+      "volume": 10,
+      "cpc": 14.52,
+      "lowBid": null,
+      "highBid": null,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars Indianapolis": {
+      "volume": 210,
+      "cpc": 16.53,
+      "lowBid": 4.86,
+      "highBid": 24.96,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 260
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 320
+        }
+      ]
+    },
+    "sell my junk car Indianapolis": {
+      "volume": 70,
+      "cpc": 18.56,
+      "lowBid": 9.01,
+      "highBid": 26,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 70
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 70
+        }
+      ]
+    },
+    "cash for junk cars Columbus": {
+      "volume": 170,
+      "cpc": 14.41,
+      "lowBid": 5.94,
+      "highBid": 16.07,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 140
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 170
+        }
+      ]
+    },
+    "sell my junk car Columbus": {
+      "volume": 20,
+      "cpc": 14.99,
+      "lowBid": 5.88,
+      "highBid": 15.85,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    },
+    "cash for junk cars San Antonio": {
+      "volume": 170,
+      "cpc": 11.82,
+      "lowBid": 5.48,
+      "highBid": 12.57,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 260
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 210
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 210
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 170
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 110
+        }
+      ]
+    },
+    "sell my junk car San Antonio": {
+      "volume": 30,
+      "cpc": 10.58,
+      "lowBid": 5.26,
+      "highBid": 8.96,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 20
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 50
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 30
+        }
+      ]
+    },
+    "cash for junk cars Charlotte": {
+      "volume": 480,
+      "cpc": 15.81,
+      "lowBid": 5.11,
+      "highBid": 14.08,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 480
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 480
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 480
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 590
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 390
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 480
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 590
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 590
+        }
+      ]
+    },
+    "sell my junk car Charlotte": {
+      "volume": 10,
+      "cpc": 18.88,
+      "lowBid": 8.18,
+      "highBid": 18.87,
+      "competition": "MEDIUM",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 0
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 30
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 20
+        }
+      ]
+    },
+    "cash for junk cars Tampa": {
+      "volume": 110,
+      "cpc": 25.72,
+      "lowBid": 7.81,
+      "highBid": 22.68,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 170
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 90
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 140
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 90
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 70
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 110
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 110
+        }
+      ]
+    },
+    "sell my junk car Tampa": {
+      "volume": 20,
+      "cpc": 14.14,
+      "lowBid": 8.07,
+      "highBid": 12.66,
+      "competition": "HIGH",
+      "monthly": [
+        {
+          "year": 2026,
+          "month": 6,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 5,
+          "search_volume": 10
+        },
+        {
+          "year": 2026,
+          "month": 4,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 3,
+          "search_volume": 30
+        },
+        {
+          "year": 2026,
+          "month": 2,
+          "search_volume": 50
+        },
+        {
+          "year": 2026,
+          "month": 1,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 12,
+          "search_volume": 40
+        },
+        {
+          "year": 2025,
+          "month": 11,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 10,
+          "search_volume": 20
+        },
+        {
+          "year": 2025,
+          "month": 9,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 8,
+          "search_volume": 10
+        },
+        {
+          "year": 2025,
+          "month": 7,
+          "search_volume": 10
+        }
+      ]
+    }
+  }
+}

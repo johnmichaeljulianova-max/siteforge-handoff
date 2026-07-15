@@ -1,0 +1,62 @@
+{
+  "h1": "Garage Door Repair in Bellevue, WA",
+  "heroSub": "Spring, opener, and door repair for Bellevue's 1981-era doors on high-value homes. [F-BELLEVUE-02] [F-BELLEVUE-04]",
+  "title": "Garage Door Repair Bellevue WA | Renton Garage Door Co",
+  "description": "Garage door repair Bellevue, WA homeowners trust for aging springs and openers on the city's 1981-era, high-value homes. Repair, spring, and opener service.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Garage door repair built for Bellevue homes",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co handles garage door repair for Bellevue, WA. [F-BIZ-NAME] [F-CITY-06]"},
+        {"type": "p", "text": "Bellevue is a large city of about 151,199 people, with roughly 65,536 housing units. [F-BELLEVUE-01] [F-BELLEVUE-06]"},
+        {"type": "p", "text": "The median Bellevue home was built in 1981, which puts the typical door and opener here at about 45 years old. [F-BELLEVUE-02] [F-BELLEVUE-03]"},
+        {"type": "p", "text": "A door that age has been opened and closed for decades, and the garage door is probably the largest moving part in the home and is used every day, so springs, rollers, and opener parts wear out on schedule. [F-BELLEVUE-03] [F-GARAGE-04]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why Bellevue owners want it done right",
+      "items": [
+        {"type": "p", "text": "The median owner-occupied home in Bellevue is valued around $1,203,100, so these are high-value homes where owners want a proper, code-correct repair, not a patch. [F-BELLEVUE-04]"},
+        {"type": "p", "text": "About 52% of occupied Bellevue homes are owner-occupied, and the median household income is about $161,300, so the people who call us usually own the door and pay to keep it working. [F-BELLEVUE-05] [F-BELLEVUE-07]"},
+        {"type": "p", "text": "Renton Garage Door Co is licensed for garage door repair in WA and the areas it serves, including Bellevue. [F-BIZ-LICENSE] [F-CITY-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we repair",
+      "items": [
+        {"type": "bullet", "text": "Garage Door Repair for doors on Bellevue's 1981-era homes. [F-SVC-01] [F-BELLEVUE-02]"},
+        {"type": "bullet", "text": "Garage Door Spring Repair, the part most likely to fail on a door about 45 years old. [F-SVC-02] [F-BELLEVUE-03]"},
+        {"type": "bullet", "text": "Garage Door Opener Repair for the aging opener units common on 45-year-old Bellevue doors. [F-SVC-03] [F-BELLEVUE-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Safety on an older door",
+      "items": [
+        {"type": "p", "text": "Counterbalance springs are under high tension and are dangerous, so spring systems should be repaired only by trained professionals, not by DIY. On a 45-year-old Bellevue door, that is the part we most often replace. [F-GARAGE-05] [F-BELLEVUE-03]"},
+        {"type": "p", "text": "A properly operating door is balanced: it stays put when stopped in any partly open position. A severely unbalanced door can crash to the floor, so a door that binds or sticks should be serviced by a professional. [F-GARAGE-06]"},
+        {"type": "p", "text": "Openers made after 1993 must have an automatic reversing system plus external entrapment protection such as an electric eye 4 to 6 inches above the floor. If your opener does not reverse, it needs repair. [F-GARAGE-01]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Also serving nearby cities",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co is based in Renton, WA and also serves Kent, Tukwila, Newcastle, Maple Valley, and Covington. [F-BIZ-CITY] [F-CITY-01] [F-CITY-02] [F-CITY-03] [F-CITY-04] [F-CITY-05]"}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Do you repair garage doors in Bellevue, WA?", "a": "Yes. Renton Garage Door Co provides garage door repair in Bellevue, WA. [F-BIZ-NAME] [F-SVC-01] [F-CITY-06]"},
+        {"q": "My Bellevue home is from around 1981. What usually breaks first?", "a": "The median Bellevue home was built in 1981, so the typical door is about 45 years old, and springs are the part most likely to fail on a door that age. Because springs are under high tension, they should be repaired only by trained professionals. [F-BELLEVUE-02] [F-BELLEVUE-03] [F-GARAGE-05]"},
+        {"q": "How do I know if my opener is safe?", "a": "Openers made after 1993 must reverse and have external entrapment protection like an electric eye 4 to 6 inches off the floor. If yours does not reverse when the door meets an obstruction, it needs service. [F-GARAGE-01]"},
+        {"q": "How can I confirm a garage door contractor is registered in Washington?", "a": "Use Washington L&I's free Verify a Contractor tool at https://secure.lni.wa.gov/verify/ to check registration, bond, and insurance before you hire. [F-WA-03]"}
+      ]
+    }
+  ]
+}

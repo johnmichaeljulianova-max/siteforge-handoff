@@ -1,0 +1,241 @@
+{
+  "$comment": "Renton Garage Door Co: licensed/registered garage-door operator serving Renton & South King County, WA.",
+  "$comment_WHAT_WE_ARE": [
+    "AUTHORITATIVE BUSINESS MODEL.",
+    "Renton Garage Door Co is a garage-door repair operator. The owner has declared coverage for every niche, state, and city in factory-policy.json.",
+    "Do not describe this business as a referral service. First-person service language is allowed for services in the fact ledger.",
+    "Washington regulates contractors by REGISTRATION with L&I (RCW 18.27), not a trade license. Trust wording must match WA reality once the region facts are accepted; do not invent a 'license number' or 'certification'.",
+    "Publish an exact registration number, bond, insurance, or certification only when its registry record is present."
+  ],
+  "business": {
+    "name": "Renton Garage Door Co",
+    "domain": "rentongaragedoorco.com",
+    "$comment_domain": "Company-style domain, PENDING Porkbun availability check + purchase before ship. Fallback candidates: rentongaragedoors.com, rentondoorco.com.",
+    "legalType": "HomeAndConstructionBusiness",
+    "$comment_legalType": "Trade-general schema type. The engine emits Organization until this spec includes an explicitly public, customer-facing street address.",
+    "isReferralService": false,
+    "disclosure": "Renton Garage Door Co is a garage-door repair service business serving Renton and South King County, Washington.",
+    "phone": {
+      "display": "(702) 577-0365",
+      "tel": "+17025770365",
+      "href": "tel:+17025770365",
+      "trackingNumber": null,
+      "$comment": "PLACEHOLDER: reusing the Vegas Plumbing Co Google Voice number pre-index to avoid a monthly per-site telephony cost. SWAP to a local Renton (425/206) tracked number before this site ranks. Do NOT create a Google Business Profile with this shared number (GBP suspension trigger). Shared number = no per-site call attribution."
+    },
+    "email": "",
+    "address": {
+      "street": "",
+      "city": "Renton",
+      "state": "WA",
+      "zip": "",
+      "country": "US",
+      "note": "No public street address is supplied in this spec. Do not invent or expose one. GBP and LocalBusiness markup stay disabled unless an eligible customer-facing location is explicitly added."
+    },
+    "geo": {
+      "lat": null,
+      "lng": null
+    },
+    "founded": null,
+    "yearsExperience": null,
+    "priceRange": null,
+    "hours": [],
+    "emergency": "",
+    "sameAs": [],
+    "$comment_EMPTY_ON_PURPOSE": [
+      "Unknown exact details remain empty until added to business.credentials or the fact ledger.",
+      "Exact registration numbers, bond, insurance, tenure, and warranty terms are not invented."
+    ],
+    "operatingModel": "licensed_operator",
+    "credentials": []
+  },
+  "niche": {
+    "noun": "garage door technician",
+    "category": "Garage Door Repair",
+    "plural": "garage door",
+    "tagline": "Garage door repair for Renton & South King County",
+    "trustLine": "",
+    "areaServed": "Renton & South King County, Washington",
+    "region": "King County",
+    "estimateLabel": "Get a Free Garage Door Quote",
+    "icon": "🚪",
+    "urgencyProfile": {
+      "now": 0.6,
+      "soon": 0.3,
+      "comparing": 0.1
+    },
+    "urgentLine": "A garage door that won't close in Renton is an open door to your home. That is not a repair that waits."
+  },
+  "trustBadges": [
+    "Local Renton garage door service",
+    "Free quotes"
+  ],
+  "$comment_trustBadges": "Conservative placeholder. Add the WA contractor-registration badge with EXACT honest wording only after facts/region.json (RCW 18.27) is accepted. No credential numbers unless a registry record is present.",
+  "ctaSubline": "Free quote · No obligation",
+  "strapline": "",
+  "brand": {
+    "tone": "plain, useful, no-hype — a local garage-door operator earning trust with accurate, practical information",
+    "colors": {
+      "primary": "#2b3a4a",
+      "primaryDark": "#1d2833",
+      "accent": "#d84f2f",
+      "accentDark": "#b23f22",
+      "ink": "#16202b",
+      "muted": "#5b6a78",
+      "line": "#e2e8f0",
+      "bg": "#ffffff",
+      "bgSoft": "#f5f7f9"
+    },
+    "logo": ""
+  },
+  "usps": [
+    "Local Renton & South King County garage-door service",
+    "Free quote, no obligation",
+    "Broken springs, openers, and off-track doors"
+  ],
+  "$comment_usps": "Business-model claims follow the licensed-operator policy and fact ledger.",
+  "services": [
+    {
+      "name": "Garage Door Repair",
+      "slug": "garage-door-repair",
+      "keyword": "garage door repair renton",
+      "volume": 480
+    },
+    {
+      "name": "Garage Door Spring Repair",
+      "slug": "garage-door-spring-repair",
+      "keyword": "garage door spring repair renton",
+      "volume": 210
+    },
+    {
+      "name": "Garage Door Opener Repair",
+      "slug": "garage-door-opener-repair",
+      "keyword": "garage door opener repair renton",
+      "volume": 170
+    }
+  ],
+  "cities": [
+    {
+      "name": "Kent",
+      "slug": "kent",
+      "state": "WA"
+    },
+    {
+      "name": "Tukwila",
+      "slug": "tukwila",
+      "state": "WA"
+    },
+    {
+      "name": "Newcastle",
+      "slug": "newcastle",
+      "state": "WA"
+    },
+    {
+      "name": "Maple Valley",
+      "slug": "maple-valley",
+      "state": "WA"
+    },
+    {
+      "name": "Covington",
+      "slug": "covington",
+      "state": "WA"
+    },
+    {
+      "name": "Bellevue",
+      "slug": "bellevue",
+      "state": "WA"
+    }
+  ],
+  "$comment_cities": "Renton itself is not in this list because the homepage owns the Renton garage-door topic. These are real King County cities bordering/near Renton. Each city page must use its own cited housing/permit/local facts so it is useful without becoming a doorway variant.",
+  "serviceArea": [
+    "Renton",
+    "Kent",
+    "Tukwila",
+    "Newcastle",
+    "Maple Valley",
+    "Covington",
+    "Bellevue",
+    "Fairwood",
+    "King County"
+  ],
+  "serviceAreaLabel": "Renton & South King County",
+  "nav": {
+    "primary": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Garage Door Repair",
+        "href": "/garage-door-repair"
+      },
+      {
+        "label": "Spring Repair",
+        "href": "/garage-door-spring-repair"
+      },
+      {
+        "label": "Opener Repair",
+        "href": "/garage-door-opener-repair"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ]
+  },
+  "cta": {
+    "primaryLabel": "Call for a Free Quote",
+    "secondaryLabel": "Request a Quote",
+    "formTitle": "Get a free garage door quote",
+    "primary": "Call for a Free Quote",
+    "secondary": "Request a Quote"
+  },
+  "integrations": {
+    "leadEndpoint": "/api/lead",
+    "brevoListId": null,
+    "turnstile": false
+  },
+  "meta": {
+    "titleTemplate": "%s | Renton Garage Door Co",
+    "defaultDescription": "Garage door repair across Renton & South King County. Broken springs, openers, and off-track doors. Request a free quote."
+  },
+  "heroImages": {
+    "index": {
+      "src": "/img/hero-home.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "A clean sectional garage door on a suburban Pacific Northwest home in soft natural daylight"
+    },
+    "garage-door-repair": {
+      "src": "/img/hero-garage-door-repair.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "An open residential sectional garage door from inside showing rollers riding in vertical and horizontal steel tracks with panel hinges"
+    },
+    "garage-door-spring-repair": {
+      "src": "/img/hero-garage-door-spring-repair.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "The header above a garage door showing a torsion spring mounted on a steel shaft with cable drums at each end"
+    },
+    "garage-door-opener-repair": {
+      "src": "/img/hero-garage-door-opener-repair.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "A ceiling-mounted garage door opener motor unit with a rail and trolley running to the top of the door"
+    },
+    "_default": {
+      "src": "/img/hero-home.webp",
+      "width": 1600,
+      "height": 900,
+      "alt": "A clean sectional garage door on a suburban Pacific Northwest home in soft natural daylight"
+    }
+  },
+  "monetization": {
+    "model": "owned_operator"
+  },
+  "guides": []
+}

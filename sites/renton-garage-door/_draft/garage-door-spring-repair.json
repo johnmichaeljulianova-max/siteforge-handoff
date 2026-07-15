@@ -1,0 +1,56 @@
+{
+  "h1": "Garage Door Spring Repair in Renton, WA",
+  "heroSub": "Garage door springs are under high tension and dangerous, so they should be repaired only by trained professionals, never as a DIY job. [F-GARAGE-05]",
+  "title": "Garage Door Spring Repair in Renton, WA",
+  "description": "Garage door spring repair in Renton, WA. Torsion and extension springs are under high tension and dangerous, so they should be repaired only by trained pros.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Springs are dangerous - leave them to a pro",
+      "items": [
+        {"type": "p", "text": "A garage door's counterbalance springs are under high tension. When the door is down, extension springs are under high tension, and if a spring breaks it may cause injury, which is why spring systems should be repaired only by trained professionals and not by DIY homeowners. [F-GARAGE-05]"},
+        {"type": "p", "text": "Renton Garage Door Co handles Garage Door Spring Repair in Renton, WA. [F-BIZ-NAME] [F-BIZ-CITY] [F-SVC-02]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What shortens a spring's life",
+      "items": [
+        {"type": "p", "text": "DASMA's technical data on factors affecting spring cycle life explains what wears springs out early. Surface rust reduces the effective area of the spring wire, which reduces its strength, and rust can also cause corrosion pits from which fatigue cracks accelerate and cut cycle life. [F-GARAGE-08]"},
+        {"type": "bullet", "text": "Surface rust and corrosion pits on the spring wire. [F-GARAGE-08]"},
+        {"type": "bullet", "text": "Corrosive environments and extreme climate exposure. [F-GARAGE-08]"},
+        {"type": "bullet", "text": "Lack of lubrication and maintenance. [F-GARAGE-08]"},
+        {"type": "bullet", "text": "Improper installation. [F-GARAGE-08]"},
+        {"type": "bullet", "text": "Applying excessive torque (over-winding) a torsion spring, which puts excess force on counterbalance components and is a safety issue for the installer. [F-GARAGE-08]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How springs and cycles work",
+      "items": [
+        {"type": "p", "text": "Under the ANSI/DASMA 102 standard, one door cycle is complete when the door moves from the closed position to fully open and back to closed. A sectional door intended for a residential garage is normally expected to be operated less than 1,500 cycles per year. [F-GARAGE-07]"},
+        {"type": "p", "text": "A properly operating garage door is balanced, meaning it stays in place when stopped in any partially open position. A severely unbalanced door could unexpectedly crash to the floor and strike someone under it. [F-GARAGE-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Hire a registered Washington contractor",
+      "items": [
+        {"type": "p", "text": "Washington's Contractor Registration Act (Chapter 18.27 RCW) requires every construction contractor to register with the Department of Labor & Industries, which requires posting a bond and carrying liability insurance, and it covers repairing building components such as garage doors. It is illegal to advertise, offer, bid, or perform contractor work without an active registration. [F-WA-01]"},
+        {"type": "p", "text": "Contracting in Washington without an active L&I registration is a gross misdemeanor, which is why it matters to hire a registered garage door contractor. [F-WA-02]"},
+        {"type": "p", "text": "Renton Garage Door Co is licensed for Garage Door Repair services in WA and the listed service areas, including Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue. [F-BIZ-LICENSE] [F-CITY-01] [F-CITY-02] [F-CITY-03] [F-CITY-04] [F-CITY-05] [F-CITY-06]"},
+        {"type": "p", "text": "You can confirm a contractor is properly registered before hiring by using L&I's free official Verify a Contractor, Tradesperson or Business tool at https://secure.lni.wa.gov/verify/, which searches by name, license number, or WA UBI number and shows registration, bond, and insurance information. [F-WA-03]"}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "Can I replace a garage door spring myself?", "a": "No. Garage door springs are under high tension and are dangerous, and a breaking spring may cause injury, so spring systems should be repaired only by trained professionals rather than as a DIY project. [F-GARAGE-05]"},
+        {"q": "Why did my spring wear out?", "a": "Spring cycle life is shortened by surface rust and corrosion pits, corrosive environments, extreme climate exposure, lack of lubrication and maintenance, improper installation, and over-winding a torsion spring. [F-GARAGE-08]"},
+        {"q": "How many times does a residential door spring cycle in a year?", "a": "Under the ANSI/DASMA 102 standard, one cycle is the door moving from closed to fully open and back, and a residential sectional door is normally expected to be operated less than 1,500 cycles per year. [F-GARAGE-07]"},
+        {"q": "How do I check that your company is registered in Washington?", "a": "Use L&I's free Verify a Contractor, Tradesperson or Business tool at https://secure.lni.wa.gov/verify/ to search by name, license number, or WA UBI number and see registration, bond, and insurance status. [F-WA-03]"}
+      ]
+    }
+  ]
+}

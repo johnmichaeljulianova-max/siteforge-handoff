@@ -1,0 +1,12 @@
+{
+  "key": "opr:carfax.com",
+  "at": 1784019802,
+  "data": {
+    "domain": "carfax.com",
+    "provider": "openpagerank",
+    "found": true,
+    "opr": 8.25,
+    "referringDomains": 4795,
+    "asOf": "2026-06-01"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "h1": "Garage Door Repair in Newcastle, WA",
+  "heroSub": "Spring, opener, and door repair for Newcastle's newer, owner-kept homes. [F-NEWCASTLE-02] [F-NEWCASTLE-05]",
+  "title": "Garage Door Repair Newcastle WA | Renton Garage Door Co",
+  "description": "Garage door repair Newcastle homeowners trust for springs, openers, and door safety on the city's newer, high-value homes. Licensed WA service.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Garage door repair built for Newcastle homes",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co handles garage door repair for Newcastle, WA. [F-BIZ-NAME] [F-CITY-03]"},
+        {"type": "p", "text": "Newcastle is a small city of about 12,945 people, with roughly 5,723 housing units. [F-NEWCASTLE-01] [F-NEWCASTLE-06]"},
+        {"type": "p", "text": "The median Newcastle home was built in 1999, which makes the typical door and opener here about 27 years old. [F-NEWCASTLE-02] [F-NEWCASTLE-03]"},
+        {"type": "p", "text": "That is old enough for springs, rollers, and openers to wear out, but new enough that most homes still have a system worth repairing rather than replacing. [F-NEWCASTLE-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Why Newcastle owners fix rather than ignore",
+      "items": [
+        {"type": "p", "text": "About 64% of occupied Newcastle homes are owner-occupied, so the people who call us are usually the ones who own the door and pay to keep it working. [F-NEWCASTLE-05]"},
+        {"type": "p", "text": "The median owner-occupied home in Newcastle is valued around $1,128,200, and the median household income is about $162,646, so these are maintained homes, not deferred ones. [F-NEWCASTLE-04] [F-NEWCASTLE-07]"},
+        {"type": "p", "text": "Renton Garage Door Co is licensed for garage door repair in WA and the areas it serves, including Newcastle. [F-BIZ-LICENSE] [F-CITY-03]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Safety on an aging Newcastle door",
+      "items": [
+        {"type": "p", "text": "On a door about 27 years old, the safety systems matter as much as the parts. [F-NEWCASTLE-03]"},
+        {"type": "p", "text": "Since 1993, federal rules require an automatic opener to reverse and to have an external entrapment-protection device, such as a photo-eye mounted 4 to 6 inches above the floor; on a late-1990s Newcastle home that hardware is now decades old and worth checking. [F-GARAGE-01] [F-NEWCASTLE-02]"},
+        {"type": "p", "text": "A door should also stay balanced, meaning it holds in place when stopped part-way; a severely unbalanced door can crash to the floor and strike someone underneath. [F-GARAGE-06]"},
+        {"type": "bullet", "text": "Counterbalance springs are under high tension and are dangerous, so we leave spring work to trained professionals rather than DIY. [F-GARAGE-05]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we repair",
+      "items": [
+        {"type": "bullet", "text": "Garage Door Repair for doors on Newcastle's late-1990s-era homes. [F-SVC-01] [F-NEWCASTLE-02]"},
+        {"type": "bullet", "text": "Garage Door Spring Repair, the high-tension part most likely to fail on a door about 27 years old. [F-SVC-02] [F-NEWCASTLE-03] [F-GARAGE-05]"},
+        {"type": "bullet", "text": "Garage Door Opener Repair for aging opener units and their reversing safety systems on established Newcastle homes. [F-SVC-03] [F-NEWCASTLE-02] [F-GARAGE-01]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Also serving nearby cities",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co is based in Renton, WA and also serves Bellevue, Kent, Tukwila, Maple Valley, and Covington. [F-BIZ-CITY] [F-CITY-06] [F-CITY-01] [F-CITY-02] [F-CITY-04] [F-CITY-05]"}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "My Newcastle home is from the late 1990s. Is the door worth repairing?", "a": "Usually yes. The median Newcastle home was built in 1999, so the typical door is about 27 years old and often repairable rather than needing full replacement. [F-NEWCASTLE-02] [F-NEWCASTLE-03]"},
+        {"q": "What's the most common repair on an older Newcastle door?", "a": "On a door roughly 27 years old, spring wear is common, so Garage Door Spring Repair is a frequent call. Because springs are under high tension, that work is left to trained professionals. [F-NEWCASTLE-03] [F-SVC-02] [F-GARAGE-05]"},
+        {"q": "Do older openers still meet safety rules?", "a": "Since 1993, openers must reverse and have external entrapment protection like a photo-eye 4 to 6 inches above the floor; on a decades-old Newcastle opener it is worth confirming that system still works. [F-GARAGE-01] [F-NEWCASTLE-02]"},
+        {"q": "How do I confirm a contractor is properly registered in Washington?", "a": "You can check any contractor's registration, bond, and insurance for free on Washington L&I's Verify a Contractor tool at https://secure.lni.wa.gov/verify/. [F-WA-03]"}
+      ]
+    }
+  ]
+}

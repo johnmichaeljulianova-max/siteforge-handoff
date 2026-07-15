@@ -1,0 +1,34 @@
+{
+  "h1": "Contact a Garage Door Technician in Renton",
+  "heroSub": "Request a free quote for garage door repair, spring repair, or opener repair in Renton, WA. [F-SVC-01][F-SVC-02][F-SVC-03][F-BIZ-CITY]",
+  "title": "Garage Door Repair in Renton, WA - Free Quote",
+  "description": "Contact a garage door technician in Renton, WA for spring, opener, and door repair. Request a free quote and verify our WA contractor registration.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Request a Free Quote",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co handles garage door repair, garage door spring repair, and garage door opener repair. [F-BIZ-NAME][F-SVC-01][F-SVC-02][F-SVC-03]"},
+        {"type": "p", "text": "We serve Renton and nearby cities including Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue, WA. [F-BIZ-CITY][F-CITY-01][F-CITY-02][F-CITY-03][F-CITY-04][F-CITY-05][F-CITY-06]"}
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Before You Hire",
+      "items": [
+        {"type": "p", "text": "Renton Garage Door Co is licensed for garage door repair in Washington and the listed service areas. [F-BIZ-LICENSE]"},
+        {"type": "p", "text": "Washington requires construction contractors to register with the Department of Labor & Industries. [F-WA-01]"},
+        {"type": "p", "text": "You can confirm our Washington contractor registration for free on L&I's official Verify a Contractor tool before hiring. [F-WA-03]"}
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {"q": "What areas do you serve?", "a": "Renton, WA plus Kent, Tukwila, Newcastle, Maple Valley, Covington, and Bellevue, WA. [F-BIZ-CITY][F-CITY-01][F-CITY-02][F-CITY-03][F-CITY-04][F-CITY-05][F-CITY-06]"},
+        {"q": "What can you repair?", "a": "Garage door repair, garage door spring repair, and garage door opener repair. [F-SVC-01][F-SVC-02][F-SVC-03]"},
+        {"q": "How do I check you're registered?", "a": "Washington requires contractors to register with L&I, and you can verify our registration for free on L&I's Verify a Contractor tool. [F-WA-01][F-WA-03]"}
+      ]
+    }
+  ]
+}

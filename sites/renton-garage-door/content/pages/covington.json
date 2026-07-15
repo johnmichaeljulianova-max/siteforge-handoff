@@ -1,0 +1,111 @@
+{
+  "h1": "Garage Door Repair in Covington, WA",
+  "heroSub": "Covington's homes were mostly built in the mid-1990s [F-COVINGTON-02], and the doors, springs, and openers from that era are now the parts that wear out. We handle repairs across Covington [F-CITY-05].",
+  "title": "Garage Door Repair Covington, WA - Springs & Openers",
+  "description": "Garage door repair Covington, WA for homes built around 1994 now facing worn springs, openers, and doors. Renton Garage Door Co can help.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Covington homes are at garage-door age",
+      "items": [
+        {
+          "type": "p",
+          "text": "The typical Covington home was built around 1994 [F-COVINGTON-02], which makes the median house here about 32 years old [F-COVINGTON-03]."
+        },
+        {
+          "type": "p",
+          "text": "A garage door, torsion spring, and opener installed when these homes went up are now decades into daily use, and that is the age where those parts wear out and fail [F-COVINGTON-02] [F-COVINGTON-03]."
+        },
+        {
+          "type": "p",
+          "text": "Most of Covington's occupied homes are owner-occupied, about 79 percent [F-COVINGTON-05], so the homeowner is usually the one who has to deal with a door that stops working, not a landlord."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we fix",
+      "items": [
+        {
+          "type": "bullet",
+          "text": "Garage Door Repair for doors that stick, sag, or come off track [F-SVC-01]."
+        },
+        {
+          "type": "bullet",
+          "text": "Garage Door Spring Repair, the part on a 1990s-era door most likely to break first [F-SVC-02] [F-COVINGTON-02]."
+        },
+        {
+          "type": "bullet",
+          "text": "Garage Door Opener Repair for openers that have run for decades and quit [F-SVC-03] [F-COVINGTON-03]."
+        },
+        {
+          "type": "bullet",
+          "text": "Renton Garage Door Co is licensed for garage door repair services in WA and the areas we serve, including Covington [F-BIZ-LICENSE] [F-CITY-05]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Older doors and safety",
+      "items": [
+        {
+          "type": "p",
+          "text": "Garage door counterbalance springs are under high tension and are dangerous; a breaking spring can cause injury, so spring systems should be repaired only by trained professionals and not as a DIY job [F-GARAGE-05]."
+        },
+        {
+          "type": "p",
+          "text": "A door that is working right stays in place when stopped in any partly open position; a severely unbalanced door can crash to the floor, so a door that binds or will not stay balanced should be serviced by a professional [F-GARAGE-06]."
+        },
+        {
+          "type": "p",
+          "text": "Since 1993, federal law has required automatic openers to have an external entrapment-protection device, such as an electric eye mounted 4 to 6 inches above the floor, so the door reverses instead of closing on someone or something [F-GARAGE-01]."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Serving Covington and nearby",
+      "items": [
+        {
+          "type": "p",
+          "text": "Covington is home to about 20,957 people [F-COVINGTON-01] across roughly 7,499 housing units [F-COVINGTON-06], so there are a lot of aging doors in one town."
+        },
+        {
+          "type": "p",
+          "text": "With a median home value near $590,100 [F-COVINGTON-04] and a median household income around $126,730 [F-COVINGTON-07], Covington homeowners tend to keep their houses up rather than let a broken door sit."
+        },
+        {
+          "type": "p",
+          "text": "We are based in Renton, WA [F-BIZ-CITY] and also serve Kent [F-CITY-01], Tukwila [F-CITY-02], Newcastle [F-CITY-03], Maple Valley [F-CITY-04], and Bellevue [F-CITY-06]."
+        },
+        {
+          "type": "p",
+          "text": "Before hiring, Washington homeowners can confirm a contractor's registration for free using L&I's official Verify a Contractor tool at https://secure.lni.wa.gov/verify/ [F-WA-03]."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": [
+        {
+          "q": "Why do so many Covington garage doors need repair around the same time?",
+          "a": "The median Covington home was built about 1994 [F-COVINGTON-02] and is now roughly 32 years old [F-COVINGTON-03], so a lot of original doors, springs, and openers are reaching the same wear-out point together [F-COVINGTON-03]."
+        },
+        {
+          "q": "Can I replace a broken garage door spring myself?",
+          "a": "No. On doors from the mid-1990s [F-COVINGTON-02] the spring is commonly the first part to go, but springs are under high tension and dangerous and should be repaired only by trained professionals, so we offer Garage Door Spring Repair [F-GARAGE-05] [F-SVC-02]."
+        },
+        {
+          "q": "Do you serve Covington specifically?",
+          "a": "Yes. We serve Covington, WA [F-CITY-05] and are licensed for garage door repair services in WA and the areas we serve [F-BIZ-LICENSE]. You can confirm a Washington contractor's registration at L&I's Verify a Contractor tool [F-WA-03]."
+        },
+        {
+          "q": "Do you fix garage door openers too?",
+          "a": "Yes. Openers that have run for decades in these older homes eventually quit, and we handle Garage Door Opener Repair [F-SVC-03] [F-COVINGTON-03]; since 1993 federal law also requires openers to have an entrapment-protection device such as a photo eye [F-GARAGE-01]."
+        }
+      ]
+    }
+  ],
+  "slug": "covington"
+}
