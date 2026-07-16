@@ -817,6 +817,87 @@
       ]
     },
     {
+      "match": "machine shop|fabricat|metal ?work|metal ?fab|weld|cnc|machining|millwright|sheet metal|steel",
+      "type": "technical",
+      "icon": "gear",
+      "why": "fabrication is a MADE-THING trade, not a call-out trade: the buyer is comparing capability and tolerance, not waiting for someone to arrive. So the whole family is cool metal — graphite/gunmetal/steel/anthracite, never a warm base — with the one bright thing a shop floor allows as the accent (safety amber, machined cyan, weld orange, layout blue, brass). Type is technical (Space Grotesk) because the credibility IS the numbers: alloys, tolerances, capacities. Themes lead with `spec` for the same reason -- a datasheet register beats a brochure here, and every competitor buries their specs in prose. Imagery leads DUOTONE: shop photos are grey subjects under fluorescent light, which is duotone's best case. Palettes generated in OKLCH at constant L/C; all 5 clear AA on hero, call button and eyebrow.",
+      "themes": [
+        "spec",
+        "bold",
+        "signature",
+        "minimal"
+      ],
+      "layouts": [
+        "rail",
+        "split",
+        "stack"
+      ],
+      "textures": [
+        "hatch",
+        "grain",
+        "dots"
+      ],
+      "heroes": [
+        "editorial",
+        "panel",
+        "split"
+      ],
+      "atmospheres": [
+        "grid",
+        "mesh",
+        "weave"
+      ],
+      "imagery": [
+        "duotone",
+        "natural"
+      ],
+      "grids": [
+        "bento",
+        "even"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
+      "palettes": [
+        {
+          "primary": "#343b44",
+          "primaryDark": "#1b222a",
+          "accent": "#cf8700",
+          "accentDark": "#a15d00",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#2b3d48",
+          "primaryDark": "#13242e",
+          "accent": "#00adbb",
+          "accentDark": "#008190",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#283d4e",
+          "primaryDark": "#102334",
+          "accent": "#e67339",
+          "accentDark": "#b64700",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#293b57",
+          "primaryDark": "#11213c",
+          "accent": "#619dda",
+          "accentDark": "#3772ac",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#373b41",
+          "primaryDark": "#1f2228",
+          "accent": "#b79420",
+          "accentDark": "#8c6900",
+          "bgSoft": "#f5f6f7"
+        }
+      ]
+    },
+    {
       "match": "auto|car|mechanic|appliance|locksmith|tow|repair shop",
       "type": "technical",
       "icon": "car",
