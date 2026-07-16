@@ -94,6 +94,17 @@ def _lighten(h, t):
 
 def _palette(spec):
     c = ((spec or {}).get("brand") or {}).get("colors") or {}
+    if not c:
+        # No explicit palette in the spec (plan.py normally writes one in). Resolve the SAME art
+        # direction the renderer would, from the shared registry — otherwise these charts would
+        # fall back to the old hardcoded teal while the site rendered, say, green.
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "tools"))
+            from stylekit import style_for
+            c = style_for((spec or {}).get("niche", {}),
+                          ((spec or {}).get("business") or {}).get("domain", ""))["palette"]
+        except Exception:
+            c = {}  # fail soft: the literal defaults below still produce a valid chart
     return {
         "ink": c.get("ink", "#16202b"),
         "muted": c.get("muted", "#5b6a78"),

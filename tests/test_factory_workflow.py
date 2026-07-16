@@ -11,11 +11,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "engine", "tools"))
 sys.path.insert(0, os.path.join(ROOT, "scout"))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import factory_policy
 import generate
 import ledger
 import hunt
+import stylekit
 from gates import gate_buyer
 from deploy import deploy as deploy_tool
 
@@ -287,6 +289,70 @@ class ScoutTests(unittest.TestCase):
         gate = gate_buyer("plumbing", "Racine, WI", monetization_model="owned_operator")
         self.assertTrue(gate["pass"])
         self.assertTrue(gate["notApplicable"])
+
+
+class StyleKitTests(unittest.TestCase):
+    """The trade registry is shared with the TypeScript renderer (engine/src/lib/stylekit.ts).
+
+    These pin the Python side to values that were verified byte-for-byte against the TS
+    implementation. If one of these fails, the two sides have drifted -- fix the hash/registry,
+    do not just re-bless the numbers.
+    """
+
+    def test_hash_matches_the_typescript_implementation(self):
+        # goldens captured by running hash() in stylekit.ts on the same inputs
+        self.assertEqual(stylekit._hash(""), 654286759)
+        self.assertEqual(stylekit._hash("a"), 2439684333)
+        self.assertEqual(stylekit._hash("vegasplumbingco.com"), 2469278234)
+        self.assertEqual(stylekit._hash("siteforge"), 2576269295)
+
+    def test_resolution_matches_the_renderer(self):
+        # each verified identical to styleFor() in stylekit.ts
+        cases = [
+            ({"category": "Plumbing"}, "vegasplumbingco.com", "#123a4d", "minimal"),
+            ({"category": "Plumbing"}, "atlantapipeworks.com", "#0b4f6c", "minimal"),
+            ({"category": "HVAC"}, "vegashvacquotes.com", "#12496b", "bold"),
+            ({"category": "Lawn Care"}, "greenblademke.com", "#4a5d32", "minimal"),
+            ({"category": "Garage Door Repair"}, "rentongaragedoorco.com", "#2f3742", "bold"),
+        ]
+        for niche, seed, primary, theme in cases:
+            got = stylekit.style_for(niche, seed)
+            self.assertEqual(got["palette"]["primary"], primary, niche)
+            self.assertEqual(got["theme"], theme, niche)
+
+    def test_trade_colours_follow_the_researched_convention(self):
+        """A plumber must never come out green, and a lawn crew must never come out blue."""
+        plumbing = stylekit.style_for({"category": "Plumbing"}, "anyplumber.com")["palette"]["primary"]
+        lawn = stylekit.style_for({"category": "Lawn Care"}, "anylawn.com")["palette"]["primary"]
+        # crude channel check: plumbing is blue-dominant, lawn is green-dominant
+        p_r, p_g, p_b = (int(plumbing[i:i + 2], 16) for i in (1, 3, 5))
+        l_r, l_g, l_b = (int(lawn[i:i + 2], 16) for i in (1, 3, 5))
+        self.assertGreater(p_b, p_r, "plumbing primary should be blue-dominant")
+        self.assertGreater(l_g, l_b, "lawn primary should be green-dominant")
+
+    def test_same_trade_different_domains_are_not_twins(self):
+        """The whole point: on-convention, but the factory must not stamp out identical sites."""
+        looks = set()
+        for w in ("ace", "apex", "blue", "city", "swift", "pro", "elite", "metro", "summit", "rapid"):
+            s = stylekit.style_for({"category": "Plumbing"}, f"{w}plumbing.com")
+            looks.add((s["palette"]["primary"], s["theme"]))
+        self.assertGreater(len(looks), 1, "every plumber resolved to the same look")
+
+    def test_unknown_trade_falls_back_and_garage_keeps_its_motif(self):
+        self.assertIsNone(stylekit.style_for({"category": "Alpaca Grooming"}, "x.com")["motif"])
+        self.assertEqual(stylekit.style_for({"category": "Garage Door Repair"}, "x.com")["motif"], "garage-door")
+
+    def test_registry_entries_are_well_formed(self):
+        reg = stylekit.load_registry()
+        types = {"editorial", "technical", "modern"}
+        for t in reg["trades"] + [reg["default"]]:
+            self.assertIn(t["type"], types, t.get("match"))
+            self.assertTrue(t["palettes"], t.get("match"))
+            self.assertTrue(t["themes"], t.get("match"))
+            self.assertTrue(t.get("why"), "every trade must say WHY it looks the way it does")
+            for p in t["palettes"]:
+                for k in ("primary", "primaryDark", "accent", "accentDark"):
+                    self.assertRegex(p[k], r"^#[0-9a-f]{6}$")
 
 
 if __name__ == "__main__":

@@ -28,7 +28,9 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import factory_policy
+from stylekit import style_for
 
 if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
@@ -134,6 +136,28 @@ def build(scout, biz):
     spec["services"] = services
     spec["cities"] = [{"name": c.split(",")[0], "slug": slugify(c.split(",")[0]),
                        "state": c.split(",")[-1].strip()} for c in cities]
+
+    # --- ART DIRECTION: the factory picks the look, and we WRITE it into the spec ----
+    # Resolved from the shared trade registry (engine/src/lib/stylekit.json) and seeded by this
+    # site's own domain, so two sites in the same trade are never twins. It is written in rather
+    # than left to render-time for two reasons:
+    #   1. every consumer -- renderer, ledger charts (images.py), scorer -- then reads ONE
+    #      explicit palette, so none of them can disagree about what colour this site is;
+    #   2. it PINS the site's identity: editing the shared registry later must never silently
+    #      restyle a site that is already live.
+    # A business profile that already states colours/theme wins; we only fill what is missing.
+    art = style_for(spec.get("niche", {}),
+                    spec.get("business", {}).get("domain") or spec.get("business", {}).get("name", ""))
+    brand = spec.setdefault("brand", {})
+    if not brand.get("colors"):
+        brand["colors"] = art["palette"]
+        brand["$comment_colors"] = (
+            "Auto art-direction from the trade registry (engine/src/lib/stylekit.json): "
+            + art["why"] + ". Seeded by domain so two sites in this trade differ. "
+            "Edit freely — an explicit palette always wins.")
+    if not brand.get("theme"):
+        brand["theme"] = art["theme"]
+
     spec["pages"] = pages
     spec["_scout"] = {
         "verdict": scout["verdict"],
