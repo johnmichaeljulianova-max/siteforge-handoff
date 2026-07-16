@@ -5,9 +5,16 @@ import Blocks from '../components/Blocks.astro';
 import StatBlock from '../components/StatBlock.astro';
 import WhyUs from '../components/WhyUs.astro';
 import ContactForm from '../components/ContactForm.astro';
+import Icon from '../components/Icon.astro';
+import Reviews from '../components/Reviews.astro';
 import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
 import { faqSchema, serviceSchema } from '../lib/schema';
+import { styleFor } from '../lib/stylekit';
 import page from '../content/pages/index.json';
+
+// The trade's SVG glyph for the service cards. Resolved the same way BaseLayout resolves the rest
+// of the art direction, so the icon can never disagree with the palette it sits in.
+const kit = styleFor(niche, (business as any).domain || business.name || '');
 
 const faqBlock = page.blocks.find((b: any) => b.type === 'faq' && b.items?.length);
 const jsonLd = [
@@ -19,6 +26,35 @@ const hero = heroFor('index');
 <BaseLayout title={page.title} description={page.description} path="/" jsonLd={jsonLd} ogImage={hero?.src}>
   <Hero h1={page.h1} sub={page.heroSub} badges={page.badges} heroImage={hero} />
 
+  {/*
+    PLANE RHYTHM — the home page's depth sequence. Read this before adding a section.
+
+    Sections are planes at three heights (see the DEPTH block in global.css): page level,
+    --soft (recessed below it) and --ink (raised above it). Each section used to declare its own
+    tone with no idea what its neighbours were doing, and the result was four --soft bands in a
+    row at the foot of this page: ~1800px of one identical plane, which is not depth, it is
+    wallpaper. So the tones are assigned as a SEQUENCE, alternating down the page:
+
+        hero      ink
+        services  RECESSED
+        WhyUs     page
+        StatBlock RECESSED
+        Blocks    page      (prose stays on ONE plane -- reading copy must not flip-flop)
+          └ FAQ   RECESSED
+          └ areas page
+        cities    RECESSED
+        CTA       page
+        form      RECESSED
+
+    Prose is deliberately outside the alternation: Blocks emits a VARIABLE number of content
+    sections, so anything counting them would give a different rhythm per page. Holding prose at
+    page level makes the sequence stable no matter how much copy a page carries.
+
+    If a future edit does put two --soft bands together, it degrades honestly rather than
+    stripily: global.css suppresses the lips between adjacent recessed bands so a run reads as one
+    continuous trough.
+  */}
+
   <!-- Services grid: auto-derived from facts, not authored prose -->
   <section class="section section--soft">
     <div class="container">
@@ -27,9 +63,13 @@ const hero = heroFor('index');
       <div class="grid grid-3" style="margin-top:1.5rem">
         {services.map((s: any) => (
           <div class="card">
-            <div class="card__icon">{niche.icon}</div>
+            {/* The glyph comes from the TRADE REGISTRY (stylekit `icon`), not from spec.niche.icon.
+                That field held an emoji — 🔧 / 🚪 / ❄ — which is a font, not an asset: it renders
+                as a different picture on every OS, carries its own colour so it ignores the brand
+                palette, and cannot take stroke or size from the design system. */}
+            <div class="card__icon"><Icon name={kit.icon} size={30} stroke={1.6} /></div>
             <h3><a href={`/${s.slug}`}>{s.name}</a></h3>
-            <p>{s.short}</p>
+            {s.short && <p>{s.short}</p>}
             <a href={`/${s.slug}`}>Learn about {s.name.toLowerCase()} →</a>
           </div>
         ))}
@@ -38,10 +78,16 @@ const hero = heroFor('index');
   </section>
 
   <!-- Why-us band — policy-vetted selling points from spec.usps (renders only if present) -->
-  <WhyUs />
+  <WhyUs tone="page" />
+
+  {/* Reviews — FAIL CLOSED. Renders nothing unless the spec carries real, sourced reviews, so it
+      is invisible on every site today. It sits between two recessed bands, hence tone="page";
+      when it does not render, StatBlock's recessed band simply follows WhyUs's page-level one and
+      the rhythm still alternates. */}
+  <Reviews tone="page" />
 
   <!-- Headline figures — ledger-fed, fail-closed (renders only if cited facts are tagged) -->
-  <StatBlock />
+  <StatBlock tone="soft" />
 
   <Blocks blocks={page.blocks} />
 
@@ -62,10 +108,19 @@ const hero = heroFor('index');
     </div>
   </section>
 
-  <section class="section section--soft">
+  {/* PLANE: page level — it sits between cities (recessed) and the form (recessed). */}
+  {/*
+    NO MASCOT. This band used to hardcode /img/mascot-wrench.webp — a clipart repair character
+    with a wrench — into EVERY site the factory produced, whatever the trade. It was the same
+    picture on a plumber, a pool builder and a fine-dining room, and cartoon clipart is the single
+    fastest way to make a page read as a template rather than as a brand.
+
+    It is deleted rather than replaced: the honest imagery rule means the factory can only ship
+    pictures it can cite, and there is no citable illustration of "a friendly person". The band now
+    stands on type, depth and the CTA — which is what a premium page does anyway.
+  */}
+  <section class="section">
     <div class="container cta-band">
-      <img class="cta-band__mascot" src="/img/mascot-wrench.webp" width="1024" height="1536"
-           alt="Friendly illustrated repair character holding a wrench." loading="lazy" decoding="async" />
       <div class="cta-band__body">
         <h2>Ready to get a free quote?</h2>
         <p class="lead">
@@ -75,7 +130,7 @@ const hero = heroFor('index');
             : " Call our licensed " + niche.category + " business for service in " + site.serviceAreaLabel + "."}
         </p>
         <div class="btn-row">
-          <a class="btn btn--call" href={business.phone.href}>📞 Call {business.phone.display}</a>
+          <a class="btn btn--call" href={business.phone.href}><Icon name="phone" /> Call {business.phone.display}</a>
           <a class="btn btn--outline-ink" href="/contact">{niche.estimateLabel}</a>
         </div>
       </div>
@@ -85,9 +140,7 @@ const hero = heroFor('index');
   <section id="lead-form" class="section section--soft">
     <div class="container form-band">
       <div class="form-band__intro">
-        <img src="/img/mascot-phone.webp" width="1417" height="1101"
-             alt="Friendly illustrated person with a headset, ready to help with a service request."
-             loading="lazy" decoding="async" />
+        {/* mascot-phone.webp removed — see the note on the CTA band above. */}
         <h2>Request your free quote</h2>
         <p>
           {isReferralService

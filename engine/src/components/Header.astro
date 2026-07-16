@@ -1,5 +1,6 @@
 ---
 import { business, site, niche } from '../lib/site';
+import Icon from './Icon.astro';
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 ---
 <header class="site-header">
@@ -29,12 +30,18 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
     <div class="header-cta">
       <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        {/* aria-hidden: the BUTTON already carries the accessible name ("Menu"). Without this the
+            graphic is announced on top of that label — the control gets read twice. */}
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
           <line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" />
         </svg>
       </button>
       <a class="btn btn--call" href={business.phone.href}>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.6 1 1 0 01-.25 1z"/></svg>
+        {/* Was a hand-rolled FILLED phone path while every other glyph in the engine is a 1.8px
+            stroke — two icon families in one header, which is the "mixing filled and outline at
+            the same hierarchy level" tell. Now the shared set. */}
+        <Icon name="phone" size={18} />
         {business.phone.display}
       </a>
     </div>

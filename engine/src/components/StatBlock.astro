@@ -7,9 +7,17 @@
   the cited source on hover.
 */
 import { stats, statHeading } from '../lib/stats';
+
+/*
+  PLANE — passed in, never decided here. See the rhythm note in pages/index.astro. This band sits
+  at a different point in each template's sequence, so it takes the opposite tone in each; a
+  component cannot know what it is next to.
+*/
+export interface Props { tone?: 'page' | 'soft' }
+const { tone = 'page' } = Astro.props;
 ---
 {stats.length > 0 && (
-  <section class="section statstrip">
+  <section class:list={['section', 'statstrip', { 'section--soft': tone === 'soft' }]}>
     <div class="container">
       <p class="eyebrow">{statHeading}</p>
       <div class="statstrip__grid">

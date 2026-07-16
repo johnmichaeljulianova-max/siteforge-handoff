@@ -1,0 +1,97 @@
+---
+/*
+  REVIEWS — social proof, FAIL CLOSED.
+
+  READ THIS BEFORE ADDING REVIEWS TO A SPEC.
+
+  A reviews section is the single most tempting place in a lead-gen site to lie, and fake
+  testimonials are not a grey area: in the US they are illegal. The FTC's Rule on Consumer Reviews
+  and Testimonials (16 CFR Part 465, effective Oct 2024) makes it unlawful to write, sell or
+  disseminate fake consumer reviews — including testimonials from people who do not exist or who
+  never used the service — with civil penalties per violation. So this component is built to
+  REFUSE, exactly like the ledger charts and the stat strip:
+
+    - it renders NOTHING unless the spec supplies real reviews,
+    - every review must name its `source` (the platform it was collected on) and `author`,
+    - the aggregate rating badge only appears when `spec.reviews.url` points at the public profile
+      a visitor can go and verify for themselves,
+    - and it emits NO AggregateRating schema without that public URL, because Google's review
+      snippet policy requires the rating be verifiable on the page and self-serving markup earns a
+      manual action.
+
+  If a client has no reviews yet, the honest output is no section. That is not a limitation of the
+  component; it is the point of it. Do not "seed" this with example content — a placeholder that
+  looks like a testimonial IS a fake testimonial the moment it ships.
+
+  SHAPE (site-spec.json):
+    "reviews": {
+      "url": "https://www.google.com/maps/place/...",   // public profile — required for the badge
+      "platform": "Google",
+      "rating": 4.9,                                     // aggregate, as shown publicly
+      "count": 127,
+      "items": [
+        { "author": "First L.", "rating": 5, "date": "2026-03-02",
+          "text": "…", "source": "Google" }
+      ]
+    }
+*/
+import Icon from './Icon.astro';
+import { site } from '../lib/site';
+
+export interface Props { tone?: 'page' | 'soft' }
+const { tone = 'page' } = Astro.props;
+
+const r = (site as any).reviews ?? null;
+const items: any[] = Array.isArray(r?.items) ? r.items : [];
+
+// FAIL CLOSED. Every item must carry an author, a body and the platform it came from; anything
+// missing provenance is dropped rather than shown, because an unattributed testimonial is
+// indistinguishable from an invented one.
+const shown = items.filter((x) => x && x.author && x.text && x.source);
+
+const rating = typeof r?.rating === 'number' ? r.rating : null;
+const count = typeof r?.count === 'number' ? r.count : null;
+// The aggregate badge makes a factual claim ("4.9 from 127 reviews"), so it only appears when a
+// visitor can click through and check it.
+const verifiable = Boolean(r?.url && rating !== null && count !== null);
+const stars = (n: number) => Math.max(0, Math.min(5, Math.round(n)));
+---
+{shown.length > 0 && (
+  <section class:list={['section', 'reviews', { 'section--soft': tone === 'soft' }]}>
+    <div class="container">
+      <p class="eyebrow">What customers say</p>
+      <div class="reviews__head">
+        <h2>Reviews</h2>
+        {verifiable && (
+          <a class="reviews__agg" href={r.url} target="_blank" rel="noopener nofollow">
+            <span class="reviews__stars" aria-hidden="true">
+              {Array.from({ length: 5 }).map((_, i) => (
+                <Icon name="star" size={17} stroke={1.6} class={i < stars(rating!) ? 'is-on' : ''} />
+              ))}
+            </span>
+            <b>{rating.toFixed(1)}</b>
+            <span class="reviews__meta">{count} reviews on {r.platform ?? 'the web'} — verify</span>
+          </a>
+        )}
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.4rem">
+        {shown.slice(0, 6).map((x: any) => (
+          <figure class="card review">
+            <span class="reviews__stars" aria-label={`${stars(x.rating ?? 5)} out of 5`}>
+              {Array.from({ length: 5 }).map((_, i) => (
+                <Icon name="star" size={15} stroke={1.6} class={i < stars(x.rating ?? 5) ? 'is-on' : ''} />
+              ))}
+            </span>
+            <blockquote>{x.text}</blockquote>
+            <figcaption>
+              <b>{x.author}</b>
+              {/* The platform is not decoration: an unsourced quote is an unverifiable claim. */}
+              <span class="reviews__src">via {x.source}{x.date ? ` — ${x.date}` : ''}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

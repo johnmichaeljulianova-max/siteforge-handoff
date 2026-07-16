@@ -1,0 +1,70 @@
+---
+/*
+  ICON — the engine's single icon set. SVG, never emoji.
+
+  WHY THIS EXISTS. The engine used to render emoji as UI: 📞 on every call button, 💬 on the text
+  CTA, ✓ on every hero badge, and spec.niche.icon (🔧 / 🚪 / ❄) raw inside every service card's
+  icon chip. Emoji are a font, not an asset, so they:
+    - render as a DIFFERENT picture on Windows, macOS, Android and Linux — the brand is whatever
+      the visitor's OS decides it is,
+    - carry their own colour, so they ignore the palette entirely (a red wrench on a blue brand),
+    - cannot take stroke, size or currentColor from the design system,
+    - are announced by screen readers by their unicode name ("wrench", "speech balloon"),
+    - and are the single fastest tell that a page was generated rather than designed.
+
+  These are 24x24 stroke glyphs on a shared grid: one family, one stroke width, all inheriting
+  currentColor, so they re-tint with the brand like everything else. Same visual language as the
+  existing WhyUs/TrustBar paths.
+
+  Decorative by default (aria-hidden): a phone icon beside the words "Call (702) 577-0365" is not
+  information, it is decoration, and announcing it twice is noise. Pass `title` only when the icon
+  is the ONLY content of a control.
+*/
+export interface Props {
+  name: string;
+  size?: number;
+  stroke?: number;
+  title?: string | null;
+  class?: string;
+}
+const { name, size = 20, stroke = 1.8, title = null, class: cls = '' } = Astro.props;
+
+/* Paths are `d` attributes on a 24x24 grid. Keep them stroke-only (no fills) so weight stays
+   consistent and every glyph reads at 20px. */
+const P: Record<string, string[]> = {
+  // --- UI ---
+  phone:   ['M6.6 3.5 9 3.9l1 3.4-1.9 1.4a12 12 0 0 0 5.2 5.2l1.4-1.9 3.4 1 .4 2.4a2 2 0 0 1-2 2.3A15.5 15.5 0 0 1 4.3 5.5a2 2 0 0 1 2.3-2Z'],
+  message: ['M20 12.5a7.5 7.5 0 0 1-10.9 6.7L4 20.5l1.4-4.8A7.5 7.5 0 1 1 20 12.5Z'],
+  check:   ['M4.5 12.5 9 17 19.5 6.5'],
+  arrow:   ['M4 12h15', 'M13 6l6 6-6 6'],
+  star:    ['M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.7l5.8-.8Z'],
+  shield:  ['M12 3l7 4v5c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V7l7-4Z', 'M9 12l2 2 4-4'],
+  pin:     ['M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0Z', 'M12 12.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z'],
+  clock:   ['M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Z', 'M12 7.5v5l3 2'],
+  tag:     ['M12.6 3H20v7.4L11 19.4a2 2 0 0 1-2.8 0L4.6 15.8a2 2 0 0 1 0-2.8Z', 'M16 7h.01'],
+
+  // --- TRADE GLYPHS (registry `icon` field; replaces spec.niche.icon emoji) ---
+  wrench:  ['M14.5 5.5a3.5 3.5 0 0 1 4.9 4.2l-8 8-3.6.7.7-3.6 8-8Z', 'M13 7l4 4'],
+  door:    ['M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17', 'M3 21h18', 'M15 12.5h.01', 'M9 8h6', 'M9 12h6', 'M9 16h6'],
+  snow:    ['M12 3v18', 'M4.2 7.5l15.6 9', 'M19.8 7.5l-15.6 9', 'M12 7l-2.2-2.2M12 7l2.2-2.2', 'M12 17l-2.2 2.2M12 17l2.2 2.2'],
+  drop:    ['M12 3.5c3 4 6 6.6 6 10a6 6 0 0 1-12 0c0-3.4 3-6 6-10Z'],
+  leaf:    ['M20 4c0 8-4.6 13-11 13H5c0-8 5-13 11-13Z', 'M5 20c2.5-4.5 5.5-7.2 9.5-9.5'],
+  bug:     ['M9 6.5a3 3 0 0 1 6 0', 'M6 11a6 6 0 0 1 12 0v2a6 6 0 0 1-12 0Z', 'M3 10h3M18 10h3M3 16h3M18 16h3', 'M7 6 5.5 4.5M17 6l1.5-1.5'],
+  bolt:    ['M13.5 3 5 13.5h6L10.5 21 19 10.5h-6Z'],
+  roof:    ['M3 12 12 4l9 8', 'M6 12v8h12v-8', 'M10.5 20v-5h3v5'],
+  window:  ['M4 4h16v16H4Z', 'M12 4v16M4 12h16'],
+  pool:    ['M3 17c1.8 0 1.8 1.5 3.6 1.5S8.4 17 10.2 17s1.8 1.5 3.6 1.5S15.6 17 17.4 17s1.8 1.5 3.6 1.5', 'M3 12.5c1.8 0 1.8 1.5 3.6 1.5s1.8-1.5 3.6-1.5 1.8 1.5 3.6 1.5 1.8-1.5 3.6-1.5 1.8 1.5 3.6 1.5', 'M7 10V5.5a2 2 0 0 1 4 0', 'M13 10V5.5a2 2 0 0 1 4 0'],
+  spray:   ['M9 8h5v13H9Z', 'M9 8V5a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3', 'M17 5h.01M19.5 8h.01M17 11h.01M20 12.5h.01'],
+  hammer:  ['M14.5 6.5 18 3l3 3-3.5 3.5Z', 'M13 8 5.5 15.5a2 2 0 0 0 0 2.8l.2.2a2 2 0 0 0 2.8 0L16 11'],
+  car:     ['M4 16v3M20 16v3', 'M3 16v-3l2-5a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 8l2 5v3Z', 'M6.5 13h.01M17.5 13h.01'],
+};
+
+const paths = P[name] ?? P.check;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 24 24" fill="none"
+     stroke="currentColor" stroke-width={stroke} stroke-linecap="round" stroke-linejoin="round"
+     aria-hidden={title ? undefined : 'true'} role={title ? 'img' : undefined}
+     focusable="false">
+  {title && <title>{title}</title>}
+  {paths.map((d) => <path d={d} />)}
+</svg>

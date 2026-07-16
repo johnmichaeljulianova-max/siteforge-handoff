@@ -83,7 +83,10 @@
       "bgSoft": "#f4f8fa"
     },
     "logo": "",
-    "theme": "signature"
+    "theme": "signature",
+    "layout": "stack",
+    "texture": "none",
+    "$comment_layout": "PINNED to the structure this site was reviewed with. The style kit would otherwise auto-resolve a layout from the domain (this one draws 'rail'), and a live client site must not restructure itself because the registry grew."
   },
   "$comment_style": "brand.theme is PINNED because this site's look is already approved — the style kit would otherwise auto-pick a theme for it. brand.colors are likewise explicit. Fonts/motif are left to the kit (plumbing → editorial serif, Fraunces). Remove the pin to let the factory art-direct this site automatically.",
   "usps": [

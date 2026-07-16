@@ -26,10 +26,21 @@ const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replac
 const cityNames = cities.map((c: any) => c.name).join('|');
 function parts(raw: string, self?: string) {
   const text = cite(raw);
+  // A site with NO city pages (cities: []) is legitimate — an off-model business like a single
+  // restaurant has one room and no service area. But it made cityNames '' and the pattern
+  // /\b()\b/g, which matches the EMPTY STRING: exec then returns a zero-length match, lastIndex
+  // never advances, `continue` skips the code that would advance it, and the loop spins forever.
+  // It hangs the Astro build (observed: 700s of CPU on the first paragraph, no output, no error).
+  // Nothing to link means nothing to scan.
+  if (!cityNames) return [{ t: text }];
+
   const re = new RegExp(`\\b(${cityNames})\\b`, 'g');
   const out: { t: string; href?: string }[] = [];
   let last = 0, m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
+    // Belt and braces: any future pattern that can match empty would re-hang the build, so force
+    // progress rather than trusting the pattern to advance on its own.
+    if (m[0] === '') { re.lastIndex++; continue; }
     const city = cities.find((c: any) => c.name === m![1]);
     if (!city || city.slug === self) continue;          // never self-link
     if (m.index > last) out.push({ t: text.slice(last, m.index) });
@@ -48,12 +59,38 @@ function parts(raw: string, self?: string) {
  * Sussex, ...) — i.e. still the banned pattern. So the dump is DISCARDED entirely and
  * replaced with a natural sentence plus a real service-area link list (explicitly allowed).
  */
+
+/* ---------------------------------------------------------------------------
+   LAYOUT SLOTS.
+   Every section emits the SAME three slots — head (the h2), body (the prose) and, when the
+   section owns a ledger figure, aside. The [data-layout] rules in global.css do the arranging:
+   stack drops them in a narrow column, rail pins head to a sticky side rail, split floats the
+   aside beside the prose. One markup shape, three structures.
+
+   It has to work this way rather than by branching on the layout here: the near-duplicate oracle
+   and the fact ledger both read the rendered prose, so if structure moved or reworded ANY copy,
+   picking a layout could change a site's scorer verdict. CSS cannot edit text, which is exactly
+   the property we want — a layout is guaranteed to be a purely visual decision.
+
+   `flipAt` alternates the aside left/right down the page. It counts only figure-bearing sections,
+   so the zig-zag stays regular no matter how many text-only sections sit between them.
+   --------------------------------------------------------------------------- */
+let asideSeen = 0;
 ---
 {blocks.map((block: any) => {
   /* ---------- FAQ ---------- */
   if (block.type === 'faq' && block.items?.length) {
+    /*
+      PLANE: page level, WITH the prose. The FAQ is reading content, not a structural band, and
+      making it recessed made the rhythm depend on optional copy: the page-level "service areas"
+      block used to separate it from the next recessed band, so on any page WITHOUT that block
+      (Renton's home page, PoolSide's service pages) two troughs collided.
+
+      Content sits on one plane; the ambient light in global.css alternates side between
+      consecutive page-level sections, so a run of them still does not read as one flat slab.
+    */
     return (
-      <section class="section section--soft">
+      <section class="section">
         <div class="container narrow">
           <h2>{block.heading}</h2>
           <div class="faq">
@@ -90,28 +127,20 @@ function parts(raw: string, self?: string) {
     const paras = items.filter((i: any) => i.type === 'p');
     const figures = items.filter((i: any) => i.type === 'figure');
     const ctas = items.filter((i: any) => i.type === 'cta');
+    const hasAside = figures.length > 0;
+    const flip = hasAside && asideSeen++ % 2 === 1;
 
     return (
       <section class="section">
-        <div class="container narrow prose">
-          {block.heading && <h2>{block.heading}</h2>}
+        <div class:list={['container', 'sec', { 'sec--aside': hasAside, 'sec--flip': flip }]}>
+          {block.heading && (
+            <div class="sec__head">
+              <h2>{block.heading}</h2>
+            </div>
+          )}
 
+          <div class="sec__body prose">
           {paras.map((p: any) => <p>{parts(p.text, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</p>)}
-
-          {/*
-            FIGURES. Generated from the FACT LEDGER (tools/images.py) — never scraped,
-            never a stock photo of a technician we do not employ. A licence makes a photo
-            legal; it does not make the CLAIM it implies ("our team", "our work") true.
-            These SVGs are drawn from Census + NOAA data, so they are true, cited, unique
-            to this city, and weigh a few KB — which also helps Core Web Vitals, a
-            ranking factor we are actually trying to win.
-          */}
-          {figures.map((f: any) => (
-            <figure class="figure">
-              <img src={f.src} alt={f.alt} width={f.width ?? 720} height={f.height ?? 400} loading="lazy" decoding="async" />
-              {f.caption && <figcaption>{cite(f.caption)}</figcaption>}
-            </figure>
-          ))}
 
           {bullets.length > 0 && (
             <ul>{bullets.map((b: any) => <li>{parts(b.text, self).map((x: any) => (x.href ? <a href={x.href}>{x.t}</a> : x.t))}</li>)}</ul>
@@ -157,6 +186,30 @@ function parts(raw: string, self?: string) {
           {ctas.map((c: any) => (
             <p><a class="btn btn--call" href={business.phone.href}>Call {business.phone.display}</a></p>
           ))}
+          </div>
+
+          {/*
+            FIGURES. Generated from the FACT LEDGER (tools/images.py) — never scraped,
+            never a stock photo of a technician we do not employ. A licence makes a photo
+            legal; it does not make the CLAIM it implies ("our team", "our work") true.
+            These SVGs are drawn from Census + NOAA data, so they are true, cited, unique
+            to this city, and weigh a few KB — which also helps Core Web Vitals, a
+            ranking factor we are actually trying to win.
+
+            They live in the aside slot so the `split` layout has something honest to put
+            beside the prose. This is also why "add a photo here" is not on the table: the
+            only imagery the factory can legitimately produce is imagery it can cite.
+          */}
+          {hasAside && (
+            <aside class="sec__aside">
+              {figures.map((f: any) => (
+                <figure class="figure">
+                  <img src={f.src} alt={f.alt} width={f.width ?? 720} height={f.height ?? 400} loading="lazy" decoding="async" />
+                  {f.caption && <figcaption>{cite(f.caption)}</figcaption>}
+                </figure>
+              ))}
+            </aside>
+          )}
         </div>
       </section>
     );

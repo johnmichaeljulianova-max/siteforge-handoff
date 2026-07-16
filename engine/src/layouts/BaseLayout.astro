@@ -4,9 +4,10 @@ import Seo from '../components/Seo.astro';
 import Header from '../components/Header.astro';
 import TrustBar from '../components/TrustBar.astro';
 import Footer from '../components/Footer.astro';
+import Icon from '../components/Icon.astro';
 import { business, brand, niche, isReferralService } from '../lib/site';
 import { businessSchema } from '../lib/schema';
-import { styleFor } from '../lib/stylekit';
+import { styleFor, inkOn, readableOn, accentFill, mix, GLOSS, THEME_SURFACE } from '../lib/stylekit';
 
 export interface Props {
   title: string;
@@ -27,7 +28,8 @@ const lb = businessSchema();
 const kit = styleFor(niche, (business as any).domain || business.name || '');
 // Colors: kit palette is the floor; the spec's own brand.colors override it per-key (a spec with a
 // full palette is unchanged; a color-less or partial spec is filled in with premium defaults).
-const c = { ...kit.palette, ...((brand as any).colors ?? {}) };
+// A dark THEME then repaints the surfaces on top of both — see `c` below, once the theme is known.
+const baseColors = { ...kit.palette, ...((brand as any).colors ?? {}) };
 const f = (((brand as any).fonts as { display?: string; body?: string; mono?: string; googleHref?: string }) ?? kit);
 const fontHref = f.googleHref ?? kit.googleHref ?? null;
 // Per-trade visual motif (e.g. garage-door → buttons that roll up like doors). Scoped CSS in
@@ -38,6 +40,51 @@ const motif = (brand as any).motif ?? kit.motif ?? undefined;
 // "bold". Scoped CSS in global.css keys off [data-theme="…"]; any theme composes with any
 // palette/font, so one engine produces many distinct styles.
 const theme = (brand as any).theme ?? kit.theme;
+// A dark theme repaints the page's SURFACES whatever palette the trade drew, so the flip is applied
+// to the palette HERE — before the contrast tokens below are derived from it. It used to live only
+// in the stylesheet, which meant the palette still claimed bg:#ffffff while the page rendered
+// charcoal, and every derived token was computed for the wrong surface: all 8 luxury palettes
+// emitted an eyebrow at ~3.9:1 on the dark page. One set of numbers now drives maths and render.
+const c = { ...baseColors, ...(THEME_SURFACE[theme as string] ?? {}) };
+// Design LAYOUT — the STRUCTURE axis: how a section is arranged (stack / split / rail). Themes
+// recolour and re-corner the page; layout is what actually moves the furniture, so two sites in a
+// trade stop reading as recolours of each other. Pure CSS over one markup shape ([data-layout="…"]
+// in global.css) — it moves no words, so the scorer and the fact ledger are untouched by it.
+const layout = (brand as any).layout ?? kit.layout ?? 'stack';
+// Design TEXTURE — the MATERIAL axis: what the flat surfaces are made of (grain / weave / dots /
+// hatch / none). Independent of the theme on purpose, so a site can be, say, luxury-on-linen or
+// bold-on-paper. Pure CSS ([data-texture="…"] in global.css) sitting behind all content, so like
+// layout it moves no words and cannot touch the scorer or the palette contrast.
+const texture = (brand as any).texture ?? kit.texture ?? 'none';
+// HERO COMPOSITION + ATMOSPHERE — the two axes that finally vary the most identity-defining part
+// of the page. Everything above only ever RECOLOURED one fixed hero (text left, tilted media
+// right) under one hardcoded 115deg diagonal, which is why sites still read as one template in
+// different paint. Pure CSS over Hero.astro's single markup shape, so no copy moves.
+const hero = (brand as any).hero ?? kit.hero ?? 'split';
+const atmos = (brand as any).atmos ?? kit.atmos ?? 'weave';
+// IMAGERY — a CONTENT fix, not a skin. The engine can only ship citable photos, which means the
+// client's own phone shots: mixed white balance, inconsistent light. Duotone maps them into two
+// brand inks, so a mismatched set becomes coherent. Photos only — never the ledger charts, which
+// are data. See the IMAGERY block in global.css.
+const imagery = (brand as any).imagery ?? kit.imagery ?? 'natural';
+// GRID — how the CELLS inside a card grid are arranged (even columns vs a bento with a focal
+// first cell). Orthogonal to `layout`, which arranges a SECTION. See the GRID block in global.css.
+const grid = (brand as any).grid ?? kit.grid ?? 'even';
+// MOTION — scroll-driven reveals, pure CSS. NOT Baseline (Firefox stable still flags it), so
+// the CSS is written static-state-first: where the timeline is unsupported the page just
+// renders, it does not go blank. See the MOTION block in global.css.
+const motion = (brand as any).motion ?? kit.motion ?? 'none';
+// DERIVED CONTRAST TOKENS. Computed from whatever palette won (kit or spec), so a vivid brand
+// accent stays vivid AND stays legible — see the header of stylekit.ts. --accent-ink is the text
+// drawn on an accent fill (the call button); --accent-text is the accent safe to use AS text on
+// the page background (the eyebrow, the stat unit).
+// --accent-fill is the call button's own base: the accent, nudged only if no text colour could be
+// legible on it (mid-tone reds sit in a dead zone where both white and ink fail). --accent-ink is
+// then chosen against the button's LIGHTEST gradient stop, which is the worst case on the surface.
+const accentFillC = accentFill(c.accent, c.ink);
+const accentInk = inkOn(mix(accentFillC, '#ffffff', GLOSS), c.ink);
+const accentText = readableOn(c.accent, c.bg);
+const accentTextSoft = readableOn(c.accent, c.bgSoft);
 // Fine-grained per-site knobs layered on top of the theme: brand.design = { radius, hero, density }.
 // Each maps to a single design token, injected only when set — themes and Signature are untouched otherwise.
 const design = (brand as any).design ?? null;
@@ -70,6 +117,8 @@ const knobs = design ? [
     primary: c.primary, 'primary-dark': c.primaryDark, accent: c.accent,
     'accent-dark': c.accentDark, ink: c.ink, muted: c.muted, line: c.line,
     bg: c.bg, 'bg-soft': c.bgSoft,
+    'accent-ink': accentInk, 'accent-text': accentText, 'accent-text-soft': accentTextSoft,
+    'accent-fill': accentFillC, gloss: `${GLOSS}%`,
     'font-display': f.display ?? kit.display,
     'font-body': f.body ?? kit.body,
     'font-mono': f.mono ?? kit.mono,
@@ -77,6 +126,9 @@ const knobs = design ? [
     :root {
       --primary: var(--primary); --primary-dark: var(--primary-dark);
       --accent: var(--accent); --accent-dark: var(--accent-dark);
+      --accent-ink: var(--accent-ink); --accent-text: var(--accent-text);
+      --accent-text-soft: var(--accent-text-soft);
+      --accent-fill: var(--accent-fill); --gloss: var(--gloss);
       --ink: var(--ink); --muted: var(--muted); --line: var(--line);
       --bg: var(--bg); --bg-soft: var(--bg-soft);
       --font-display: var(--font-display); --font-body: var(--font-body); --font-mono: var(--font-mono);
@@ -84,7 +136,8 @@ const knobs = design ? [
   </style>
   {knobs && <style set:html={`:root{${knobs}}`} />}
 </head>
-<body data-motif={motif} data-theme={theme}>
+<body data-motif={motif} data-theme={theme} data-layout={layout} data-texture={texture}
+      data-hero={hero} data-atmos={atmos} data-imagery={imagery} data-grid={grid} data-motion={motion}>
   <a class="skip-link" href="#main">Skip to content</a>
   <Header />
   {/* Honest trust strip — owned/operator sites only; referral sites must not claim licensed status. */}
@@ -97,7 +150,7 @@ const knobs = design ? [
   <!-- Sticky mobile click-to-call (conversion primitive) -->
   <div class="callbar">
     <a href={business.phone.href} aria-label={`Call ${business.phone.display}`}>
-      📞 Call Now — {business.phone.display}
+      <Icon name="phone" /> Call Now — {business.phone.display}
     </a>
   </div>
 

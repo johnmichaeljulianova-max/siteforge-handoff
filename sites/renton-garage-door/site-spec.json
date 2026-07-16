@@ -86,7 +86,12 @@
       "bgSoft": "#f5f7f9"
     },
     "logo": "",
-    "theme": "signature"
+    "theme": "bold",
+    "layout": "split",
+    "texture": "dots",
+    "hero": "panel",
+    "atmos": "grid",
+    "$comment_style": "INDUSTRIAL PRINT. Garage doors are a mechanical, made-thing trade, so the whole site is pinned to one idea: brutalist blocks (bold) + halftone (dots) + a blueprint ground (grid) + the product as the stage (panel hero). Every value is one the garage family already offers in the registry -- this is the trade's own vocabulary, picked deliberately rather than left to the domain seed. The slate/signal-red palette is the client's and is unchanged."
   },
   "$comment_style": "brand.theme is PINNED (approved look); the style kit would otherwise auto-pick one. Type + motif still come from the kit: garage-door → technical grotesque (Space Grotesk) + the 'garage-door' motif. Remove the pin to let the factory art-direct this site.",
   "usps": [

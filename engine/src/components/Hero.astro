@@ -2,6 +2,7 @@
 import { business, site, niche } from '../lib/site';
 import { stats } from '../lib/stats';
 import ProofStrip from './ProofStrip.astro';
+import Icon from './Icon.astro';
 export interface Props { h1: string; sub?: string | null; badges?: string[]; urgent?: boolean; heroImage?: any }
 const { h1, sub, badges = [], urgent = false, heroImage } = Astro.props;
 // Floating hero stat card — the site's single headline figure (same ledger-fed, fail-closed
@@ -20,10 +21,13 @@ const hero = (heroImage ?? (site as any).heroImage) as { src: string; alt: strin
 // Secondary CTA is an ON-PAGE anchor to the lead form (every money page renders one),
 // not a hop to /contact — every extra click is measurable drop-off.
 // Text-us CTA: captures prospects who won't place a call (at work, prefer texting).
-// Target is derived from the spec's phone.tel so the shared engine stays correct for
-// every site/number; the pre-filled body is trade-agnostic (no hardcoded niche).
+// Target is derived from the spec's phone.tel so the shared engine stays correct for every
+// site/number. The body defaults to a quote request — right for the lead-gen trades this factory
+// was built for, but it is NOT trade-agnostic as previously claimed: anything that does not sell
+// quotes needs different words (a restaurant asks for a table). Overridable via cta.smsBody.
 // `?&body=` is the cross-platform form that fills on both iOS and Android.
-const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent("Hi, I'd like a quote")}`;
+const smsBody = (site as any).cta?.smsBody ?? "Hi, I'd like a quote";
+const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent(smsBody)}`;
 ---
 <section class={`hero${urgent ? ' hero--urgent' : ''}`}>
   <div class="container hero__inner">
@@ -35,14 +39,14 @@ const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent("Hi, I'd l
       {sub && <p class="hero__sub">{cite(sub)}</p>}
       {list.length > 0 && (
         <div class="hero__badges">
-          {list.map((b) => (<span>✓ {b}</span>))}
+          {list.map((b) => (<span><Icon name="check" size={15} stroke={2.2} /> {b}</span>))}
         </div>
       )}
       <div class="btn-row">
         <a class="btn btn--call" href={business.phone.href}>
-          📞 Call {business.phone.display}
+          <Icon name="phone" /> Call {business.phone.display}
         </a>
-        <a class="btn btn--ghost" href={smsHref}>💬 Text us</a>
+        <a class="btn btn--ghost" href={smsHref}><Icon name="message" /> Text us</a>
         <a class="btn btn--ghost" href="#lead-form">{site.cta.secondaryLabel}</a>
       </div>
     </div>

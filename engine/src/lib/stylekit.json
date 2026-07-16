@@ -15,144 +15,913 @@
     "contractormarketingpros.net, launchadvisor.co/guides/warm-vs-cool-brand-colors-lawn-care-landscaping,",
     "cubecreative.design/blog/pest-control-marketing/color-psychology-exterminators",
     "",
+    "THREE INDEPENDENT AXES, each seeded separately off the site's own domain:",
+    "  palettes[] = COLOUR      (what hue family the trade owns)",
+    "  themes[]   = TREATMENT   (corners, depth, buttons — see the theme blocks in global.css)",
+    "  layouts[]  = STRUCTURE   (how a section is ARRANGED — see the [data-layout] blocks in global.css)",
+    "Multiplying them is the point: 4 palettes x 3 themes x 3 layouts = 36 distinct looks for one",
+    "trade, all still on-convention. Before the layout axis existed every site was the same centred",
+    "780px column and the themes only ever repainted it, so sites in a trade read as recolours of",
+    "each other. Structure is what actually makes two sites look like different studios built them.",
+    "",
+    "  stack — one narrow centred column. The original look; still right for text-only sites.",
+    "  split — the section's figure sits BESIDE its prose, alternating left/right down the page.",
+    "  rail  — heading + eyebrow pinned in a sticky side rail, prose runs in a wide column.",
+    "Layouts are pure CSS over one fixed markup shape: they move NO words, so the scorer, the fact",
+    "ledger and the near-duplicate oracle are all unaffected by which one a site draws.",
+    "",
+    "CONTRAST IS DERIVED, NOT PICKED. Palettes here are free to be vivid: stylekit.ts computes",
+    "--accent-ink (text drawn ON an accent fill) and --accent-text (accent used AS text) from each",
+    "palette at render time. Do NOT dim an accent to make a button legible — that is what the",
+    "derived tokens are for, and dimming is how this registry once shipped white-on-#f5b62c at",
+    "1.81:1. Add the colour the trade actually wants; the tokens will keep it readable.",
+    "",
     "match = case-insensitive regex tested against '<niche.category> <niche.noun> <niche.plural>'.",
     "First match wins, so specific trades must precede broad ones. Palettes list only the 4 brand",
     "colours; 'neutrals' fills the rest unless a palette overrides a key."
   ],
   "neutrals": {
-    "ink": "#16202b", "muted": "#5b6a78", "line": "#e2e8f0", "bg": "#ffffff", "bgSoft": "#f4f8fa"
+    "ink": "#16202b",
+    "muted": "#5b6a78",
+    "line": "#e2e8f0",
+    "bg": "#ffffff",
+    "bgSoft": "#f4f8fa"
   },
   "trades": [
     {
       "match": "garage|overhead door",
       "type": "technical",
+      "icon": "door",
       "motif": "garage-door",
       "why": "mechanical trade: industrial slate + a signal accent; door motif is literal",
-      "themes": ["signature", "bold"],
+      "themes": [
+        "signature",
+        "bold",
+        "spec"
+      ],
+      "layouts": [
+        "stack",
+        "split"
+      ],
+      "textures": [
+        "grain",
+        "dots"
+      ],
+      "heroes": [
+        "split",
+        "panel"
+      ],
+      "atmospheres": [
+        "grid",
+        "weave"
+      ],
+      "imagery": [
+        "natural",
+        "duotone"
+      ],
+      "grids": [
+        "even",
+        "bento"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#2b3a4a", "primaryDark": "#1d2833", "accent": "#d84f2f", "accentDark": "#b23f22", "bgSoft": "#f5f7f9" },
-        { "primary": "#2f3742", "primaryDark": "#1b2029", "accent": "#e8912f", "accentDark": "#bd6d14", "bgSoft": "#f5f6f8" }
+        {
+          "primary": "#2b3a4a",
+          "primaryDark": "#1d2833",
+          "accent": "#d84f2f",
+          "accentDark": "#b23f22",
+          "bgSoft": "#f5f7f9"
+        },
+        {
+          "primary": "#2f3742",
+          "primaryDark": "#1b2029",
+          "accent": "#e8912f",
+          "accentDark": "#bd6d14",
+          "bgSoft": "#f5f6f8"
+        },
+        {
+          "primary": "#37414c",
+          "primaryDark": "#232b34",
+          "accent": "#c9432c",
+          "accentDark": "#a2331f",
+          "bgSoft": "#f5f7f8"
+        },
+        {
+          "primary": "#24303d",
+          "primaryDark": "#161e27",
+          "accent": "#f2a11d",
+          "accentDark": "#c47c05",
+          "bgSoft": "#f4f6f8"
+        }
       ]
     },
     {
       "match": "plumb|drain|sewer|pipe|water heater|leak",
       "type": "editorial",
+      "icon": "wrench",
       "why": "water reads blue — but generic plumber-blue is the most overused look in the trade, so these are deliberately deeper/warmer blues with a warm counter-accent",
-      "themes": ["signature", "classic", "minimal"],
+      "themes": [
+        "signature",
+        "classic",
+        "minimal"
+      ],
+      "layouts": [
+        "stack",
+        "rail",
+        "split"
+      ],
+      "textures": [
+        "grain",
+        "weave",
+        "none"
+      ],
+      "heroes": [
+        "split",
+        "editorial",
+        "centered"
+      ],
+      "atmospheres": [
+        "weave",
+        "bloom"
+      ],
+      "imagery": [
+        "natural",
+        "duotone"
+      ],
+      "grids": [
+        "even",
+        "bento"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#0b4f6c", "primaryDark": "#083b52", "accent": "#e07a3f", "accentDark": "#c2632a" },
-        { "primary": "#25455e", "primaryDark": "#16303f", "accent": "#c9762f", "accentDark": "#a55c1f" },
-        { "primary": "#123a4d", "primaryDark": "#0b2733", "accent": "#d99a3f", "accentDark": "#b57a24" }
+        {
+          "primary": "#0b4f6c",
+          "primaryDark": "#083b52",
+          "accent": "#e07a3f",
+          "accentDark": "#c2632a"
+        },
+        {
+          "primary": "#25455e",
+          "primaryDark": "#16303f",
+          "accent": "#c9762f",
+          "accentDark": "#a55c1f"
+        },
+        {
+          "primary": "#123a4d",
+          "primaryDark": "#0b2733",
+          "accent": "#d99a3f",
+          "accentDark": "#b57a24"
+        },
+        {
+          "primary": "#1c4a5a",
+          "primaryDark": "#123340",
+          "accent": "#dd6b45",
+          "accentDark": "#b84f2d"
+        },
+        {
+          "primary": "#17405c",
+          "primaryDark": "#0e2b3e",
+          "accent": "#c96f43",
+          "accentDark": "#a5542e"
+        }
       ]
     },
     {
       "match": "hvac|heating|cooling|air condition|furnace|ac repair",
       "type": "editorial",
+      "icon": "snow",
       "why": "HVAC convention splits red (heat) / blue (cool) — cool base with a warm ember accent carries both",
-      "themes": ["signature", "bold"],
+      "themes": [
+        "signature",
+        "bold",
+        "spec"
+      ],
+      "layouts": [
+        "stack",
+        "split"
+      ],
+      "textures": [
+        "grain",
+        "weave"
+      ],
+      "heroes": [
+        "split",
+        "centered"
+      ],
+      "atmospheres": [
+        "weave",
+        "bloom",
+        "mesh"
+      ],
+      "imagery": [
+        "natural",
+        "duotone"
+      ],
+      "grids": [
+        "even",
+        "bento"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#12496b", "primaryDark": "#0c3450", "accent": "#e2603c", "accentDark": "#bd4726" },
-        { "primary": "#0f4a54", "primaryDark": "#093239", "accent": "#d94f3d", "accentDark": "#b33a2a" }
+        {
+          "primary": "#12496b",
+          "primaryDark": "#0c3450",
+          "accent": "#e2603c",
+          "accentDark": "#bd4726"
+        },
+        {
+          "primary": "#0f4a54",
+          "primaryDark": "#093239",
+          "accent": "#d94f3d",
+          "accentDark": "#b33a2a"
+        },
+        {
+          "primary": "#1a3f5c",
+          "primaryDark": "#102941",
+          "accent": "#e8743a",
+          "accentDark": "#c05625"
+        },
+        {
+          "primary": "#13525e",
+          "primaryDark": "#0b3841",
+          "accent": "#cf5030",
+          "accentDark": "#a83e24"
+        }
       ]
     },
     {
       "match": "lawn|landscap|tree|garden|yard|mow|irrigation|sod|snow plow",
       "type": "modern",
+      "icon": "leaf",
       "why": "green is the standard of the 'green industry' — healthy grass / nature; warm accent keeps it from going flat",
-      "themes": ["minimal", "playful", "signature"],
+      "themes": [
+        "minimal",
+        "playful",
+        "signature",
+        "chalk"
+      ],
+      "layouts": [
+        "split",
+        "stack",
+        "rail"
+      ],
+      "textures": [
+        "grain",
+        "none"
+      ],
+      "heroes": [
+        "centered",
+        "panel",
+        "split"
+      ],
+      "atmospheres": [
+        "bloom",
+        "mesh"
+      ],
+      "imagery": [
+        "natural"
+      ],
+      "grids": [
+        "even",
+        "bento"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#1f5135", "primaryDark": "#143523", "accent": "#e0a13f", "accentDark": "#bd7f22", "bgSoft": "#f4f7f4" },
-        { "primary": "#4a5d32", "primaryDark": "#31401f", "accent": "#d1743c", "accentDark": "#ab5526", "bgSoft": "#f6f7f3" },
-        { "primary": "#116343", "primaryDark": "#0a4530", "accent": "#d9a441", "accentDark": "#b3801f", "bgSoft": "#f3f8f5" }
+        {
+          "primary": "#1f5135",
+          "primaryDark": "#143523",
+          "accent": "#e0a13f",
+          "accentDark": "#bd7f22",
+          "bgSoft": "#f4f7f4"
+        },
+        {
+          "primary": "#4a5d32",
+          "primaryDark": "#31401f",
+          "accent": "#d1743c",
+          "accentDark": "#ab5526",
+          "bgSoft": "#f6f7f3"
+        },
+        {
+          "primary": "#116343",
+          "primaryDark": "#0a4530",
+          "accent": "#d9a441",
+          "accentDark": "#b3801f",
+          "bgSoft": "#f3f8f5"
+        },
+        {
+          "primary": "#2d5a3d",
+          "primaryDark": "#1c3b28",
+          "accent": "#c98a2e",
+          "accentDark": "#a86a24",
+          "bgSoft": "#f4f7f4"
+        }
       ]
     },
     {
       "match": "pest|exterminat|termite|rodent|wildlife|mosquito",
       "type": "modern",
+      "icon": "bug",
       "why": "emerald/leaf green signals pet- and child-safe treatment; blue-green also reads clinical/professional",
-      "themes": ["minimal", "signature"],
+      "themes": [
+        "minimal",
+        "signature"
+      ],
+      "layouts": [
+        "stack",
+        "split"
+      ],
+      "textures": [
+        "grain",
+        "dots"
+      ],
+      "heroes": [
+        "split",
+        "centered"
+      ],
+      "atmospheres": [
+        "bloom",
+        "grid"
+      ],
+      "imagery": [
+        "natural"
+      ],
+      "grids": [
+        "even"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#146b4a", "primaryDark": "#0c4a33", "accent": "#e09a3c", "accentDark": "#b87422", "bgSoft": "#f3f8f5" },
-        { "primary": "#12525c", "primaryDark": "#0a373e", "accent": "#dd7a3a", "accentDark": "#b45a22", "bgSoft": "#f3f7f8" }
+        {
+          "primary": "#146b4a",
+          "primaryDark": "#0c4a33",
+          "accent": "#e09a3c",
+          "accentDark": "#b87422",
+          "bgSoft": "#f3f8f5"
+        },
+        {
+          "primary": "#12525c",
+          "primaryDark": "#0a373e",
+          "accent": "#dd7a3a",
+          "accentDark": "#b45a22",
+          "bgSoft": "#f3f7f8"
+        },
+        {
+          "primary": "#1a5f52",
+          "primaryDark": "#0f4038",
+          "accent": "#d68b2c",
+          "accentDark": "#a96420",
+          "bgSoft": "#f3f8f7"
+        },
+        {
+          "primary": "#25603a",
+          "primaryDark": "#164026",
+          "accent": "#e08a35",
+          "accentDark": "#b06a26",
+          "bgSoft": "#f4f8f5"
+        }
       ]
     },
     {
       "match": "electric|wiring|panel|generator|lighting",
       "type": "technical",
+      "icon": "bolt",
       "why": "red is the electrical trade colour and black + a bright accent reads premium; amber carries 'live current' without the caution-tape cliche",
-      "themes": ["bold", "luxury", "signature"],
+      "themes": [
+        "bold",
+        "luxury",
+        "signature",
+        "spec"
+      ],
+      "layouts": [
+        "split",
+        "stack"
+      ],
+      "textures": [
+        "dots",
+        "grain",
+        "hatch"
+      ],
+      "heroes": [
+        "editorial",
+        "split",
+        "panel"
+      ],
+      "atmospheres": [
+        "grid",
+        "mesh"
+      ],
+      "imagery": [
+        "duotone",
+        "natural"
+      ],
+      "grids": [
+        "even",
+        "bento"
+      ],
+      "motions": [
+        "none",
+        "reveal"
+      ],
       "palettes": [
-        { "primary": "#22262b", "primaryDark": "#14171a", "accent": "#f0a91f", "accentDark": "#c9860c", "bgSoft": "#f5f6f7" },
-        { "primary": "#1c2b3a", "primaryDark": "#111c26", "accent": "#f5b62c", "accentDark": "#cc8f12", "bgSoft": "#f4f6f8" }
+        {
+          "primary": "#22262b",
+          "primaryDark": "#14171a",
+          "accent": "#f0a91f",
+          "accentDark": "#c9860c",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#1c2b3a",
+          "primaryDark": "#111c26",
+          "accent": "#f5b62c",
+          "accentDark": "#cc8f12",
+          "bgSoft": "#f4f6f8"
+        },
+        {
+          "primary": "#2a2118",
+          "primaryDark": "#18120c",
+          "accent": "#e2701a",
+          "accentDark": "#b3560f",
+          "bgSoft": "#f7f6f4"
+        },
+        {
+          "primary": "#1f2430",
+          "primaryDark": "#12151d",
+          "accent": "#d8542a",
+          "accentDark": "#a8451f",
+          "bgSoft": "#f5f6f8"
+        }
       ]
     },
     {
       "match": "roof|gutter|siding|chimney",
       "type": "technical",
+      "icon": "roof",
       "why": "durability trade: shingle slate/charcoal with a brick-red or orange accent",
-      "themes": ["bold", "classic"],
+      "themes": [
+        "bold",
+        "classic",
+        "spec"
+      ],
+      "layouts": [
+        "stack",
+        "split"
+      ],
+      "textures": [
+        "grain",
+        "hatch"
+      ],
+      "heroes": [
+        "panel",
+        "split"
+      ],
+      "atmospheres": [
+        "grid",
+        "weave"
+      ],
+      "imagery": [
+        "duotone",
+        "natural"
+      ],
+      "grids": [
+        "bento",
+        "even"
+      ],
+      "motions": [
+        "none",
+        "reveal"
+      ],
       "palettes": [
-        { "primary": "#39434d", "primaryDark": "#242c34", "accent": "#c1452f", "accentDark": "#9c3421", "bgSoft": "#f5f6f7" },
-        { "primary": "#2e3640", "primaryDark": "#1c222a", "accent": "#e0742c", "accentDark": "#b8551a", "bgSoft": "#f5f6f8" }
+        {
+          "primary": "#39434d",
+          "primaryDark": "#242c34",
+          "accent": "#c1452f",
+          "accentDark": "#9c3421",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#2e3640",
+          "primaryDark": "#1c222a",
+          "accent": "#e0742c",
+          "accentDark": "#b8551a",
+          "bgSoft": "#f5f6f8"
+        },
+        {
+          "primary": "#42392f",
+          "primaryDark": "#2a241d",
+          "accent": "#cc5426",
+          "accentDark": "#a3421f",
+          "bgSoft": "#f7f6f4"
+        },
+        {
+          "primary": "#333d47",
+          "primaryDark": "#1f262d",
+          "accent": "#d2602e",
+          "accentDark": "#a84a25",
+          "bgSoft": "#f5f6f8"
+        }
       ]
     },
     {
       "match": "window|glass|door install|screen",
       "type": "modern",
+      "icon": "window",
       "why": "clean/architectural: daylight blues with a warm sand accent",
-      "themes": ["minimal", "classic"],
+      "themes": [
+        "minimal",
+        "classic",
+        "chalk"
+      ],
+      "layouts": [
+        "rail",
+        "split",
+        "stack"
+      ],
+      "textures": [
+        "none",
+        "grain"
+      ],
+      "heroes": [
+        "centered",
+        "editorial"
+      ],
+      "atmospheres": [
+        "bloom",
+        "none"
+      ],
+      "imagery": [
+        "natural"
+      ],
+      "grids": [
+        "even",
+        "bento"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#223b6b", "primaryDark": "#16274a", "accent": "#f0a53f", "accentDark": "#cf861f", "line": "#e5e9f0", "bgSoft": "#f4f6fb" },
-        { "primary": "#2b4a63", "primaryDark": "#1a3040", "accent": "#d9a05b", "accentDark": "#b47c33", "bgSoft": "#f5f7f9" }
+        {
+          "primary": "#223b6b",
+          "primaryDark": "#16274a",
+          "accent": "#f0a53f",
+          "accentDark": "#cf861f",
+          "line": "#e5e9f0",
+          "bgSoft": "#f4f6fb"
+        },
+        {
+          "primary": "#2b4a63",
+          "primaryDark": "#1a3040",
+          "accent": "#d9a05b",
+          "accentDark": "#b47c33",
+          "bgSoft": "#f5f7f9"
+        },
+        {
+          "primary": "#1d3a52",
+          "primaryDark": "#122636",
+          "accent": "#e0913a",
+          "accentDark": "#b06d26",
+          "bgSoft": "#f4f7fa"
+        },
+        {
+          "primary": "#2f4258",
+          "primaryDark": "#1d2b3a",
+          "accent": "#cf8f4a",
+          "accentDark": "#a9722c",
+          "bgSoft": "#f5f7fa"
+        }
       ]
     },
     {
       "match": "pool|spa|hot tub",
       "type": "modern",
+      "icon": "pool",
       "why": "water-leisure reads aqua/cyan; sand or coral accent keeps it resort-like, not clinical",
-      "themes": ["minimal", "playful"],
+      "themes": [
+        "minimal",
+        "playful",
+        "chalk"
+      ],
+      "layouts": [
+        "split",
+        "rail",
+        "stack"
+      ],
+      "textures": [
+        "weave",
+        "grain",
+        "dots"
+      ],
+      "heroes": [
+        "panel",
+        "centered"
+      ],
+      "atmospheres": [
+        "bloom",
+        "mesh"
+      ],
+      "imagery": [
+        "natural"
+      ],
+      "grids": [
+        "bento",
+        "even"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#0e8a9e", "primaryDark": "#095e6c", "accent": "#e0a355", "accentDark": "#b87f2c", "bgSoft": "#f2f9fa" },
-        { "primary": "#0b6e8f", "primaryDark": "#074a60", "accent": "#f2734f", "accentDark": "#c8512d", "bgSoft": "#f2f8fa" }
+        {
+          "primary": "#0d8295",
+          "primaryDark": "#095e6c",
+          "accent": "#e0a355",
+          "accentDark": "#b87f2c",
+          "bgSoft": "#f2f9fa"
+        },
+        {
+          "primary": "#0b6e8f",
+          "primaryDark": "#074a60",
+          "accent": "#f2734f",
+          "accentDark": "#c8512d",
+          "bgSoft": "#f2f8fa"
+        },
+        {
+          "primary": "#10707d",
+          "primaryDark": "#094c55",
+          "accent": "#e88b45",
+          "accentDark": "#bf6a35",
+          "bgSoft": "#f2f9f9"
+        },
+        {
+          "primary": "#12657f",
+          "primaryDark": "#0a4455",
+          "accent": "#d99555",
+          "accentDark": "#b1743a",
+          "bgSoft": "#f2f8fa"
+        }
       ]
     },
     {
       "match": "clean|maid|janitor|carpet|pressure wash|window wash",
       "type": "modern",
+      "icon": "spray",
       "why": "cleanliness reads fresh blue/teal; a bright accent keeps it friendly rather than clinical",
-      "themes": ["playful", "minimal"],
+      "themes": [
+        "playful",
+        "minimal",
+        "chalk"
+      ],
+      "layouts": [
+        "stack",
+        "split"
+      ],
+      "textures": [
+        "none",
+        "grain"
+      ],
+      "heroes": [
+        "centered",
+        "split"
+      ],
+      "atmospheres": [
+        "bloom",
+        "none"
+      ],
+      "imagery": [
+        "natural"
+      ],
+      "grids": [
+        "even"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#0e7490", "primaryDark": "#0c5866", "accent": "#fb7185", "accentDark": "#e11d48", "bgSoft": "#f1f8fa" },
-        { "primary": "#0284c7", "primaryDark": "#075985", "accent": "#f59e0b", "accentDark": "#c2740a", "bgSoft": "#f0f7fd" }
+        {
+          "primary": "#0e7490",
+          "primaryDark": "#0c5866",
+          "accent": "#fb7185",
+          "accentDark": "#e11d48",
+          "bgSoft": "#f1f8fa"
+        },
+        {
+          "primary": "#027cbb",
+          "primaryDark": "#075985",
+          "accent": "#f59e0b",
+          "accentDark": "#c2740a",
+          "bgSoft": "#f0f7fd"
+        },
+        {
+          "primary": "#1a7f8c",
+          "primaryDark": "#0f5760",
+          "accent": "#ef6a80",
+          "accentDark": "#c04a63",
+          "bgSoft": "#f1f8f9"
+        },
+        {
+          "primary": "#12688a",
+          "primaryDark": "#0a475e",
+          "accent": "#f2854a",
+          "accentDark": "#b8552c",
+          "bgSoft": "#f1f7fb"
+        }
       ]
     },
     {
       "match": "remodel|kitchen|bath|cabinet|floor|paint|tile|concrete|mason|deck|fence|counter",
       "type": "modern",
+      "icon": "hammer",
       "why": "craft/high-ticket work: warm neutral base with brass or copper — reads considered, not commodity",
-      "themes": ["luxury", "classic", "minimal"],
+      "themes": [
+        "luxury",
+        "classic",
+        "minimal",
+        "chalk"
+      ],
+      "layouts": [
+        "rail",
+        "split",
+        "stack"
+      ],
+      "textures": [
+        "grain",
+        "hatch",
+        "weave"
+      ],
+      "heroes": [
+        "editorial",
+        "panel",
+        "centered"
+      ],
+      "atmospheres": [
+        "bloom",
+        "none",
+        "mesh"
+      ],
+      "imagery": [
+        "natural"
+      ],
+      "grids": [
+        "bento",
+        "even"
+      ],
+      "motions": [
+        "reveal",
+        "none"
+      ],
       "palettes": [
-        { "primary": "#2f3338", "primaryDark": "#1c1f22", "accent": "#c08a3e", "accentDark": "#9a6a24", "bgSoft": "#f6f5f3" },
-        { "primary": "#3a453f", "primaryDark": "#242c27", "accent": "#c2703c", "accentDark": "#9c5324", "bgSoft": "#f5f6f4" }
+        {
+          "primary": "#2f3338",
+          "primaryDark": "#1c1f22",
+          "accent": "#c08a3e",
+          "accentDark": "#9a6a24",
+          "bgSoft": "#f6f5f3"
+        },
+        {
+          "primary": "#3a453f",
+          "primaryDark": "#242c27",
+          "accent": "#c2703c",
+          "accentDark": "#9c5324",
+          "bgSoft": "#f5f6f4"
+        },
+        {
+          "primary": "#38322c",
+          "primaryDark": "#221e1a",
+          "accent": "#b98a45",
+          "accentDark": "#8f6329",
+          "bgSoft": "#f7f5f3"
+        },
+        {
+          "primary": "#333a42",
+          "primaryDark": "#1f242a",
+          "accent": "#cf7a3c",
+          "accentDark": "#a05f2c",
+          "bgSoft": "#f6f6f4"
+        }
       ]
     },
     {
       "match": "auto|car|mechanic|appliance|locksmith|tow|repair shop",
       "type": "technical",
+      "icon": "car",
       "why": "mechanical/urgent: slate or charcoal with a decisive red/amber accent",
-      "themes": ["bold", "signature"],
+      "themes": [
+        "bold",
+        "signature",
+        "spec"
+      ],
+      "layouts": [
+        "stack",
+        "split"
+      ],
+      "textures": [
+        "dots",
+        "grain"
+      ],
+      "heroes": [
+        "split",
+        "panel"
+      ],
+      "atmospheres": [
+        "grid",
+        "weave"
+      ],
+      "imagery": [
+        "duotone",
+        "natural"
+      ],
+      "grids": [
+        "even"
+      ],
+      "motions": [
+        "none",
+        "reveal"
+      ],
       "palettes": [
-        { "primary": "#2b3a4a", "primaryDark": "#1d2833", "accent": "#d84f2f", "accentDark": "#b23f22", "bgSoft": "#f5f7f9" },
-        { "primary": "#2a2f36", "primaryDark": "#181c21", "accent": "#eda32b", "accentDark": "#c07c10", "bgSoft": "#f5f6f7" }
+        {
+          "primary": "#2b3a4a",
+          "primaryDark": "#1d2833",
+          "accent": "#d84f2f",
+          "accentDark": "#b23f22",
+          "bgSoft": "#f5f7f9"
+        },
+        {
+          "primary": "#2a2f36",
+          "primaryDark": "#181c21",
+          "accent": "#eda32b",
+          "accentDark": "#c07c10",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#343a41",
+          "primaryDark": "#1f2429",
+          "accent": "#cf4527",
+          "accentDark": "#a83a24",
+          "bgSoft": "#f5f6f7"
+        },
+        {
+          "primary": "#26313d",
+          "primaryDark": "#161d25",
+          "accent": "#e08a14",
+          "accentDark": "#b06510",
+          "bgSoft": "#f5f6f8"
+        }
       ]
     }
   ],
   "default": {
     "type": "editorial",
+    "icon": "check",
     "why": "unenumerated trade — trustworthy editorial default",
-    "themes": ["signature"],
+    "themes": [
+      "signature"
+    ],
+    "layouts": [
+      "stack"
+    ],
+    "textures": [
+      "grain"
+    ],
+    "heroes": [
+      "split",
+      "centered"
+    ],
+    "atmospheres": [
+      "bloom",
+      "weave"
+    ],
+    "imagery": [
+      "natural"
+    ],
+    "grids": [
+      "even"
+    ],
+    "motions": [
+      "none"
+    ],
     "palettes": [
-      { "primary": "#0b4f6c", "primaryDark": "#083b52", "accent": "#e07a3f", "accentDark": "#c2632a" }
+      {
+        "primary": "#0b4f6c",
+        "primaryDark": "#083b52",
+        "accent": "#e07a3f",
+        "accentDark": "#c2632a"
+      }
     ]
   }
 }

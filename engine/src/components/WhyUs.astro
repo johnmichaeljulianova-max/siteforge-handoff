@@ -6,6 +6,17 @@
   Portable: every trade has USPs, so this lights up on every site with no per-site work.
 */
 import { site } from '../lib/site';
+
+/*
+  PLANE — passed in, never decided here. See the rhythm note in pages/index.astro.
+  This band sits at a DIFFERENT point in each template's sequence (after the recessed services
+  grid on the home page, after page-level prose on a slug page), so it needs the opposite tone in
+  each. A component that hardcodes its own tone cannot know what it is next to, which is exactly
+  how the home page ended up with four recessed bands in a row.
+*/
+export interface Props { tone?: 'page' | 'soft' }
+const { tone = 'page' } = Astro.props;
+
 const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
 const usps: string[] = ((site as any).usps ?? []).map(cite).filter(Boolean);
 
@@ -30,7 +41,7 @@ function pick(u: string): string {
 const items = usps.map((u) => ({ text: u, icon: pick(u) }));
 ---
 {items.length > 0 && (
-  <section class="section whyus">
+  <section class:list={['section', 'whyus', { 'section--soft': tone === 'soft' }]}>
     <div class="container">
       <p class="eyebrow">Why homeowners choose us</p>
       <div class="whyus__grid">

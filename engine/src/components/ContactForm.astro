@@ -45,17 +45,31 @@ import { business, services } from '../lib/site';
 </form>
 
 <style>
-  /* Raised glass panel with inset "pressed" inputs — matches the engine depth system. */
+  /* Raised glass panel with inset "pressed" inputs — matches the engine depth system.
+
+     SURFACES ARE TOKENS (--panel / --field-bg), never literal #fff.
+
+     Astro compiles these scoped rules with an attribute on every compound, e.g.
+     `.field[data-astro-cid-x] input[data-astro-cid-x]` — specificity (0,3,1). A global theme
+     override like `[data-theme="luxury"] .field input` is only (0,2,1), so IT LOSES and the theme
+     silently cannot repaint this component. That is not hypothetical: on the luxury theme the
+     input kept its near-white background while `color: var(--ink)` correctly flipped to light ink,
+     giving white-on-white — every character typed into the lead form was invisible.
+
+     Custom properties cascade by INHERITANCE, not by the specificity of the rule that consumes
+     them, so a theme setting --panel/--field-bg on <body> reaches in here regardless. Any surface
+     a theme must be able to repaint has to be a token, or scoping wins and the theme is mute. */
   .quote-form {
     position: relative; border: 0; border-radius: 20px; padding: 2rem;
-    background: linear-gradient(180deg, #fff, color-mix(in srgb, var(--primary) 4%, #fff));
-    box-shadow: var(--hl), inset 0 0 0 1px rgba(255,255,255,.7), var(--e4);
+    background: linear-gradient(180deg, var(--panel, #fff),
+      color-mix(in srgb, var(--primary) 4%, var(--panel, #fff)));
+    box-shadow: var(--hl), inset 0 0 0 1px var(--panel-edge, rgba(255,255,255,.7)), var(--e4);
   }
   .field { margin-bottom:1.1rem; }
   .field label { display:block; font-weight:600; margin-bottom:.4rem; font-size:.9rem; color: var(--ink); }
   .field input, .field select, .field textarea {
     width:100%; padding:.85rem .95rem; border:0; border-radius:12px; min-height:50px;
-    font:inherit; font-size:1rem; color:var(--ink); background:#fbfdfe;
+    font:inherit; font-size:1rem; color:var(--ink); background: var(--field-bg, #fbfdfe);
     box-shadow: inset 0 2px 5px color-mix(in srgb, var(--shadow) 9%, transparent), inset 0 0 0 1.5px var(--line);
     transition: box-shadow .15s ease;
   }

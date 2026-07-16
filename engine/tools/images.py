@@ -303,6 +303,128 @@ def water_hardness_chart(facts, spec=None):
     return "\n".join(s)
 
 
+def pool_barrier_diagram(facts, spec=None):
+    """
+    The pool analog of the water-hardness chart: the ONE thing that decides whether a pool is
+    legal, DRAWN TO SCALE. Arizona sets the barrier in statute (ARS 36-1681), and every dimension
+    on this diagram is a cited fact from the ledger:
+
+        F-POOL-01  barrier at least 5 ft high, measured from the outside
+        F-POOL-02  no opening a 4-inch sphere can pass through
+        F-POOL-03  self-latching gate, latch at least 54 in above the ground
+        F-POOL-05  barrier at least 20 in back from the water's edge
+
+    Nothing here is decorative invention: it is the law at 1:1 proportion, which is exactly the
+    kind of imagery this factory is allowed to make. A homeowner comparing builders can measure
+    their own fence against it. Fails closed if the statute facts are absent.
+    """
+    def val(fid):
+        f = next((x for x in facts if x["id"] == fid), None)
+        try:
+            return int(f["value"]) if f else None
+        except (TypeError, ValueError):
+            return None
+
+    ft, gap, latch, setback = val("F-POOL-01"), val("F-POOL-02"), val("F-POOL-03"), val("F-POOL-05")
+    if not ft or not latch:
+        return None                       # the two load-bearing dimensions — no fake diagram
+
+    P = _palette(spec)
+    W, H = 780, 432
+    GROUND, TOP = 344, 144
+    inches = ft * 12                                   # 5 ft -> 60 in
+    ppi = (GROUND - TOP) / inches                      # px per inch, so the drawing is TO SCALE
+    FX0, FX1 = 150, 560                                # fence span
+    latch_y = GROUND - latch * ppi
+    water_x = FX1 + (setback * ppi if setback else 60)
+
+    s = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
+         f'role="img" aria-label="A scale diagram of the pool barrier Arizona requires: at least '
+         f'{ft} feet high, no opening wider than {gap} inches, and a gate latch at least {latch} '
+         f'inches above the ground">',
+         _defs(P),
+         f'<rect width="{W}" height="{H}" fill="{P["bg"]}"/>']
+    subtitle = ('Drawn to scale. Every dimension is set by '
+                f'<tspan font-family="{F_BODY}" font-weight="700" fill="{P["hot"]}">Arizona statute</tspan>'
+                ', not by us.')
+    s += _header(P, "What the law requires of a pool barrier", subtitle, W)
+
+    # ---- water (the thing being fenced off), set back behind the barrier
+    s.append(f'<rect x="{water_x}" y="{GROUND}" width="{W - 28 - water_x}" height="56" rx="4" fill="url(#gp)" opacity="0.85"/>')
+    s.append(f'<path d="M{water_x} {GROUND+12} q 16 -6 32 0 t 32 0 t 32 0 t 32 0" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="2"/>')
+    s.append(f'<text x="{water_x + 8}" y="{GROUND + 76}" font-family="{F_BODY}" font-size="12" fill="{P["muted"]}">pool</text>')
+
+    # ---- ground
+    s.append(f'<line x1="28" y1="{GROUND}" x2="{W-28}" y2="{GROUND}" stroke="{P["ink"]}" stroke-width="2"/>')
+
+    # ---- the barrier: pickets spaced so the GAP is exactly the cited 4 inches
+    gap_px = (gap or 4) * ppi
+    picket_w = 16
+    pitch = picket_w + gap_px
+    x = FX0
+    while x + picket_w <= FX1:
+        s.append(f'<rect x="{x:.1f}" y="{TOP}" width="{picket_w}" height="{GROUND-TOP}" rx="2" fill="url(#gp)"/>')
+        x += pitch
+    # Rails sit clear of the latch. 54 in is only 6 in below a 60 in fence, so the latch lands
+    # near the top — a rail at the conventional TOP+26 would run straight through it.
+    for ry in (TOP + 58, GROUND - 46):                # top and bottom rails
+        s.append(f'<rect x="{FX0-6}" y="{ry}" width="{FX1-FX0+12}" height="9" rx="2" fill="{P["barDark"]}"/>')
+
+    # ---- gate + its latch, at the cited height
+    s.append(f'<rect x="{FX1-118}" y="{TOP-6}" width="118" height="{GROUND-TOP+6}" rx="3" fill="{P["hot"]}" opacity="0.10"/>')
+    s.append(f'<rect x="{FX1-118}" y="{TOP-6}" width="118" height="{GROUND-TOP+6}" rx="3" fill="none" stroke="{P["hot"]}" stroke-dasharray="4 3"/>')
+    s.append(f'<circle cx="{FX1-118}" cy="{latch_y}" r="7" fill="url(#ga)" filter="url(#sh)"/>')
+    s.append(f'<text x="{FX1-59}" y="{TOP-14}" text-anchor="middle" font-family="{F_BODY}" font-size="12" '
+             f'font-weight="700" fill="{P["ink"]}">self-latching gate</text>')
+
+    def dim_v(x, y1, y2, label, colour):
+        """A vertical dimension line with end ticks and a mono label."""
+        return [f'<line x1="{x}" y1="{y1}" x2="{x}" y2="{y2}" stroke="{colour}" stroke-width="1.5"/>',
+                f'<line x1="{x-5}" y1="{y1}" x2="{x+5}" y2="{y1}" stroke="{colour}" stroke-width="1.5"/>',
+                f'<line x1="{x-5}" y1="{y2}" x2="{x+5}" y2="{y2}" stroke="{colour}" stroke-width="1.5"/>',
+                f'<text x="{x-10}" y="{(y1+y2)/2+4}" text-anchor="end" font-family="{F_MONO}" '
+                f'font-size="14" font-weight="700" fill="{colour}">{label}</text>']
+
+    # 5 FT overall height — measured from the OUTSIDE, which is what the statute says
+    s += dim_v(112, TOP, GROUND, f"{ft} FT", P["ink"])
+    s.append(f'<text x="102" y="{TOP-12}" text-anchor="end" font-family="{F_BODY}" font-size="11.5" '
+             f'fill="{P["muted"]}">minimum height,</text>')
+    s.append(f'<text x="102" y="{TOP+2}" text-anchor="end" font-family="{F_BODY}" font-size="11.5" '
+             f'fill="{P["muted"]}">measured outside</text>')
+
+    # 54 IN latch height
+    s += dim_v(632, latch_y, GROUND, f"{latch} IN", P["hotDark"])
+    s.append(f'<text x="642" y="{(latch_y+GROUND)/2-4}" font-family="{F_BODY}" font-size="11.5" fill="{P["muted"]}">latch</text>')
+    s.append(f'<text x="642" y="{(latch_y+GROUND)/2+10}" font-family="{F_BODY}" font-size="11.5" fill="{P["muted"]}">height</text>')
+    s.append(f'<line x1="{FX1-118}" y1="{latch_y}" x2="632" y2="{latch_y}" stroke="{P["hotDark"]}" stroke-width="1" stroke-dasharray="3 3"/>')
+
+    # 4 IN gap — the widest opening allowed, called out between two real pickets
+    if gap:
+        gx = FX0 + picket_w
+        s.append(f'<line x1="{gx}" y1="{TOP-30}" x2="{gx}" y2="{TOP+20}" stroke="{P["hotDark"]}" stroke-width="1" stroke-dasharray="3 3"/>')
+        s.append(f'<line x1="{gx+gap_px:.1f}" y1="{TOP-30}" x2="{gx+gap_px:.1f}" y2="{TOP+20}" stroke="{P["hotDark"]}" stroke-width="1" stroke-dasharray="3 3"/>')
+        s.append(f'<line x1="{gx}" y1="{TOP-24}" x2="{gx+gap_px:.1f}" y2="{TOP-24}" stroke="{P["hotDark"]}" stroke-width="1.5"/>')
+        s.append(f'<text x="{gx+gap_px+10:.1f}" y="{TOP-20}" font-family="{F_MONO}" font-size="13" '
+                 f'font-weight="700" fill="{P["hotDark"]}">{gap} IN</text>')
+        s.append(f'<text x="{gx+gap_px+10:.1f}" y="{TOP-34}" font-family="{F_BODY}" font-size="11.5" '
+                 f'fill="{P["muted"]}">widest gap allowed</text>')
+
+    # 20 IN setback from the water's edge
+    if setback:
+        sy = GROUND + 26
+        s.append(f'<line x1="{FX1}" y1="{GROUND}" x2="{FX1}" y2="{sy+6}" stroke="{P["muted"]}" stroke-width="1" stroke-dasharray="3 3"/>')
+        s.append(f'<line x1="{water_x}" y1="{GROUND}" x2="{water_x}" y2="{sy+6}" stroke="{P["muted"]}" stroke-width="1" stroke-dasharray="3 3"/>')
+        s.append(f'<line x1="{FX1}" y1="{sy}" x2="{water_x}" y2="{sy}" stroke="{P["muted"]}" stroke-width="1.5"/>')
+        s.append(f'<text x="{(FX1+water_x)/2}" y="{sy+18}" text-anchor="middle" font-family="{F_MONO}" '
+                 f'font-size="12" font-weight="700" fill="{P["muted"]}">{setback} IN</text>')
+        s.append(f'<text x="{(FX1+water_x)/2}" y="{sy-8}" text-anchor="middle" font-family="{F_BODY}" '
+                 f'font-size="11" fill="{P["muted"]}">setback</text>')
+
+    s.append(_source(P, W, H, "Source: Arizona Revised Statutes 36-1681 (pool enclosures; requirements)."))
+    s.append("</svg>")
+    return "\n".join(s)
+
+
 def main():
     facts, spec = load_ledger()
     os.makedirs(OUT, exist_ok=True)
@@ -312,7 +434,8 @@ def main():
     # (Census), with no chart ever forced onto a trade whose ledger cannot back it.
     for name, svg in (("housing-age.svg", housing_age_chart(spec, facts)),
                       ("cooling-load.svg", cooling_load_chart(facts, spec)),
-                      ("water-hardness.svg", water_hardness_chart(facts, spec))):
+                      ("water-hardness.svg", water_hardness_chart(facts, spec)),
+                      ("pool-barrier.svg", pool_barrier_diagram(facts, spec))):
         if not svg:
             print(f"  X {name}: not enough facts — FAIL CLOSED, no image rather than a made-up one")
             continue

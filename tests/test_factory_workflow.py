@@ -2,6 +2,7 @@ import copy
 import importlib.util
 import json
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -307,18 +308,71 @@ class StyleKitTests(unittest.TestCase):
         self.assertEqual(stylekit._hash("siteforge"), 2576269295)
 
     def test_resolution_matches_the_renderer(self):
-        # each verified identical to styleFor() in stylekit.ts
+        # each CAPTURED FROM styleFor() in stylekit.ts -- never hand-written. If the registry's
+        # palette/theme/layout pools change these move, and the correct fix is to re-capture from
+        # the renderer, not to guess a number that makes Python go green on its own.
         cases = [
-            ({"category": "Plumbing"}, "vegasplumbingco.com", "#123a4d", "minimal"),
-            ({"category": "Plumbing"}, "atlantapipeworks.com", "#0b4f6c", "minimal"),
-            ({"category": "HVAC"}, "vegashvacquotes.com", "#12496b", "bold"),
-            ({"category": "Lawn Care"}, "greenblademke.com", "#4a5d32", "minimal"),
-            ({"category": "Garage Door Repair"}, "rentongaragedoorco.com", "#2f3742", "bold"),
+            ({"category": "Plumbing"}, "vegasplumbingco.com", "#17405c", "minimal", "rail", "grain"),
+            ({"category": "Plumbing"}, "atlantapipeworks.com", "#1c4a5a", "minimal", "split", "weave"),
+            ({"category": "HVAC"}, "vegashvacquotes.com", "#1a3f5c", "bold", "split", "weave"),
+            ({"category": "Lawn Care"}, "greenblademke.com", "#2d5a3d", "minimal", "rail", "grain"),
+            # moved bold -> signature when `spec` joined the garage theme pool (2 -> 3 options,
+            # so hash % len lands elsewhere). RE-CAPTURED from styleFor(), not guessed.
+            ({"category": "Garage Door Repair"}, "rentongaragedoorco.com", "#24303d", "signature", "split", "grain"),
         ]
-        for niche, seed, primary, theme in cases:
+        for niche, seed, primary, theme, layout, texture in cases:
             got = stylekit.style_for(niche, seed)
             self.assertEqual(got["palette"]["primary"], primary, niche)
             self.assertEqual(got["theme"], theme, niche)
+            self.assertEqual(got["layout"], layout, niche)
+            self.assertEqual(got["texture"], texture, niche)
+
+    def test_the_four_axes_are_seeded_independently(self):
+        """Colour, treatment, structure and material must not move together.
+
+        Seeded off one number, palette N would always arrive with theme N, layout N and texture N,
+        so a trade could only ever produce as many looks as it has palettes -- the axes would
+        multiply to nothing. This asserts the pairings actually vary across domains.
+        """
+        combos = set()
+        for w in ("ace", "apex", "blue", "city", "swift", "pro", "elite", "metro", "summit",
+                  "rapid", "titan", "vista", "delta", "onyx", "north", "prime", "royal", "ridge"):
+            s = stylekit.style_for({"category": "Plumbing"}, f"{w}plumbing.com")
+            combos.add((s["palette"]["primary"], s["theme"], s["layout"], s["texture"]))
+        # plumbing carries 5 palettes x 3 themes x 3 layouts x 3 textures; if the axes were
+        # correlated we would see at most 5 distinct combinations however many domains we tried.
+        self.assertGreater(len(combos), 5,
+                           f"only {len(combos)} combos across 18 domains -- the axes look correlated")
+
+    def test_every_site_resolves_a_real_layout_and_texture(self):
+        """Guards against naming a variant in the registry that has no CSS behind it.
+
+        A layout or texture with no matching [data-*] block fails SILENTLY -- the attribute renders,
+        nothing styles it, and the site just quietly looks like the default.
+        """
+        reg = stylekit.load_registry()
+        layouts = {"stack", "split", "rail"}
+        textures = {"none", "grain", "weave", "dots", "hatch"}
+        for t in reg["trades"] + [reg["default"]]:
+            self.assertTrue(t.get("layouts"), f"{t.get('match')} declares no layouts")
+            self.assertTrue(t.get("textures"), f"{t.get('match')} declares no textures")
+            for l in t["layouts"]:
+                self.assertIn(l, layouts, f"{t.get('match')} names a layout with no CSS behind it")
+            for x in t["textures"]:
+                self.assertIn(x, textures, f"{t.get('match')} names a texture with no CSS behind it")
+        for cat in ("Plumbing", "Pool Construction", "Alpaca Grooming"):
+            got = stylekit.style_for({"category": cat}, "x.com")
+            self.assertIn(got["layout"], layouts, cat)
+            self.assertIn(got["texture"], textures, cat)
+
+    def test_texture_variants_all_exist_in_the_stylesheet(self):
+        """Every texture the registry can hand out must have a [data-texture="..."] rule."""
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        css = open(os.path.join(root, "engine", "src", "styles", "global.css"), encoding="utf-8").read()
+        reg = stylekit.load_registry()
+        named = {x for t in reg["trades"] + [reg["default"]] for x in t.get("textures", [])}
+        for x in named:
+            self.assertIn(f'[data-texture="{x}"]', css, f'texture "{x}" is offered but has no CSS')
 
     def test_trade_colours_follow_the_researched_convention(self):
         """A plumber must never come out green, and a lawn crew must never come out blue."""
@@ -353,6 +407,21 @@ class StyleKitTests(unittest.TestCase):
             for p in t["palettes"]:
                 for k in ("primary", "primaryDark", "accent", "accentDark"):
                     self.assertRegex(p[k], r"^#[0-9a-f]{6}$")
+
+    def test_every_palette_meets_wcag_aa(self):
+        """Shells out to the real audit, which imports the real stylekit.ts.
+
+        This guards the conversion path. The registry once shipped 26/27 palettes failing AA --
+        white text on a light amber call button at 1.81:1 -- because contrast was a hex someone
+        eyeballed rather than something the build checked. Now it is checked.
+        """
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        audit = os.path.join(root, "engine", "tools", "contrast-audit.mjs")
+        self.assertTrue(os.path.exists(audit), "the contrast audit tool is missing")
+        r = subprocess.run(
+            ["node", "--experimental-strip-types", audit, "--quiet"],
+            cwd=os.path.join(root, "engine"), capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, f"contrast regression:\n{r.stdout}\n{r.stderr}")
 
 
 if __name__ == "__main__":

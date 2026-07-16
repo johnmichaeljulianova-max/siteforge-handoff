@@ -60,21 +60,41 @@ def trade_for(niche, reg=None):
 
 
 def style_for(niche, seed="", reg=None):
-    """Resolve {palette, theme, motif, type, why} for a site.
+    """Resolve {palette, theme, layout, texture, hero, atmos, motif, icon, type, why} for a site.
 
     `seed` should be the site's own domain: two sites in the same trade resolve to different but
     equally on-convention looks, so the factory never stamps out twins. Deterministic — the same
     site resolves the same way forever.
+
+    Colour, treatment, structure and material draw on FOUR INDEPENDENT seeds (bare, '#theme',
+    '#layout', '#texture'). Independence is the point: off one seed, palette 2 would always arrive
+    with theme 2 and layout 2, capping a trade at as many looks as it has palettes. Separate seeds
+    multiply them instead.
     """
     reg = reg or load_registry()
     t = trade_for(niche, reg)
     s = str(seed or f"{niche.get('category','')}{niche.get('noun','')}" or "siteforge")
     palette = dict(reg["neutrals"])
     palette.update(t["palettes"][_hash(s) % len(t["palettes"])])
+    layouts = t.get("layouts") or ["stack"]
+    textures = t.get("textures") or ["none"]
+    heroes = t.get("heroes") or ["split"]
+    atmospheres = t.get("atmospheres") or ["weave"]
+    imagery = t.get("imagery") or ["natural"]
+    grids = t.get("grids") or ["even"]
+    motions = t.get("motions") or ["none"]
     return {
         "palette": palette,
         "theme": t["themes"][_hash(s + "#theme") % len(t["themes"])],
+        "layout": layouts[_hash(s + "#layout") % len(layouts)],
+        "texture": textures[_hash(s + "#texture") % len(textures)],
+        "hero": heroes[_hash(s + "#hero") % len(heroes)],
+        "atmos": atmospheres[_hash(s + "#atmos") % len(atmospheres)],
+        "imagery": imagery[_hash(s + "#imagery") % len(imagery)],
+        "grid": grids[_hash(s + "#grid") % len(grids)],
+        "motion": motions[_hash(s + "#motion") % len(motions)],
         "motif": t.get("motif"),
+        "icon": t.get("icon", "check"),
         "type": t["type"],
         "why": t["why"],
     }
@@ -86,5 +106,6 @@ if __name__ == "__main__":
     r = style_for({"category": category, "noun": category}, seed)
     print(f"  trade   : {category}   seed: {seed or '(trade)'}")
     print(f"  why     : {r['why']}")
-    print(f"  type    : {r['type']}    theme: {r['theme']}    motif: {r['motif'] or '-'}")
+    print(f"  type    : {r['type']}    theme: {r['theme']}    layout: {r['layout']}"
+          f"    texture: {r['texture']}    motif: {r['motif'] or '-'}")
     print(f"  palette : primary {r['palette']['primary']}  accent {r['palette']['accent']}")

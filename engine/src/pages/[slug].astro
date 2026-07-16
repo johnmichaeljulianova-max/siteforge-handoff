@@ -5,6 +5,7 @@ import Blocks from '../components/Blocks.astro';
 import StatBlock from '../components/StatBlock.astro';
 import WhyUs from '../components/WhyUs.astro';
 import ContactForm from '../components/ContactForm.astro';
+import Icon from '../components/Icon.astro';
 import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
 import { faqSchema, serviceSchema, breadcrumbSchema } from '../lib/schema';
 
@@ -67,20 +68,37 @@ const hero = heroFor(page.slug);
 
   <Blocks blocks={page.blocks} self={page.slug} />
 
+  {/* Tones are the MIRROR of the home page's: here these two follow page-level prose, not the
+      recessed services grid, so each takes the opposite plane. */}
   {showTrust && (
     <>
-      <WhyUs />
-      <StatBlock />
+      <WhyUs tone="soft" />
+      <StatBlock tone="page" />
     </>
   )}
 
+  {/*
+    PLANE RHYTHM — see the full note in index.astro. A slug page's sequence:
+        hero      ink
+        Blocks    page      (prose stays on ONE plane)
+          └ FAQ   RECESSED
+          └ areas page
+        WhyUs     RECESSED
+        StatBlock page
+        form      RECESSED
+        links     page
+        CTA       ink       (raised)
+    WhyUs/StatBlock take the OPPOSITE tones to the home page because they sit at a different point
+    in this sequence — hence the tone prop rather than a hardcoded class.
+    Both trust bands and the form are conditional, so the sequence can shorten; adjacent recessed
+    bands then merge into one trough (global.css) rather than stacking as stripes.
+  */}
   {showForm && (
     <section id="lead-form" class="section section--soft">
       <div class="container form-band">
         <div class="form-band__intro">
-          <img src="/img/mascot-phone.webp" width="1417" height="1101"
-               alt="Friendly illustrated person with a headset, ready to help with a service request."
-               loading="lazy" decoding="async" />
+          {/* mascot-phone.webp removed — the same clipart shipped on every site of every trade,
+              which reads as a template, not a brand. See the note in index.astro. */}
           <h2>Request your free quote</h2>
           <p>
             {isReferralService
@@ -94,7 +112,8 @@ const hero = heroFor(page.slug);
   )}
 
   <!-- Auto-derived internal linking (services ↔ cities), varied anchors -->
-  <section class="section section--soft">
+  {/* PLANE: page level — between the recessed form and the raised ink CTA. */}
+  <section class="section">
     <div class="container">
       <div class="grid grid-2">
         <div>
@@ -102,7 +121,7 @@ const hero = heroFor(page.slug);
           <ul style="list-style:none;padding:0">
             {otherServices.map((s: any) => (
               <li style="margin-bottom:.5rem">
-                <a href={`/${s.slug}`}>{isCity ? `${s.name} in ${cityName}` : s.name}</a> — {s.short}
+                <a href={`/${s.slug}`}>{isCity ? `${s.name} in ${cityName}` : s.name}</a>{s.short ? ` — ${s.short}` : ''}
               </li>
             ))}
           </ul>
@@ -124,7 +143,7 @@ const hero = heroFor(page.slug);
       <h2>Get Your {niche.estimateLabel}</h2>
       <p class="lead">{site.ctaSubline}</p>
       <div class="btn-row" style="justify-content:center">
-        <a class="btn btn--call" href={business.phone.href}>📞 Call {business.phone.display}</a>
+        <a class="btn btn--call" href={business.phone.href}><Icon name="phone" /> Call {business.phone.display}</a>
         <a class="btn btn--ghost" href="/contact">Request an Estimate</a>
       </div>
     </div>
