@@ -84,9 +84,10 @@
       "bg": "#ffffff",
       "bgSoft": "#f4f8fa"
     },
-    "logo": ""
+    "logo": "",
+    "theme": "signature"
   },
-  "$comment_style": "Premium type comes from the shared engine style kit (stylekit.ts): HVAC → editorial serif (Fraunces), same family as vegas-plumbing. Add brand.fonts here only to override.",
+  "$comment_style": "brand.theme is PINNED (approved look); the style kit would otherwise auto-pick one. Type still comes from the kit: HVAC → editorial serif (Fraunces). Remove the pin to let the factory art-direct this site.",
   "usps": [
     "Licensed Nevada HVAC service",
     "Free quote, no obligation",

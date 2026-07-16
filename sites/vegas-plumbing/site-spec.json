@@ -82,9 +82,10 @@
       "bg": "#ffffff",
       "bgSoft": "#f4f8fa"
     },
-    "logo": ""
+    "logo": "",
+    "theme": "signature"
   },
-  "$comment_style": "No brand.fonts/brand.motif here on purpose: the shared engine's style kit (engine/src/lib/stylekit.ts) auto-picks a trade-appropriate premium pairing from niche.category — plumbing → editorial serif (Fraunces). Add brand.fonts/brand.motif only to OVERRIDE the trade default.",
+  "$comment_style": "brand.theme is PINNED because this site's look is already approved — the style kit would otherwise auto-pick a theme for it. brand.colors are likewise explicit. Fonts/motif are left to the kit (plumbing → editorial serif, Fraunces). Remove the pin to let the factory art-direct this site automatically.",
   "usps": [
     "Licensed Nevada plumbing service",
     "Free quote, no obligation",

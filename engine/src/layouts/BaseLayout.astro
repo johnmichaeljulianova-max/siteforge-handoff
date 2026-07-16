@@ -22,7 +22,9 @@ const lb = businessSchema();
 // PREMIUM BY DEFAULT. The style kit picks a trade-appropriate premium pairing (+ palette + motif)
 // for EVERY site automatically; a spec overrides any of it (brand.fonts / brand.colors / brand.motif).
 // So a freshly generated site is premium out of the box — no per-site opt-in required.
-const kit = styleFor(niche);
+// Seeded with this site's own domain: two sites in the same trade resolve to different (but
+// equally on-convention) palettes/themes, so the factory never stamps out twins.
+const kit = styleFor(niche, (business as any).domain || business.name || '');
 // Colors: kit palette is the floor; the spec's own brand.colors override it per-key (a spec with a
 // full palette is unchanged; a color-less or partial spec is filled in with premium defaults).
 const c = { ...kit.palette, ...((brand as any).colors ?? {}) };
@@ -35,7 +37,7 @@ const motif = (brand as any).motif ?? kit.motif ?? undefined;
 // the tokens. Default (unset) = the "editorial" base look. Opt in via spec.brand.theme, e.g.
 // "bold". Scoped CSS in global.css keys off [data-theme="…"]; any theme composes with any
 // palette/font, so one engine produces many distinct styles.
-const theme = (brand as any).theme ?? undefined;
+const theme = (brand as any).theme ?? kit.theme;
 // Fine-grained per-site knobs layered on top of the theme: brand.design = { radius, hero, density }.
 // Each maps to a single design token, injected only when set — themes and Signature are untouched otherwise.
 const design = (brand as any).design ?? null;
