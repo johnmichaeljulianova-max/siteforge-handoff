@@ -122,7 +122,7 @@
       "match": "plumb|drain|sewer|pipe|water heater|leak",
       "type": "editorial",
       "icon": "wrench",
-      "why": "water reads blue — but generic plumber-blue is the most overused look in the trade, so these are deliberately deeper/warmer blues with a warm counter-accent",
+      "why": "water reads blue — but the research says two things at once: blue reads as water AND is the most overused colour in the trade, and the recurring advice is to STAND OUT rather than blend in. Palettes 0-4 honour the convention with deliberately deeper/warmer blues and a warm counter-accent. Palettes 5-9 deliberately LEAVE plumber-blue while staying defensible: teal and forest-teal still read as water without reading as every other plumber; graphite and charcoal read as trade/professional and carry copper or brass, which reads high-ticket; and ink/aqua inverts the formula with a COOL accent on a near-black base. Generated in OKLCH at constant L/C so all ten sit at one lightness and read as one family; every one clears AA on hero, call button and eyebrow. A plumber can still never come out green-dominant — the tests assert it.",
       "themes": [
         "signature",
         "classic",
@@ -189,6 +189,36 @@
           "primaryDark": "#0e2b3e",
           "accent": "#c96f43",
           "accentDark": "#a5542e"
+        },
+        {
+          "primary": "#353b42",
+          "primaryDark": "#1d2228",
+          "accent": "#df7752",
+          "accentDark": "#b04c26"
+        },
+        {
+          "primary": "#0c4441",
+          "primaryDark": "#002a27",
+          "accent": "#c28e24",
+          "accentDark": "#956400"
+        },
+        {
+          "primary": "#2f3a52",
+          "primaryDark": "#172137",
+          "accent": "#09aeae",
+          "accentDark": "#008283"
+        },
+        {
+          "primary": "#1e4239",
+          "primaryDark": "#022820",
+          "accent": "#e57255",
+          "accentDark": "#b5462b"
+        },
+        {
+          "primary": "#383b3f",
+          "primaryDark": "#1f2225",
+          "accent": "#b8932a",
+          "accentDark": "#8d6900"
         }
       ]
     },
