@@ -887,40 +887,111 @@
   ],
   "default": {
     "type": "editorial",
+    "types": [
+      "editorial",
+      "technical",
+      "modern"
+    ],
     "icon": "check",
-    "why": "unenumerated trade — trustworthy editorial default",
+    "why": "unenumerated trade — NOT a single house style. This is the fallback for every business outside the 12 researched trades, so it must be a FAMILY like they are: 10 palettes across distinct hue families (graphite, ink, forest, plum, teal, burgundy, slate, olive, indigo, moss), 3 type registers, and the full spread of themes/layouts/heroes. It previously held ONE palette (#0b4f6c/#e07a3f) and ONE type, so a bakery, a yoga studio, a tattoo parlour and a machine shop all rendered the identical site. Generated in OKLCH at constant L/C so the set reads as one professional family; all 10 clear AA on hero, call button and eyebrow before the theme matrix runs. The honest limit: with no known trade there is no researched convention, so the claim here is 'professional and distinct', not 'right for bakeries'. A business that matters deserves a real trade entry.",
     "themes": [
-      "signature"
+      "signature",
+      "minimal",
+      "classic",
+      "spec",
+      "chalk"
     ],
     "layouts": [
-      "stack"
+      "stack",
+      "rail",
+      "split"
     ],
     "textures": [
-      "grain"
+      "grain",
+      "none",
+      "weave"
     ],
     "heroes": [
       "split",
-      "centered"
+      "centered",
+      "editorial"
     ],
     "atmospheres": [
       "bloom",
-      "weave"
+      "weave",
+      "none"
     ],
     "imagery": [
       "natural"
     ],
     "grids": [
-      "even"
+      "even",
+      "bento"
     ],
     "motions": [
+      "reveal",
       "none"
     ],
     "palettes": [
       {
-        "primary": "#0b4f6c",
-        "primaryDark": "#083b52",
-        "accent": "#e07a3f",
-        "accentDark": "#c2632a"
+        "primary": "#353e47",
+        "primaryDark": "#1d252d",
+        "accent": "#d28500",
+        "accentDark": "#a45a00"
+      },
+      {
+        "primary": "#253d64",
+        "primaryDark": "#0c2348",
+        "accent": "#ef6661",
+        "accentDark": "#bd3838"
+      },
+      {
+        "primary": "#24462c",
+        "primaryDark": "#092c13",
+        "accent": "#e27641",
+        "accentDark": "#b24b0a"
+      },
+      {
+        "primary": "#512f4f",
+        "primaryDark": "#361534",
+        "accent": "#c09000",
+        "accentDark": "#936500"
+      },
+      {
+        "primary": "#004848",
+        "primaryDark": "#002e2e",
+        "accent": "#e96e50",
+        "accentDark": "#b94224"
+      },
+      {
+        "primary": "#642629",
+        "primaryDark": "#460911",
+        "accent": "#bf8f34",
+        "accentDark": "#936500"
+      },
+      {
+        "primary": "#284053",
+        "primaryDark": "#0f2638",
+        "accent": "#00aeb5",
+        "accentDark": "#00828a"
+      },
+      {
+        "primary": "#3f401b",
+        "primaryDark": "#262601",
+        "accent": "#e4744b",
+        "accentDark": "#b4481e"
+      },
+      {
+        "primary": "#313867",
+        "primaryDark": "#1a1e4a",
+        "accent": "#da7e1e",
+        "accentDark": "#ab5300"
+      },
+      {
+        "primary": "#33432a",
+        "primaryDark": "#1a2912",
+        "accent": "#b59432",
+        "accentDark": "#8a6a00"
       }
     ]
   }

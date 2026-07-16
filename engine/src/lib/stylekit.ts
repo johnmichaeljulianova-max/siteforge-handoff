@@ -251,7 +251,7 @@ const TYPE: Record<string, Pick<Style, 'display' | 'body' | 'mono' | 'googleHref
 };
 
 interface RegTrade {
-  match?: string; type: string; themes: string[]; layouts?: string[]; textures?: string[];
+  match?: string; type: string; types?: string[]; themes: string[]; layouts?: string[]; textures?: string[];
   heroes?: string[]; atmospheres?: string[]; imagery?: string[]; grids?: string[]; motions?: string[]; motif?: string; icon?: string; why: string; palettes: Partial<Palette>[];
 }
 const REG = registry as unknown as { neutrals: Palette; trades: RegTrade[]; default: RegTrade };
@@ -305,8 +305,14 @@ export function styleFor(niche: any, seed = ''): Style {
   const imagery = t.imagery?.length ? t.imagery : ['natural'];
   const grids = t.grids?.length ? t.grids : ['even'];
   const motions = t.motions?.length ? t.motions : ['none'];
+  // TYPE REGISTER. A researched trade pins one (`type`) because type carries the register and
+  // randomising it would make one trade read inconsistently. The DEFAULT trade instead offers
+  // `types[]`: an unmatched business has no researched register to pin, and giving every unknown
+  // the same editorial serif is why a machine shop and a bakery came out identical.
+  const types = t.types?.length ? t.types : [t.type];
+  const type = types[hash(s + '#type') % types.length];
   return {
-    ...(TYPE[t.type] ?? TYPE.editorial),
+    ...(TYPE[type] ?? TYPE.editorial),
     palette: { ...REG.neutrals, ...t.palettes[hash(s) % t.palettes.length] } as Palette,
     theme: t.themes[hash(s + '#theme') % t.themes.length],
     layout: layouts[hash(s + '#layout') % layouts.length],

@@ -95,7 +95,8 @@ def style_for(niche, seed="", reg=None):
         "motion": motions[_hash(s + "#motion") % len(motions)],
         "motif": t.get("motif"),
         "icon": t.get("icon", "check"),
-        "type": t["type"],
+        # see stylekit.ts: the default trade offers types[]; a researched trade pins one.
+        "type": (t.get("types") or [t["type"]])[_hash(s + "#type") % len(t.get("types") or [t["type"]])],
         "why": t["why"],
     }
 
