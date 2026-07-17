@@ -102,19 +102,22 @@
       "name": "AC Installation",
       "slug": "ac-installation",
       "keyword": "ac installation las vegas",
-      "volume": 480
+      "volume": 480,
+      "short": "Sizing and installing central air conditioning for desert homes."
     },
     {
       "name": "Heating Repair",
       "slug": "heating-repair",
       "keyword": "furnace repair las vegas",
-      "volume": 320
+      "volume": 320,
+      "short": "Diagnosing and repairing furnaces and heat pumps that quit."
     },
     {
       "name": "Emergency AC Repair",
       "slug": "emergency-ac-repair",
       "keyword": "emergency ac repair las vegas",
-      "volume": 210
+      "volume": 210,
+      "short": "Same-day cooling repair when the air conditioning fails."
     }
   ],
   "cities": [

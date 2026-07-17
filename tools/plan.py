@@ -31,6 +31,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import factory_policy
 from stylekit import style_for
+from shorts import default_short
 
 if __name__ == "__main__":          # a LIBRARY must never rewrap stdout
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
@@ -133,6 +134,12 @@ def build(scout, biz):
 
     spec = factory_policy.normalize_spec(biz["spec"])
     spec["niche"] = biz["niche"]
+    # FLOOR: every service card needs a one-line descriptor. A writer (tools/shorts.py accept) may
+    # improve on it later, but no site ships with a blank card or a dangling "— " on its links.
+    # Deterministic and claim-free, so scaffolding can never introduce an unbacked claim.
+    for s in services:
+        if not (s.get("short") or "").strip():
+            s["short"] = default_short(s["name"])
     spec["services"] = services
     spec["cities"] = [{"name": c.split(",")[0], "slug": slugify(c.split(",")[0]),
                        "state": c.split(",")[-1].strip()} for c in cities]

@@ -105,19 +105,22 @@
       "name": "Garage Door Repair",
       "slug": "garage-door-repair",
       "keyword": "garage door repair renton",
-      "volume": 480
+      "volume": 480,
+      "short": "Fixing off-track doors, broken rollers, cables and noisy panels."
     },
     {
       "name": "Garage Door Spring Repair",
       "slug": "garage-door-spring-repair",
       "keyword": "garage door spring repair renton",
-      "volume": 210
+      "volume": 210,
+      "short": "Replacing broken torsion and extension springs on residential doors."
     },
     {
       "name": "Garage Door Opener Repair",
       "slug": "garage-door-opener-repair",
       "keyword": "garage door opener repair renton",
-      "volume": 170
+      "volume": 170,
+      "short": "Repairing openers, safety sensors and remotes that stop responding."
     }
   ],
   "cities": [

@@ -19,6 +19,7 @@ import generate
 import ledger
 import hunt
 import stylekit
+import shorts
 from gates import gate_buyer
 from deploy import deploy as deploy_tool
 
@@ -422,6 +423,63 @@ class StyleKitTests(unittest.TestCase):
             ["node", "--experimental-strip-types", audit, "--quiet"],
             cwd=os.path.join(root, "engine"), capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, f"contrast regression:\n{r.stdout}\n{r.stderr}")
+
+    # ---- service.short generator (fail-closed content, no fake claims) ----
+
+    def test_service_short_rejects_claims_accepts_descriptors(self):
+        """A short is a plain descriptor. Anything that reads as a claim/hype/credential/number
+        must be refused, exactly like a fake review would be."""
+        bad = [
+            "24/7 licensed pros, best in Vegas, 500+ 5-star jobs guaranteed",
+            "Award-winning drain cleaning",          # rank/award
+            "The finest water heater service around",  # superlative
+            "Licensed and insured plumbers",          # credential
+            "Clearing all clogs, guaranteed",         # guarantee (hype)
+            "Trusted by 500 homeowners",              # number
+            "",                                        # empty
+            "A very long descriptor that keeps going well past any sane card subtitle length limit here",
+        ]
+        for t in bad:
+            ok, _ = shorts.validate_short(t)
+            self.assertFalse(ok, f"should have rejected: {t!r}")
+        good = [
+            "Clearing slow drains, blocked sewer lines and backed-up fixtures.",
+            "Repair and replacement for tank and tankless water heaters.",
+            "Same-day help for burst pipes, leaks and no-water calls.",
+        ]
+        for t in good:
+            ok, why = shorts.validate_short(t)
+            self.assertTrue(ok, f"should have accepted: {t!r} ({why})")
+
+    def test_shorts_patterns_match_scorer(self):
+        """The four claim/hype patterns are copied from scorer.py because scorer is a script that
+        cannot be imported. This re-execs scorer's OWN definitions in isolation and asserts they
+        classify a shared corpus identically to the mirrored copies -- so the two cannot drift."""
+        import ast
+        import re
+        src = open(os.path.join(ROOT, "engine", "tools", "scorer.py"), encoding="utf-8").read()
+        # ast.parse does NOT execute scorer.py (which would sys.exit on no build) -- it just reads
+        # the tree, so we can pull each pattern's exact source and compile it in isolation.
+        tree = ast.parse(src)
+        defs = {}
+        for node in tree.body:
+            if isinstance(node, ast.Assign) and isinstance(node.targets[0], ast.Name):
+                defs[node.targets[0].id] = ast.get_source_segment(src, node.value)
+
+        def extract(name):
+            return eval(defs[name], {"re": re})
+        corpus = ["#1 rated", "number one", "award-winning", "voted best", "top-rated",
+                  "5-star service", "⭐ great", "the best in class", "unbeatable value",
+                  "cheapest around", "lowest price", "guaranteed results", "100% done",
+                  "finest premier leading exclusively", "licensed and insured, bonded, certified",
+                  "clearing slow drains and sewer lines", "repair for tank water heaters"]
+        for name in ("FORBIDDEN_CLAIM", "SOFT_SUPERLATIVE", "_META_HYPE", "_META_CREDENTIAL"):
+            theirs = extract(name)
+            mine = getattr(shorts, name)
+            for s in corpus:
+                self.assertEqual(
+                    bool(theirs.search(s)), bool(mine.search(s)),
+                    f"{name} drifted from scorer.py on {s!r}")
 
 
 if __name__ == "__main__":

@@ -100,19 +100,22 @@
       "name": "Drain Cleaning",
       "slug": "drain-cleaning",
       "keyword": "drain cleaning las vegas",
-      "volume": 720
+      "volume": 720,
+      "short": "Clearing slow drains, blocked sewer lines and backed-up fixtures."
     },
     {
       "name": "Water Heater Repair",
       "slug": "water-heater-repair",
       "keyword": "water heater repair las vegas",
-      "volume": 480
+      "volume": 480,
+      "short": "Repair and replacement for tank and tankless water heaters."
     },
     {
       "name": "Emergency Plumber",
       "slug": "emergency-plumber",
       "keyword": "emergency plumber las vegas",
-      "volume": 210
+      "volume": 210,
+      "short": "Same-day help for burst pipes, leaks and no-water calls."
     }
   ],
   "cities": [
