@@ -1,4 +1,5 @@
 import { business, absUrl, openingHoursSpec, services, niche, reviewsState } from './site';
+import { aggregateRatingNode } from './reviews';
 
 const ORG_ID = absUrl('/') + '#business';
 
@@ -105,19 +106,7 @@ export function faqSchema(items: { q: string; a: string }[]): Record<string, any
  * there is nothing honest to claim.
  */
 export function reviewsSchema(): Record<string, any> | null {
-  const s = reviewsState;
-  if (!s.verifiable || !s.showable) return null;
-  return {
-    '@context': 'https://schema.org',
-    '@id': ORG_ID,
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: s.rating,
-      reviewCount: s.count,
-      bestRating: 5,
-      worstRating: 1,
-    },
-  };
+  return aggregateRatingNode(reviewsState, ORG_ID);
 }
 
 /** BreadcrumbList from [{name, path}] crumbs (path null = current page, no link). */

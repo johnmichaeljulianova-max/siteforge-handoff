@@ -424,6 +424,22 @@ class StyleKitTests(unittest.TestCase):
             cwd=os.path.join(root, "engine"), capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, f"contrast regression:\n{r.stdout}\n{r.stderr}")
 
+    def test_reviews_gate_fails_closed(self):
+        """Shells out to the reviews audit, which imports the real lib/reviews.ts.
+
+        The reviews section is the one place the site is most tempted to lie, and fake
+        testimonials are illegal (FTC 16 CFR 465). This guards that the gate refuses everything
+        it should -- no data, missing attribution, a MISSING STAR RATING (which once rendered as
+        an invented 5 stars), and an unverifiable aggregate.
+        """
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        audit = os.path.join(root, "engine", "tools", "reviews-audit.mjs")
+        self.assertTrue(os.path.exists(audit), "the reviews audit tool is missing")
+        r = subprocess.run(
+            ["node", "--experimental-strip-types", audit],
+            cwd=os.path.join(root, "engine"), capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, f"reviews gate regression:\n{r.stdout}\n{r.stderr}")
+
     # ---- service.short generator (fail-closed content, no fake claims) ----
 
     def test_service_short_rejects_claims_accepts_descriptors(self):

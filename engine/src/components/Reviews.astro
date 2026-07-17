@@ -71,9 +71,10 @@ const stars = (n: number) => Math.max(0, Math.min(5, Math.round(n)));
       <div class="grid grid-3" style="margin-top:1.4rem">
         {shown.slice(0, 6).map((x: any) => (
           <figure class="card review">
-            <span class="reviews__stars" aria-label={`${stars(x.rating ?? 5)} out of 5`}>
+            {/* items are guaranteed a numeric rating by resolveReviews — no invented default star */}
+            <span class="reviews__stars" aria-label={`${stars(x.rating)} out of 5`}>
               {Array.from({ length: 5 }).map((_, i) => (
-                <Icon name="star" size={15} stroke={1.6} class={i < stars(x.rating ?? 5) ? 'is-on' : ''} />
+                <Icon name="star" size={15} stroke={1.6} class={i < stars(x.rating) ? 'is-on' : ''} />
               ))}
             </span>
             <blockquote>{x.text}</blockquote>
