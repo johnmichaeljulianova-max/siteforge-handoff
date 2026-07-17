@@ -1,4 +1,4 @@
-import { business, absUrl, openingHoursSpec, services, niche } from './site';
+import { business, absUrl, openingHoursSpec, services, niche, reviewsState } from './site';
 
 const ORG_ID = absUrl('/') + '#business';
 
@@ -87,6 +87,36 @@ export function faqSchema(items: { q: string; a: string }[]): Record<string, any
       name: cite(it.q),
       acceptedAnswer: { '@type': 'Answer', text: cite(it.a) },
     })),
+  };
+}
+
+/**
+ * AggregateRating for the business entity — the markup behind the gold review stars in search.
+ *
+ * FAIL CLOSED, and DELIBERATELY the caller's job to place: it returns a node ONLY when the reviews
+ * are verifiable (public url + numeric rating + count) AND at least one fully-attributed review is
+ * actually on the page — i.e. exactly when the Reviews section renders its badge. It is keyed to
+ * the business @id, so Google merges the rating onto the LocalBusiness/Organization node rather
+ * than emitting a second entity.
+ *
+ * The caller MUST only push this on pages where <Reviews /> is mounted. Google requires the rated
+ * entity's reviews to be visible on the same page as the markup; emit it site-wide (e.g. on the
+ * about page, which shows no reviews) and the whole site risks a manual action. Returns null when
+ * there is nothing honest to claim.
+ */
+export function reviewsSchema(): Record<string, any> | null {
+  const s = reviewsState;
+  if (!s.verifiable || !s.showable) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@id': ORG_ID,
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: s.rating,
+      reviewCount: s.count,
+      bestRating: 5,
+      worstRating: 1,
+    },
   };
 }
 

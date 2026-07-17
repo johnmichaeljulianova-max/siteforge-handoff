@@ -8,7 +8,7 @@ import ContactForm from '../components/ContactForm.astro';
 import Icon from '../components/Icon.astro';
 import Reviews from '../components/Reviews.astro';
 import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
-import { faqSchema, serviceSchema } from '../lib/schema';
+import { faqSchema, serviceSchema, reviewsSchema } from '../lib/schema';
 import { styleFor } from '../lib/stylekit';
 import page from '../content/pages/index.json';
 
@@ -17,9 +17,13 @@ import page from '../content/pages/index.json';
 const kit = styleFor(niche, (business as any).domain || business.name || '');
 
 const faqBlock = page.blocks.find((b: any) => b.type === 'faq' && b.items?.length);
+// <Reviews /> always mounts on the home page, so its AggregateRating belongs here too (returns
+// null and adds nothing until a site carries real, verifiable reviews).
+const reviewLd = reviewsSchema();
 const jsonLd = [
   serviceSchema(niche.noun, page.description, '/'),
   ...(faqBlock ? [faqSchema((faqBlock as any).items)] : []),
+  ...(reviewLd ? [reviewLd] : []),
 ];
 const hero = heroFor('index');
 ---

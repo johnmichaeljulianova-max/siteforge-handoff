@@ -13,6 +13,35 @@ export const operatingModel =
 export const isReferralService = operatingModel === 'referral_service';
 
 /**
+ * Reviews — the single fail-closed resolution, read by BOTH the Reviews component and the
+ * AggregateRating schema. They MUST agree: Google's review-snippet policy requires the rating in
+ * the markup to be visible on the same page, so a rating in JSON-LD with no on-page reviews earns
+ * a manual action. Computing the state once here means the schema literally cannot claim a rating
+ * the section is not also showing. See Reviews.astro for the FTC/legal rationale (16 CFR 465).
+ *
+ *   items     — only reviews carrying author + text + source (unattributed == uninvented-proof)
+ *   verifiable — aggregate badge/schema allowed: a public url + numeric rating + numeric count
+ *   showable  — the section renders at all: at least one fully-attributed item survived
+ */
+export const reviewsState = (() => {
+  const r: any = (spec as any).reviews ?? null;
+  const rawItems: any[] = Array.isArray(r?.items) ? r.items : [];
+  const items = rawItems.filter((x) => x && x.author && x.text && x.source);
+  const rating = typeof r?.rating === 'number' ? r.rating : null;
+  const count = typeof r?.count === 'number' ? r.count : null;
+  const verifiable = Boolean(r?.url && rating !== null && count !== null);
+  return {
+    url: r?.url ?? null,
+    platform: r?.platform ?? null,
+    rating,
+    count,
+    items,
+    verifiable,
+    showable: items.length > 0,
+  };
+})();
+
+/**
  * Per-page hero resolution. `spec.heroImages` maps a page slug (or "_default") to its image;
  * a page with no entry falls back to "_default", then to the legacy single `spec.heroImage`.
  * This is why Drain Cleaning shows a drain and Water Heater a water heater instead of one

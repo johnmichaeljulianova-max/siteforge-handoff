@@ -5,9 +5,10 @@ import Blocks from '../components/Blocks.astro';
 import StatBlock from '../components/StatBlock.astro';
 import WhyUs from '../components/WhyUs.astro';
 import ContactForm from '../components/ContactForm.astro';
+import Reviews from '../components/Reviews.astro';
 import Icon from '../components/Icon.astro';
 import { business, services, cities, niche, site, heroFor, isReferralService } from '../lib/site';
-import { faqSchema, serviceSchema, breadcrumbSchema } from '../lib/schema';
+import { faqSchema, serviceSchema, breadcrumbSchema, reviewsSchema } from '../lib/schema';
 
 export async function getStaticPaths() {
   const mods = import.meta.glob('../content/pages/*.json', { eager: true });
@@ -49,6 +50,13 @@ if (pageType === 'service' || pageType === 'city') {
   jsonLd.push(serviceSchema(page.h1, page.description, path));
 }
 if (faqBlock) jsonLd.push(faqSchema(faqBlock.items));
+// AggregateRating only where the Reviews section actually mounts (the trust cluster below), so the
+// rated entity's reviews are visible on the same page as the markup. reviewsSchema() is itself
+// fail-closed, so this stays null until a site has real reviews.
+if (showTrust) {
+  const reviewLd = reviewsSchema();
+  if (reviewLd) jsonLd.push(reviewLd);
+}
 
 // Related internal links (auto-derived — the internal-link graph)
 const otherServices = services.filter((s: any) => s.slug !== page.slug);
@@ -74,6 +82,10 @@ const hero = heroFor(page.slug);
     <>
       <WhyUs tone="soft" />
       <StatBlock tone="page" />
+      {/* Reviews — fail-closed, invisible until the spec carries real sourced reviews. tone="soft"
+          keeps proof-before-ask: it drops in front of the recessed lead form, and two adjacent
+          recessed bands merge into one trough (global.css) rather than stacking as stripes. */}
+      <Reviews tone="soft" />
     </>
   )}
 

@@ -36,24 +36,17 @@
     }
 */
 import Icon from './Icon.astro';
-import { site } from '../lib/site';
+import { reviewsState } from '../lib/site';
 
 export interface Props { tone?: 'page' | 'soft' }
 const { tone = 'page' } = Astro.props;
 
-const r = (site as any).reviews ?? null;
-const items: any[] = Array.isArray(r?.items) ? r.items : [];
-
-// FAIL CLOSED. Every item must carry an author, a body and the platform it came from; anything
-// missing provenance is dropped rather than shown, because an unattributed testimonial is
-// indistinguishable from an invented one.
-const shown = items.filter((x) => x && x.author && x.text && x.source);
-
-const rating = typeof r?.rating === 'number' ? r.rating : null;
-const count = typeof r?.count === 'number' ? r.count : null;
-// The aggregate badge makes a factual claim ("4.9 from 127 reviews"), so it only appears when a
-// visitor can click through and check it.
-const verifiable = Boolean(r?.url && rating !== null && count !== null);
+// FAIL CLOSED, from the ONE shared resolution in site.ts, so the on-page rating shown here and the
+// AggregateRating in the JSON-LD can never disagree (a mismatch is a Google manual-action risk).
+// `items` already dropped anything without author + text + source; `verifiable` already required a
+// public url + numeric rating + count.
+const { url, platform, rating, count, items: shown, verifiable } = reviewsState;
+const r = { url, platform };
 const stars = (n: number) => Math.max(0, Math.min(5, Math.round(n)));
 ---
 {shown.length > 0 && (
