@@ -18,6 +18,13 @@ const list = ((badges.length ? badges.filter((b: string) => !/call now/i.test(b)
 // The page resolves the per-page hero (heroFor(slug)) and passes it in; fall back to the
 // legacy site-wide field for single-hero sites that don't pass one.
 const hero = (heroImage ?? (site as any).heroImage) as { src: string; alt: string; width?: number; height?: number } | undefined;
+// OPT-IN 3D HERO. A site can headline with a real scroll/drag 3D model (e.g. a fabricator's part)
+// by supplying spec.hero3d = { glb, poster?, alt? }. It renders ONLY for that site: the Three.js
+// island below is an is:inline module that dynamic-imports Three from a CDN, gated on desktop +
+// motion-allowed + WebGL, so other sites carry zero extra JS and the scorer is untouched. The
+// poster image is the fail-closed fallback (no-JS / reduced-motion / mobile / WebGL off / load error).
+const model3d = (site as any).hero3d as { glb: string; poster?: string; alt?: string } | null ?? null;
+const poster3d = model3d ? (model3d.poster ?? hero?.src ?? null) : null;
 // Secondary CTA is an ON-PAGE anchor to the lead form (every money page renders one),
 // not a hop to /contact — every extra click is measurable drop-off.
 // Text-us CTA: captures prospects who won't place a call (at work, prefer texting).
@@ -50,18 +57,32 @@ const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent(smsBody)}`
         <a class="btn btn--ghost" href="#lead-form">{site.cta.secondaryLabel}</a>
       </div>
     </div>
-    {hero && (
+    {(hero || model3d) && (
       <div class="hero__media">
-        <div class="hero__frame">
-          {/* The hero is display:none on mobile (<=720px), but an <img src> still downloads.
-              A <picture> with an empty mobile source skips that ~60KB fetch on phones (where
-              most local traffic + LCP measurement is) while desktop keeps the real image. */}
-          <picture>
-            <source media="(max-width: 720px)"
-                    srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" />
-            <img src={hero.src} width={hero.width ?? 1600} height={hero.height ?? 900}
-                 alt={hero.alt} fetchpriority="high" decoding="async" />
-          </picture>
+        <div class={`hero__frame${model3d ? ' hero__frame--3d' : ''}`}>
+          {model3d ? (
+            <>
+              {/* Interactive 3D part. The canvas fills the frame; the poster sits under it as the
+                  fallback and is faded out once the model loads. */}
+              <canvas class="hero3d" data-glb={model3d.glb}
+                      role="img" aria-label={model3d.alt ?? hero?.alt ?? 'Interactive 3D model'}></canvas>
+              {poster3d && (
+                <img class="hero3d__poster" src={poster3d} width={hero?.width ?? 1600} height={hero?.height ?? 900}
+                     alt={model3d.alt ?? hero?.alt ?? ''} fetchpriority="high" decoding="async" />
+              )}
+              <span class="hero3d__hint">Drag to rotate</span>
+            </>
+          ) : (
+            /* The hero is display:none on mobile (<=720px), but an <img src> still downloads.
+               A <picture> with an empty mobile source skips that ~60KB fetch on phones (where
+               most local traffic + LCP measurement is) while desktop keeps the real image. */
+            <picture>
+              <source media="(max-width: 720px)"
+                      srcset="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" />
+              <img src={hero!.src} width={hero!.width ?? 1600} height={hero!.height ?? 900}
+                   alt={hero!.alt} fetchpriority="high" decoding="async" />
+            </picture>
+          )}
         </div>
         {topStat && (
           <div class="hero__stat">
@@ -78,3 +99,82 @@ const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent(smsBody)}`
 
 <!-- Premium proof band (grounded signals only) — replaces the old plain star strip. -->
 <ProofStrip />
+
+{model3d && (
+  <>
+    {/* Bare-specifier resolution for the dynamic imports below. Emitted only on 3D-hero sites. */}
+    <script type="importmap" is:inline set:html={JSON.stringify({ imports: {
+      three: 'https://unpkg.com/three@0.160.0/build/three.module.js',
+      'three/addons/': 'https://unpkg.com/three@0.160.0/examples/jsm/'
+    }})} />
+    <script is:inline type="module">
+      {/* is:inline = Astro passes this through untouched (no bundling), so Three is fetched ONLY on
+          this site and ONLY when the guard passes. */}
+      const canvas = document.querySelector('.hero3d');
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      // Skip when hidden (mobile hero is display:none), motion is reduced, or WebGL is unavailable —
+      // the poster image stays as the fallback in every one of those cases.
+      const hasGL = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } })();
+      if (canvas && canvas.offsetParent !== null && !reduce && hasGL) {
+        const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+        const [THREE, { GLTFLoader }, { DRACOLoader }, { RoomEnvironment }] = await Promise.all([
+          import('three'),
+          import('three/addons/loaders/GLTFLoader.js'),
+          import('three/addons/loaders/DRACOLoader.js'),
+          import('three/addons/environments/RoomEnvironment.js'),
+        ]);
+        const frame = canvas.closest('.hero__frame');
+        const poster = frame && frame.querySelector('.hero3d__poster');
+        const css = getComputedStyle(document.documentElement);
+        const accent = new THREE.Color((css.getPropertyValue('--accent') || '#e07a3f').trim());
+
+        const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+        renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+        renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(38, 1, 0.01, 500); camera.position.set(0, 0, 6);
+        scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+        scene.add(new THREE.AmbientLight(0x333a44, 0.7));
+        const key = new THREE.DirectionalLight(0xdfe6ff, 1.4); key.position.set(-5, 6, 7); scene.add(key);
+        const ember = new THREE.PointLight(accent.getHex(), 2.5, 40, 1.6); ember.position.set(4, -1, 4); scene.add(ember);
+        const steel = new THREE.MeshStandardMaterial({ color: 0x6a7078, metalness: 0.9, roughness: 0.42, envMapIntensity: 0.6, emissive: accent.clone(), emissiveIntensity: 0 });
+        const pivot = new THREE.Group(); scene.add(pivot);
+
+        const resize = () => { const w = canvas.clientWidth || 1, h = canvas.clientHeight || 1; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+        new ResizeObserver(resize).observe(canvas); resize();
+
+        let dragging = false, lx = 0, ly = 0, ry = 0, rx = 0, vel = 0;
+        canvas.addEventListener('pointerdown', (e) => { dragging = true; lx = e.clientX; ly = e.clientY; vel = 0; });
+        addEventListener('pointerup', () => { dragging = false; });
+        addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          ry += (e.clientX - lx) * 0.008; vel = (e.clientX - lx) * 0.008;
+          rx = clamp(rx + (e.clientY - ly) * 0.005, -0.6, 0.6);
+          lx = e.clientX; ly = e.clientY;
+        });
+
+        const draco = new DRACOLoader().setDecoderPath('https://unpkg.com/three@0.160.0/examples/jsm/libs/draco/');
+        const loader = new GLTFLoader(); loader.setDRACOLoader(draco);
+        let ready = false, t = 0;
+        loader.load(canvas.dataset.glb, (g) => {
+          const m = g.scene; m.traverse((o) => { if (o.isMesh) o.material = steel; });
+          let box = new THREE.Box3().setFromObject(m); const size = box.getSize(new THREE.Vector3());
+          m.scale.setScalar(3.4 / Math.max(size.x, size.y, size.z)); m.updateMatrixWorld(true);
+          box = new THREE.Box3().setFromObject(m); m.position.sub(box.getCenter(new THREE.Vector3()));
+          pivot.add(m); ready = true;
+          canvas.classList.add('is-ready'); frame && frame.classList.add('is-ready'); poster && poster.classList.add('is-hidden');
+        }, undefined, () => { /* load failed → poster stays */ });
+
+        const tick = () => {
+          requestAnimationFrame(tick); t += 0.016;
+          if (!dragging) { ry += vel; vel *= 0.94; ry += 0.0016; }
+          const heat = Math.sin(t * 0.6) * 0.5 + 0.5;      // slow ember breathing
+          steel.emissiveIntensity = 0.22 + heat * 0.5; ember.intensity = 1.8 + heat * 2.4;
+          pivot.rotation.y = ry; pivot.rotation.x = rx;
+          if (ready) renderer.render(scene, camera);
+        };
+        tick();
+      }
+    </script>
+  </>
+)}

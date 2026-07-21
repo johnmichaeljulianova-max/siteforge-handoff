@@ -1,0 +1,33 @@
+{
+  "h1": "CNC Machining in Racine, WI",
+  "heroSub": "Milled and turned parts to your print — prototypes, replacements, and short production runs.",
+  "title": "CNC Machining in Racine, WI | Milling & Turning",
+  "description": "CNC milling and turning in Racine, WI. Prototypes, replacement parts, and short runs machined to your drawing in steel, stainless, aluminum, and more.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Milling and turning to print",
+      "items": [
+        { "type": "p", "text": "CNC machining removes material from a solid blank to reach the geometry on your drawing. Milling handles flat faces, pockets, slots, holes, and complex profiles; turning produces round features — shafts, bushings, and bores — on a lathe." },
+        { "type": "p", "text": "We work from your drawing or CAD model. The tighter the tolerance a feature carries, the more it drives setup and inspection, so a clearly dimensioned print helps us machine only what the part actually needs." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Typical jobs",
+      "items": [
+        { "type": "bullet", "text": "Prototype parts to prove out a design before committing to a production run." },
+        { "type": "bullet", "text": "Replacement components for machinery when the original is obsolete or no longer stocked." },
+        { "type": "bullet", "text": "Short production batches where the quantity does not justify hard tooling." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What to send",
+      "items": [
+        { "type": "p", "text": "A STEP or IGES model plus a dimensioned drawing lets us confirm critical features and finishes. If you only have a sample part, we can measure it and reverse the key dimensions." }
+      ]
+    }
+  ],
+  "slug": "cnc-machining"
+}

@@ -1,0 +1,24 @@
+{
+  "h1": "About Meridian Tool & Machine",
+  "heroSub": "A Racine, Wisconsin machine shop focused on machined parts, tooling, and fabrication done to print.",
+  "title": "About | Meridian Tool & Machine, Racine WI",
+  "description": "Meridian Tool & Machine is a machine shop in Racine, WI. We machine, tool, and fabricate parts to your drawing for local manufacturers and equipment builders.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "What we do",
+      "items": [
+        { "type": "p", "text": "Meridian Tool & Machine is a machine shop in Racine, Wisconsin. Our work is straightforward: take a drawing, a model, or a sample part, and produce it — machined, tooled, or fabricated — to the tolerances the job calls for." },
+        { "type": "p", "text": "We work mostly with local manufacturers, maintenance teams, and equipment builders who need prototypes, replacement parts, tooling, and short runs rather than high-volume production." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How we work",
+      "items": [
+        { "type": "p", "text": "We keep the process simple: you send the geometry and the material, we quote the job, and we machine or fabricate only what the part actually needs. If a spec is unclear, we ask before cutting metal rather than guessing." }
+      ]
+    }
+  ],
+  "slug": "about"
+}

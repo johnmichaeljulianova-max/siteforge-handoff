@@ -1,0 +1,33 @@
+{
+  "h1": "Custom Metal Fabrication in Racine, WI",
+  "heroSub": "Cutting, forming, and welding steel, stainless, and aluminum into finished weldments and assemblies.",
+  "title": "Custom Metal Fabrication in Racine, WI | Weldments",
+  "description": "Custom metal fabrication in Racine, WI — cutting, forming, and welding steel, stainless, and aluminum into brackets, frames, weldments, and assemblies.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "From flat stock to finished weldment",
+      "items": [
+        { "type": "p", "text": "Fabrication turns raw sheet, plate, and structural stock into a finished part: cut to size, formed to shape, then welded and finished into a weldment or assembly." },
+        { "type": "p", "text": "We fabricate to your drawing, and we can machine features into a weldment afterward when a bolt pattern or bore has to be held to a tighter tolerance than welding alone allows." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we make",
+      "items": [
+        { "type": "bullet", "text": "Brackets, mounts, and frames for equipment and machinery." },
+        { "type": "bullet", "text": "Guards, enclosures, and panels in steel or stainless." },
+        { "type": "bullet", "text": "Weldments that are then machined for critical mating surfaces." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Materials",
+      "items": [
+        { "type": "p", "text": "We fabricate in carbon steel, stainless, and aluminum. Tell us the environment the part lives in — indoor, outdoor, wet, or high-heat — and we will suggest a material and finish that suits it." }
+      ]
+    }
+  ],
+  "slug": "custom-fabrication"
+}

@@ -29,6 +29,7 @@ const year = 2026;
         <ul>
           <li><a href="/about">About Us</a></li>
           <li><a href="/contact">Contact</a></li>
+          {(site as any).showcase3d && <li><a href="/showroom">3D Showroom</a></li>}
         </ul>
         {(site as any).guides?.length > 0 && (
           <>

@@ -1,0 +1,50 @@
+{
+  "h1": "Machine Shop in Racine, WI",
+  "heroSub": "CNC machining, custom tooling, and metal fabrication — parts made to your print in southeastern Wisconsin.",
+  "title": "Machine Shop in Racine, WI | CNC Machining & Tooling",
+  "description": "Meridian Tool & Machine is a Racine, WI machine shop for CNC machining, custom tooling and fixtures, and metal fabrication. Send a print for a quote.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "A machine shop that works from your print",
+      "items": [
+        { "type": "p", "text": "Meridian Tool & Machine is a machine shop in Racine, Wisconsin. We mill, turn, and fabricate parts to spec — whether you have a finished drawing, a CAD model, or a worn sample part you need matched." },
+        { "type": "p", "text": "Most of our work is prototypes, replacement parts, and short production runs for local manufacturers, maintenance teams, and equipment builders. Send us the geometry and the material, and we quote the job." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we do",
+      "items": [
+        { "type": "p", "text": "Three capabilities cover most of what comes through the door:" },
+        { "type": "bullet", "text": "CNC machining. Milled and turned parts held to your drawing's tolerances, from one-off prototypes to repeat runs." },
+        { "type": "bullet", "text": "Tooling and fixtures. Jigs, fixtures, gauges, and dies that hold a part square and repeatable on the floor." },
+        { "type": "bullet", "text": "Metal fabrication. Cutting, forming, and welding steel, stainless, and aluminum into finished weldments and assemblies." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Materials we run",
+      "items": [
+        { "type": "p", "text": "We machine and fabricate common shop metals — carbon and alloy steels, stainless, aluminum, brass, and bronze — plus several engineering plastics for wear parts and prototypes. If you are not sure what a part should be made from, describe how it is used and we will suggest options." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Where we work",
+      "items": [
+        { "type": "p", "text": "We are based in Racine and work with manufacturers, maintenance teams, and equipment builders across southeastern Wisconsin. If you can get a print or a sample part to us, we can quote it." }
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Frequently asked questions",
+      "items": [
+        { "q": "What do you need to quote a part?", "a": "A drawing or CAD model with dimensions and material is ideal. If you only have a sample part, we can measure it and work from that." },
+        { "q": "Do you take small quantities?", "a": "Yes. We regularly run single prototypes and short production batches, not just large runs." },
+        { "q": "What file formats can you accept?", "a": "Common CAD formats such as STEP and IGES, plus PDF drawings. A dimensioned print alongside the model helps us hold the right tolerances." }
+      ]
+    }
+  ],
+  "slug": "index"
+}

@@ -577,6 +577,27 @@ p { margin: 0 0 1rem; }
 [data-hero="centered"] .hero__frame { transform: none; aspect-ratio: 21 / 9; }
 [data-hero="centered"] .hero__stat { left: auto; right: -18px; bottom: -22px; }
 
+/* ---- OPT-IN 3D HERO (spec.hero3d). The frame becomes an interactive stage: a WebGL canvas fills
+   it with the poster image beneath as the fallback. The Three.js island (Hero.astro) fades the
+   canvas in and the poster out once the model loads; if it never runs (mobile, reduced-motion, no
+   WebGL, load error) the poster simply stays. */
+.hero__frame--3d { position: relative; transform: none; aspect-ratio: 4 / 3; overflow: hidden;
+  background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.hero3d { position: absolute; inset: 0; width: 100%; height: 100%; display: block;
+  opacity: 0; transition: opacity .6s ease; touch-action: pan-y; cursor: grab; }
+.hero3d.is-ready { opacity: 1; }
+.hero3d:active { cursor: grabbing; }
+.hero3d__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  transition: opacity .6s ease; }
+.hero3d__poster.is-hidden { opacity: 0; }
+.hero3d__hint { position: absolute; right: 10px; bottom: 10px; z-index: 2; pointer-events: none;
+  font-family: var(--font-mono, ui-monospace, monospace); font-size: .62rem; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--muted); background: color-mix(in srgb, var(--bg) 55%, transparent);
+  padding: 5px 9px; border-radius: 2px; box-shadow: inset 0 0 0 1px var(--line);
+  opacity: 0; transition: opacity .5s ease; }
+.hero__frame--3d.is-ready .hero3d__hint { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .hero3d { display: none; } }
+
 /* ---- EDITORIAL — asymmetric and typographic: the headline dominates a wide left column while
    the media is a narrow tall plate bleeding off the right edge. The most "designed" of the four. */
 [data-hero="editorial"] .hero__inner {
@@ -1272,6 +1293,102 @@ p { margin: 0 0 1rem; }
 [data-theme="spec"] .field input,
 [data-theme="spec"] .field select,
 [data-theme="spec"] .field textarea {
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px var(--rule);
+}
+
+/* ---- FORGE — a DARK industrial datasheet: `spec`'s hairline discipline dropped onto a cold
+   graphite shop floor, where the brand accent is the one hot thing (an ember glow). Surfaces live
+   in THEME_SURFACE (stylekit.ts), NOT here, so the contrast tokens are derived for the dark page
+   (the luxury-eyebrow lesson). The values below only style. Suits fabrication / welding / machining
+   / auto / industrial — trades sold on capability and tolerance, not warmth. Composes with the
+   opt-in <Hero3D> island (a scroll-and-heat 3D model where the site supplies one). */
+[data-theme="forge"] {
+  --radius: 2px;
+  --hl: none;
+  --hero-tilt: none;                                   /* industrial reads square, not tilted */
+  --rule: color-mix(in srgb, var(--ink) 15%, transparent);
+  --glow: color-mix(in srgb, var(--accent) 60%, transparent);   /* the forge glow, per site accent */
+  --e1: none; --e2: none; --e3: none; --e4: none;      /* depth deleted, like spec */
+  color-scheme: dark;
+}
+/* MONO EYEBROWS as ember part-tags — the one place the accent labels on the page. */
+[data-theme="forge"] .eyebrow {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: .72rem; letter-spacing: .2em; text-transform: uppercase;
+  color: var(--accent-text, var(--accent));
+}
+[data-theme="forge"] .eyebrow::before { background: var(--accent-text, var(--accent)); opacity: .6; }
+/* Panels: graphite plate with a hairline edge and a faint top light (brushed steel). */
+[data-theme="forge"] .card,
+[data-theme="forge"] .stat,
+[data-theme="forge"] .why,
+[data-theme="forge"] .faq details,
+[data-theme="forge"] .chip,
+[data-theme="forge"] .quote-form,
+[data-theme="forge"] .review,
+[data-theme="forge"] .hero__stat {
+  background: var(--bg-soft);
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 1px var(--rule), inset 0 1px 0 rgba(255,255,255,.05);
+}
+[data-theme="forge"] .card::after, [data-theme="forge"] .stat::before { display: none; }
+/* Hover = the forge lights up: an ember ring + a soft glow. State, not decoration. */
+[data-theme="forge"] .card:hover,
+[data-theme="forge"] .chip:hover {
+  transform: none;
+  box-shadow: inset 0 0 0 1px var(--accent-text, var(--accent)), 0 0 26px -8px var(--glow);
+}
+[data-theme="forge"] .card__icon,
+[data-theme="forge"] .why__ic {
+  background: none;
+  color: var(--accent-text, var(--accent));
+  box-shadow: inset 0 0 0 1px var(--rule);
+  border-radius: 2px;
+}
+/* On the dark page a card title/link drawn in the brand --primary goes low-contrast (primary is a
+   deep brand colour tuned for a WHITE surface). Titles go to ink; in-card links to the ember accent
+   — same fix `luxury` makes. */
+[data-theme="forge"] .card h3,
+[data-theme="forge"] .card h3 a { color: var(--ink); }
+[data-theme="forge"] .card p,
+[data-theme="forge"] .why p,
+[data-theme="forge"] .stat__label { color: var(--muted); }
+[data-theme="forge"] .card > a:not(.btn),
+[data-theme="forge"] .card__link,
+[data-theme="forge"] .prose a { color: var(--accent-text, var(--accent)); }
+/* Heavy technical display; tabular figures wherever a number lives, like a datasheet. */
+[data-theme="forge"] h1, [data-theme="forge"] h2, [data-theme="forge"] h3 { font-weight: 700; letter-spacing: -.02em; }
+[data-theme="forge"] h1 { text-shadow: 0 0 40px color-mix(in srgb, var(--accent) 22%, transparent); }
+[data-theme="forge"] .stat__num,
+[data-theme="forge"] .hero__stat-num,
+[data-theme="forge"] .statstrip,
+[data-theme="forge"] .fact .n { font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+/* Buttons: the call button is a hot ingot — accent fill with an ember glow that swells on hover. */
+[data-theme="forge"] .btn { border-radius: 2px; box-shadow: none; }
+[data-theme="forge"] .btn--call { background: var(--accent-fill, var(--accent)); box-shadow: 0 0 26px -6px var(--glow); }
+[data-theme="forge"] .btn--call:hover { filter: none; background: var(--accent-dark); box-shadow: 0 0 34px -4px var(--glow); }
+[data-theme="forge"] .btn--outline,
+[data-theme="forge"] .btn--outline-ink { background: none; color: var(--ink); box-shadow: inset 0 0 0 1px var(--rule); }
+[data-theme="forge"] .btn--outline:hover { box-shadow: inset 0 0 0 1px var(--accent-text, var(--accent)); }
+[data-theme="forge"] .btn--ghost { background: rgba(255,255,255,.05); color: var(--ink); box-shadow: inset 0 0 0 1px var(--rule); }
+/* Structure from rules — dark glass header, hairline bands. */
+[data-theme="forge"] .site-header {
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(8px);
+  box-shadow: inset 0 -1px 0 var(--rule);
+}
+[data-theme="forge"] .section--soft { box-shadow: inset 0 1px 0 var(--rule), inset 0 -1px 0 var(--rule); }
+[data-theme="forge"] .reviews__src, [data-theme="forge"] .figure figcaption { color: var(--muted); }
+/* Hero frame: square, hairline, with an ember corner glow instead of a photo gloss. */
+[data-theme="forge"] .hero__frame { box-shadow: inset 0 0 0 1px var(--rule), 0 0 60px -20px var(--glow); border-radius: 2px; }
+/* Ledger charts are DATA — keep them on a bright panel so they read on the dark page (as luxury does). */
+[data-theme="forge"] .figure img { background: #eef1f5; border-radius: 2px; }
+/* Inputs: recessed dark fields with a hairline. */
+[data-theme="forge"] .field input,
+[data-theme="forge"] .field select,
+[data-theme="forge"] .field textarea {
+  background: var(--bg);
   border-radius: 2px;
   box-shadow: inset 0 0 0 1px var(--rule);
 }

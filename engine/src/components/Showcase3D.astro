@@ -1,0 +1,290 @@
+---
+// OPT-IN FULL-PAGE 3D SHOWROOM. A separate page template (see pages/showroom/[...rest].astro) that
+// turns the site's headline asset into a scroll-driven experience: a fixed WebGL stage behind
+// scrolling sections, where scroll rotates the model, explodes a multi-part assembly, and heats the
+// steel. The COPY is the site's already-grounded content (services, USPs, ledger stats) — nothing is
+// invented here, so the honesty gate still holds. The Three.js island is an is:inline module that
+// dynamic-imports Three from a CDN, gated on desktop + motion-allowed + WebGL; the poster + the plain
+// scrolling sections are the fail-closed fallback for everyone else.
+import { business, services, site, niche } from '../lib/site';
+import { stats } from '../lib/stats';
+import Icon from '../components/Icon.astro';
+
+export interface Props { cfg: { glb: string; poster?: string; headline?: string; tagline?: string; alt?: string } }
+const { cfg } = Astro.props;
+
+const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replace(/\s+([.,;:])/g, '$1');
+// Grounded defaults, DISTINCT from the homepage so the showroom is not a doorway duplicate: the
+// headline defaults to the business name (a fact) and the tagline to the trade tagline — never the
+// homepage H1/heroSub, which would share an H1 with `/` and trip the anti-doorway gate. The page is
+// also noindex (see the route), so it never competes for search intent.
+const headline = cite(cfg.headline ?? business.name);
+const tagline = cite(cfg.tagline ?? niche.tagline);
+const usps = (site.usps ?? []).map(cite).filter(Boolean).slice(0, 4);
+const topStats = (stats ?? []).slice(0, 4);
+const smsHref = `sms:${business.phone.tel}?&body=${encodeURIComponent((site as any).cta?.smsBody ?? "Hi, I'd like a quote")}`;
+---
+<div class="showcase" data-showcase>
+  {cfg.poster && <div class="showcase__poster" style={`background-image:url(${cfg.poster})`} aria-hidden="true"></div>}
+  <canvas class="showcase__stage" data-glb={cfg.glb} role="img" aria-label={cfg.alt ?? `${business.name} — interactive 3D model`}></canvas>
+
+  <!-- scroll / heat rail -->
+  <div class="sc-rail" aria-hidden="true"><span class="sc-rail__lbl">Heat</span><div class="sc-rail__bar"><i></i></div><span class="sc-rail__pct">0%</span></div>
+
+  <div class="sc-flow">
+    <!-- HERO -->
+    <section class="sc-section sc-hero">
+      <div class="sc-inner">
+        <p class="eyebrow">Interactive showroom</p>
+        <h1>{headline}</h1>
+        <p class="sc-lead">{tagline}</p>
+        <div class="btn-row">
+          <a class="btn btn--call" href={business.phone.href}><Icon name="phone" /> Call {business.phone.display}</a>
+          <a class="btn btn--ghost" href={smsHref}><Icon name="message" /> Text us</a>
+          <a class="btn btn--ghost" href="#sc-quote">{site.cta.secondaryLabel}</a>
+        </div>
+        <p class="sc-cue"><span class="sc-cue__track"></span>Scroll to turn it over — drag to rotate</p>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES (grounded: the site's real services) -->
+    {services.length > 0 && (
+      <section class="sc-section">
+        <div class="sc-panel">
+          <p class="eyebrow">What we do</p>
+          <h2>Built to spec</h2>
+          <div class="sc-spec">
+            {services.map((s: any) => (
+              <div class="sc-row">
+                <a class="sc-row__k" href={`/${s.slug}`}>{cite(s.name)}</a>
+                {s.short && <span class="sc-row__v">{cite(s.short)}</span>}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <!-- WHY US (grounded: policy-vetted USPs) -->
+    {usps.length > 0 && (
+      <section class="sc-section">
+        <div class="sc-panel sc-panel--left">
+          <p class="eyebrow">Why us</p>
+          <h2>{niche.category} you can verify</h2>
+          <ul class="sc-usps">
+            {usps.map((u: string) => (<li><Icon name="check" size={16} stroke={2.2} /> {u}</li>))}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    <!-- NUMBERS (grounded: ledger-fed stats; renders only if tagged) -->
+    {topStats.length > 0 && (
+      <section class="sc-section">
+        <div class="sc-inner">
+          <p class="eyebrow">By the numbers</p>
+          <div class="sc-nums">
+            {topStats.map((st: any) => (
+              <div class="sc-num">
+                <div class="sc-num__n"><span>{st.value}</span>{st.unit && <span class="sc-num__u">{st.unit}</span>}</div>
+                <div class="sc-num__l">{cite(st.label.split('—')[0].trim() || st.label)}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <!-- CTA -->
+    <section class="sc-section sc-cta" id="sc-quote">
+      <div class="sc-inner sc-inner--center">
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Get a free quote</h2>
+        <p class="sc-lead">{cite(site.ctaSubline)}</p>
+        <div class="btn-row btn-row--center">
+          <a class="btn btn--call" href={business.phone.href}><Icon name="phone" /> Call {business.phone.display}</a>
+          <a class="btn btn--outline" href="/contact">{niche.estimateLabel}</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<style>
+  .showcase { position: relative; z-index: 1; }
+  .showcase__poster { position: fixed; inset: 0; z-index: 0; background-size: cover;
+    background-position: center; opacity: .1; filter: grayscale(1) contrast(1.05); pointer-events: none; }
+  .showcase__stage { position: fixed; inset: 0; z-index: 0; width: 100%; height: 100%; display: block;
+    opacity: 0; transition: opacity .8s ease; touch-action: pan-y; cursor: grab; }
+  .showcase__stage.is-ready { opacity: 1; }
+  .showcase__stage:active { cursor: grabbing; }
+
+  .sc-flow { position: relative; z-index: 1; }
+  .sc-section { min-height: 100vh; display: flex; align-items: center;
+    padding: clamp(4rem, 12vh, 9rem) clamp(1.25rem, 5vw, 4rem); }
+  .sc-inner { max-width: 640px; }
+  .sc-inner--center { max-width: 640px; margin: 0 auto; text-align: center; }
+  .sc-hero h1 { font-size: clamp(2.6rem, 8vw, 6rem); line-height: .96; }
+  .sc-lead { margin-top: 1.1rem; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.2rem); max-width: 46ch; }
+  .sc-inner--center .sc-lead { margin-inline: auto; }
+  .btn-row { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem; }
+  .btn-row--center { justify-content: center; }
+  .sc-cue { margin-top: 2.5rem; display: flex; align-items: center; gap: .9rem;
+    font-family: var(--font-mono, monospace); font-size: .72rem; letter-spacing: .18em;
+    text-transform: uppercase; color: var(--muted); }
+  .sc-cue__track { width: 68px; height: 2px; background: var(--line); position: relative; overflow: hidden; }
+  .sc-cue__track::after { content: ""; position: absolute; inset: 0; width: 40%;
+    background: linear-gradient(90deg, transparent, var(--accent-text, var(--accent)));
+    animation: sc-sweep 2.4s cubic-bezier(.22,.61,.36,1) infinite; }
+  @keyframes sc-sweep { 0% { transform: translateX(-120%);} 100% { transform: translateX(240%);} }
+
+  /* translucent panels so the glowing model bleeds through */
+  .sc-panel { margin-left: auto; max-width: min(540px, 92vw);
+    background: color-mix(in srgb, var(--bg-soft) 62%, transparent);
+    border: 1px solid var(--line); border-radius: 2px; padding: clamp(1.75rem, 4vw, 2.75rem);
+    backdrop-filter: blur(9px); -webkit-backdrop-filter: blur(9px); }
+  .sc-panel--left { margin-left: 0; margin-right: auto; }
+
+  .sc-spec { margin-top: 1.5rem; border-top: 1px solid var(--line); }
+  .sc-row { display: flex; justify-content: space-between; gap: 1.25rem; align-items: baseline;
+    padding: .8rem 0; border-bottom: 1px solid var(--line); }
+  .sc-row__k { color: var(--ink); text-decoration: none; font-weight: 600; }
+  .sc-row__k:hover { color: var(--accent-text, var(--accent)); }
+  .sc-row__v { color: var(--muted); font-size: .9rem; text-align: right; max-width: 55%; }
+
+  .sc-usps { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: .85rem; }
+  .sc-usps li { display: flex; gap: .6rem; align-items: flex-start; color: var(--ink); }
+  .sc-usps svg { color: var(--accent-text, var(--accent)); flex: none; margin-top: .15rem; }
+
+  .sc-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px;
+    margin-top: 1.5rem; background: var(--line); border: 1px solid var(--line); }
+  .sc-num { background: var(--bg); padding: clamp(1.5rem, 3vw, 2.25rem) 1.5rem; }
+  .sc-num__n { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.4rem);
+    line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sc-num__u { color: var(--accent-text, var(--accent)); font-size: .5em; margin-left: .15em; }
+  .sc-num__l { margin-top: .7rem; font-family: var(--font-mono, monospace); font-size: .72rem;
+    letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+
+  .sc-cta h2 { font-size: clamp(2.4rem, 7vw, 5rem); }
+
+  .sc-rail { position: fixed; right: 22px; top: 50%; transform: translateY(-50%); z-index: 2;
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    font-family: var(--font-mono, monospace); font-size: 10px; letter-spacing: .14em; color: var(--muted); }
+  .sc-rail__lbl { writing-mode: vertical-rl; transform: rotate(180deg); }
+  .sc-rail__bar { width: 2px; height: 150px; background: var(--line); position: relative; overflow: hidden; }
+  .sc-rail__bar i { position: absolute; left: 0; top: 0; width: 100%; height: 0%;
+    background: linear-gradient(180deg, var(--accent-text, var(--accent)), var(--accent-dark, var(--accent))); }
+  @media (max-width: 720px) { .sc-rail { display: none; } .sc-panel, .sc-panel--left { margin: 0; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    .showcase__stage { display: none; }
+    .showcase__poster { opacity: .18; }
+    .sc-cue__track::after { animation: none; }
+  }
+</style>
+
+<script type="importmap" is:inline set:html={JSON.stringify({ imports: {
+  three: 'https://unpkg.com/three@0.160.0/build/three.module.js',
+  'three/addons/': 'https://unpkg.com/three@0.160.0/examples/jsm/'
+}})} />
+<script is:inline type="module">
+  const canvas = document.querySelector('.showcase__stage');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hasGL = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch (e) { return false; } })();
+  if (canvas && !reduce && hasGL) {
+    const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const smooth = (e0, e1, x) => { const t = clamp((x - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); };
+    const [THREE, { GLTFLoader }, { DRACOLoader }, { RoomEnvironment }] = await Promise.all([
+      import('three'),
+      import('three/addons/loaders/GLTFLoader.js'),
+      import('three/addons/loaders/DRACOLoader.js'),
+      import('three/addons/environments/RoomEnvironment.js'),
+    ]);
+    const css = getComputedStyle(document.documentElement);
+    const accent = new THREE.Color((css.getPropertyValue('--accent') || '#e07a3f').trim());
+    const railFill = document.querySelector('.sc-rail__bar i');
+    const railPct = document.querySelector('.sc-rail__pct');
+    const progress = () => { const m = document.documentElement.scrollHeight - innerHeight; return m > 0 ? clamp(scrollY / m, 0, 1) : 0; };
+
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x0f1114, 0.008);
+    const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.01, 500); camera.position.set(0, 0, 6.4);
+    scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.add(new THREE.AmbientLight(0x333a44, 0.6));
+    const key = new THREE.DirectionalLight(0xdfe6ff, 1.4); key.position.set(-6, 7, 8); scene.add(key);
+    const rim = new THREE.DirectionalLight(0x9fb4ff, 1.0); rim.position.set(7, 3, -6); scene.add(rim);
+    const ember = new THREE.PointLight(accent.getHex(), 0, 60, 1.6); ember.position.set(4, -1, 4); scene.add(ember);
+    const steel = new THREE.MeshStandardMaterial({ color: 0x6a7078, metalness: 0.9, roughness: 0.5, envMapIntensity: 0.6, emissive: accent.clone(), emissiveIntensity: 0 });
+
+    const pivot = new THREE.Group(); scene.add(pivot);
+    const partsGroup = new THREE.Group(); pivot.add(partsGroup);
+    const draco = new DRACOLoader().setDecoderPath('https://unpkg.com/three@0.160.0/examples/jsm/libs/draco/');
+    const loader = new GLTFLoader(); loader.setDRACOLoader(draco);
+    let ready = false, span = 1, parts = [], explode = false, t = 0, smoothP = 0;
+
+    const resize = () => { renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); };
+    addEventListener('resize', resize); resize();
+
+    let dragging = false, lx = 0, ly = 0, ry = 0, rx = 0, vel = 0;
+    canvas.addEventListener('pointerdown', (e) => { dragging = true; lx = e.clientX; ly = e.clientY; vel = 0; });
+    addEventListener('pointerup', () => { dragging = false; });
+    addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      ry += (e.clientX - lx) * 0.008; vel = (e.clientX - lx) * 0.008;
+      rx = clamp(rx + (e.clientY - ly) * 0.005, -0.6, 0.6);
+      lx = e.clientX; ly = e.clientY;
+    });
+
+    loader.load(canvas.dataset.glb, (g) => {
+      const model = g.scene; model.updateMatrixWorld(true);
+      let box = new THREE.Box3().setFromObject(model);
+      const size = box.getSize(new THREE.Vector3()), center = box.getCenter(new THREE.Vector3());
+      span = Math.max(size.x, size.y, size.z);
+      const meshes = [];
+      model.traverse((o) => { if (o.isMesh) { o.material = steel; meshes.push(o); } });
+      meshes.forEach((m) => partsGroup.attach(m));
+      const c = new THREE.Vector3();
+      for (const m of meshes) {
+        new THREE.Box3().setFromObject(m).getCenter(c);
+        const dir = c.clone().sub(center);
+        if (dir.lengthSq() < 1e-6) dir.set(Math.random() - 0.5, Math.random() - 0.5, Math.random() - 0.5);
+        parts.push({ mesh: m, home: m.position.clone(), dir: dir.normalize() });
+      }
+      explode = parts.length >= 4;             // a real assembly comes apart; a single casting just turns
+      const s = 3.4 / span;
+      partsGroup.scale.setScalar(s);
+      partsGroup.position.set(-center.x * s, -center.y * s, -center.z * s);
+      ready = true;
+      canvas.classList.add('is-ready');
+    }, undefined, () => { /* load failed → poster + sections remain */ });
+
+    const cold = new THREE.Color(accent), hot = new THREE.Color(0xffc266), tmp = new THREE.Color();
+    const tick = () => {
+      requestAnimationFrame(tick); t += 0.016;
+      smoothP = lerp(smoothP, progress(), 0.08);
+      const heat = smooth(0.12, 0.92, smoothP);
+      if (ready) {
+        tmp.copy(cold).lerp(hot, heat);
+        steel.emissive.copy(tmp); steel.emissiveIntensity = heat * 1.2; steel.roughness = lerp(0.5, 0.28, heat);
+        if (explode) { const d = Math.sin(smoothP * Math.PI) * span * 0.4; for (const p of parts) p.mesh.position.copy(p.home).addScaledVector(p.dir, d); }
+        if (!dragging) { ry += vel; vel *= 0.94; ry += 0.0015; }
+        pivot.rotation.y = Math.sin(t * 0.3) * 0.1 + smoothP * Math.PI * 2 + ry;
+        pivot.rotation.x = lerp(-0.12, 0.1, smoothP) + rx;
+        pivot.position.y = -0.15 + Math.sin(smoothP * Math.PI) * -0.25;
+      }
+      ember.intensity = heat * 5; ember.color.copy(tmp);
+      camera.position.z = lerp(6.4, 5, smooth(0, 1, smoothP));
+      camera.position.x = lerp(-0.4, 0.4, smoothP);
+      camera.lookAt(0, pivot.position.y * 0.4, 0);
+      const pct = Math.round(smoothP * 100);
+      if (railFill) railFill.style.height = pct + '%';
+      if (railPct) railPct.textContent = pct + '%';
+      renderer.render(scene, camera);
+    };
+    tick();
+  }
+</script>

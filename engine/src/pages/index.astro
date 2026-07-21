@@ -95,22 +95,24 @@ const hero = heroFor('index');
 
   <Blocks blocks={page.blocks} />
 
-  <!-- City grid: real internal links (never a keyword dump) -->
-  <section class="section section--soft">
-    <div class="container">
-      <p class="eyebrow">Service Areas</p>
-      <h2>{niche.category} service across {niche.region}</h2>
-      <p class="lead">Pick your area - each page covers the local conditions that matter there.</p>
-      <div class="grid grid-3" style="margin-top:1.5rem">
-        {cities.map((c: any) => (
-          <div class="card">
-            <h3><a href={`/${c.slug}`}>{niche.category} in {c.name}, {c.state}</a></h3>
-            <p>{niche.tagline} for {c.name} homeowners.</p>
-          </div>
-        ))}
+  <!-- City grid: real internal links (never a keyword dump). Hidden when a site has no city pages. -->
+  {cities.length > 0 && (
+    <section class="section section--soft">
+      <div class="container">
+        <p class="eyebrow">Service Areas</p>
+        <h2>{niche.category} service across {niche.region}</h2>
+        <p class="lead">Pick your area - each page covers the local conditions that matter there.</p>
+        <div class="grid grid-3" style="margin-top:1.5rem">
+          {cities.map((c: any) => (
+            <div class="card">
+              <h3><a href={`/${c.slug}`}>{niche.category} in {c.name}, {c.state}</a></h3>
+              <p>{niche.tagline} for {c.name} homeowners.</p>
+            </div>
+          ))}
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  )}
 
   {/* PLANE: page level — it sits between cities (recessed) and the form (recessed). */}
   {/*

@@ -1,0 +1,111 @@
+{
+  "$comment": "DEMO SITE (hand-authored, not scout/pipeline-generated): Meridian Tool & Machine, a machine-shop-tools business in Racine, WI. Purpose: show the fabrication trade art direction + the forge theme + the opt-in 3D scroll showroom. Copy is honest and claim-safe (no reviews/awards/rank language, no fabricated numbers, one consistent phone).",
+  "showcase3d": {
+    "glb": "/models/tool.glb",
+    "alt": "An exploded 3D view of a precision-machined assembly",
+    "headline": "Precision, in three dimensions",
+    "tagline": "Scroll to take the assembly apart, part by part — every component machined in-house."
+  },
+  "business": {
+    "name": "Meridian Tool & Machine",
+    "domain": "meridiantoolmachine.com",
+    "legalType": "Organization",
+    "isReferralService": false,
+    "disclosure": "Meridian Tool & Machine is a machine shop in Racine, Wisconsin providing CNC machining, tooling, and fabrication.",
+    "phone": {
+      "display": "(702) 577-0365",
+      "tel": "+17025770365",
+      "href": "tel:+17025770365",
+      "trackingNumber": null,
+      "$comment": "PLACEHOLDER number for the demo only — swap for a local Racine (262) line before any real use. Do not create a Google Business Profile with this shared number."
+    },
+    "email": "",
+    "address": { "street": "", "city": "Racine", "state": "WI", "zip": "", "country": "US",
+      "note": "No public street address supplied for the demo. LocalBusiness markup stays disabled." },
+    "geo": { "lat": null, "lng": null },
+    "founded": null,
+    "yearsExperience": null,
+    "priceRange": null,
+    "hours": [],
+    "emergency": "",
+    "sameAs": [],
+    "operatingModel": "licensed_operator",
+    "$comment_operatingModel": "Enum requires licensed_operator|referral_service|hybrid; this only means 'owned/operated, not a referral service'. A machine shop is NOT a licensed contractor, so niche.licensed:false suppresses any licensed-status claim in the render.",
+    "credentials": []
+  },
+  "niche": {
+    "noun": "machine shop",
+    "category": "Machining",
+    "plural": "machining",
+    "tagline": "CNC machining, tooling, and fabrication in Racine, Wisconsin",
+    "trustLine": "",
+    "areaServed": "Racine & southeastern Wisconsin",
+    "region": "southeastern Wisconsin",
+    "estimateLabel": "Request a Machining Quote",
+    "licensed": false,
+    "$comment_licensed": "A machine shop is a manufacturer, not a licensed contractor trade — suppresses the 'Licensed {trade}' lines in TrustBar/ProofStrip.",
+    "icon": "",
+    "urgencyProfile": { "now": 0.15, "soon": 0.45, "comparing": 0.4 },
+    "urgentLine": "A line down for a missing part is a line losing money. Send the print — we'll tell you what it takes."
+  },
+  "trustBadges": [
+    "In-house CNC milling and turning",
+    "Prints, models, or a sample part"
+  ],
+  "ctaSubline": "Send a print or a sample — we'll quote it",
+  "strapline": "",
+  "brand": {
+    "tone": "plain, technical, capability-first — a machine shop that talks tolerances and materials, not hype",
+    "colors": {
+      "primary": "#2b3d48", "primaryDark": "#13242e",
+      "accent": "#e67339", "accentDark": "#b64700",
+      "ink": "#16202b", "muted": "#5b6a78", "line": "#e2e8f0",
+      "bg": "#ffffff", "bgSoft": "#f5f6f7"
+    },
+    "logo": "",
+    "theme": "forge",
+    "$comment_style": "theme PINNED to forge (dark industrial) to headline the demo; type + motif still come from the fabrication trade in the kit (Space Grotesk technical). Weld-orange accent becomes the forge glow."
+  },
+  "usps": [
+    "In-house CNC milling and turning",
+    "Custom tooling, fixtures, and short-run parts",
+    "Local Racine machine shop, quick quotes"
+  ],
+  "services": [
+    { "name": "CNC Machining", "slug": "cnc-machining", "keyword": "cnc machining racine", "volume": 0,
+      "short": "Milled and turned parts to print, from prototypes to short production runs." },
+    { "name": "Precision Tooling & Fixtures", "slug": "precision-tooling", "keyword": "custom tooling fixtures", "volume": 0,
+      "short": "Jigs, fixtures, gauges, and dies designed to hold tolerance on the floor." },
+    { "name": "Custom Metal Fabrication", "slug": "custom-fabrication", "keyword": "custom metal fabrication racine", "volume": 0,
+      "short": "Cutting, forming, and welding steel, stainless, and aluminum to spec." }
+  ],
+  "cities": [],
+  "$comment_cities": "Demo has no per-city pages: a real city page must carry >=3 CITED town-specific facts (Census/permit data) or the anti-doorway gate blocks it — that needs the fact-ledger pipeline. The homepage city grid is guarded to hide when cities is empty.",
+  "serviceArea": ["Racine", "southeastern Wisconsin"],
+  "serviceAreaLabel": "Racine & southeastern Wisconsin",
+  "nav": {
+    "primary": [
+      { "label": "Home", "href": "/" },
+      { "label": "CNC Machining", "href": "/cnc-machining" },
+      { "label": "Tooling", "href": "/precision-tooling" },
+      { "label": "Fabrication", "href": "/custom-fabrication" },
+      { "label": "3D Showroom", "href": "/showroom" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/contact" }
+    ]
+  },
+  "cta": {
+    "primaryLabel": "Call for a Quote",
+    "secondaryLabel": "Request a Quote",
+    "formTitle": "Request a machining quote",
+    "primary": "Call for a Quote",
+    "secondary": "Request a Quote"
+  },
+  "integrations": { "leadEndpoint": "/api/lead", "brevoListId": null, "turnstile": false },
+  "meta": {
+    "titleTemplate": "%s | Meridian Tool & Machine",
+    "defaultDescription": "Meridian Tool & Machine is a Racine, WI machine shop for CNC machining, custom tooling and fixtures, and metal fabrication. Send a print for a quote."
+  },
+  "monetization": { "model": "owned_operator" },
+  "guides": []
+}

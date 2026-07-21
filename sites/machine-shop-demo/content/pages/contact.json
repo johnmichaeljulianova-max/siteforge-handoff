@@ -1,0 +1,17 @@
+{
+  "h1": "Contact Meridian Tool & Machine",
+  "heroSub": "Send a print, a model, or a sample part and we'll quote the job.",
+  "title": "Contact | Meridian Tool & Machine, Racine WI",
+  "description": "Contact Meridian Tool & Machine in Racine, WI for CNC machining, tooling, and fabrication quotes. Send a drawing, CAD model, or sample part.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Request a quote",
+      "items": [
+        { "type": "p", "text": "The fastest way to get a quote is to send the part geometry and the material. A STEP or IGES model with a dimensioned drawing is ideal, but a clear photo of a sample part and its rough dimensions is enough to start." },
+        { "type": "p", "text": "Tell us the quantity, the material, and any critical tolerances or finishes, and we'll come back with what the job takes and a lead time." }
+      ]
+    }
+  ],
+  "slug": "contact"
+}

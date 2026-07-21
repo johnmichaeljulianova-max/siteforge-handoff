@@ -16,8 +16,13 @@ const cite = (s: string) => (s ?? '').replace(/\s*\[F-[A-Z0-9-]+\]/g, '').replac
 const trade = (niche.plural || niche.category || niche.noun || '').toString().trim();
 const area = (niche.areaServed || '').toString().trim();
 const badges: string[] = (site as any).trustBadges || [];
+// Non-licensed trades (a machine shop / manufacturer) opt out of the licensed-status line with
+// niche.licensed:false; for them the shield point falls back to the first grounded trust badge (a
+// capability, not a licence claim). Default stays licensed for the service trades.
+const licensedTrade = (niche as any).licensed !== false;
 const licensed = !isReferralService
-  ? (badges.find((b) => /licens/i.test(b)) || (trade && area ? `Licensed ${trade} operator` : ''))
+  ? (badges.find((b) => /licens/i.test(b))
+      || (licensedTrade && trade && area ? `Licensed ${trade} operator` : (badges[0] || '')))
   : '';
 const guides: any[] = (site as any).guides || [];
 const hasVerify = !isReferralService && guides.some((g) => /verif|licen/i.test(g?.slug || ''));

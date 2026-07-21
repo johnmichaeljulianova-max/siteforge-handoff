@@ -1,0 +1,23 @@
+---
+// OPT-IN 3D SHOWROOM ROUTE. A rest param gated by getStaticPaths: the page is emitted at /showroom
+// ONLY for a site whose spec carries `showcase3d`; every other site generates no route at all (so no
+// phantom page, no sitemap noise). Forced into the dark `forge` shell via themeOverride so the
+// experience is cohesive on any site's palette. The experience itself + its grounded copy live in
+// the Showcase3D component.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Showcase3D from '../../components/Showcase3D.astro';
+import { site, business } from '../../lib/site';
+import index from '../../content/pages/index.json';
+
+export function getStaticPaths() {
+  const cfg = (site as any).showcase3d;
+  return cfg ? [{ params: { rest: undefined } }] : [];
+}
+
+const cfg = (site as any).showcase3d as { glb: string; poster?: string; headline?: string; tagline?: string; alt?: string; title?: string; description?: string };
+const title = cfg.title ?? (cfg.headline ? `${cfg.headline} | ${business.name}` : `${business.name} — Interactive Showroom`);
+const description = cfg.description ?? index.description;
+---
+<BaseLayout title={title} description={description} path="/showroom" themeOverride="forge" ogImage={cfg.poster} noindex={true}>
+  <Showcase3D cfg={cfg} />
+</BaseLayout>

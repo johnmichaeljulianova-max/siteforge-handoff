@@ -42,7 +42,10 @@ const areaServed =
 
 // Primary line: generic licensed-status claim (portfolio-declared). Only render if we can
 // ground both the trade word and a place — otherwise omit rather than half-state it.
-const licenseLine = trade && areaServed
+// Not every trade is a licensed CONTRACTOR: a machine shop / manufacturer is not. A spec opts out
+// with niche.licensed:false; the default stays licensed for the service trades this factory targets.
+const licensedTrade = (niche as any).licensed !== false;
+const licenseLine = licensedTrade && trade && areaServed
   ? `Licensed ${trade} contractor serving ${areaServed}`
   : '';
 

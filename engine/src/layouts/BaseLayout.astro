@@ -16,8 +16,9 @@ export interface Props {
   jsonLd?: Record<string, any>[];
   noindex?: boolean;
   ogImage?: string;
+  themeOverride?: string;   // force a specific design theme for this page (e.g. the 3D showroom → forge)
 }
-const { title, description, path, jsonLd = [], noindex = false, ogImage } = Astro.props;
+const { title, description, path, jsonLd = [], noindex = false, ogImage, themeOverride } = Astro.props;
 const lb = businessSchema();
 
 // PREMIUM BY DEFAULT. The style kit picks a trade-appropriate premium pairing (+ palette + motif)
@@ -39,7 +40,7 @@ const motif = (brand as any).motif ?? kit.motif ?? undefined;
 // the tokens. Default (unset) = the "editorial" base look. Opt in via spec.brand.theme, e.g.
 // "bold". Scoped CSS in global.css keys off [data-theme="…"]; any theme composes with any
 // palette/font, so one engine produces many distinct styles.
-const theme = (brand as any).theme ?? kit.theme;
+const theme = themeOverride ?? (brand as any).theme ?? kit.theme;
 // A dark theme repaints the page's SURFACES whatever palette the trade drew, so the flip is applied
 // to the palette HERE — before the contrast tokens below are derived from it. It used to live only
 // in the stylesheet, which meant the palette still claimed bg:#ffffff while the page rendered

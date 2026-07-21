@@ -853,6 +853,7 @@
       "why": "fabrication is a MADE-THING trade, not a call-out trade: the buyer is comparing capability and tolerance, not waiting for someone to arrive. So the whole family is cool metal — graphite/gunmetal/steel/anthracite, never a warm base — with the one bright thing a shop floor allows as the accent (safety amber, machined cyan, weld orange, layout blue, brass). Type is technical (Space Grotesk) because the credibility IS the numbers: alloys, tolerances, capacities. Themes lead with `spec` for the same reason -- a datasheet register beats a brochure here, and every competitor buries their specs in prose. Imagery leads DUOTONE: shop photos are grey subjects under fluorescent light, which is duotone's best case. Palettes generated in OKLCH at constant L/C; all 5 clear AA on hero, call button and eyebrow.",
       "themes": [
         "spec",
+        "forge",
         "bold",
         "signature",
         "minimal"

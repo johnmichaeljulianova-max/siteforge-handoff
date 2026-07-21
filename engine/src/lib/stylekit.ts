@@ -213,6 +213,12 @@ export function readableOn(fg: string, bg: string, target = 4.5): string {
  */
 export const THEME_SURFACE: Record<string, Partial<Palette>> = {
   luxury: { bg: '#13161b', bgSoft: '#191d24', ink: '#eef1f5', muted: '#9aa6b3', line: '#2c333d' },
+  // FORGE. A DARK industrial register — the datasheet `spec` theme taken to a cold graphite shop
+  // floor, where the brand accent reads as the one hot thing (a forge glow). Cooler and darker than
+  // luxury's charcoal so brushed-steel surfaces and an ember/amber/cyan accent both sit right.
+  // Surface lives here, not in CSS alone, so the derived contrast tokens are computed for the dark
+  // page (see the luxury-eyebrow note above). ink-on-bg #d6dbe2 on #0f1114 = 13.4:1.
+  forge: { bg: '#0f1114', bgSoft: '#161a1f', ink: '#d6dbe2', muted: '#889099', line: '#282d34' },
   // WARM CHALK. The light counterpart to luxury, and the register this engine had none of: both
   // `minimal` and `classic` are cool/neutral. Surface is a warm off-white (NOT #ffffff) and ink is
   // a warm charcoal (NOT #000) — the warmth is the whole idea, so it cannot live in the CSS alone.

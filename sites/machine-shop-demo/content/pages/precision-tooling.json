@@ -1,0 +1,34 @@
+{
+  "h1": "Precision Tooling & Fixtures",
+  "heroSub": "Jigs, fixtures, gauges, and dies that hold your parts square, located, and repeatable.",
+  "title": "Precision Tooling & Fixtures | Racine, WI Machine Shop",
+  "description": "Custom tooling and workholding built in Racine, WI — jigs, fixtures, gauges, and dies designed to locate parts and hold tolerance in production.",
+  "blocks": [
+    {
+      "type": "section",
+      "heading": "Tooling that holds the tolerance",
+      "items": [
+        { "type": "p", "text": "Good tooling is what makes a repeatable part repeatable. A fixture locates the workpiece the same way every cycle so the machine — or the operator — can trust where the material is." },
+        { "type": "p", "text": "We design and build workholding around how your part is actually made and inspected, not around a generic clamp kit." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What we build",
+      "items": [
+        { "type": "bullet", "text": "Machining and assembly fixtures that locate and clamp a part for repeatable operations." },
+        { "type": "bullet", "text": "Jigs that guide a tool — drilling and boring — to the same position each time." },
+        { "type": "bullet", "text": "Check gauges that verify a critical dimension quickly on the floor." },
+        { "type": "bullet", "text": "Form and blanking dies for repeat sheet-metal features." }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "How a tooling job starts",
+      "items": [
+        { "type": "p", "text": "Show us the part and the operation it has to survive — the feature being cut, the volume, and how it is inspected. From there we propose a fixture concept and machine it once the approach is agreed." }
+      ]
+    }
+  ],
+  "slug": "precision-tooling"
+}
